@@ -38,8 +38,8 @@ pub struct DoGachaScRsp {
     pub NHBBHEMPJJM: u32,
     // @@protoc_insertion_point(field:DoGachaScRsp.gacha_num)
     pub gacha_num: u32,
-    // @@protoc_insertion_point(field:DoGachaScRsp.LDBCKJIPDHF)
-    pub LDBCKJIPDHF: u32,
+    // @@protoc_insertion_point(field:DoGachaScRsp.next_gacha_random)
+    pub next_gacha_random: u32,
     // @@protoc_insertion_point(field:DoGachaScRsp.ceiling_num)
     pub ceiling_num: u32,
     // @@protoc_insertion_point(field:DoGachaScRsp.GLLJFPENLHD)
@@ -91,9 +91,9 @@ impl DoGachaScRsp {
             |m: &mut DoGachaScRsp| { &mut m.gacha_num },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LDBCKJIPDHF",
-            |m: &DoGachaScRsp| { &m.LDBCKJIPDHF },
-            |m: &mut DoGachaScRsp| { &mut m.LDBCKJIPDHF },
+            "next_gacha_random",
+            |m: &DoGachaScRsp| { &m.next_gacha_random },
+            |m: &mut DoGachaScRsp| { &mut m.next_gacha_random },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "ceiling_num",
@@ -144,7 +144,7 @@ impl ::protobuf::Message for DoGachaScRsp {
                     self.gacha_num = is.read_uint32()?;
                 },
                 72 => {
-                    self.LDBCKJIPDHF = is.read_uint32()?;
+                    self.next_gacha_random = is.read_uint32()?;
                 },
                 80 => {
                     self.ceiling_num = is.read_uint32()?;
@@ -183,8 +183,8 @@ impl ::protobuf::Message for DoGachaScRsp {
         if self.gacha_num != 0 {
             my_size += ::protobuf::rt::uint32_size(6, self.gacha_num);
         }
-        if self.LDBCKJIPDHF != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.LDBCKJIPDHF);
+        if self.next_gacha_random != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.next_gacha_random);
         }
         if self.ceiling_num != 0 {
             my_size += ::protobuf::rt::uint32_size(10, self.ceiling_num);
@@ -216,8 +216,8 @@ impl ::protobuf::Message for DoGachaScRsp {
         if self.gacha_num != 0 {
             os.write_uint32(6, self.gacha_num)?;
         }
-        if self.LDBCKJIPDHF != 0 {
-            os.write_uint32(9, self.LDBCKJIPDHF)?;
+        if self.next_gacha_random != 0 {
+            os.write_uint32(9, self.next_gacha_random)?;
         }
         if self.ceiling_num != 0 {
             os.write_uint32(10, self.ceiling_num)?;
@@ -250,7 +250,7 @@ impl ::protobuf::Message for DoGachaScRsp {
         self.GPNLDDLBOLM = 0;
         self.NHBBHEMPJJM = 0;
         self.gacha_num = 0;
-        self.LDBCKJIPDHF = 0;
+        self.next_gacha_random = 0;
         self.ceiling_num = 0;
         self.GLLJFPENLHD = 0;
         self.gacha_id = 0;
@@ -264,7 +264,7 @@ impl ::protobuf::Message for DoGachaScRsp {
             GPNLDDLBOLM: 0,
             NHBBHEMPJJM: 0,
             gacha_num: 0,
-            LDBCKJIPDHF: 0,
+            next_gacha_random: 0,
             ceiling_num: 0,
             GLLJFPENLHD: 0,
             gacha_id: 0,
@@ -292,15 +292,15 @@ impl ::protobuf::reflect::ProtobufValue for DoGachaScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x12DoGachaScRsp.proto\x1a\x0fGachaItem.proto\"\xbd\x02\n\x0cDoGachaSc\
+    \n\x12DoGachaScRsp.proto\x1a\x0fGachaItem.proto\"\xc7\x02\n\x0cDoGachaSc\
     Rsp\x12\x18\n\x07retcode\x18\x01\x20\x01(\rR\x07retcode\x122\n\x0fgacha_\
     item_list\x18\x02\x20\x03(\x0b2\n.GachaItemR\rgachaItemList\x12\x20\n\
     \x0bGPNLDDLBOLM\x18\x03\x20\x01(\rR\x0bGPNLDDLBOLM\x12\x20\n\x0bNHBBHEMP\
     JJM\x18\x05\x20\x01(\rR\x0bNHBBHEMPJJM\x12\x1b\n\tgacha_num\x18\x06\x20\
-    \x01(\rR\x08gachaNum\x12\x20\n\x0bLDBCKJIPDHF\x18\t\x20\x01(\rR\x0bLDBCK\
-    JIPDHF\x12\x1f\n\x0bceiling_num\x18\n\x20\x01(\rR\nceilingNum\x12\x20\n\
-    \x0bGLLJFPENLHD\x18\x0c\x20\x01(\rR\x0bGLLJFPENLHD\x12\x19\n\x08gacha_id\
-    \x18\r\x20\x01(\rR\x07gachaIdb\x06proto3\
+    \x01(\rR\x08gachaNum\x12*\n\x11next_gacha_random\x18\t\x20\x01(\rR\x0fne\
+    xtGachaRandom\x12\x1f\n\x0bceiling_num\x18\n\x20\x01(\rR\nceilingNum\x12\
+    \x20\n\x0bGLLJFPENLHD\x18\x0c\x20\x01(\rR\x0bGLLJFPENLHD\x12\x19\n\x08ga\
+    cha_id\x18\r\x20\x01(\rR\x07gachaIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
