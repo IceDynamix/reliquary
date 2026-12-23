@@ -72,7 +72,7 @@ impl ::protobuf::Message for JBGJFECBCCL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                106 => {
+                98 => {
                     self.EMAGFIBLNCJ.push(is.read_message()?);
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for JBGJFECBCCL {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.EMAGFIBLNCJ {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,8 +149,8 @@ impl ::protobuf::reflect::ProtobufValue for JBGJFECBCCL {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JBGJFECBCCL.proto\x1a\x11NJGBAAOPAOI.proto\"=\n\x0bJBGJFECBCCL\x12\
-    .\n\x0bEMAGFIBLNCJ\x18\r\x20\x03(\x0b2\x0c.NJGBAAOPAOIR\x0bEMAGFIBLNCJb\
-    \x06proto3\
+    .\n\x0bEMAGFIBLNCJ\x18\x0c\x20\x03(\x0b2\x0c.NJGBAAOPAOIR\x0bEMAGFIBLNCJ\
+    b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

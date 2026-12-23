@@ -28,22 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BDLBHJGNCFM {
     // message fields
-    // @@protoc_insertion_point(field:BDLBHJGNCFM.GFGJOKJGGCO)
-    pub GFGJOKJGGCO: u32,
-    // @@protoc_insertion_point(field:BDLBHJGNCFM.BKOGIFHEKHH)
-    pub BKOGIFHEKHH: bool,
-    // @@protoc_insertion_point(field:BDLBHJGNCFM.HPKFKBKOADP)
-    pub HPKFKBKOADP: ::std::vec::Vec<super::FGEOPPMIHJM::FGEOPPMIHJM>,
     // @@protoc_insertion_point(field:BDLBHJGNCFM.IAJCPLMAACH)
     pub IAJCPLMAACH: bool,
-    // @@protoc_insertion_point(field:BDLBHJGNCFM.GFJDGNKAOFK)
-    pub GFJDGNKAOFK: u32,
+    // @@protoc_insertion_point(field:BDLBHJGNCFM.HPKFKBKOADP)
+    pub HPKFKBKOADP: ::std::vec::Vec<super::FGEOPPMIHJM::FGEOPPMIHJM>,
     // @@protoc_insertion_point(field:BDLBHJGNCFM.DLIANLGFMBG)
     pub DLIANLGFMBG: u32,
-    // @@protoc_insertion_point(field:BDLBHJGNCFM.DOAHJPPPMGM)
-    pub DOAHJPPPMGM: u32,
     // @@protoc_insertion_point(field:BDLBHJGNCFM.ACKOKJBBPKH)
     pub ACKOKJBBPKH: bool,
+    // @@protoc_insertion_point(field:BDLBHJGNCFM.BKOGIFHEKHH)
+    pub BKOGIFHEKHH: bool,
+    // @@protoc_insertion_point(field:BDLBHJGNCFM.GFJDGNKAOFK)
+    pub GFJDGNKAOFK: u32,
+    // @@protoc_insertion_point(field:BDLBHJGNCFM.GFGJOKJGGCO)
+    pub GFGJOKJGGCO: u32,
+    // @@protoc_insertion_point(field:BDLBHJGNCFM.DOAHJPPPMGM)
+    pub DOAHJPPPMGM: u32,
     // special fields
     // @@protoc_insertion_point(special_field:BDLBHJGNCFM.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,14 +64,9 @@ impl BDLBHJGNCFM {
         let mut fields = ::std::vec::Vec::with_capacity(8);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GFGJOKJGGCO",
-            |m: &BDLBHJGNCFM| { &m.GFGJOKJGGCO },
-            |m: &mut BDLBHJGNCFM| { &mut m.GFGJOKJGGCO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BKOGIFHEKHH",
-            |m: &BDLBHJGNCFM| { &m.BKOGIFHEKHH },
-            |m: &mut BDLBHJGNCFM| { &mut m.BKOGIFHEKHH },
+            "IAJCPLMAACH",
+            |m: &BDLBHJGNCFM| { &m.IAJCPLMAACH },
+            |m: &mut BDLBHJGNCFM| { &mut m.IAJCPLMAACH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "HPKFKBKOADP",
@@ -79,9 +74,19 @@ impl BDLBHJGNCFM {
             |m: &mut BDLBHJGNCFM| { &mut m.HPKFKBKOADP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IAJCPLMAACH",
-            |m: &BDLBHJGNCFM| { &m.IAJCPLMAACH },
-            |m: &mut BDLBHJGNCFM| { &mut m.IAJCPLMAACH },
+            "DLIANLGFMBG",
+            |m: &BDLBHJGNCFM| { &m.DLIANLGFMBG },
+            |m: &mut BDLBHJGNCFM| { &mut m.DLIANLGFMBG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ACKOKJBBPKH",
+            |m: &BDLBHJGNCFM| { &m.ACKOKJBBPKH },
+            |m: &mut BDLBHJGNCFM| { &mut m.ACKOKJBBPKH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BKOGIFHEKHH",
+            |m: &BDLBHJGNCFM| { &m.BKOGIFHEKHH },
+            |m: &mut BDLBHJGNCFM| { &mut m.BKOGIFHEKHH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GFJDGNKAOFK",
@@ -89,19 +94,14 @@ impl BDLBHJGNCFM {
             |m: &mut BDLBHJGNCFM| { &mut m.GFJDGNKAOFK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DLIANLGFMBG",
-            |m: &BDLBHJGNCFM| { &m.DLIANLGFMBG },
-            |m: &mut BDLBHJGNCFM| { &mut m.DLIANLGFMBG },
+            "GFGJOKJGGCO",
+            |m: &BDLBHJGNCFM| { &m.GFGJOKJGGCO },
+            |m: &mut BDLBHJGNCFM| { &mut m.GFGJOKJGGCO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DOAHJPPPMGM",
             |m: &BDLBHJGNCFM| { &m.DOAHJPPPMGM },
             |m: &mut BDLBHJGNCFM| { &mut m.DOAHJPPPMGM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ACKOKJBBPKH",
-            |m: &BDLBHJGNCFM| { &m.ACKOKJBBPKH },
-            |m: &mut BDLBHJGNCFM| { &mut m.ACKOKJBBPKH },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BDLBHJGNCFM>(
             "BDLBHJGNCFM",
@@ -121,29 +121,29 @@ impl ::protobuf::Message for BDLBHJGNCFM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.GFGJOKJGGCO = is.read_uint32()?;
-                },
-                32 => {
-                    self.BKOGIFHEKHH = is.read_bool()?;
-                },
-                42 => {
-                    self.HPKFKBKOADP.push(is.read_message()?);
-                },
-                56 => {
+                8 => {
                     self.IAJCPLMAACH = is.read_bool()?;
                 },
-                64 => {
-                    self.GFJDGNKAOFK = is.read_uint32()?;
+                26 => {
+                    self.HPKFKBKOADP.push(is.read_message()?);
+                },
+                40 => {
+                    self.DLIANLGFMBG = is.read_uint32()?;
+                },
+                48 => {
+                    self.ACKOKJBBPKH = is.read_bool()?;
                 },
                 72 => {
-                    self.DLIANLGFMBG = is.read_uint32()?;
+                    self.BKOGIFHEKHH = is.read_bool()?;
+                },
+                80 => {
+                    self.GFJDGNKAOFK = is.read_uint32()?;
+                },
+                88 => {
+                    self.GFGJOKJGGCO = is.read_uint32()?;
                 },
                 96 => {
                     self.DOAHJPPPMGM = is.read_uint32()?;
-                },
-                112 => {
-                    self.ACKOKJBBPKH = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -157,30 +157,30 @@ impl ::protobuf::Message for BDLBHJGNCFM {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.GFGJOKJGGCO != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.GFGJOKJGGCO);
-        }
-        if self.BKOGIFHEKHH != false {
+        if self.IAJCPLMAACH != false {
             my_size += 1 + 1;
         }
         for value in &self.HPKFKBKOADP {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.IAJCPLMAACH != false {
-            my_size += 1 + 1;
-        }
-        if self.GFJDGNKAOFK != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.GFJDGNKAOFK);
-        }
         if self.DLIANLGFMBG != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.DLIANLGFMBG);
-        }
-        if self.DOAHJPPPMGM != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.DOAHJPPPMGM);
+            my_size += ::protobuf::rt::uint32_size(5, self.DLIANLGFMBG);
         }
         if self.ACKOKJBBPKH != false {
             my_size += 1 + 1;
+        }
+        if self.BKOGIFHEKHH != false {
+            my_size += 1 + 1;
+        }
+        if self.GFJDGNKAOFK != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.GFJDGNKAOFK);
+        }
+        if self.GFGJOKJGGCO != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.GFGJOKJGGCO);
+        }
+        if self.DOAHJPPPMGM != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.DOAHJPPPMGM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -188,29 +188,29 @@ impl ::protobuf::Message for BDLBHJGNCFM {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.GFGJOKJGGCO != 0 {
-            os.write_uint32(2, self.GFGJOKJGGCO)?;
-        }
-        if self.BKOGIFHEKHH != false {
-            os.write_bool(4, self.BKOGIFHEKHH)?;
+        if self.IAJCPLMAACH != false {
+            os.write_bool(1, self.IAJCPLMAACH)?;
         }
         for v in &self.HPKFKBKOADP {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         };
-        if self.IAJCPLMAACH != false {
-            os.write_bool(7, self.IAJCPLMAACH)?;
+        if self.DLIANLGFMBG != 0 {
+            os.write_uint32(5, self.DLIANLGFMBG)?;
+        }
+        if self.ACKOKJBBPKH != false {
+            os.write_bool(6, self.ACKOKJBBPKH)?;
+        }
+        if self.BKOGIFHEKHH != false {
+            os.write_bool(9, self.BKOGIFHEKHH)?;
         }
         if self.GFJDGNKAOFK != 0 {
-            os.write_uint32(8, self.GFJDGNKAOFK)?;
+            os.write_uint32(10, self.GFJDGNKAOFK)?;
         }
-        if self.DLIANLGFMBG != 0 {
-            os.write_uint32(9, self.DLIANLGFMBG)?;
+        if self.GFGJOKJGGCO != 0 {
+            os.write_uint32(11, self.GFGJOKJGGCO)?;
         }
         if self.DOAHJPPPMGM != 0 {
             os.write_uint32(12, self.DOAHJPPPMGM)?;
-        }
-        if self.ACKOKJBBPKH != false {
-            os.write_bool(14, self.ACKOKJBBPKH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -229,27 +229,27 @@ impl ::protobuf::Message for BDLBHJGNCFM {
     }
 
     fn clear(&mut self) {
-        self.GFGJOKJGGCO = 0;
-        self.BKOGIFHEKHH = false;
-        self.HPKFKBKOADP.clear();
         self.IAJCPLMAACH = false;
-        self.GFJDGNKAOFK = 0;
+        self.HPKFKBKOADP.clear();
         self.DLIANLGFMBG = 0;
-        self.DOAHJPPPMGM = 0;
         self.ACKOKJBBPKH = false;
+        self.BKOGIFHEKHH = false;
+        self.GFJDGNKAOFK = 0;
+        self.GFGJOKJGGCO = 0;
+        self.DOAHJPPPMGM = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BDLBHJGNCFM {
         static instance: BDLBHJGNCFM = BDLBHJGNCFM {
-            GFGJOKJGGCO: 0,
-            BKOGIFHEKHH: false,
-            HPKFKBKOADP: ::std::vec::Vec::new(),
             IAJCPLMAACH: false,
-            GFJDGNKAOFK: 0,
+            HPKFKBKOADP: ::std::vec::Vec::new(),
             DLIANLGFMBG: 0,
-            DOAHJPPPMGM: 0,
             ACKOKJBBPKH: false,
+            BKOGIFHEKHH: false,
+            GFJDGNKAOFK: 0,
+            GFGJOKJGGCO: 0,
+            DOAHJPPPMGM: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -275,14 +275,14 @@ impl ::protobuf::reflect::ProtobufValue for BDLBHJGNCFM {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BDLBHJGNCFM.proto\x1a\x11FGEOPPMIHJM.proto\"\xab\x02\n\x0bBDLBHJGN\
-    CFM\x12\x20\n\x0bGFGJOKJGGCO\x18\x02\x20\x01(\rR\x0bGFGJOKJGGCO\x12\x20\
-    \n\x0bBKOGIFHEKHH\x18\x04\x20\x01(\x08R\x0bBKOGIFHEKHH\x12.\n\x0bHPKFKBK\
-    OADP\x18\x05\x20\x03(\x0b2\x0c.FGEOPPMIHJMR\x0bHPKFKBKOADP\x12\x20\n\x0b\
-    IAJCPLMAACH\x18\x07\x20\x01(\x08R\x0bIAJCPLMAACH\x12\x20\n\x0bGFJDGNKAOF\
-    K\x18\x08\x20\x01(\rR\x0bGFJDGNKAOFK\x12\x20\n\x0bDLIANLGFMBG\x18\t\x20\
-    \x01(\rR\x0bDLIANLGFMBG\x12\x20\n\x0bDOAHJPPPMGM\x18\x0c\x20\x01(\rR\x0b\
-    DOAHJPPPMGM\x12\x20\n\x0bACKOKJBBPKH\x18\x0e\x20\x01(\x08R\x0bACKOKJBBPK\
-    Hb\x06proto3\
+    CFM\x12\x20\n\x0bIAJCPLMAACH\x18\x01\x20\x01(\x08R\x0bIAJCPLMAACH\x12.\n\
+    \x0bHPKFKBKOADP\x18\x03\x20\x03(\x0b2\x0c.FGEOPPMIHJMR\x0bHPKFKBKOADP\
+    \x12\x20\n\x0bDLIANLGFMBG\x18\x05\x20\x01(\rR\x0bDLIANLGFMBG\x12\x20\n\
+    \x0bACKOKJBBPKH\x18\x06\x20\x01(\x08R\x0bACKOKJBBPKH\x12\x20\n\x0bBKOGIF\
+    HEKHH\x18\t\x20\x01(\x08R\x0bBKOGIFHEKHH\x12\x20\n\x0bGFJDGNKAOFK\x18\n\
+    \x20\x01(\rR\x0bGFJDGNKAOFK\x12\x20\n\x0bGFGJOKJGGCO\x18\x0b\x20\x01(\rR\
+    \x0bGFGJOKJGGCO\x12\x20\n\x0bDOAHJPPPMGM\x18\x0c\x20\x01(\rR\x0bDOAHJPPP\
+    MGMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

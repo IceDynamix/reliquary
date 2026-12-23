@@ -79,7 +79,7 @@ impl ::protobuf::Message for NCGFPOKHMBL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                16 => {
                     self.BAKMHAPCNCJ = is.read_uint32()?;
                 },
                 72 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for NCGFPOKHMBL {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.BAKMHAPCNCJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.BAKMHAPCNCJ);
+            my_size += ::protobuf::rt::uint32_size(2, self.BAKMHAPCNCJ);
         }
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(9, self.retcode);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for NCGFPOKHMBL {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.BAKMHAPCNCJ != 0 {
-            os.write_uint32(6, self.BAKMHAPCNCJ)?;
+            os.write_uint32(2, self.BAKMHAPCNCJ)?;
         }
         if self.retcode != 0 {
             os.write_uint32(9, self.retcode)?;
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for NCGFPOKHMBL {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NCGFPOKHMBL.proto\"I\n\x0bNCGFPOKHMBL\x12\x20\n\x0bBAKMHAPCNCJ\x18\
-    \x06\x20\x01(\rR\x0bBAKMHAPCNCJ\x12\x18\n\x07retcode\x18\t\x20\x01(\rR\
+    \x02\x20\x01(\rR\x0bBAKMHAPCNCJ\x12\x18\n\x07retcode\x18\t\x20\x01(\rR\
     \x07retcodeb\x06proto3\
 ";
 

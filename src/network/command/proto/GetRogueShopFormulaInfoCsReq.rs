@@ -30,8 +30,8 @@ pub struct GetRogueShopFormulaInfoCsReq {
     // message fields
     // @@protoc_insertion_point(field:GetRogueShopFormulaInfoCsReq.LJBCDJNNBJH)
     pub LJBCDJNNBJH: bool,
-    // @@protoc_insertion_point(field:GetRogueShopFormulaInfoCsReq.interacted_prop_entity_id)
-    pub interacted_prop_entity_id: u32,
+    // @@protoc_insertion_point(field:GetRogueShopFormulaInfoCsReq.DCABCEOHHNN)
+    pub DCABCEOHHNN: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GetRogueShopFormulaInfoCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl GetRogueShopFormulaInfoCsReq {
             |m: &mut GetRogueShopFormulaInfoCsReq| { &mut m.LJBCDJNNBJH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "interacted_prop_entity_id",
-            |m: &GetRogueShopFormulaInfoCsReq| { &m.interacted_prop_entity_id },
-            |m: &mut GetRogueShopFormulaInfoCsReq| { &mut m.interacted_prop_entity_id },
+            "DCABCEOHHNN",
+            |m: &GetRogueShopFormulaInfoCsReq| { &m.DCABCEOHHNN },
+            |m: &mut GetRogueShopFormulaInfoCsReq| { &mut m.DCABCEOHHNN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetRogueShopFormulaInfoCsReq>(
             "GetRogueShopFormulaInfoCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for GetRogueShopFormulaInfoCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                8 => {
                     self.LJBCDJNNBJH = is.read_bool()?;
                 },
-                32 => {
-                    self.interacted_prop_entity_id = is.read_uint32()?;
+                104 => {
+                    self.DCABCEOHHNN = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -100,8 +100,8 @@ impl ::protobuf::Message for GetRogueShopFormulaInfoCsReq {
         if self.LJBCDJNNBJH != false {
             my_size += 1 + 1;
         }
-        if self.interacted_prop_entity_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.interacted_prop_entity_id);
+        if self.DCABCEOHHNN != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.DCABCEOHHNN);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for GetRogueShopFormulaInfoCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LJBCDJNNBJH != false {
-            os.write_bool(3, self.LJBCDJNNBJH)?;
+            os.write_bool(1, self.LJBCDJNNBJH)?;
         }
-        if self.interacted_prop_entity_id != 0 {
-            os.write_uint32(4, self.interacted_prop_entity_id)?;
+        if self.DCABCEOHHNN != 0 {
+            os.write_uint32(13, self.DCABCEOHHNN)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for GetRogueShopFormulaInfoCsReq {
 
     fn clear(&mut self) {
         self.LJBCDJNNBJH = false;
-        self.interacted_prop_entity_id = 0;
+        self.DCABCEOHHNN = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetRogueShopFormulaInfoCsReq {
         static instance: GetRogueShopFormulaInfoCsReq = GetRogueShopFormulaInfoCsReq {
             LJBCDJNNBJH: false,
-            interacted_prop_entity_id: 0,
+            DCABCEOHHNN: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,10 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for GetRogueShopFormulaInfoCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\"GetRogueShopFormulaInfoCsReq.proto\"{\n\x1cGetRogueShopFormulaInfoCs\
-    Req\x12\x20\n\x0bLJBCDJNNBJH\x18\x03\x20\x01(\x08R\x0bLJBCDJNNBJH\x129\n\
-    \x19interacted_prop_entity_id\x18\x04\x20\x01(\rR\x16interactedPropEntit\
-    yIdb\x06proto3\
+    \n\"GetRogueShopFormulaInfoCsReq.proto\"b\n\x1cGetRogueShopFormulaInfoCs\
+    Req\x12\x20\n\x0bLJBCDJNNBJH\x18\x01\x20\x01(\x08R\x0bLJBCDJNNBJH\x12\
+    \x20\n\x0bDCABCEOHHNN\x18\r\x20\x01(\rR\x0bDCABCEOHHNNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

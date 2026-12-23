@@ -32,10 +32,10 @@ pub struct ALBLEFHHJIC {
     pub id: u32,
     // @@protoc_insertion_point(field:ALBLEFHHJIC.avatar_type)
     pub avatar_type: ::protobuf::EnumOrUnknown<super::AvatarType::AvatarType>,
-    // @@protoc_insertion_point(field:ALBLEFHHJIC.slot)
-    pub slot: u32,
     // @@protoc_insertion_point(field:ALBLEFHHJIC.level)
     pub level: u32,
+    // @@protoc_insertion_point(field:ALBLEFHHJIC.slot)
+    pub slot: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ALBLEFHHJIC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -66,14 +66,14 @@ impl ALBLEFHHJIC {
             |m: &mut ALBLEFHHJIC| { &mut m.avatar_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "slot",
-            |m: &ALBLEFHHJIC| { &m.slot },
-            |m: &mut ALBLEFHHJIC| { &mut m.slot },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "level",
             |m: &ALBLEFHHJIC| { &m.level },
             |m: &mut ALBLEFHHJIC| { &mut m.level },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "slot",
+            |m: &ALBLEFHHJIC| { &m.slot },
+            |m: &mut ALBLEFHHJIC| { &mut m.slot },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ALBLEFHHJIC>(
             "ALBLEFHHJIC",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for ALBLEFHHJIC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                40 => {
                     self.id = is.read_uint32()?;
                 },
-                32 => {
+                56 => {
                     self.avatar_type = is.read_enum_or_unknown()?;
                 },
-                56 => {
-                    self.slot = is.read_uint32()?;
-                },
-                88 => {
+                104 => {
                     self.level = is.read_uint32()?;
+                },
+                112 => {
+                    self.slot = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -118,16 +118,16 @@ impl ::protobuf::Message for ALBLEFHHJIC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.id);
+            my_size += ::protobuf::rt::uint32_size(5, self.id);
         }
         if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
-            my_size += ::protobuf::rt::int32_size(4, self.avatar_type.value());
-        }
-        if self.slot != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.slot);
+            my_size += ::protobuf::rt::int32_size(7, self.avatar_type.value());
         }
         if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.level);
+            my_size += ::protobuf::rt::uint32_size(13, self.level);
+        }
+        if self.slot != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.slot);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,16 +136,16 @@ impl ::protobuf::Message for ALBLEFHHJIC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.id != 0 {
-            os.write_uint32(3, self.id)?;
+            os.write_uint32(5, self.id)?;
         }
         if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
-            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.avatar_type))?;
-        }
-        if self.slot != 0 {
-            os.write_uint32(7, self.slot)?;
+            os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.avatar_type))?;
         }
         if self.level != 0 {
-            os.write_uint32(11, self.level)?;
+            os.write_uint32(13, self.level)?;
+        }
+        if self.slot != 0 {
+            os.write_uint32(14, self.slot)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::Message for ALBLEFHHJIC {
     fn clear(&mut self) {
         self.id = 0;
         self.avatar_type = ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None);
-        self.slot = 0;
         self.level = 0;
+        self.slot = 0;
         self.special_fields.clear();
     }
 
@@ -175,8 +175,8 @@ impl ::protobuf::Message for ALBLEFHHJIC {
         static instance: ALBLEFHHJIC = ALBLEFHHJIC {
             id: 0,
             avatar_type: ::protobuf::EnumOrUnknown::from_i32(0),
-            slot: 0,
             level: 0,
+            slot: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -202,9 +202,9 @@ impl ::protobuf::reflect::ProtobufValue for ALBLEFHHJIC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11ALBLEFHHJIC.proto\x1a\x10AvatarType.proto\"u\n\x0bALBLEFHHJIC\x12\
-    \x0e\n\x02id\x18\x03\x20\x01(\rR\x02id\x12,\n\x0bavatar_type\x18\x04\x20\
-    \x01(\x0e2\x0b.AvatarTypeR\navatarType\x12\x12\n\x04slot\x18\x07\x20\x01\
-    (\rR\x04slot\x12\x14\n\x05level\x18\x0b\x20\x01(\rR\x05levelb\x06proto3\
+    \x0e\n\x02id\x18\x05\x20\x01(\rR\x02id\x12,\n\x0bavatar_type\x18\x07\x20\
+    \x01(\x0e2\x0b.AvatarTypeR\navatarType\x12\x14\n\x05level\x18\r\x20\x01(\
+    \rR\x05level\x12\x12\n\x04slot\x18\x0e\x20\x01(\rR\x04slotb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

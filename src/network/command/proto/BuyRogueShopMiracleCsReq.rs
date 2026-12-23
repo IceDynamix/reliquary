@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BuyRogueShopMiracleCsReq {
     // message fields
-    // @@protoc_insertion_point(field:BuyRogueShopMiracleCsReq.interacted_prop_entity_id)
-    pub interacted_prop_entity_id: u32,
-    // @@protoc_insertion_point(field:BuyRogueShopMiracleCsReq.KOFNOJCMEFA)
-    pub KOFNOJCMEFA: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:BuyRogueShopMiracleCsReq.LJCEOGPOGBE)
+    pub LJCEOGPOGBE: u32,
+    // @@protoc_insertion_point(field:BuyRogueShopMiracleCsReq.DCABCEOHHNN)
+    pub DCABCEOHHNN: u32,
     // special fields
     // @@protoc_insertion_point(special_field:BuyRogueShopMiracleCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl BuyRogueShopMiracleCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "interacted_prop_entity_id",
-            |m: &BuyRogueShopMiracleCsReq| { &m.interacted_prop_entity_id },
-            |m: &mut BuyRogueShopMiracleCsReq| { &mut m.interacted_prop_entity_id },
+            "LJCEOGPOGBE",
+            |m: &BuyRogueShopMiracleCsReq| { &m.LJCEOGPOGBE },
+            |m: &mut BuyRogueShopMiracleCsReq| { &mut m.LJCEOGPOGBE },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "KOFNOJCMEFA",
-            |m: &BuyRogueShopMiracleCsReq| { &m.KOFNOJCMEFA },
-            |m: &mut BuyRogueShopMiracleCsReq| { &mut m.KOFNOJCMEFA },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DCABCEOHHNN",
+            |m: &BuyRogueShopMiracleCsReq| { &m.DCABCEOHHNN },
+            |m: &mut BuyRogueShopMiracleCsReq| { &mut m.DCABCEOHHNN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BuyRogueShopMiracleCsReq>(
             "BuyRogueShopMiracleCsReq",
@@ -80,13 +80,10 @@ impl ::protobuf::Message for BuyRogueShopMiracleCsReq {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 16 => {
-                    self.interacted_prop_entity_id = is.read_uint32()?;
+                    self.LJCEOGPOGBE = is.read_uint32()?;
                 },
-                26 => {
-                    is.read_repeated_packed_uint32_into(&mut self.KOFNOJCMEFA)?;
-                },
-                24 => {
-                    self.KOFNOJCMEFA.push(is.read_uint32()?);
+                56 => {
+                    self.DCABCEOHHNN = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -100,20 +97,24 @@ impl ::protobuf::Message for BuyRogueShopMiracleCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.interacted_prop_entity_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.interacted_prop_entity_id);
+        if self.LJCEOGPOGBE != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.LJCEOGPOGBE);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.KOFNOJCMEFA);
+        if self.DCABCEOHHNN != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.DCABCEOHHNN);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.interacted_prop_entity_id != 0 {
-            os.write_uint32(2, self.interacted_prop_entity_id)?;
+        if self.LJCEOGPOGBE != 0 {
+            os.write_uint32(2, self.LJCEOGPOGBE)?;
         }
-        os.write_repeated_packed_uint32(3, &self.KOFNOJCMEFA)?;
+        if self.DCABCEOHHNN != 0 {
+            os.write_uint32(7, self.DCABCEOHHNN)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -131,15 +132,15 @@ impl ::protobuf::Message for BuyRogueShopMiracleCsReq {
     }
 
     fn clear(&mut self) {
-        self.interacted_prop_entity_id = 0;
-        self.KOFNOJCMEFA.clear();
+        self.LJCEOGPOGBE = 0;
+        self.DCABCEOHHNN = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BuyRogueShopMiracleCsReq {
         static instance: BuyRogueShopMiracleCsReq = BuyRogueShopMiracleCsReq {
-            interacted_prop_entity_id: 0,
-            KOFNOJCMEFA: ::std::vec::Vec::new(),
+            LJCEOGPOGBE: 0,
+            DCABCEOHHNN: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -164,10 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for BuyRogueShopMiracleCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1eBuyRogueShopMiracleCsReq.proto\"w\n\x18BuyRogueShopMiracleCsReq\
-    \x129\n\x19interacted_prop_entity_id\x18\x02\x20\x01(\rR\x16interactedPr\
-    opEntityId\x12\x20\n\x0bKOFNOJCMEFA\x18\x03\x20\x03(\rR\x0bKOFNOJCMEFAb\
-    \x06proto3\
+    \n\x1eBuyRogueShopMiracleCsReq.proto\"^\n\x18BuyRogueShopMiracleCsReq\
+    \x12\x20\n\x0bLJCEOGPOGBE\x18\x02\x20\x01(\rR\x0bLJCEOGPOGBE\x12\x20\n\
+    \x0bDCABCEOHHNN\x18\x07\x20\x01(\rR\x0bDCABCEOHHNNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

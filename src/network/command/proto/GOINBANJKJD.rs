@@ -29,16 +29,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 pub enum GOINBANJKJD {
     // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_NLCDGIPGFDJ)
     GOINBANJKJD_NLCDGIPGFDJ = 0,
-    // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_EOLIBGKHEKK)
-    GOINBANJKJD_EOLIBGKHEKK = 10248,
-    // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_CHCMDPMGDCG)
-    GOINBANJKJD_CHCMDPMGDCG = 10256,
-    // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_IDHBKFKMLID)
-    GOINBANJKJD_IDHBKFKMLID = 10244,
     // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_GJJDCALIBLM)
-    GOINBANJKJD_GJJDCALIBLM = 10255,
+    GOINBANJKJD_GJJDCALIBLM = 10246,
     // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_CIDLLMABIEI)
-    GOINBANJKJD_CIDLLMABIEI = 10260,
+    GOINBANJKJD_CIDLLMABIEI = 10252,
+    // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_CHCMDPMGDCG)
+    GOINBANJKJD_CHCMDPMGDCG = 10254,
+    // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_IDHBKFKMLID)
+    GOINBANJKJD_IDHBKFKMLID = 10258,
+    // @@protoc_insertion_point(enum_value:GOINBANJKJD.GOINBANJKJD_EOLIBGKHEKK)
+    GOINBANJKJD_EOLIBGKHEKK = 10259,
 }
 
 impl ::protobuf::Enum for GOINBANJKJD {
@@ -51,11 +51,11 @@ impl ::protobuf::Enum for GOINBANJKJD {
     fn from_i32(value: i32) -> ::std::option::Option<GOINBANJKJD> {
         match value {
             0 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_NLCDGIPGFDJ),
-            10248 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK),
-            10256 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG),
-            10244 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID),
-            10255 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_GJJDCALIBLM),
-            10260 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_CIDLLMABIEI),
+            10246 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_GJJDCALIBLM),
+            10252 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_CIDLLMABIEI),
+            10254 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG),
+            10258 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID),
+            10259 => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK),
             _ => ::std::option::Option::None
         }
     }
@@ -63,22 +63,22 @@ impl ::protobuf::Enum for GOINBANJKJD {
     fn from_str(str: &str) -> ::std::option::Option<GOINBANJKJD> {
         match str {
             "GOINBANJKJD_NLCDGIPGFDJ" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_NLCDGIPGFDJ),
-            "GOINBANJKJD_EOLIBGKHEKK" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK),
-            "GOINBANJKJD_CHCMDPMGDCG" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG),
-            "GOINBANJKJD_IDHBKFKMLID" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID),
             "GOINBANJKJD_GJJDCALIBLM" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_GJJDCALIBLM),
             "GOINBANJKJD_CIDLLMABIEI" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_CIDLLMABIEI),
+            "GOINBANJKJD_CHCMDPMGDCG" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG),
+            "GOINBANJKJD_IDHBKFKMLID" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID),
+            "GOINBANJKJD_EOLIBGKHEKK" => ::std::option::Option::Some(GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [GOINBANJKJD] = &[
         GOINBANJKJD::GOINBANJKJD_NLCDGIPGFDJ,
-        GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK,
-        GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG,
-        GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID,
         GOINBANJKJD::GOINBANJKJD_GJJDCALIBLM,
         GOINBANJKJD::GOINBANJKJD_CIDLLMABIEI,
+        GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG,
+        GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID,
+        GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK,
     ];
 }
 
@@ -91,11 +91,11 @@ impl ::protobuf::EnumFull for GOINBANJKJD {
     fn descriptor(&self) -> ::protobuf::reflect::EnumValueDescriptor {
         let index = match self {
             GOINBANJKJD::GOINBANJKJD_NLCDGIPGFDJ => 0,
-            GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK => 1,
-            GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG => 2,
-            GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID => 3,
-            GOINBANJKJD::GOINBANJKJD_GJJDCALIBLM => 4,
-            GOINBANJKJD::GOINBANJKJD_CIDLLMABIEI => 5,
+            GOINBANJKJD::GOINBANJKJD_GJJDCALIBLM => 1,
+            GOINBANJKJD::GOINBANJKJD_CIDLLMABIEI => 2,
+            GOINBANJKJD::GOINBANJKJD_CHCMDPMGDCG => 3,
+            GOINBANJKJD::GOINBANJKJD_IDHBKFKMLID => 4,
+            GOINBANJKJD::GOINBANJKJD_EOLIBGKHEKK => 5,
         };
         Self::enum_descriptor().value_by_index(index)
     }
@@ -115,10 +115,10 @@ impl GOINBANJKJD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GOINBANJKJD.proto*\xc0\x01\n\x0bGOINBANJKJD\x12\x1b\n\x17GOINBANJK\
-    JD_NLCDGIPGFDJ\x10\0\x12\x1c\n\x17GOINBANJKJD_EOLIBGKHEKK\x10\x88P\x12\
-    \x1c\n\x17GOINBANJKJD_CHCMDPMGDCG\x10\x90P\x12\x1c\n\x17GOINBANJKJD_IDHB\
-    KFKMLID\x10\x84P\x12\x1c\n\x17GOINBANJKJD_GJJDCALIBLM\x10\x8fP\x12\x1c\n\
-    \x17GOINBANJKJD_CIDLLMABIEI\x10\x94Pb\x06proto3\
+    JD_NLCDGIPGFDJ\x10\0\x12\x1c\n\x17GOINBANJKJD_GJJDCALIBLM\x10\x86P\x12\
+    \x1c\n\x17GOINBANJKJD_CIDLLMABIEI\x10\x8cP\x12\x1c\n\x17GOINBANJKJD_CHCM\
+    DPMGDCG\x10\x8eP\x12\x1c\n\x17GOINBANJKJD_IDHBKFKMLID\x10\x92P\x12\x1c\n\
+    \x17GOINBANJKJD_EOLIBGKHEKK\x10\x93Pb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

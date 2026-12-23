@@ -48,7 +48,7 @@ impl LBBNBAEKGCJ {
         ::std::default::Default::default()
     }
 
-    // .KLNGFBHIADA FKPDOHGKJJK = 5;
+    // .KLNGFBHIADA FKPDOHGKJJK = 11;
 
     pub fn FKPDOHGKJJK(&self) -> &super::KLNGFBHIADA::KLNGFBHIADA {
         match self.KKNBOACNCON {
@@ -97,7 +97,7 @@ impl LBBNBAEKGCJ {
         }
     }
 
-    // .IEALCLFLDMP NMIJKPKNPLE = 6;
+    // .IEALCLFLDMP NMIJKPKNPLE = 13;
 
     pub fn NMIJKPKNPLE(&self) -> &super::IEALCLFLDMP::IEALCLFLDMP {
         match self.KKNBOACNCON {
@@ -149,11 +149,6 @@ impl LBBNBAEKGCJ {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AFPHLNMGPHK",
-            |m: &LBBNBAEKGCJ| { &m.AFPHLNMGPHK },
-            |m: &mut LBBNBAEKGCJ| { &mut m.AFPHLNMGPHK },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::KLNGFBHIADA::KLNGFBHIADA>(
             "FKPDOHGKJJK",
             LBBNBAEKGCJ::has_FKPDOHGKJJK,
@@ -167,6 +162,11 @@ impl LBBNBAEKGCJ {
             LBBNBAEKGCJ::NMIJKPKNPLE,
             LBBNBAEKGCJ::mut_NMIJKPKNPLE,
             LBBNBAEKGCJ::set_NMIJKPKNPLE,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "AFPHLNMGPHK",
+            |m: &LBBNBAEKGCJ| { &m.AFPHLNMGPHK },
+            |m: &mut LBBNBAEKGCJ| { &mut m.AFPHLNMGPHK },
         ));
         oneofs.push(lbbnbaekgcj::KKNBOACNCON::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LBBNBAEKGCJ>(
@@ -187,14 +187,14 @@ impl ::protobuf::Message for LBBNBAEKGCJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                1984 => {
-                    self.AFPHLNMGPHK = is.read_uint32()?;
-                },
-                42 => {
+                90 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(lbbnbaekgcj::KKNBOACNCON::FKPDOHGKJJK(is.read_message()?));
                 },
-                50 => {
+                106 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(lbbnbaekgcj::KKNBOACNCON::NMIJKPKNPLE(is.read_message()?));
+                },
+                11064 => {
+                    self.AFPHLNMGPHK = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -209,7 +209,7 @@ impl ::protobuf::Message for LBBNBAEKGCJ {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.AFPHLNMGPHK != 0 {
-            my_size += ::protobuf::rt::uint32_size(248, self.AFPHLNMGPHK);
+            my_size += ::protobuf::rt::uint32_size(1383, self.AFPHLNMGPHK);
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
@@ -230,15 +230,15 @@ impl ::protobuf::Message for LBBNBAEKGCJ {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.AFPHLNMGPHK != 0 {
-            os.write_uint32(248, self.AFPHLNMGPHK)?;
+            os.write_uint32(1383, self.AFPHLNMGPHK)?;
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
                 &lbbnbaekgcj::KKNBOACNCON::FKPDOHGKJJK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
                 },
                 &lbbnbaekgcj::KKNBOACNCON::NMIJKPKNPLE(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
             };
         }
@@ -259,9 +259,9 @@ impl ::protobuf::Message for LBBNBAEKGCJ {
     }
 
     fn clear(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
         self.AFPHLNMGPHK = 0;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
@@ -324,10 +324,10 @@ pub mod lbbnbaekgcj {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LBBNBAEKGCJ.proto\x1a\x11IEALCLFLDMP.proto\x1a\x11KLNGFBHIADA.prot\
-    o\"\xa3\x01\n\x0bLBBNBAEKGCJ\x12!\n\x0bAFPHLNMGPHK\x18\xf8\x01\x20\x01(\
-    \rR\x0bAFPHLNMGPHK\x120\n\x0bFKPDOHGKJJK\x18\x05\x20\x01(\x0b2\x0c.KLNGF\
-    BHIADAH\0R\x0bFKPDOHGKJJK\x120\n\x0bNMIJKPKNPLE\x18\x06\x20\x01(\x0b2\
-    \x0c.IEALCLFLDMPH\0R\x0bNMIJKPKNPLEB\r\n\x0bKKNBOACNCONb\x06proto3\
+    o\"\xa3\x01\n\x0bLBBNBAEKGCJ\x120\n\x0bFKPDOHGKJJK\x18\x0b\x20\x01(\x0b2\
+    \x0c.KLNGFBHIADAH\0R\x0bFKPDOHGKJJK\x120\n\x0bNMIJKPKNPLE\x18\r\x20\x01(\
+    \x0b2\x0c.IEALCLFLDMPH\0R\x0bNMIJKPKNPLE\x12!\n\x0bAFPHLNMGPHK\x18\xe7\n\
+    \x20\x01(\rR\x0bAFPHLNMGPHKB\r\n\x0bKKNBOACNCONb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

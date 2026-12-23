@@ -86,13 +86,13 @@ impl ::protobuf::Message for SocialPlayTalkScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                8 => {
                     self.retcode = is.read_uint32()?;
                 },
-                82 => {
+                18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.PHKCDLPHMPA)?;
                 },
-                88 => {
+                112 => {
                     self.end_time = is.read_int64()?;
                 },
                 tag => {
@@ -108,14 +108,14 @@ impl ::protobuf::Message for SocialPlayTalkScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
         }
         if let Some(v) = self.PHKCDLPHMPA.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.end_time != 0 {
-            my_size += ::protobuf::rt::int64_size(11, self.end_time);
+            my_size += ::protobuf::rt::int64_size(14, self.end_time);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for SocialPlayTalkScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(9, self.retcode)?;
+            os.write_uint32(1, self.retcode)?;
         }
         if let Some(v) = self.PHKCDLPHMPA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         if self.end_time != 0 {
-            os.write_int64(11, self.end_time)?;
+            os.write_int64(14, self.end_time)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for SocialPlayTalkScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x19SocialPlayTalkScRsp.proto\x1a\x11MIKGMGBHLEN.proto\"z\n\x13SocialP\
-    layTalkScRsp\x12\x18\n\x07retcode\x18\t\x20\x01(\rR\x07retcode\x12.\n\
-    \x0bPHKCDLPHMPA\x18\n\x20\x01(\x0b2\x0c.MIKGMGBHLENR\x0bPHKCDLPHMPA\x12\
-    \x19\n\x08end_time\x18\x0b\x20\x01(\x03R\x07endTimeb\x06proto3\
+    layTalkScRsp\x12\x18\n\x07retcode\x18\x01\x20\x01(\rR\x07retcode\x12.\n\
+    \x0bPHKCDLPHMPA\x18\x02\x20\x01(\x0b2\x0c.MIKGMGBHLENR\x0bPHKCDLPHMPA\
+    \x12\x19\n\x08end_time\x18\x0e\x20\x01(\x03R\x07endTimeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -32,8 +32,8 @@ pub struct BICCMEPJMDO {
     pub GOOAMHHLHPJ: ::protobuf::MessageField<super::KIAKKNFLEPN::KIAKKNFLEPN>,
     // @@protoc_insertion_point(field:BICCMEPJMDO.unique_id)
     pub unique_id: i32,
-    // @@protoc_insertion_point(field:BICCMEPJMDO.LJDHGFECMHJ)
-    pub LJDHGFECMHJ: i32,
+    // @@protoc_insertion_point(field:BICCMEPJMDO.direction)
+    pub direction: i32,
     // special fields
     // @@protoc_insertion_point(special_field:BICCMEPJMDO.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,9 +64,9 @@ impl BICCMEPJMDO {
             |m: &mut BICCMEPJMDO| { &mut m.unique_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LJDHGFECMHJ",
-            |m: &BICCMEPJMDO| { &m.LJDHGFECMHJ },
-            |m: &mut BICCMEPJMDO| { &mut m.LJDHGFECMHJ },
+            "direction",
+            |m: &BICCMEPJMDO| { &m.direction },
+            |m: &mut BICCMEPJMDO| { &mut m.direction },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BICCMEPJMDO>(
             "BICCMEPJMDO",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for BICCMEPJMDO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                58 => {
+                10 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.GOOAMHHLHPJ)?;
                 },
-                64 => {
+                56 => {
                     self.unique_id = is.read_int32()?;
                 },
-                104 => {
-                    self.LJDHGFECMHJ = is.read_int32()?;
+                88 => {
+                    self.direction = is.read_int32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -112,10 +112,10 @@ impl ::protobuf::Message for BICCMEPJMDO {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.unique_id != 0 {
-            my_size += ::protobuf::rt::int32_size(8, self.unique_id);
+            my_size += ::protobuf::rt::int32_size(7, self.unique_id);
         }
-        if self.LJDHGFECMHJ != 0 {
-            my_size += ::protobuf::rt::int32_size(13, self.LJDHGFECMHJ);
+        if self.direction != 0 {
+            my_size += ::protobuf::rt::int32_size(11, self.direction);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for BICCMEPJMDO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.GOOAMHHLHPJ.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
         if self.unique_id != 0 {
-            os.write_int32(8, self.unique_id)?;
+            os.write_int32(7, self.unique_id)?;
         }
-        if self.LJDHGFECMHJ != 0 {
-            os.write_int32(13, self.LJDHGFECMHJ)?;
+        if self.direction != 0 {
+            os.write_int32(11, self.direction)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -151,7 +151,7 @@ impl ::protobuf::Message for BICCMEPJMDO {
     fn clear(&mut self) {
         self.GOOAMHHLHPJ.clear();
         self.unique_id = 0;
-        self.LJDHGFECMHJ = 0;
+        self.direction = 0;
         self.special_fields.clear();
     }
 
@@ -159,7 +159,7 @@ impl ::protobuf::Message for BICCMEPJMDO {
         static instance: BICCMEPJMDO = BICCMEPJMDO {
             GOOAMHHLHPJ: ::protobuf::MessageField::none(),
             unique_id: 0,
-            LJDHGFECMHJ: 0,
+            direction: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,10 +184,10 @@ impl ::protobuf::reflect::ProtobufValue for BICCMEPJMDO {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BICCMEPJMDO.proto\x1a\x11KIAKKNFLEPN.proto\"|\n\x0bBICCMEPJMDO\x12\
-    .\n\x0bGOOAMHHLHPJ\x18\x07\x20\x01(\x0b2\x0c.KIAKKNFLEPNR\x0bGOOAMHHLHPJ\
-    \x12\x1b\n\tunique_id\x18\x08\x20\x01(\x05R\x08uniqueId\x12\x20\n\x0bLJD\
-    HGFECMHJ\x18\r\x20\x01(\x05R\x0bLJDHGFECMHJb\x06proto3\
+    \n\x11BICCMEPJMDO.proto\x1a\x11KIAKKNFLEPN.proto\"x\n\x0bBICCMEPJMDO\x12\
+    .\n\x0bGOOAMHHLHPJ\x18\x01\x20\x01(\x0b2\x0c.KIAKKNFLEPNR\x0bGOOAMHHLHPJ\
+    \x12\x1b\n\tunique_id\x18\x07\x20\x01(\x05R\x08uniqueId\x12\x1c\n\tdirec\
+    tion\x18\x0b\x20\x01(\x05R\tdirectionb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

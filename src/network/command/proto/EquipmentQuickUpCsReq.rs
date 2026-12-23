@@ -30,10 +30,10 @@ pub struct EquipmentQuickUpCsReq {
     // message fields
     // @@protoc_insertion_point(field:EquipmentQuickUpCsReq.KLMIBJIKIBB)
     pub KLMIBJIKIBB: u32,
-    // @@protoc_insertion_point(field:EquipmentQuickUpCsReq.equipment_unique_id)
-    pub equipment_unique_id: u32,
     // @@protoc_insertion_point(field:EquipmentQuickUpCsReq.BOBOKJBAMNB)
     pub BOBOKJBAMNB: ::protobuf::MessageField<super::ItemCostData::ItemCostData>,
+    // @@protoc_insertion_point(field:EquipmentQuickUpCsReq.equipment_unique_id)
+    pub equipment_unique_id: u32,
     // @@protoc_insertion_point(field:EquipmentQuickUpCsReq.IDGEEENIMMK)
     pub IDGEEENIMMK: ::protobuf::MessageField<super::ItemCostData::ItemCostData>,
     // @@protoc_insertion_point(field:EquipmentQuickUpCsReq.IGOOJKMPMDC)
@@ -62,15 +62,15 @@ impl EquipmentQuickUpCsReq {
             |m: &EquipmentQuickUpCsReq| { &m.KLMIBJIKIBB },
             |m: &mut EquipmentQuickUpCsReq| { &mut m.KLMIBJIKIBB },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "equipment_unique_id",
-            |m: &EquipmentQuickUpCsReq| { &m.equipment_unique_id },
-            |m: &mut EquipmentQuickUpCsReq| { &mut m.equipment_unique_id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemCostData::ItemCostData>(
             "BOBOKJBAMNB",
             |m: &EquipmentQuickUpCsReq| { &m.BOBOKJBAMNB },
             |m: &mut EquipmentQuickUpCsReq| { &mut m.BOBOKJBAMNB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "equipment_unique_id",
+            |m: &EquipmentQuickUpCsReq| { &m.equipment_unique_id },
+            |m: &mut EquipmentQuickUpCsReq| { &mut m.equipment_unique_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemCostData::ItemCostData>(
             "IDGEEENIMMK",
@@ -103,16 +103,16 @@ impl ::protobuf::Message for EquipmentQuickUpCsReq {
                 8 => {
                     self.KLMIBJIKIBB = is.read_uint32()?;
                 },
-                16 => {
-                    self.equipment_unique_id = is.read_uint32()?;
-                },
-                50 => {
+                26 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.BOBOKJBAMNB)?;
                 },
-                66 => {
+                32 => {
+                    self.equipment_unique_id = is.read_uint32()?;
+                },
+                90 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.IDGEEENIMMK)?;
                 },
-                80 => {
+                112 => {
                     self.IGOOJKMPMDC = is.read_uint32()?;
                 },
                 tag => {
@@ -130,19 +130,19 @@ impl ::protobuf::Message for EquipmentQuickUpCsReq {
         if self.KLMIBJIKIBB != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.KLMIBJIKIBB);
         }
-        if self.equipment_unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.equipment_unique_id);
-        }
         if let Some(v) = self.BOBOKJBAMNB.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.equipment_unique_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.equipment_unique_id);
         }
         if let Some(v) = self.IDGEEENIMMK.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.IGOOJKMPMDC != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.IGOOJKMPMDC);
+            my_size += ::protobuf::rt::uint32_size(14, self.IGOOJKMPMDC);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -153,17 +153,17 @@ impl ::protobuf::Message for EquipmentQuickUpCsReq {
         if self.KLMIBJIKIBB != 0 {
             os.write_uint32(1, self.KLMIBJIKIBB)?;
         }
-        if self.equipment_unique_id != 0 {
-            os.write_uint32(2, self.equipment_unique_id)?;
-        }
         if let Some(v) = self.BOBOKJBAMNB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+        }
+        if self.equipment_unique_id != 0 {
+            os.write_uint32(4, self.equipment_unique_id)?;
         }
         if let Some(v) = self.IDGEEENIMMK.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
         if self.IGOOJKMPMDC != 0 {
-            os.write_uint32(10, self.IGOOJKMPMDC)?;
+            os.write_uint32(14, self.IGOOJKMPMDC)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -183,8 +183,8 @@ impl ::protobuf::Message for EquipmentQuickUpCsReq {
 
     fn clear(&mut self) {
         self.KLMIBJIKIBB = 0;
-        self.equipment_unique_id = 0;
         self.BOBOKJBAMNB.clear();
+        self.equipment_unique_id = 0;
         self.IDGEEENIMMK.clear();
         self.IGOOJKMPMDC = 0;
         self.special_fields.clear();
@@ -193,8 +193,8 @@ impl ::protobuf::Message for EquipmentQuickUpCsReq {
     fn default_instance() -> &'static EquipmentQuickUpCsReq {
         static instance: EquipmentQuickUpCsReq = EquipmentQuickUpCsReq {
             KLMIBJIKIBB: 0,
-            equipment_unique_id: 0,
             BOBOKJBAMNB: ::protobuf::MessageField::none(),
+            equipment_unique_id: 0,
             IDGEEENIMMK: ::protobuf::MessageField::none(),
             IGOOJKMPMDC: 0,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -223,11 +223,11 @@ impl ::protobuf::reflect::ProtobufValue for EquipmentQuickUpCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bEquipmentQuickUpCsReq.proto\x1a\x12ItemCostData.proto\"\xed\x01\n\
     \x15EquipmentQuickUpCsReq\x12\x20\n\x0bKLMIBJIKIBB\x18\x01\x20\x01(\rR\
-    \x0bKLMIBJIKIBB\x12.\n\x13equipment_unique_id\x18\x02\x20\x01(\rR\x11equ\
-    ipmentUniqueId\x12/\n\x0bBOBOKJBAMNB\x18\x06\x20\x01(\x0b2\r.ItemCostDat\
-    aR\x0bBOBOKJBAMNB\x12/\n\x0bIDGEEENIMMK\x18\x08\x20\x01(\x0b2\r.ItemCost\
-    DataR\x0bIDGEEENIMMK\x12\x20\n\x0bIGOOJKMPMDC\x18\n\x20\x01(\rR\x0bIGOOJ\
-    KMPMDCb\x06proto3\
+    \x0bKLMIBJIKIBB\x12/\n\x0bBOBOKJBAMNB\x18\x03\x20\x01(\x0b2\r.ItemCostDa\
+    taR\x0bBOBOKJBAMNB\x12.\n\x13equipment_unique_id\x18\x04\x20\x01(\rR\x11\
+    equipmentUniqueId\x12/\n\x0bIDGEEENIMMK\x18\x0b\x20\x01(\x0b2\r.ItemCost\
+    DataR\x0bIDGEEENIMMK\x12\x20\n\x0bIGOOJKMPMDC\x18\x0e\x20\x01(\rR\x0bIGO\
+    OJKMPMDCb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

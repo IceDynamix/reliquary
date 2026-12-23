@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct CMBGLKEMOGF {
     // message fields
-    // @@protoc_insertion_point(field:CMBGLKEMOGF.CGBJOAJEMKN)
-    pub CGBJOAJEMKN: ::protobuf::EnumOrUnknown<super::HENPKNCKGGI::HENPKNCKGGI>,
     // @@protoc_insertion_point(field:CMBGLKEMOGF.POJGKJENENA)
     pub POJGKJENENA: ::std::vec::Vec<super::EPFJLNKPEPK::EPFJLNKPEPK>,
+    // @@protoc_insertion_point(field:CMBGLKEMOGF.CGBJOAJEMKN)
+    pub CGBJOAJEMKN: ::protobuf::EnumOrUnknown<super::HENPKNCKGGI::HENPKNCKGGI>,
     // special fields
     // @@protoc_insertion_point(special_field:CMBGLKEMOGF.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl CMBGLKEMOGF {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CGBJOAJEMKN",
-            |m: &CMBGLKEMOGF| { &m.CGBJOAJEMKN },
-            |m: &mut CMBGLKEMOGF| { &mut m.CGBJOAJEMKN },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "POJGKJENENA",
             |m: &CMBGLKEMOGF| { &m.POJGKJENENA },
             |m: &mut CMBGLKEMOGF| { &mut m.POJGKJENENA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CGBJOAJEMKN",
+            |m: &CMBGLKEMOGF| { &m.CGBJOAJEMKN },
+            |m: &mut CMBGLKEMOGF| { &mut m.CGBJOAJEMKN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CMBGLKEMOGF>(
             "CMBGLKEMOGF",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for CMBGLKEMOGF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.CGBJOAJEMKN = is.read_enum_or_unknown()?;
-                },
-                42 => {
+                10 => {
                     self.POJGKJENENA.push(is.read_message()?);
+                },
+                104 => {
+                    self.CGBJOAJEMKN = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,25 +97,25 @@ impl ::protobuf::Message for CMBGLKEMOGF {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CGBJOAJEMKN != ::protobuf::EnumOrUnknown::new(super::HENPKNCKGGI::HENPKNCKGGI::HENPKNCKGGI_CDCCIOFMCGN) {
-            my_size += ::protobuf::rt::int32_size(4, self.CGBJOAJEMKN.value());
-        }
         for value in &self.POJGKJENENA {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.CGBJOAJEMKN != ::protobuf::EnumOrUnknown::new(super::HENPKNCKGGI::HENPKNCKGGI::HENPKNCKGGI_CDCCIOFMCGN) {
+            my_size += ::protobuf::rt::int32_size(13, self.CGBJOAJEMKN.value());
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CGBJOAJEMKN != ::protobuf::EnumOrUnknown::new(super::HENPKNCKGGI::HENPKNCKGGI::HENPKNCKGGI_CDCCIOFMCGN) {
-            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.CGBJOAJEMKN))?;
-        }
         for v in &self.POJGKJENENA {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
+        if self.CGBJOAJEMKN != ::protobuf::EnumOrUnknown::new(super::HENPKNCKGGI::HENPKNCKGGI::HENPKNCKGGI_CDCCIOFMCGN) {
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.CGBJOAJEMKN))?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -133,15 +133,15 @@ impl ::protobuf::Message for CMBGLKEMOGF {
     }
 
     fn clear(&mut self) {
-        self.CGBJOAJEMKN = ::protobuf::EnumOrUnknown::new(super::HENPKNCKGGI::HENPKNCKGGI::HENPKNCKGGI_CDCCIOFMCGN);
         self.POJGKJENENA.clear();
+        self.CGBJOAJEMKN = ::protobuf::EnumOrUnknown::new(super::HENPKNCKGGI::HENPKNCKGGI::HENPKNCKGGI_CDCCIOFMCGN);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CMBGLKEMOGF {
         static instance: CMBGLKEMOGF = CMBGLKEMOGF {
-            CGBJOAJEMKN: ::protobuf::EnumOrUnknown::from_i32(0),
             POJGKJENENA: ::std::vec::Vec::new(),
+            CGBJOAJEMKN: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for CMBGLKEMOGF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CMBGLKEMOGF.proto\x1a\x11EPFJLNKPEPK.proto\x1a\x11HENPKNCKGGI.prot\
-    o\"m\n\x0bCMBGLKEMOGF\x12.\n\x0bCGBJOAJEMKN\x18\x04\x20\x01(\x0e2\x0c.HE\
-    NPKNCKGGIR\x0bCGBJOAJEMKN\x12.\n\x0bPOJGKJENENA\x18\x05\x20\x03(\x0b2\
-    \x0c.EPFJLNKPEPKR\x0bPOJGKJENENAb\x06proto3\
+    o\"m\n\x0bCMBGLKEMOGF\x12.\n\x0bPOJGKJENENA\x18\x01\x20\x03(\x0b2\x0c.EP\
+    FJLNKPEPKR\x0bPOJGKJENENA\x12.\n\x0bCGBJOAJEMKN\x18\r\x20\x01(\x0e2\x0c.\
+    HENPKNCKGGIR\x0bCGBJOAJEMKNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

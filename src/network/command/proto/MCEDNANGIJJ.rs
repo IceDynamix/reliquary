@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MCEDNANGIJJ {
     // message fields
-    // @@protoc_insertion_point(field:MCEDNANGIJJ.GFFGMNFADBE)
-    pub GFFGMNFADBE: bool,
     // @@protoc_insertion_point(field:MCEDNANGIJJ.EKEDBOFGNII)
     pub EKEDBOFGNII: u32,
+    // @@protoc_insertion_point(field:MCEDNANGIJJ.GFFGMNFADBE)
+    pub GFFGMNFADBE: bool,
     // special fields
     // @@protoc_insertion_point(special_field:MCEDNANGIJJ.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl MCEDNANGIJJ {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GFFGMNFADBE",
-            |m: &MCEDNANGIJJ| { &m.GFFGMNFADBE },
-            |m: &mut MCEDNANGIJJ| { &mut m.GFFGMNFADBE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "EKEDBOFGNII",
             |m: &MCEDNANGIJJ| { &m.EKEDBOFGNII },
             |m: &mut MCEDNANGIJJ| { &mut m.EKEDBOFGNII },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GFFGMNFADBE",
+            |m: &MCEDNANGIJJ| { &m.GFFGMNFADBE },
+            |m: &mut MCEDNANGIJJ| { &mut m.GFFGMNFADBE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MCEDNANGIJJ>(
             "MCEDNANGIJJ",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for MCEDNANGIJJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.GFFGMNFADBE = is.read_bool()?;
-                },
-                88 => {
+                56 => {
                     self.EKEDBOFGNII = is.read_uint32()?;
+                },
+                96 => {
+                    self.GFFGMNFADBE = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for MCEDNANGIJJ {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.EKEDBOFGNII != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.EKEDBOFGNII);
+        }
         if self.GFFGMNFADBE != false {
             my_size += 1 + 1;
-        }
-        if self.EKEDBOFGNII != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.EKEDBOFGNII);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for MCEDNANGIJJ {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.GFFGMNFADBE != false {
-            os.write_bool(4, self.GFFGMNFADBE)?;
-        }
         if self.EKEDBOFGNII != 0 {
-            os.write_uint32(11, self.EKEDBOFGNII)?;
+            os.write_uint32(7, self.EKEDBOFGNII)?;
+        }
+        if self.GFFGMNFADBE != false {
+            os.write_bool(12, self.GFFGMNFADBE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for MCEDNANGIJJ {
     }
 
     fn clear(&mut self) {
-        self.GFFGMNFADBE = false;
         self.EKEDBOFGNII = 0;
+        self.GFFGMNFADBE = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MCEDNANGIJJ {
         static instance: MCEDNANGIJJ = MCEDNANGIJJ {
-            GFFGMNFADBE: false,
             EKEDBOFGNII: 0,
+            GFFGMNFADBE: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for MCEDNANGIJJ {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11MCEDNANGIJJ.proto\"Q\n\x0bMCEDNANGIJJ\x12\x20\n\x0bGFFGMNFADBE\x18\
-    \x04\x20\x01(\x08R\x0bGFFGMNFADBE\x12\x20\n\x0bEKEDBOFGNII\x18\x0b\x20\
-    \x01(\rR\x0bEKEDBOFGNIIb\x06proto3\
+    \n\x11MCEDNANGIJJ.proto\"Q\n\x0bMCEDNANGIJJ\x12\x20\n\x0bEKEDBOFGNII\x18\
+    \x07\x20\x01(\rR\x0bEKEDBOFGNII\x12\x20\n\x0bGFFGMNFADBE\x18\x0c\x20\x01\
+    (\x08R\x0bGFFGMNFADBEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

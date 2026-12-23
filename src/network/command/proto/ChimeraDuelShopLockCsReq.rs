@@ -48,7 +48,7 @@ impl ChimeraDuelShopLockCsReq {
         ::std::default::Default::default()
     }
 
-    // uint32 NDJGKJMPPHJ = 9;
+    // uint32 NDJGKJMPPHJ = 4;
 
     pub fn NDJGKJMPPHJ(&self) -> u32 {
         match self.KKNBOACNCON {
@@ -73,7 +73,7 @@ impl ChimeraDuelShopLockCsReq {
         self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_cs_req::KKNBOACNCON::NDJGKJMPPHJ(v))
     }
 
-    // uint32 AGBAIFPNKII = 13;
+    // uint32 AGBAIFPNKII = 6;
 
     pub fn AGBAIFPNKII(&self) -> u32 {
         match self.KKNBOACNCON {
@@ -101,11 +101,6 @@ impl ChimeraDuelShopLockCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_locked",
-            |m: &ChimeraDuelShopLockCsReq| { &m.is_locked },
-            |m: &mut ChimeraDuelShopLockCsReq| { &mut m.is_locked },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "NDJGKJMPPHJ",
             ChimeraDuelShopLockCsReq::has_NDJGKJMPPHJ,
@@ -117,6 +112,11 @@ impl ChimeraDuelShopLockCsReq {
             ChimeraDuelShopLockCsReq::has_AGBAIFPNKII,
             ChimeraDuelShopLockCsReq::AGBAIFPNKII,
             ChimeraDuelShopLockCsReq::set_AGBAIFPNKII,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_locked",
+            |m: &ChimeraDuelShopLockCsReq| { &m.is_locked },
+            |m: &mut ChimeraDuelShopLockCsReq| { &mut m.is_locked },
         ));
         oneofs.push(chimera_duel_shop_lock_cs_req::KKNBOACNCON::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChimeraDuelShopLockCsReq>(
@@ -138,13 +138,13 @@ impl ::protobuf::Message for ChimeraDuelShopLockCsReq {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 32 => {
-                    self.is_locked = is.read_bool()?;
-                },
-                72 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_cs_req::KKNBOACNCON::NDJGKJMPPHJ(is.read_uint32()?));
                 },
-                104 => {
+                48 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_cs_req::KKNBOACNCON::AGBAIFPNKII(is.read_uint32()?));
+                },
+                104 => {
+                    self.is_locked = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -164,10 +164,10 @@ impl ::protobuf::Message for ChimeraDuelShopLockCsReq {
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
                 &chimera_duel_shop_lock_cs_req::KKNBOACNCON::NDJGKJMPPHJ(v) => {
-                    my_size += ::protobuf::rt::uint32_size(9, v);
+                    my_size += ::protobuf::rt::uint32_size(4, v);
                 },
                 &chimera_duel_shop_lock_cs_req::KKNBOACNCON::AGBAIFPNKII(v) => {
-                    my_size += ::protobuf::rt::uint32_size(13, v);
+                    my_size += ::protobuf::rt::uint32_size(6, v);
                 },
             };
         }
@@ -178,15 +178,15 @@ impl ::protobuf::Message for ChimeraDuelShopLockCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.is_locked != false {
-            os.write_bool(4, self.is_locked)?;
+            os.write_bool(13, self.is_locked)?;
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
                 &chimera_duel_shop_lock_cs_req::KKNBOACNCON::NDJGKJMPPHJ(v) => {
-                    os.write_uint32(9, v)?;
+                    os.write_uint32(4, v)?;
                 },
                 &chimera_duel_shop_lock_cs_req::KKNBOACNCON::AGBAIFPNKII(v) => {
-                    os.write_uint32(13, v)?;
+                    os.write_uint32(6, v)?;
                 },
             };
         }
@@ -207,9 +207,9 @@ impl ::protobuf::Message for ChimeraDuelShopLockCsReq {
     }
 
     fn clear(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
         self.is_locked = false;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
@@ -272,9 +272,9 @@ pub mod chimera_duel_shop_lock_cs_req {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1eChimeraDuelShopLockCsReq.proto\"\x8e\x01\n\x18ChimeraDuelShopLockC\
-    sReq\x12\x1b\n\tis_locked\x18\x04\x20\x01(\x08R\x08isLocked\x12\"\n\x0bN\
-    DJGKJMPPHJ\x18\t\x20\x01(\rH\0R\x0bNDJGKJMPPHJ\x12\"\n\x0bAGBAIFPNKII\
-    \x18\r\x20\x01(\rH\0R\x0bAGBAIFPNKIIB\r\n\x0bKKNBOACNCONb\x06proto3\
+    sReq\x12\"\n\x0bNDJGKJMPPHJ\x18\x04\x20\x01(\rH\0R\x0bNDJGKJMPPHJ\x12\"\
+    \n\x0bAGBAIFPNKII\x18\x06\x20\x01(\rH\0R\x0bAGBAIFPNKII\x12\x1b\n\tis_lo\
+    cked\x18\r\x20\x01(\x08R\x08isLockedB\r\n\x0bKKNBOACNCONb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

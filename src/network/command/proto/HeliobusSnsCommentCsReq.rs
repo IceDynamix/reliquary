@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HeliobusSnsCommentCsReq {
     // message fields
-    // @@protoc_insertion_point(field:HeliobusSnsCommentCsReq.JKGKPABHDCH)
-    pub JKGKPABHDCH: u32,
-    // @@protoc_insertion_point(field:HeliobusSnsCommentCsReq.CBGODLHCLPK)
-    pub CBGODLHCLPK: u32,
     // @@protoc_insertion_point(field:HeliobusSnsCommentCsReq.BOGIJENAEHJ)
     pub BOGIJENAEHJ: u32,
+    // @@protoc_insertion_point(field:HeliobusSnsCommentCsReq.CBGODLHCLPK)
+    pub CBGODLHCLPK: u32,
+    // @@protoc_insertion_point(field:HeliobusSnsCommentCsReq.JKGKPABHDCH)
+    pub JKGKPABHDCH: u32,
     // special fields
     // @@protoc_insertion_point(special_field:HeliobusSnsCommentCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl HeliobusSnsCommentCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JKGKPABHDCH",
-            |m: &HeliobusSnsCommentCsReq| { &m.JKGKPABHDCH },
-            |m: &mut HeliobusSnsCommentCsReq| { &mut m.JKGKPABHDCH },
+            "BOGIJENAEHJ",
+            |m: &HeliobusSnsCommentCsReq| { &m.BOGIJENAEHJ },
+            |m: &mut HeliobusSnsCommentCsReq| { &mut m.BOGIJENAEHJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CBGODLHCLPK",
@@ -64,9 +64,9 @@ impl HeliobusSnsCommentCsReq {
             |m: &mut HeliobusSnsCommentCsReq| { &mut m.CBGODLHCLPK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BOGIJENAEHJ",
-            |m: &HeliobusSnsCommentCsReq| { &m.BOGIJENAEHJ },
-            |m: &mut HeliobusSnsCommentCsReq| { &mut m.BOGIJENAEHJ },
+            "JKGKPABHDCH",
+            |m: &HeliobusSnsCommentCsReq| { &m.JKGKPABHDCH },
+            |m: &mut HeliobusSnsCommentCsReq| { &mut m.JKGKPABHDCH },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HeliobusSnsCommentCsReq>(
             "HeliobusSnsCommentCsReq",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for HeliobusSnsCommentCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.JKGKPABHDCH = is.read_uint32()?;
+                80 => {
+                    self.BOGIJENAEHJ = is.read_uint32()?;
                 },
                 96 => {
                     self.CBGODLHCLPK = is.read_uint32()?;
                 },
-                104 => {
-                    self.BOGIJENAEHJ = is.read_uint32()?;
+                120 => {
+                    self.JKGKPABHDCH = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for HeliobusSnsCommentCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.JKGKPABHDCH != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.JKGKPABHDCH);
+        if self.BOGIJENAEHJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.BOGIJENAEHJ);
         }
         if self.CBGODLHCLPK != 0 {
             my_size += ::protobuf::rt::uint32_size(12, self.CBGODLHCLPK);
         }
-        if self.BOGIJENAEHJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.BOGIJENAEHJ);
+        if self.JKGKPABHDCH != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.JKGKPABHDCH);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for HeliobusSnsCommentCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.JKGKPABHDCH != 0 {
-            os.write_uint32(7, self.JKGKPABHDCH)?;
+        if self.BOGIJENAEHJ != 0 {
+            os.write_uint32(10, self.BOGIJENAEHJ)?;
         }
         if self.CBGODLHCLPK != 0 {
             os.write_uint32(12, self.CBGODLHCLPK)?;
         }
-        if self.BOGIJENAEHJ != 0 {
-            os.write_uint32(13, self.BOGIJENAEHJ)?;
+        if self.JKGKPABHDCH != 0 {
+            os.write_uint32(15, self.JKGKPABHDCH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for HeliobusSnsCommentCsReq {
     }
 
     fn clear(&mut self) {
-        self.JKGKPABHDCH = 0;
-        self.CBGODLHCLPK = 0;
         self.BOGIJENAEHJ = 0;
+        self.CBGODLHCLPK = 0;
+        self.JKGKPABHDCH = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HeliobusSnsCommentCsReq {
         static instance: HeliobusSnsCommentCsReq = HeliobusSnsCommentCsReq {
-            JKGKPABHDCH: 0,
-            CBGODLHCLPK: 0,
             BOGIJENAEHJ: 0,
+            CBGODLHCLPK: 0,
+            JKGKPABHDCH: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for HeliobusSnsCommentCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dHeliobusSnsCommentCsReq.proto\"\x7f\n\x17HeliobusSnsCommentCsReq\
-    \x12\x20\n\x0bJKGKPABHDCH\x18\x07\x20\x01(\rR\x0bJKGKPABHDCH\x12\x20\n\
-    \x0bCBGODLHCLPK\x18\x0c\x20\x01(\rR\x0bCBGODLHCLPK\x12\x20\n\x0bBOGIJENA\
-    EHJ\x18\r\x20\x01(\rR\x0bBOGIJENAEHJb\x06proto3\
+    \x12\x20\n\x0bBOGIJENAEHJ\x18\n\x20\x01(\rR\x0bBOGIJENAEHJ\x12\x20\n\x0b\
+    CBGODLHCLPK\x18\x0c\x20\x01(\rR\x0bCBGODLHCLPK\x12\x20\n\x0bJKGKPABHDCH\
+    \x18\x0f\x20\x01(\rR\x0bJKGKPABHDCHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

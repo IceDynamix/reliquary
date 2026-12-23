@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct JOLAHHGIFHA {
     // message fields
-    // @@protoc_insertion_point(field:JOLAHHGIFHA.pos_index)
-    pub pos_index: ::protobuf::MessageField<super::Vector::Vector>,
-    // @@protoc_insertion_point(field:JOLAHHGIFHA.rot_index)
-    pub rot_index: ::protobuf::MessageField<super::Vector::Vector>,
+    // @@protoc_insertion_point(field:JOLAHHGIFHA.pos)
+    pub pos: ::protobuf::MessageField<super::Vector::Vector>,
+    // @@protoc_insertion_point(field:JOLAHHGIFHA.rot)
+    pub rot: ::protobuf::MessageField<super::Vector::Vector>,
     // @@protoc_insertion_point(field:JOLAHHGIFHA.ICNANKMDJIC)
     pub ICNANKMDJIC: f32,
     // @@protoc_insertion_point(field:JOLAHHGIFHA.GHMKFMBDKNE)
@@ -42,8 +42,8 @@ pub struct JOLAHHGIFHA {
     pub FPHBEHJJBIA: u32,
     // @@protoc_insertion_point(field:JOLAHHGIFHA.MGIOLDGHPMA)
     pub MGIOLDGHPMA: bool,
-    // @@protoc_insertion_point(field:JOLAHHGIFHA.MFCHJFPOCIA)
-    pub MFCHJFPOCIA: i64,
+    // @@protoc_insertion_point(field:JOLAHHGIFHA.time_stamp)
+    pub time_stamp: i64,
     // special fields
     // @@protoc_insertion_point(special_field:JOLAHHGIFHA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,14 +64,14 @@ impl JOLAHHGIFHA {
         let mut fields = ::std::vec::Vec::with_capacity(8);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::Vector::Vector>(
-            "pos_index",
-            |m: &JOLAHHGIFHA| { &m.pos_index },
-            |m: &mut JOLAHHGIFHA| { &mut m.pos_index },
+            "pos",
+            |m: &JOLAHHGIFHA| { &m.pos },
+            |m: &mut JOLAHHGIFHA| { &mut m.pos },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::Vector::Vector>(
-            "rot_index",
-            |m: &JOLAHHGIFHA| { &m.rot_index },
-            |m: &mut JOLAHHGIFHA| { &mut m.rot_index },
+            "rot",
+            |m: &JOLAHHGIFHA| { &m.rot },
+            |m: &mut JOLAHHGIFHA| { &mut m.rot },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "ICNANKMDJIC",
@@ -99,9 +99,9 @@ impl JOLAHHGIFHA {
             |m: &mut JOLAHHGIFHA| { &mut m.MGIOLDGHPMA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MFCHJFPOCIA",
-            |m: &JOLAHHGIFHA| { &m.MFCHJFPOCIA },
-            |m: &mut JOLAHHGIFHA| { &mut m.MFCHJFPOCIA },
+            "time_stamp",
+            |m: &JOLAHHGIFHA| { &m.time_stamp },
+            |m: &mut JOLAHHGIFHA| { &mut m.time_stamp },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JOLAHHGIFHA>(
             "JOLAHHGIFHA",
@@ -122,10 +122,10 @@ impl ::protobuf::Message for JOLAHHGIFHA {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 10 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.pos_index)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.pos)?;
                 },
                 18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.rot_index)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.rot)?;
                 },
                 29 => {
                     self.ICNANKMDJIC = is.read_float()?;
@@ -143,7 +143,7 @@ impl ::protobuf::Message for JOLAHHGIFHA {
                     self.MGIOLDGHPMA = is.read_bool()?;
                 },
                 64 => {
-                    self.MFCHJFPOCIA = is.read_int64()?;
+                    self.time_stamp = is.read_int64()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -157,11 +157,11 @@ impl ::protobuf::Message for JOLAHHGIFHA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.pos_index.as_ref() {
+        if let Some(v) = self.pos.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.rot_index.as_ref() {
+        if let Some(v) = self.rot.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -181,8 +181,8 @@ impl ::protobuf::Message for JOLAHHGIFHA {
         if self.MGIOLDGHPMA != false {
             my_size += 1 + 1;
         }
-        if self.MFCHJFPOCIA != 0 {
-            my_size += ::protobuf::rt::int64_size(8, self.MFCHJFPOCIA);
+        if self.time_stamp != 0 {
+            my_size += ::protobuf::rt::int64_size(8, self.time_stamp);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -190,10 +190,10 @@ impl ::protobuf::Message for JOLAHHGIFHA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.pos_index.as_ref() {
+        if let Some(v) = self.pos.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
-        if let Some(v) = self.rot_index.as_ref() {
+        if let Some(v) = self.rot.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         if self.ICNANKMDJIC != 0. {
@@ -211,8 +211,8 @@ impl ::protobuf::Message for JOLAHHGIFHA {
         if self.MGIOLDGHPMA != false {
             os.write_bool(7, self.MGIOLDGHPMA)?;
         }
-        if self.MFCHJFPOCIA != 0 {
-            os.write_int64(8, self.MFCHJFPOCIA)?;
+        if self.time_stamp != 0 {
+            os.write_int64(8, self.time_stamp)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -231,27 +231,27 @@ impl ::protobuf::Message for JOLAHHGIFHA {
     }
 
     fn clear(&mut self) {
-        self.pos_index.clear();
-        self.rot_index.clear();
+        self.pos.clear();
+        self.rot.clear();
         self.ICNANKMDJIC = 0.;
         self.GHMKFMBDKNE.clear();
         self.GHEMGLKGKLC = 0.;
         self.FPHBEHJJBIA = 0;
         self.MGIOLDGHPMA = false;
-        self.MFCHJFPOCIA = 0;
+        self.time_stamp = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JOLAHHGIFHA {
         static instance: JOLAHHGIFHA = JOLAHHGIFHA {
-            pos_index: ::protobuf::MessageField::none(),
-            rot_index: ::protobuf::MessageField::none(),
+            pos: ::protobuf::MessageField::none(),
+            rot: ::protobuf::MessageField::none(),
             ICNANKMDJIC: 0.,
             GHMKFMBDKNE: ::protobuf::MessageField::none(),
             GHEMGLKGKLC: 0.,
             FPHBEHJJBIA: 0,
             MGIOLDGHPMA: false,
-            MFCHJFPOCIA: 0,
+            time_stamp: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -276,15 +276,15 @@ impl ::protobuf::reflect::ProtobufValue for JOLAHHGIFHA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11JOLAHHGIFHA.proto\x1a\x0cVector.proto\"\xae\x02\n\x0bJOLAHHGIFHA\
-    \x12$\n\tpos_index\x18\x01\x20\x01(\x0b2\x07.VectorR\x08posIndex\x12$\n\
-    \trot_index\x18\x02\x20\x01(\x0b2\x07.VectorR\x08rotIndex\x12\x20\n\x0bI\
-    CNANKMDJIC\x18\x03\x20\x01(\x02R\x0bICNANKMDJIC\x12)\n\x0bGHMKFMBDKNE\
-    \x18\x04\x20\x01(\x0b2\x07.VectorR\x0bGHMKFMBDKNE\x12\x20\n\x0bGHEMGLKGK\
-    LC\x18\x05\x20\x01(\x02R\x0bGHEMGLKGKLC\x12\x20\n\x0bFPHBEHJJBIA\x18\x06\
-    \x20\x01(\rR\x0bFPHBEHJJBIA\x12\x20\n\x0bMGIOLDGHPMA\x18\x07\x20\x01(\
-    \x08R\x0bMGIOLDGHPMA\x12\x20\n\x0bMFCHJFPOCIA\x18\x08\x20\x01(\x03R\x0bM\
-    FCHJFPOCIAb\x06proto3\
+    \n\x11JOLAHHGIFHA.proto\x1a\x0cVector.proto\"\x95\x02\n\x0bJOLAHHGIFHA\
+    \x12\x19\n\x03pos\x18\x01\x20\x01(\x0b2\x07.VectorR\x03pos\x12\x19\n\x03\
+    rot\x18\x02\x20\x01(\x0b2\x07.VectorR\x03rot\x12\x20\n\x0bICNANKMDJIC\
+    \x18\x03\x20\x01(\x02R\x0bICNANKMDJIC\x12)\n\x0bGHMKFMBDKNE\x18\x04\x20\
+    \x01(\x0b2\x07.VectorR\x0bGHMKFMBDKNE\x12\x20\n\x0bGHEMGLKGKLC\x18\x05\
+    \x20\x01(\x02R\x0bGHEMGLKGKLC\x12\x20\n\x0bFPHBEHJJBIA\x18\x06\x20\x01(\
+    \rR\x0bFPHBEHJJBIA\x12\x20\n\x0bMGIOLDGHPMA\x18\x07\x20\x01(\x08R\x0bMGI\
+    OLDGHPMA\x12\x1d\n\ntime_stamp\x18\x08\x20\x01(\x03R\ttimeStampb\x06prot\
+    o3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

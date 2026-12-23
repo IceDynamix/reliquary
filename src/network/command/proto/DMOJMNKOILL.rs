@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DMOJMNKOILL {
     // message fields
-    // @@protoc_insertion_point(field:DMOJMNKOILL.AALCCPJCBME)
-    pub AALCCPJCBME: bool,
-    // @@protoc_insertion_point(field:DMOJMNKOILL.IFIGFODOPBB)
-    pub IFIGFODOPBB: bool,
-    // @@protoc_insertion_point(field:DMOJMNKOILL.item_id)
-    pub item_id: u32,
+    // @@protoc_insertion_point(field:DMOJMNKOILL.is_locked)
+    pub is_locked: bool,
     // @@protoc_insertion_point(field:DMOJMNKOILL.AGBAIFPNKII)
     pub AGBAIFPNKII: u32,
+    // @@protoc_insertion_point(field:DMOJMNKOILL.item_id)
+    pub item_id: u32,
+    // @@protoc_insertion_point(field:DMOJMNKOILL.IFIGFODOPBB)
+    pub IFIGFODOPBB: bool,
     // special fields
     // @@protoc_insertion_point(special_field:DMOJMNKOILL.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,14 +56,14 @@ impl DMOJMNKOILL {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AALCCPJCBME",
-            |m: &DMOJMNKOILL| { &m.AALCCPJCBME },
-            |m: &mut DMOJMNKOILL| { &mut m.AALCCPJCBME },
+            "is_locked",
+            |m: &DMOJMNKOILL| { &m.is_locked },
+            |m: &mut DMOJMNKOILL| { &mut m.is_locked },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IFIGFODOPBB",
-            |m: &DMOJMNKOILL| { &m.IFIGFODOPBB },
-            |m: &mut DMOJMNKOILL| { &mut m.IFIGFODOPBB },
+            "AGBAIFPNKII",
+            |m: &DMOJMNKOILL| { &m.AGBAIFPNKII },
+            |m: &mut DMOJMNKOILL| { &mut m.AGBAIFPNKII },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "item_id",
@@ -71,9 +71,9 @@ impl DMOJMNKOILL {
             |m: &mut DMOJMNKOILL| { &mut m.item_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AGBAIFPNKII",
-            |m: &DMOJMNKOILL| { &m.AGBAIFPNKII },
-            |m: &mut DMOJMNKOILL| { &mut m.AGBAIFPNKII },
+            "IFIGFODOPBB",
+            |m: &DMOJMNKOILL| { &m.IFIGFODOPBB },
+            |m: &mut DMOJMNKOILL| { &mut m.IFIGFODOPBB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DMOJMNKOILL>(
             "DMOJMNKOILL",
@@ -94,16 +94,16 @@ impl ::protobuf::Message for DMOJMNKOILL {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 40 => {
-                    self.AALCCPJCBME = is.read_bool()?;
+                    self.is_locked = is.read_bool()?;
                 },
-                64 => {
-                    self.IFIGFODOPBB = is.read_bool()?;
+                88 => {
+                    self.AGBAIFPNKII = is.read_uint32()?;
                 },
                 104 => {
                     self.item_id = is.read_uint32()?;
                 },
                 120 => {
-                    self.AGBAIFPNKII = is.read_uint32()?;
+                    self.IFIGFODOPBB = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,17 +117,17 @@ impl ::protobuf::Message for DMOJMNKOILL {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.AALCCPJCBME != false {
+        if self.is_locked != false {
             my_size += 1 + 1;
         }
-        if self.IFIGFODOPBB != false {
-            my_size += 1 + 1;
+        if self.AGBAIFPNKII != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.AGBAIFPNKII);
         }
         if self.item_id != 0 {
             my_size += ::protobuf::rt::uint32_size(13, self.item_id);
         }
-        if self.AGBAIFPNKII != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.AGBAIFPNKII);
+        if self.IFIGFODOPBB != false {
+            my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -135,17 +135,17 @@ impl ::protobuf::Message for DMOJMNKOILL {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.AALCCPJCBME != false {
-            os.write_bool(5, self.AALCCPJCBME)?;
+        if self.is_locked != false {
+            os.write_bool(5, self.is_locked)?;
         }
-        if self.IFIGFODOPBB != false {
-            os.write_bool(8, self.IFIGFODOPBB)?;
+        if self.AGBAIFPNKII != 0 {
+            os.write_uint32(11, self.AGBAIFPNKII)?;
         }
         if self.item_id != 0 {
             os.write_uint32(13, self.item_id)?;
         }
-        if self.AGBAIFPNKII != 0 {
-            os.write_uint32(15, self.AGBAIFPNKII)?;
+        if self.IFIGFODOPBB != false {
+            os.write_bool(15, self.IFIGFODOPBB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,19 +164,19 @@ impl ::protobuf::Message for DMOJMNKOILL {
     }
 
     fn clear(&mut self) {
-        self.AALCCPJCBME = false;
-        self.IFIGFODOPBB = false;
-        self.item_id = 0;
+        self.is_locked = false;
         self.AGBAIFPNKII = 0;
+        self.item_id = 0;
+        self.IFIGFODOPBB = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DMOJMNKOILL {
         static instance: DMOJMNKOILL = DMOJMNKOILL {
-            AALCCPJCBME: false,
-            IFIGFODOPBB: false,
-            item_id: 0,
+            is_locked: false,
             AGBAIFPNKII: 0,
+            item_id: 0,
+            IFIGFODOPBB: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for DMOJMNKOILL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DMOJMNKOILL.proto\"\x8c\x01\n\x0bDMOJMNKOILL\x12\x20\n\x0bAALCCPJC\
-    BME\x18\x05\x20\x01(\x08R\x0bAALCCPJCBME\x12\x20\n\x0bIFIGFODOPBB\x18\
-    \x08\x20\x01(\x08R\x0bIFIGFODOPBB\x12\x17\n\x07item_id\x18\r\x20\x01(\rR\
-    \x06itemId\x12\x20\n\x0bAGBAIFPNKII\x18\x0f\x20\x01(\rR\x0bAGBAIFPNKIIb\
-    \x06proto3\
+    \n\x11DMOJMNKOILL.proto\"\x87\x01\n\x0bDMOJMNKOILL\x12\x1b\n\tis_locked\
+    \x18\x05\x20\x01(\x08R\x08isLocked\x12\x20\n\x0bAGBAIFPNKII\x18\x0b\x20\
+    \x01(\rR\x0bAGBAIFPNKII\x12\x17\n\x07item_id\x18\r\x20\x01(\rR\x06itemId\
+    \x12\x20\n\x0bIFIGFODOPBB\x18\x0f\x20\x01(\x08R\x0bIFIGFODOPBBb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

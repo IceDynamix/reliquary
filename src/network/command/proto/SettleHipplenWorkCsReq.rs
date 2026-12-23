@@ -45,56 +45,7 @@ impl SettleHipplenWorkCsReq {
         ::std::default::Default::default()
     }
 
-    // .LODMLDKMPPL ENCBGPOIFCM = 2;
-
-    pub fn ENCBGPOIFCM(&self) -> &super::LODMLDKMPPL::LODMLDKMPPL {
-        match self.NEBNJDMFELO {
-            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref v)) => v,
-            _ => <super::LODMLDKMPPL::LODMLDKMPPL as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_ENCBGPOIFCM(&mut self) {
-        self.NEBNJDMFELO = ::std::option::Option::None;
-    }
-
-    pub fn has_ENCBGPOIFCM(&self) -> bool {
-        match self.NEBNJDMFELO {
-            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_ENCBGPOIFCM(&mut self, v: super::LODMLDKMPPL::LODMLDKMPPL) {
-        self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_ENCBGPOIFCM(&mut self) -> &mut super::LODMLDKMPPL::LODMLDKMPPL {
-        if let ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(_)) = self.NEBNJDMFELO {
-        } else {
-            self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(super::LODMLDKMPPL::LODMLDKMPPL::new()));
-        }
-        match self.NEBNJDMFELO {
-            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_ENCBGPOIFCM(&mut self) -> super::LODMLDKMPPL::LODMLDKMPPL {
-        if self.has_ENCBGPOIFCM() {
-            match self.NEBNJDMFELO.take() {
-                ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::LODMLDKMPPL::LODMLDKMPPL::new()
-        }
-    }
-
-    // .OHHHCKCFPIG ECKIMBNDOME = 6;
+    // .OHHHCKCFPIG ECKIMBNDOME = 2;
 
     pub fn ECKIMBNDOME(&self) -> &super::OHHHCKCFPIG::OHHHCKCFPIG {
         match self.NEBNJDMFELO {
@@ -140,55 +91,6 @@ impl SettleHipplenWorkCsReq {
             }
         } else {
             super::OHHHCKCFPIG::OHHHCKCFPIG::new()
-        }
-    }
-
-    // .GCNJGJMPLHM MLLNOGKNHNL = 7;
-
-    pub fn MLLNOGKNHNL(&self) -> &super::GCNJGJMPLHM::GCNJGJMPLHM {
-        match self.NEBNJDMFELO {
-            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref v)) => v,
-            _ => <super::GCNJGJMPLHM::GCNJGJMPLHM as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_MLLNOGKNHNL(&mut self) {
-        self.NEBNJDMFELO = ::std::option::Option::None;
-    }
-
-    pub fn has_MLLNOGKNHNL(&self) -> bool {
-        match self.NEBNJDMFELO {
-            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_MLLNOGKNHNL(&mut self, v: super::GCNJGJMPLHM::GCNJGJMPLHM) {
-        self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_MLLNOGKNHNL(&mut self) -> &mut super::GCNJGJMPLHM::GCNJGJMPLHM {
-        if let ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(_)) = self.NEBNJDMFELO {
-        } else {
-            self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(super::GCNJGJMPLHM::GCNJGJMPLHM::new()));
-        }
-        match self.NEBNJDMFELO {
-            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_MLLNOGKNHNL(&mut self) -> super::GCNJGJMPLHM::GCNJGJMPLHM {
-        if self.has_MLLNOGKNHNL() {
-            match self.NEBNJDMFELO.take() {
-                ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::GCNJGJMPLHM::GCNJGJMPLHM::new()
         }
     }
 
@@ -241,16 +143,107 @@ impl SettleHipplenWorkCsReq {
         }
     }
 
+    // .LODMLDKMPPL ENCBGPOIFCM = 11;
+
+    pub fn ENCBGPOIFCM(&self) -> &super::LODMLDKMPPL::LODMLDKMPPL {
+        match self.NEBNJDMFELO {
+            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref v)) => v,
+            _ => <super::LODMLDKMPPL::LODMLDKMPPL as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_ENCBGPOIFCM(&mut self) {
+        self.NEBNJDMFELO = ::std::option::Option::None;
+    }
+
+    pub fn has_ENCBGPOIFCM(&self) -> bool {
+        match self.NEBNJDMFELO {
+            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_ENCBGPOIFCM(&mut self, v: super::LODMLDKMPPL::LODMLDKMPPL) {
+        self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_ENCBGPOIFCM(&mut self) -> &mut super::LODMLDKMPPL::LODMLDKMPPL {
+        if let ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(_)) = self.NEBNJDMFELO {
+        } else {
+            self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(super::LODMLDKMPPL::LODMLDKMPPL::new()));
+        }
+        match self.NEBNJDMFELO {
+            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_ENCBGPOIFCM(&mut self) -> super::LODMLDKMPPL::LODMLDKMPPL {
+        if self.has_ENCBGPOIFCM() {
+            match self.NEBNJDMFELO.take() {
+                ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::LODMLDKMPPL::LODMLDKMPPL::new()
+        }
+    }
+
+    // .GCNJGJMPLHM MLLNOGKNHNL = 13;
+
+    pub fn MLLNOGKNHNL(&self) -> &super::GCNJGJMPLHM::GCNJGJMPLHM {
+        match self.NEBNJDMFELO {
+            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref v)) => v,
+            _ => <super::GCNJGJMPLHM::GCNJGJMPLHM as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_MLLNOGKNHNL(&mut self) {
+        self.NEBNJDMFELO = ::std::option::Option::None;
+    }
+
+    pub fn has_MLLNOGKNHNL(&self) -> bool {
+        match self.NEBNJDMFELO {
+            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_MLLNOGKNHNL(&mut self, v: super::GCNJGJMPLHM::GCNJGJMPLHM) {
+        self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_MLLNOGKNHNL(&mut self) -> &mut super::GCNJGJMPLHM::GCNJGJMPLHM {
+        if let ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(_)) = self.NEBNJDMFELO {
+        } else {
+            self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(super::GCNJGJMPLHM::GCNJGJMPLHM::new()));
+        }
+        match self.NEBNJDMFELO {
+            ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_MLLNOGKNHNL(&mut self) -> super::GCNJGJMPLHM::GCNJGJMPLHM {
+        if self.has_MLLNOGKNHNL() {
+            match self.NEBNJDMFELO.take() {
+                ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::GCNJGJMPLHM::GCNJGJMPLHM::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LODMLDKMPPL::LODMLDKMPPL>(
-            "ENCBGPOIFCM",
-            SettleHipplenWorkCsReq::has_ENCBGPOIFCM,
-            SettleHipplenWorkCsReq::ENCBGPOIFCM,
-            SettleHipplenWorkCsReq::mut_ENCBGPOIFCM,
-            SettleHipplenWorkCsReq::set_ENCBGPOIFCM,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::OHHHCKCFPIG::OHHHCKCFPIG>(
             "ECKIMBNDOME",
             SettleHipplenWorkCsReq::has_ECKIMBNDOME,
@@ -258,19 +251,26 @@ impl SettleHipplenWorkCsReq {
             SettleHipplenWorkCsReq::mut_ECKIMBNDOME,
             SettleHipplenWorkCsReq::set_ECKIMBNDOME,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GCNJGJMPLHM::GCNJGJMPLHM>(
-            "MLLNOGKNHNL",
-            SettleHipplenWorkCsReq::has_MLLNOGKNHNL,
-            SettleHipplenWorkCsReq::MLLNOGKNHNL,
-            SettleHipplenWorkCsReq::mut_MLLNOGKNHNL,
-            SettleHipplenWorkCsReq::set_MLLNOGKNHNL,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::HBMGNLFKMMK::HBMGNLFKMMK>(
             "HBGCOIAGDIG",
             SettleHipplenWorkCsReq::has_HBGCOIAGDIG,
             SettleHipplenWorkCsReq::HBGCOIAGDIG,
             SettleHipplenWorkCsReq::mut_HBGCOIAGDIG,
             SettleHipplenWorkCsReq::set_HBGCOIAGDIG,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LODMLDKMPPL::LODMLDKMPPL>(
+            "ENCBGPOIFCM",
+            SettleHipplenWorkCsReq::has_ENCBGPOIFCM,
+            SettleHipplenWorkCsReq::ENCBGPOIFCM,
+            SettleHipplenWorkCsReq::mut_ENCBGPOIFCM,
+            SettleHipplenWorkCsReq::set_ENCBGPOIFCM,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GCNJGJMPLHM::GCNJGJMPLHM>(
+            "MLLNOGKNHNL",
+            SettleHipplenWorkCsReq::has_MLLNOGKNHNL,
+            SettleHipplenWorkCsReq::MLLNOGKNHNL,
+            SettleHipplenWorkCsReq::mut_MLLNOGKNHNL,
+            SettleHipplenWorkCsReq::set_MLLNOGKNHNL,
         ));
         oneofs.push(settle_hipplen_work_cs_req::NEBNJDMFELO::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SettleHipplenWorkCsReq>(
@@ -292,16 +292,16 @@ impl ::protobuf::Message for SettleHipplenWorkCsReq {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 18 => {
-                    self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(is.read_message()?));
-                },
-                50 => {
                     self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ECKIMBNDOME(is.read_message()?));
-                },
-                58 => {
-                    self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(is.read_message()?));
                 },
                 82 => {
                     self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::HBGCOIAGDIG(is.read_message()?));
+                },
+                90 => {
+                    self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(is.read_message()?));
+                },
+                106 => {
+                    self.NEBNJDMFELO = ::std::option::Option::Some(settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -317,19 +317,19 @@ impl ::protobuf::Message for SettleHipplenWorkCsReq {
         let mut my_size = 0;
         if let ::std::option::Option::Some(ref v) = self.NEBNJDMFELO {
             match v {
-                &settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &settle_hipplen_work_cs_req::NEBNJDMFELO::ECKIMBNDOME(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref v) => {
+                &settle_hipplen_work_cs_req::NEBNJDMFELO::HBGCOIAGDIG(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &settle_hipplen_work_cs_req::NEBNJDMFELO::HBGCOIAGDIG(ref v) => {
+                &settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -343,17 +343,17 @@ impl ::protobuf::Message for SettleHipplenWorkCsReq {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let ::std::option::Option::Some(ref v) = self.NEBNJDMFELO {
             match v {
-                &settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-                },
                 &settle_hipplen_work_cs_req::NEBNJDMFELO::ECKIMBNDOME(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
-                },
-                &settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
                 },
                 &settle_hipplen_work_cs_req::NEBNJDMFELO::HBGCOIAGDIG(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+                },
+                &settle_hipplen_work_cs_req::NEBNJDMFELO::ENCBGPOIFCM(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+                },
+                &settle_hipplen_work_cs_req::NEBNJDMFELO::MLLNOGKNHNL(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
             };
         }
@@ -414,14 +414,14 @@ pub mod settle_hipplen_work_cs_req {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:SettleHipplenWorkCsReq.NEBNJDMFELO)
     pub enum NEBNJDMFELO {
-        // @@protoc_insertion_point(oneof_field:SettleHipplenWorkCsReq.ENCBGPOIFCM)
-        ENCBGPOIFCM(super::super::LODMLDKMPPL::LODMLDKMPPL),
         // @@protoc_insertion_point(oneof_field:SettleHipplenWorkCsReq.ECKIMBNDOME)
         ECKIMBNDOME(super::super::OHHHCKCFPIG::OHHHCKCFPIG),
-        // @@protoc_insertion_point(oneof_field:SettleHipplenWorkCsReq.MLLNOGKNHNL)
-        MLLNOGKNHNL(super::super::GCNJGJMPLHM::GCNJGJMPLHM),
         // @@protoc_insertion_point(oneof_field:SettleHipplenWorkCsReq.HBGCOIAGDIG)
         HBGCOIAGDIG(super::super::HBMGNLFKMMK::HBMGNLFKMMK),
+        // @@protoc_insertion_point(oneof_field:SettleHipplenWorkCsReq.ENCBGPOIFCM)
+        ENCBGPOIFCM(super::super::LODMLDKMPPL::LODMLDKMPPL),
+        // @@protoc_insertion_point(oneof_field:SettleHipplenWorkCsReq.MLLNOGKNHNL)
+        MLLNOGKNHNL(super::super::GCNJGJMPLHM::GCNJGJMPLHM),
     }
 
     impl ::protobuf::Oneof for NEBNJDMFELO {
@@ -444,12 +444,12 @@ pub mod settle_hipplen_work_cs_req {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1cSettleHipplenWorkCsReq.proto\x1a\x11GCNJGJMPLHM.proto\x1a\x11HBMGN\
     LFKMMK.proto\x1a\x11LODMLDKMPPL.proto\x1a\x11OHHHCKCFPIG.proto\"\xef\x01\
-    \n\x16SettleHipplenWorkCsReq\x120\n\x0bENCBGPOIFCM\x18\x02\x20\x01(\x0b2\
-    \x0c.LODMLDKMPPLH\0R\x0bENCBGPOIFCM\x120\n\x0bECKIMBNDOME\x18\x06\x20\
-    \x01(\x0b2\x0c.OHHHCKCFPIGH\0R\x0bECKIMBNDOME\x120\n\x0bMLLNOGKNHNL\x18\
-    \x07\x20\x01(\x0b2\x0c.GCNJGJMPLHMH\0R\x0bMLLNOGKNHNL\x120\n\x0bHBGCOIAG\
-    DIG\x18\n\x20\x01(\x0b2\x0c.HBMGNLFKMMKH\0R\x0bHBGCOIAGDIGB\r\n\x0bNEBNJ\
-    DMFELOb\x06proto3\
+    \n\x16SettleHipplenWorkCsReq\x120\n\x0bECKIMBNDOME\x18\x02\x20\x01(\x0b2\
+    \x0c.OHHHCKCFPIGH\0R\x0bECKIMBNDOME\x120\n\x0bHBGCOIAGDIG\x18\n\x20\x01(\
+    \x0b2\x0c.HBMGNLFKMMKH\0R\x0bHBGCOIAGDIG\x120\n\x0bENCBGPOIFCM\x18\x0b\
+    \x20\x01(\x0b2\x0c.LODMLDKMPPLH\0R\x0bENCBGPOIFCM\x120\n\x0bMLLNOGKNHNL\
+    \x18\r\x20\x01(\x0b2\x0c.GCNJGJMPLHMH\0R\x0bMLLNOGKNHNLB\r\n\x0bNEBNJDMF\
+    ELOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

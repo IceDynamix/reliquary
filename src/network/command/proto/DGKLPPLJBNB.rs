@@ -86,13 +86,13 @@ impl ::protobuf::Message for DGKLPPLJBNB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                24 => {
                     self.status = is.read_enum_or_unknown()?;
                 },
-                56 => {
+                32 => {
                     self.CNFGOHFPLGO = is.read_uint32()?;
                 },
-                120 => {
+                40 => {
                     self.EFCAJENMLKA = is.read_uint32()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for DGKLPPLJBNB {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.status != ::protobuf::EnumOrUnknown::new(super::LBPLJCHEJOK::LBPLJCHEJOK::LBPLJCHEJOK_NDDPEJHPLHG) {
-            my_size += ::protobuf::rt::int32_size(2, self.status.value());
+            my_size += ::protobuf::rt::int32_size(3, self.status.value());
         }
         if self.CNFGOHFPLGO != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.CNFGOHFPLGO);
+            my_size += ::protobuf::rt::uint32_size(4, self.CNFGOHFPLGO);
         }
         if self.EFCAJENMLKA != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.EFCAJENMLKA);
+            my_size += ::protobuf::rt::uint32_size(5, self.EFCAJENMLKA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for DGKLPPLJBNB {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.status != ::protobuf::EnumOrUnknown::new(super::LBPLJCHEJOK::LBPLJCHEJOK::LBPLJCHEJOK_NDDPEJHPLHG) {
-            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.status))?;
+            os.write_enum(3, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
         if self.CNFGOHFPLGO != 0 {
-            os.write_uint32(7, self.CNFGOHFPLGO)?;
+            os.write_uint32(4, self.CNFGOHFPLGO)?;
         }
         if self.EFCAJENMLKA != 0 {
-            os.write_uint32(15, self.EFCAJENMLKA)?;
+            os.write_uint32(5, self.EFCAJENMLKA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for DGKLPPLJBNB {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DGKLPPLJBNB.proto\x1a\x11LBPLJCHEJOK.proto\"w\n\x0bDGKLPPLJBNB\x12\
-    $\n\x06status\x18\x02\x20\x01(\x0e2\x0c.LBPLJCHEJOKR\x06status\x12\x20\n\
-    \x0bCNFGOHFPLGO\x18\x07\x20\x01(\rR\x0bCNFGOHFPLGO\x12\x20\n\x0bEFCAJENM\
-    LKA\x18\x0f\x20\x01(\rR\x0bEFCAJENMLKAb\x06proto3\
+    $\n\x06status\x18\x03\x20\x01(\x0e2\x0c.LBPLJCHEJOKR\x06status\x12\x20\n\
+    \x0bCNFGOHFPLGO\x18\x04\x20\x01(\rR\x0bCNFGOHFPLGO\x12\x20\n\x0bEFCAJENM\
+    LKA\x18\x05\x20\x01(\rR\x0bEFCAJENMLKAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

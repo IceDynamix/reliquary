@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DiceCombatUpgradeAvatarCsReq {
     // message fields
-    // @@protoc_insertion_point(field:DiceCombatUpgradeAvatarCsReq.avatar_id)
-    pub avatar_id: u32,
+    // @@protoc_insertion_point(field:DiceCombatUpgradeAvatarCsReq.KOEOEHIMOEI)
+    pub KOEOEHIMOEI: u32,
     // special fields
     // @@protoc_insertion_point(special_field:DiceCombatUpgradeAvatarCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl DiceCombatUpgradeAvatarCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "avatar_id",
-            |m: &DiceCombatUpgradeAvatarCsReq| { &m.avatar_id },
-            |m: &mut DiceCombatUpgradeAvatarCsReq| { &mut m.avatar_id },
+            "KOEOEHIMOEI",
+            |m: &DiceCombatUpgradeAvatarCsReq| { &m.KOEOEHIMOEI },
+            |m: &mut DiceCombatUpgradeAvatarCsReq| { &mut m.KOEOEHIMOEI },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DiceCombatUpgradeAvatarCsReq>(
             "DiceCombatUpgradeAvatarCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for DiceCombatUpgradeAvatarCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.avatar_id = is.read_uint32()?;
+                40 => {
+                    self.KOEOEHIMOEI = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for DiceCombatUpgradeAvatarCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.avatar_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.avatar_id);
+        if self.KOEOEHIMOEI != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.KOEOEHIMOEI);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for DiceCombatUpgradeAvatarCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.avatar_id != 0 {
-            os.write_uint32(4, self.avatar_id)?;
+        if self.KOEOEHIMOEI != 0 {
+            os.write_uint32(5, self.KOEOEHIMOEI)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for DiceCombatUpgradeAvatarCsReq {
     }
 
     fn clear(&mut self) {
-        self.avatar_id = 0;
+        self.KOEOEHIMOEI = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DiceCombatUpgradeAvatarCsReq {
         static instance: DiceCombatUpgradeAvatarCsReq = DiceCombatUpgradeAvatarCsReq {
-            avatar_id: 0,
+            KOEOEHIMOEI: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,9 @@ impl ::protobuf::reflect::ProtobufValue for DiceCombatUpgradeAvatarCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\"DiceCombatUpgradeAvatarCsReq.proto\";\n\x1cDiceCombatUpgradeAvatarCs\
-    Req\x12\x1b\n\tavatar_id\x18\x04\x20\x01(\rR\x08avatarIdb\x06proto3\
+    \n\"DiceCombatUpgradeAvatarCsReq.proto\"@\n\x1cDiceCombatUpgradeAvatarCs\
+    Req\x12\x20\n\x0bKOEOEHIMOEI\x18\x05\x20\x01(\rR\x0bKOEOEHIMOEIb\x06prot\
+    o3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

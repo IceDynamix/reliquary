@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct CONKAFGLHFE {
     // message fields
-    // @@protoc_insertion_point(field:CONKAFGLHFE.IANFMIJBKAF)
-    pub IANFMIJBKAF: u32,
     // @@protoc_insertion_point(field:CONKAFGLHFE.PLAIPMBIHGJ)
     pub PLAIPMBIHGJ: u32,
+    // @@protoc_insertion_point(field:CONKAFGLHFE.IANFMIJBKAF)
+    pub IANFMIJBKAF: u32,
     // special fields
     // @@protoc_insertion_point(special_field:CONKAFGLHFE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl CONKAFGLHFE {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IANFMIJBKAF",
-            |m: &CONKAFGLHFE| { &m.IANFMIJBKAF },
-            |m: &mut CONKAFGLHFE| { &mut m.IANFMIJBKAF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PLAIPMBIHGJ",
             |m: &CONKAFGLHFE| { &m.PLAIPMBIHGJ },
             |m: &mut CONKAFGLHFE| { &mut m.PLAIPMBIHGJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IANFMIJBKAF",
+            |m: &CONKAFGLHFE| { &m.IANFMIJBKAF },
+            |m: &mut CONKAFGLHFE| { &mut m.IANFMIJBKAF },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CONKAFGLHFE>(
             "CONKAFGLHFE",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for CONKAFGLHFE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.IANFMIJBKAF = is.read_uint32()?;
-                },
-                56 => {
+                8 => {
                     self.PLAIPMBIHGJ = is.read_uint32()?;
+                },
+                80 => {
+                    self.IANFMIJBKAF = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for CONKAFGLHFE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IANFMIJBKAF != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.IANFMIJBKAF);
-        }
         if self.PLAIPMBIHGJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.PLAIPMBIHGJ);
+            my_size += ::protobuf::rt::uint32_size(1, self.PLAIPMBIHGJ);
+        }
+        if self.IANFMIJBKAF != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.IANFMIJBKAF);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for CONKAFGLHFE {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IANFMIJBKAF != 0 {
-            os.write_uint32(6, self.IANFMIJBKAF)?;
-        }
         if self.PLAIPMBIHGJ != 0 {
-            os.write_uint32(7, self.PLAIPMBIHGJ)?;
+            os.write_uint32(1, self.PLAIPMBIHGJ)?;
+        }
+        if self.IANFMIJBKAF != 0 {
+            os.write_uint32(10, self.IANFMIJBKAF)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for CONKAFGLHFE {
     }
 
     fn clear(&mut self) {
-        self.IANFMIJBKAF = 0;
         self.PLAIPMBIHGJ = 0;
+        self.IANFMIJBKAF = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CONKAFGLHFE {
         static instance: CONKAFGLHFE = CONKAFGLHFE {
-            IANFMIJBKAF: 0,
             PLAIPMBIHGJ: 0,
+            IANFMIJBKAF: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for CONKAFGLHFE {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CONKAFGLHFE.proto\"Q\n\x0bCONKAFGLHFE\x12\x20\n\x0bIANFMIJBKAF\x18\
-    \x06\x20\x01(\rR\x0bIANFMIJBKAF\x12\x20\n\x0bPLAIPMBIHGJ\x18\x07\x20\x01\
-    (\rR\x0bPLAIPMBIHGJb\x06proto3\
+    \n\x11CONKAFGLHFE.proto\"Q\n\x0bCONKAFGLHFE\x12\x20\n\x0bPLAIPMBIHGJ\x18\
+    \x01\x20\x01(\rR\x0bPLAIPMBIHGJ\x12\x20\n\x0bIANFMIJBKAF\x18\n\x20\x01(\
+    \rR\x0bIANFMIJBKAFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PlanetFesGameBingoFlipScRsp {
     // message fields
-    // @@protoc_insertion_point(field:PlanetFesGameBingoFlipScRsp.reward)
-    pub reward: ::protobuf::MessageField<super::GNMCIEPEBPK::GNMCIEPEBPK>,
-    // @@protoc_insertion_point(field:PlanetFesGameBingoFlipScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:PlanetFesGameBingoFlipScRsp.LKFIGBGPEJB)
     pub LKFIGBGPEJB: u32,
+    // @@protoc_insertion_point(field:PlanetFesGameBingoFlipScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:PlanetFesGameBingoFlipScRsp.reward)
+    pub reward: ::protobuf::MessageField<super::GNMCIEPEBPK::GNMCIEPEBPK>,
     // @@protoc_insertion_point(field:PlanetFesGameBingoFlipScRsp.BDEFAFFDBCC)
     pub BDEFAFFDBCC: bool,
     // special fields
@@ -55,20 +55,20 @@ impl PlanetFesGameBingoFlipScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GNMCIEPEBPK::GNMCIEPEBPK>(
-            "reward",
-            |m: &PlanetFesGameBingoFlipScRsp| { &m.reward },
-            |m: &mut PlanetFesGameBingoFlipScRsp| { &mut m.reward },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LKFIGBGPEJB",
+            |m: &PlanetFesGameBingoFlipScRsp| { &m.LKFIGBGPEJB },
+            |m: &mut PlanetFesGameBingoFlipScRsp| { &mut m.LKFIGBGPEJB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &PlanetFesGameBingoFlipScRsp| { &m.retcode },
             |m: &mut PlanetFesGameBingoFlipScRsp| { &mut m.retcode },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LKFIGBGPEJB",
-            |m: &PlanetFesGameBingoFlipScRsp| { &m.LKFIGBGPEJB },
-            |m: &mut PlanetFesGameBingoFlipScRsp| { &mut m.LKFIGBGPEJB },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GNMCIEPEBPK::GNMCIEPEBPK>(
+            "reward",
+            |m: &PlanetFesGameBingoFlipScRsp| { &m.reward },
+            |m: &mut PlanetFesGameBingoFlipScRsp| { &mut m.reward },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BDEFAFFDBCC",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for PlanetFesGameBingoFlipScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
-                },
-                48 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                64 => {
+                24 => {
                     self.LKFIGBGPEJB = is.read_uint32()?;
                 },
-                104 => {
+                40 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                66 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                },
+                80 => {
                     self.BDEFAFFDBCC = is.read_bool()?;
                 },
                 tag => {
@@ -117,15 +117,15 @@ impl ::protobuf::Message for PlanetFesGameBingoFlipScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.LKFIGBGPEJB != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.LKFIGBGPEJB);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
+        }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
-        }
-        if self.LKFIGBGPEJB != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.LKFIGBGPEJB);
         }
         if self.BDEFAFFDBCC != false {
             my_size += 1 + 1;
@@ -136,17 +136,17 @@ impl ::protobuf::Message for PlanetFesGameBingoFlipScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+        if self.LKFIGBGPEJB != 0 {
+            os.write_uint32(3, self.LKFIGBGPEJB)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(6, self.retcode)?;
+            os.write_uint32(5, self.retcode)?;
         }
-        if self.LKFIGBGPEJB != 0 {
-            os.write_uint32(8, self.LKFIGBGPEJB)?;
+        if let Some(v) = self.reward.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
         if self.BDEFAFFDBCC != false {
-            os.write_bool(13, self.BDEFAFFDBCC)?;
+            os.write_bool(10, self.BDEFAFFDBCC)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for PlanetFesGameBingoFlipScRsp {
     }
 
     fn clear(&mut self) {
-        self.reward.clear();
-        self.retcode = 0;
         self.LKFIGBGPEJB = 0;
+        self.retcode = 0;
+        self.reward.clear();
         self.BDEFAFFDBCC = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlanetFesGameBingoFlipScRsp {
         static instance: PlanetFesGameBingoFlipScRsp = PlanetFesGameBingoFlipScRsp {
-            reward: ::protobuf::MessageField::none(),
-            retcode: 0,
             LKFIGBGPEJB: 0,
+            retcode: 0,
+            reward: ::protobuf::MessageField::none(),
             BDEFAFFDBCC: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for PlanetFesGameBingoFlipScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!PlanetFesGameBingoFlipScRsp.proto\x1a\x11GNMCIEPEBPK.proto\"\xa1\x01\
-    \n\x1bPlanetFesGameBingoFlipScRsp\x12$\n\x06reward\x18\x01\x20\x01(\x0b2\
-    \x0c.GNMCIEPEBPKR\x06reward\x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07\
-    retcode\x12\x20\n\x0bLKFIGBGPEJB\x18\x08\x20\x01(\rR\x0bLKFIGBGPEJB\x12\
-    \x20\n\x0bBDEFAFFDBCC\x18\r\x20\x01(\x08R\x0bBDEFAFFDBCCb\x06proto3\
+    \n\x1bPlanetFesGameBingoFlipScRsp\x12\x20\n\x0bLKFIGBGPEJB\x18\x03\x20\
+    \x01(\rR\x0bLKFIGBGPEJB\x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retc\
+    ode\x12$\n\x06reward\x18\x08\x20\x01(\x0b2\x0c.GNMCIEPEBPKR\x06reward\
+    \x12\x20\n\x0bBDEFAFFDBCC\x18\n\x20\x01(\x08R\x0bBDEFAFFDBCCb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

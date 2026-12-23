@@ -86,13 +86,13 @@ impl ::protobuf::Message for PGLLFCMEFKG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
                     self.LHLKJIDFLIN = is.read_uint32()?;
                 },
-                24 => {
+                88 => {
                     self.OEEDPJHLPHL = is.read_bool()?;
                 },
-                40 => {
+                104 => {
                     self.GHEHGIOAGDG = is.read_uint32()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for PGLLFCMEFKG {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LHLKJIDFLIN != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.LHLKJIDFLIN);
+            my_size += ::protobuf::rt::uint32_size(2, self.LHLKJIDFLIN);
         }
         if self.OEEDPJHLPHL != false {
             my_size += 1 + 1;
         }
         if self.GHEHGIOAGDG != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.GHEHGIOAGDG);
+            my_size += ::protobuf::rt::uint32_size(13, self.GHEHGIOAGDG);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for PGLLFCMEFKG {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LHLKJIDFLIN != 0 {
-            os.write_uint32(1, self.LHLKJIDFLIN)?;
+            os.write_uint32(2, self.LHLKJIDFLIN)?;
         }
         if self.OEEDPJHLPHL != false {
-            os.write_bool(3, self.OEEDPJHLPHL)?;
+            os.write_bool(11, self.OEEDPJHLPHL)?;
         }
         if self.GHEHGIOAGDG != 0 {
-            os.write_uint32(5, self.GHEHGIOAGDG)?;
+            os.write_uint32(13, self.GHEHGIOAGDG)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for PGLLFCMEFKG {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PGLLFCMEFKG.proto\"s\n\x0bPGLLFCMEFKG\x12\x20\n\x0bLHLKJIDFLIN\x18\
-    \x01\x20\x01(\rR\x0bLHLKJIDFLIN\x12\x20\n\x0bOEEDPJHLPHL\x18\x03\x20\x01\
-    (\x08R\x0bOEEDPJHLPHL\x12\x20\n\x0bGHEHGIOAGDG\x18\x05\x20\x01(\rR\x0bGH\
-    EHGIOAGDGb\x06proto3\
+    \x02\x20\x01(\rR\x0bLHLKJIDFLIN\x12\x20\n\x0bOEEDPJHLPHL\x18\x0b\x20\x01\
+    (\x08R\x0bOEEDPJHLPHL\x12\x20\n\x0bGHEHGIOAGDG\x18\r\x20\x01(\rR\x0bGHEH\
+    GIOAGDGb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

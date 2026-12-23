@@ -45,48 +45,48 @@ impl CJIFMPGCOOC {
         ::std::default::Default::default()
     }
 
-    // .DLDPJEILCDB HKBJLGHEKBI = 6;
+    // .DLDPJEILCDB AALLJKILLKM = 13;
 
-    pub fn HKBJLGHEKBI(&self) -> &super::DLDPJEILCDB::DLDPJEILCDB {
+    pub fn AALLJKILLKM(&self) -> &super::DLDPJEILCDB::DLDPJEILCDB {
         match self.OLAFHJFACAD {
-            ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(ref v)) => v,
+            ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(ref v)) => v,
             _ => <super::DLDPJEILCDB::DLDPJEILCDB as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_HKBJLGHEKBI(&mut self) {
+    pub fn clear_AALLJKILLKM(&mut self) {
         self.OLAFHJFACAD = ::std::option::Option::None;
     }
 
-    pub fn has_HKBJLGHEKBI(&self) -> bool {
+    pub fn has_AALLJKILLKM(&self) -> bool {
         match self.OLAFHJFACAD {
-            ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(..)) => true,
+            ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_HKBJLGHEKBI(&mut self, v: super::DLDPJEILCDB::DLDPJEILCDB) {
-        self.OLAFHJFACAD = ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(v))
+    pub fn set_AALLJKILLKM(&mut self, v: super::DLDPJEILCDB::DLDPJEILCDB) {
+        self.OLAFHJFACAD = ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_HKBJLGHEKBI(&mut self) -> &mut super::DLDPJEILCDB::DLDPJEILCDB {
-        if let ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(_)) = self.OLAFHJFACAD {
+    pub fn mut_AALLJKILLKM(&mut self) -> &mut super::DLDPJEILCDB::DLDPJEILCDB {
+        if let ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(_)) = self.OLAFHJFACAD {
         } else {
-            self.OLAFHJFACAD = ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(super::DLDPJEILCDB::DLDPJEILCDB::new()));
+            self.OLAFHJFACAD = ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(super::DLDPJEILCDB::DLDPJEILCDB::new()));
         }
         match self.OLAFHJFACAD {
-            ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(ref mut v)) => v,
+            ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_HKBJLGHEKBI(&mut self) -> super::DLDPJEILCDB::DLDPJEILCDB {
-        if self.has_HKBJLGHEKBI() {
+    pub fn take_AALLJKILLKM(&mut self) -> super::DLDPJEILCDB::DLDPJEILCDB {
+        if self.has_AALLJKILLKM() {
             match self.OLAFHJFACAD.take() {
-                ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(v)) => v,
+                ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -98,11 +98,11 @@ impl CJIFMPGCOOC {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::DLDPJEILCDB::DLDPJEILCDB>(
-            "HKBJLGHEKBI",
-            CJIFMPGCOOC::has_HKBJLGHEKBI,
-            CJIFMPGCOOC::HKBJLGHEKBI,
-            CJIFMPGCOOC::mut_HKBJLGHEKBI,
-            CJIFMPGCOOC::set_HKBJLGHEKBI,
+            "AALLJKILLKM",
+            CJIFMPGCOOC::has_AALLJKILLKM,
+            CJIFMPGCOOC::AALLJKILLKM,
+            CJIFMPGCOOC::mut_AALLJKILLKM,
+            CJIFMPGCOOC::set_AALLJKILLKM,
         ));
         oneofs.push(cjifmpgcooc::OLAFHJFACAD::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CJIFMPGCOOC>(
@@ -123,8 +123,8 @@ impl ::protobuf::Message for CJIFMPGCOOC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                50 => {
-                    self.OLAFHJFACAD = ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(is.read_message()?));
+                106 => {
+                    self.OLAFHJFACAD = ::std::option::Option::Some(cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -140,7 +140,7 @@ impl ::protobuf::Message for CJIFMPGCOOC {
         let mut my_size = 0;
         if let ::std::option::Option::Some(ref v) = self.OLAFHJFACAD {
             match v {
-                &cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(ref v) => {
+                &cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -154,8 +154,8 @@ impl ::protobuf::Message for CJIFMPGCOOC {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let ::std::option::Option::Some(ref v) = self.OLAFHJFACAD {
             match v {
-                &cjifmpgcooc::OLAFHJFACAD::HKBJLGHEKBI(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+                &cjifmpgcooc::OLAFHJFACAD::AALLJKILLKM(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
             };
         }
@@ -213,8 +213,8 @@ pub mod cjifmpgcooc {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:CJIFMPGCOOC.OLAFHJFACAD)
     pub enum OLAFHJFACAD {
-        // @@protoc_insertion_point(oneof_field:CJIFMPGCOOC.HKBJLGHEKBI)
-        HKBJLGHEKBI(super::super::DLDPJEILCDB::DLDPJEILCDB),
+        // @@protoc_insertion_point(oneof_field:CJIFMPGCOOC.AALLJKILLKM)
+        AALLJKILLKM(super::super::DLDPJEILCDB::DLDPJEILCDB),
     }
 
     impl ::protobuf::Oneof for OLAFHJFACAD {
@@ -236,8 +236,8 @@ pub mod cjifmpgcooc {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CJIFMPGCOOC.proto\x1a\x11DLDPJEILCDB.proto\"N\n\x0bCJIFMPGCOOC\x12\
-    0\n\x0bHKBJLGHEKBI\x18\x06\x20\x01(\x0b2\x0c.DLDPJEILCDBH\0R\x0bHKBJLGHE\
-    KBIB\r\n\x0bOLAFHJFACADb\x06proto3\
+    0\n\x0bAALLJKILLKM\x18\r\x20\x01(\x0b2\x0c.DLDPJEILCDBH\0R\x0bAALLJKILLK\
+    MB\r\n\x0bOLAFHJFACADb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

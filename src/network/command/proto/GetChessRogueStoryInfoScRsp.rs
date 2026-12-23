@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetChessRogueStoryInfoScRsp {
     // message fields
+    // @@protoc_insertion_point(field:GetChessRogueStoryInfoScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:GetChessRogueStoryInfoScRsp.POABJDELNGH)
     pub POABJDELNGH: ::std::vec::Vec<super::EPHFHKDJKMD::EPHFHKDJKMD>,
     // @@protoc_insertion_point(field:GetChessRogueStoryInfoScRsp.FNKLMMACCMJ)
     pub FNKLMMACCMJ: ::std::vec::Vec<super::CHHBLFHDFEK::CHHBLFHDFEK>,
-    // @@protoc_insertion_point(field:GetChessRogueStoryInfoScRsp.retcode)
-    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GetChessRogueStoryInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,6 +53,11 @@ impl GetChessRogueStoryInfoScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetChessRogueStoryInfoScRsp| { &m.retcode },
+            |m: &mut GetChessRogueStoryInfoScRsp| { &mut m.retcode },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "POABJDELNGH",
             |m: &GetChessRogueStoryInfoScRsp| { &m.POABJDELNGH },
@@ -62,11 +67,6 @@ impl GetChessRogueStoryInfoScRsp {
             "FNKLMMACCMJ",
             |m: &GetChessRogueStoryInfoScRsp| { &m.FNKLMMACCMJ },
             |m: &mut GetChessRogueStoryInfoScRsp| { &mut m.FNKLMMACCMJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetChessRogueStoryInfoScRsp| { &m.retcode },
-            |m: &mut GetChessRogueStoryInfoScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetChessRogueStoryInfoScRsp>(
             "GetChessRogueStoryInfoScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for GetChessRogueStoryInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                16 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                58 => {
                     self.POABJDELNGH.push(is.read_message()?);
                 },
-                74 => {
+                114 => {
                     self.FNKLMMACCMJ.push(is.read_message()?);
-                },
-                112 => {
-                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,6 +107,9 @@ impl ::protobuf::Message for GetChessRogueStoryInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+        }
         for value in &self.POABJDELNGH {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -115,24 +118,21 @@ impl ::protobuf::Message for GetChessRogueStoryInfoScRsp {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.retcode != 0 {
+            os.write_uint32(2, self.retcode)?;
+        }
         for v in &self.POABJDELNGH {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         };
         for v in &self.FNKLMMACCMJ {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
-        if self.retcode != 0 {
-            os.write_uint32(14, self.retcode)?;
-        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -150,17 +150,17 @@ impl ::protobuf::Message for GetChessRogueStoryInfoScRsp {
     }
 
     fn clear(&mut self) {
+        self.retcode = 0;
         self.POABJDELNGH.clear();
         self.FNKLMMACCMJ.clear();
-        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetChessRogueStoryInfoScRsp {
         static instance: GetChessRogueStoryInfoScRsp = GetChessRogueStoryInfoScRsp {
+            retcode: 0,
             POABJDELNGH: ::std::vec::Vec::new(),
             FNKLMMACCMJ: ::std::vec::Vec::new(),
-            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -186,10 +186,10 @@ impl ::protobuf::reflect::ProtobufValue for GetChessRogueStoryInfoScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!GetChessRogueStoryInfoScRsp.proto\x1a\x11CHHBLFHDFEK.proto\x1a\x11EPH\
-    FHKDJKMD.proto\"\x97\x01\n\x1bGetChessRogueStoryInfoScRsp\x12.\n\x0bPOAB\
-    JDELNGH\x18\x03\x20\x03(\x0b2\x0c.EPHFHKDJKMDR\x0bPOABJDELNGH\x12.\n\x0b\
-    FNKLMMACCMJ\x18\t\x20\x03(\x0b2\x0c.CHHBLFHDFEKR\x0bFNKLMMACCMJ\x12\x18\
-    \n\x07retcode\x18\x0e\x20\x01(\rR\x07retcodeb\x06proto3\
+    FHKDJKMD.proto\"\x97\x01\n\x1bGetChessRogueStoryInfoScRsp\x12\x18\n\x07r\
+    etcode\x18\x02\x20\x01(\rR\x07retcode\x12.\n\x0bPOABJDELNGH\x18\x07\x20\
+    \x03(\x0b2\x0c.EPHFHKDJKMDR\x0bPOABJDELNGH\x12.\n\x0bFNKLMMACCMJ\x18\x0e\
+    \x20\x03(\x0b2\x0c.CHHBLFHDFEKR\x0bFNKLMMACCMJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

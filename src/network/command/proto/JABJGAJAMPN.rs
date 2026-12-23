@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct JABJGAJAMPN {
     // message fields
-    // @@protoc_insertion_point(field:JABJGAJAMPN.DCAHJELNJNP)
-    pub DCAHJELNJNP: u32,
-    // @@protoc_insertion_point(field:JABJGAJAMPN.CFKKNEHABHH)
-    pub CFKKNEHABHH: u32,
     // @@protoc_insertion_point(field:JABJGAJAMPN.section_id)
     pub section_id: u32,
+    // @@protoc_insertion_point(field:JABJGAJAMPN.DCAHJELNJNP)
+    pub DCAHJELNJNP: u32,
+    // @@protoc_insertion_point(field:JABJGAJAMPN.show_type)
+    pub show_type: u32,
     // special fields
     // @@protoc_insertion_point(special_field:JABJGAJAMPN.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,19 +54,19 @@ impl JABJGAJAMPN {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "section_id",
+            |m: &JABJGAJAMPN| { &m.section_id },
+            |m: &mut JABJGAJAMPN| { &mut m.section_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DCAHJELNJNP",
             |m: &JABJGAJAMPN| { &m.DCAHJELNJNP },
             |m: &mut JABJGAJAMPN| { &mut m.DCAHJELNJNP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CFKKNEHABHH",
-            |m: &JABJGAJAMPN| { &m.CFKKNEHABHH },
-            |m: &mut JABJGAJAMPN| { &mut m.CFKKNEHABHH },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "section_id",
-            |m: &JABJGAJAMPN| { &m.section_id },
-            |m: &mut JABJGAJAMPN| { &mut m.section_id },
+            "show_type",
+            |m: &JABJGAJAMPN| { &m.show_type },
+            |m: &mut JABJGAJAMPN| { &mut m.show_type },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JABJGAJAMPN>(
             "JABJGAJAMPN",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for JABJGAJAMPN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                32 => {
+                    self.section_id = is.read_uint32()?;
+                },
+                64 => {
                     self.DCAHJELNJNP = is.read_uint32()?;
                 },
-                56 => {
-                    self.CFKKNEHABHH = is.read_uint32()?;
-                },
-                88 => {
-                    self.section_id = is.read_uint32()?;
+                112 => {
+                    self.show_type = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for JABJGAJAMPN {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.DCAHJELNJNP != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.DCAHJELNJNP);
-        }
-        if self.CFKKNEHABHH != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.CFKKNEHABHH);
-        }
         if self.section_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.section_id);
+            my_size += ::protobuf::rt::uint32_size(4, self.section_id);
+        }
+        if self.DCAHJELNJNP != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.DCAHJELNJNP);
+        }
+        if self.show_type != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.show_type);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for JABJGAJAMPN {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.DCAHJELNJNP != 0 {
-            os.write_uint32(1, self.DCAHJELNJNP)?;
-        }
-        if self.CFKKNEHABHH != 0 {
-            os.write_uint32(7, self.CFKKNEHABHH)?;
-        }
         if self.section_id != 0 {
-            os.write_uint32(11, self.section_id)?;
+            os.write_uint32(4, self.section_id)?;
+        }
+        if self.DCAHJELNJNP != 0 {
+            os.write_uint32(8, self.DCAHJELNJNP)?;
+        }
+        if self.show_type != 0 {
+            os.write_uint32(14, self.show_type)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for JABJGAJAMPN {
     }
 
     fn clear(&mut self) {
-        self.DCAHJELNJNP = 0;
-        self.CFKKNEHABHH = 0;
         self.section_id = 0;
+        self.DCAHJELNJNP = 0;
+        self.show_type = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JABJGAJAMPN {
         static instance: JABJGAJAMPN = JABJGAJAMPN {
-            DCAHJELNJNP: 0,
-            CFKKNEHABHH: 0,
             section_id: 0,
+            DCAHJELNJNP: 0,
+            show_type: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for JABJGAJAMPN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11JABJGAJAMPN.proto\"p\n\x0bJABJGAJAMPN\x12\x20\n\x0bDCAHJELNJNP\x18\
-    \x01\x20\x01(\rR\x0bDCAHJELNJNP\x12\x20\n\x0bCFKKNEHABHH\x18\x07\x20\x01\
-    (\rR\x0bCFKKNEHABHH\x12\x1d\n\nsection_id\x18\x0b\x20\x01(\rR\tsectionId\
-    b\x06proto3\
+    \n\x11JABJGAJAMPN.proto\"k\n\x0bJABJGAJAMPN\x12\x1d\n\nsection_id\x18\
+    \x04\x20\x01(\rR\tsectionId\x12\x20\n\x0bDCAHJELNJNP\x18\x08\x20\x01(\rR\
+    \x0bDCAHJELNJNP\x12\x1b\n\tshow_type\x18\x0e\x20\x01(\rR\x08showTypeb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

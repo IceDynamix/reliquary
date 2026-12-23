@@ -30,10 +30,10 @@ pub struct EnterSceneScRsp {
     // message fields
     // @@protoc_insertion_point(field:EnterSceneScRsp.is_over_map)
     pub is_over_map: bool,
-    // @@protoc_insertion_point(field:EnterSceneScRsp.is_close_map)
-    pub is_close_map: bool,
     // @@protoc_insertion_point(field:EnterSceneScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:EnterSceneScRsp.is_close_map)
+    pub is_close_map: bool,
     // @@protoc_insertion_point(field:EnterSceneScRsp.scene_identifier)
     pub scene_identifier: ::protobuf::MessageField<super::SceneIdentifier::SceneIdentifier>,
     // special fields
@@ -61,14 +61,14 @@ impl EnterSceneScRsp {
             |m: &mut EnterSceneScRsp| { &mut m.is_over_map },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_close_map",
-            |m: &EnterSceneScRsp| { &m.is_close_map },
-            |m: &mut EnterSceneScRsp| { &mut m.is_close_map },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &EnterSceneScRsp| { &m.retcode },
             |m: &mut EnterSceneScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_close_map",
+            |m: &EnterSceneScRsp| { &m.is_close_map },
+            |m: &mut EnterSceneScRsp| { &mut m.is_close_map },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::SceneIdentifier::SceneIdentifier>(
             "scene_identifier",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for EnterSceneScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                16 => {
                     self.is_over_map = is.read_bool()?;
                 },
-                48 => {
-                    self.is_close_map = is.read_bool()?;
-                },
-                88 => {
+                24 => {
                     self.retcode = is.read_uint32()?;
                 },
-                106 => {
+                56 => {
+                    self.is_close_map = is.read_bool()?;
+                },
+                90 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.scene_identifier)?;
                 },
                 tag => {
@@ -120,11 +120,11 @@ impl ::protobuf::Message for EnterSceneScRsp {
         if self.is_over_map != false {
             my_size += 1 + 1;
         }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+        }
         if self.is_close_map != false {
             my_size += 1 + 1;
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
         }
         if let Some(v) = self.scene_identifier.as_ref() {
             let len = v.compute_size();
@@ -137,16 +137,16 @@ impl ::protobuf::Message for EnterSceneScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.is_over_map != false {
-            os.write_bool(5, self.is_over_map)?;
-        }
-        if self.is_close_map != false {
-            os.write_bool(6, self.is_close_map)?;
+            os.write_bool(2, self.is_over_map)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(11, self.retcode)?;
+            os.write_uint32(3, self.retcode)?;
+        }
+        if self.is_close_map != false {
+            os.write_bool(7, self.is_close_map)?;
         }
         if let Some(v) = self.scene_identifier.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::Message for EnterSceneScRsp {
 
     fn clear(&mut self) {
         self.is_over_map = false;
-        self.is_close_map = false;
         self.retcode = 0;
+        self.is_close_map = false;
         self.scene_identifier.clear();
         self.special_fields.clear();
     }
@@ -175,8 +175,8 @@ impl ::protobuf::Message for EnterSceneScRsp {
     fn default_instance() -> &'static EnterSceneScRsp {
         static instance: EnterSceneScRsp = EnterSceneScRsp {
             is_over_map: false,
-            is_close_map: false,
             retcode: 0,
+            is_close_map: false,
             scene_identifier: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for EnterSceneScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x15EnterSceneScRsp.proto\x1a\x15SceneIdentifier.proto\"\xaa\x01\n\x0f\
-    EnterSceneScRsp\x12\x1e\n\x0bis_over_map\x18\x05\x20\x01(\x08R\tisOverMa\
-    p\x12\x20\n\x0cis_close_map\x18\x06\x20\x01(\x08R\nisCloseMap\x12\x18\n\
-    \x07retcode\x18\x0b\x20\x01(\rR\x07retcode\x12;\n\x10scene_identifier\
-    \x18\r\x20\x01(\x0b2\x10.SceneIdentifierR\x0fsceneIdentifierb\x06proto3\
+    EnterSceneScRsp\x12\x1e\n\x0bis_over_map\x18\x02\x20\x01(\x08R\tisOverMa\
+    p\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12\x20\n\x0cis_cl\
+    ose_map\x18\x07\x20\x01(\x08R\nisCloseMap\x12;\n\x10scene_identifier\x18\
+    \x0b\x20\x01(\x0b2\x10.SceneIdentifierR\x0fsceneIdentifierb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

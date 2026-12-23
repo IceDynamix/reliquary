@@ -79,7 +79,7 @@ impl ::protobuf::Message for UpdateFiveDimGameDataCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                50 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.PPJFMBIGIGB)?;
                 },
                 120 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for UpdateFiveDimGameDataCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.PPJFMBIGIGB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         if self.GABODFDMPMM != 0 {
             os.write_uint32(15, self.GABODFDMPMM)?;
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for UpdateFiveDimGameDataCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20UpdateFiveDimGameDataCsReq.proto\x1a\x11AHCLMAGAHPN.proto\"n\n\x1a\
-    UpdateFiveDimGameDataCsReq\x12.\n\x0bPPJFMBIGIGB\x18\x02\x20\x01(\x0b2\
+    UpdateFiveDimGameDataCsReq\x12.\n\x0bPPJFMBIGIGB\x18\x06\x20\x01(\x0b2\
     \x0c.AHCLMAGAHPNR\x0bPPJFMBIGIGB\x12\x20\n\x0bGABODFDMPMM\x18\x0f\x20\
     \x01(\rR\x0bGABODFDMPMMb\x06proto3\
 ";

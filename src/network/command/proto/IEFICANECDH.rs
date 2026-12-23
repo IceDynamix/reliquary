@@ -86,7 +86,7 @@ impl ::protobuf::Message for IEFICANECDH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
+                10 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CENIOBBIJMF)?;
                 },
                 104 => {
@@ -124,7 +124,7 @@ impl ::protobuf::Message for IEFICANECDH {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.CENIOBBIJMF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
         if self.gacha_random != 0 {
             os.write_uint32(13, self.gacha_random)?;
@@ -185,7 +185,7 @@ impl ::protobuf::reflect::ProtobufValue for IEFICANECDH {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11IEFICANECDH.proto\x1a\x11IIMHLPBEDDH.proto\"\x82\x01\n\x0bIEFICANE\
-    CDH\x12.\n\x0bCENIOBBIJMF\x18\x05\x20\x01(\x0b2\x0c.IIMHLPBEDDHR\x0bCENI\
+    CDH\x12.\n\x0bCENIOBBIJMF\x18\x01\x20\x01(\x0b2\x0c.IIMHLPBEDDHR\x0bCENI\
     OBBIJMF\x12!\n\x0cgacha_random\x18\r\x20\x01(\rR\x0bgachaRandom\x12\x20\
     \n\x0bNDNHCFBFPMH\x18\x0f\x20\x01(\rR\x0bNDNHCFBFPMHb\x06proto3\
 ";

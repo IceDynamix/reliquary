@@ -28,7 +28,7 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChatData {
     // message oneof groups
-    pub extend_type: ::std::option::Option<chat_data::Extend_type>,
+    pub PGBLIFDKBHK: ::std::option::Option<chat_data::PGBLIFDKBHK>,
     // special fields
     // @@protoc_insertion_point(special_field:ChatData.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -48,36 +48,36 @@ impl ChatData {
     // .ECCKHOLLPPC NPBOINAPJJE = 101;
 
     pub fn NPBOINAPJJE(&self) -> &super::ECCKHOLLPPC::ECCKHOLLPPC {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(ref v)) => v,
             _ => <super::ECCKHOLLPPC::ECCKHOLLPPC as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_NPBOINAPJJE(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_NPBOINAPJJE(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_NPBOINAPJJE(&mut self, v: super::ECCKHOLLPPC::ECCKHOLLPPC) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_NPBOINAPJJE(&mut self) -> &mut super::ECCKHOLLPPC::ECCKHOLLPPC {
-        if let ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(super::ECCKHOLLPPC::ECCKHOLLPPC::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(super::ECCKHOLLPPC::ECCKHOLLPPC::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -85,8 +85,8 @@ impl ChatData {
     // Take field
     pub fn take_NPBOINAPJJE(&mut self) -> super::ECCKHOLLPPC::ECCKHOLLPPC {
         if self.has_NPBOINAPJJE() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -97,36 +97,36 @@ impl ChatData {
     // .NDDOMFBJMKE IBJBFODFIMN = 102;
 
     pub fn IBJBFODFIMN(&self) -> &super::NDDOMFBJMKE::NDDOMFBJMKE {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(ref v)) => v,
             _ => <super::NDDOMFBJMKE::NDDOMFBJMKE as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_IBJBFODFIMN(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_IBJBFODFIMN(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_IBJBFODFIMN(&mut self, v: super::NDDOMFBJMKE::NDDOMFBJMKE) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_IBJBFODFIMN(&mut self) -> &mut super::NDDOMFBJMKE::NDDOMFBJMKE {
-        if let ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(super::NDDOMFBJMKE::NDDOMFBJMKE::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(super::NDDOMFBJMKE::NDDOMFBJMKE::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -134,8 +134,8 @@ impl ChatData {
     // Take field
     pub fn take_IBJBFODFIMN(&mut self) -> super::NDDOMFBJMKE::NDDOMFBJMKE {
         if self.has_IBJBFODFIMN() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -146,36 +146,36 @@ impl ChatData {
     // string message_text = 103;
 
     pub fn message_text(&self) -> &str {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::MessageText(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(ref v)) => v,
             _ => "",
         }
     }
 
     pub fn clear_message_text(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_message_text(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::MessageText(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_message_text(&mut self, v: ::std::string::String) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::MessageText(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_message_text(&mut self) -> &mut ::std::string::String {
-        if let ::std::option::Option::Some(chat_data::Extend_type::MessageText(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::MessageText(::std::string::String::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(::std::string::String::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::MessageText(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -183,8 +183,8 @@ impl ChatData {
     // Take field
     pub fn take_message_text(&mut self) -> ::std::string::String {
         if self.has_message_text() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::MessageText(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -195,61 +195,61 @@ impl ChatData {
     // uint32 extra_id = 104;
 
     pub fn extra_id(&self) -> u32 {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::ExtraId(v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ExtraId(v)) => v,
             _ => 0,
         }
     }
 
     pub fn clear_extra_id(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_extra_id(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::ExtraId(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ExtraId(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_extra_id(&mut self, v: u32) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::ExtraId(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ExtraId(v))
     }
 
     // .GCBHOIJLBFL IALHIFELMGE = 105;
 
     pub fn IALHIFELMGE(&self) -> &super::GCBHOIJLBFL::GCBHOIJLBFL {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(ref v)) => v,
             _ => <super::GCBHOIJLBFL::GCBHOIJLBFL as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_IALHIFELMGE(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_IALHIFELMGE(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_IALHIFELMGE(&mut self, v: super::GCBHOIJLBFL::GCBHOIJLBFL) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_IALHIFELMGE(&mut self) -> &mut super::GCBHOIJLBFL::GCBHOIJLBFL {
-        if let ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(super::GCBHOIJLBFL::GCBHOIJLBFL::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(super::GCBHOIJLBFL::GCBHOIJLBFL::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -257,8 +257,8 @@ impl ChatData {
     // Take field
     pub fn take_IALHIFELMGE(&mut self) -> super::GCBHOIJLBFL::GCBHOIJLBFL {
         if self.has_IALHIFELMGE() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -269,36 +269,36 @@ impl ChatData {
     // .IDLACKBINMC ADBNPHDPPIH = 106;
 
     pub fn ADBNPHDPPIH(&self) -> &super::IDLACKBINMC::IDLACKBINMC {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(ref v)) => v,
             _ => <super::IDLACKBINMC::IDLACKBINMC as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_ADBNPHDPPIH(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_ADBNPHDPPIH(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_ADBNPHDPPIH(&mut self, v: super::IDLACKBINMC::IDLACKBINMC) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_ADBNPHDPPIH(&mut self) -> &mut super::IDLACKBINMC::IDLACKBINMC {
-        if let ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(super::IDLACKBINMC::IDLACKBINMC::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(super::IDLACKBINMC::IDLACKBINMC::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -306,8 +306,8 @@ impl ChatData {
     // Take field
     pub fn take_ADBNPHDPPIH(&mut self) -> super::IDLACKBINMC::IDLACKBINMC {
         if self.has_ADBNPHDPPIH() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -318,36 +318,36 @@ impl ChatData {
     // .IGCHDHFMPBJ LPLCDCIFOOK = 107;
 
     pub fn LPLCDCIFOOK(&self) -> &super::IGCHDHFMPBJ::IGCHDHFMPBJ {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(ref v)) => v,
             _ => <super::IGCHDHFMPBJ::IGCHDHFMPBJ as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_LPLCDCIFOOK(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_LPLCDCIFOOK(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_LPLCDCIFOOK(&mut self, v: super::IGCHDHFMPBJ::IGCHDHFMPBJ) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_LPLCDCIFOOK(&mut self) -> &mut super::IGCHDHFMPBJ::IGCHDHFMPBJ {
-        if let ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(super::IGCHDHFMPBJ::IGCHDHFMPBJ::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(super::IGCHDHFMPBJ::IGCHDHFMPBJ::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -355,8 +355,8 @@ impl ChatData {
     // Take field
     pub fn take_LPLCDCIFOOK(&mut self) -> super::IGCHDHFMPBJ::IGCHDHFMPBJ {
         if self.has_LPLCDCIFOOK() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -367,36 +367,36 @@ impl ChatData {
     // .PELDIEOMMDM NLHJFKGNAMB = 108;
 
     pub fn NLHJFKGNAMB(&self) -> &super::PELDIEOMMDM::PELDIEOMMDM {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(ref v)) => v,
             _ => <super::PELDIEOMMDM::PELDIEOMMDM as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_NLHJFKGNAMB(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_NLHJFKGNAMB(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_NLHJFKGNAMB(&mut self, v: super::PELDIEOMMDM::PELDIEOMMDM) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_NLHJFKGNAMB(&mut self) -> &mut super::PELDIEOMMDM::PELDIEOMMDM {
-        if let ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(super::PELDIEOMMDM::PELDIEOMMDM::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(super::PELDIEOMMDM::PELDIEOMMDM::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -404,8 +404,8 @@ impl ChatData {
     // Take field
     pub fn take_NLHJFKGNAMB(&mut self) -> super::PELDIEOMMDM::PELDIEOMMDM {
         if self.has_NLHJFKGNAMB() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -416,36 +416,36 @@ impl ChatData {
     // .OPLFDAGPBEI BCLPAMNPHNP = 109;
 
     pub fn BCLPAMNPHNP(&self) -> &super::OPLFDAGPBEI::OPLFDAGPBEI {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(ref v)) => v,
             _ => <super::OPLFDAGPBEI::OPLFDAGPBEI as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_BCLPAMNPHNP(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_BCLPAMNPHNP(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_BCLPAMNPHNP(&mut self, v: super::OPLFDAGPBEI::OPLFDAGPBEI) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_BCLPAMNPHNP(&mut self) -> &mut super::OPLFDAGPBEI::OPLFDAGPBEI {
-        if let ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(super::OPLFDAGPBEI::OPLFDAGPBEI::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(super::OPLFDAGPBEI::OPLFDAGPBEI::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -453,8 +453,8 @@ impl ChatData {
     // Take field
     pub fn take_BCLPAMNPHNP(&mut self) -> super::OPLFDAGPBEI::OPLFDAGPBEI {
         if self.has_BCLPAMNPHNP() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -465,36 +465,36 @@ impl ChatData {
     // .HCKADDLIGEB HJADNIAAMGJ = 110;
 
     pub fn HJADNIAAMGJ(&self) -> &super::HCKADDLIGEB::HCKADDLIGEB {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(ref v)) => v,
             _ => <super::HCKADDLIGEB::HCKADDLIGEB as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_HJADNIAAMGJ(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_HJADNIAAMGJ(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_HJADNIAAMGJ(&mut self, v: super::HCKADDLIGEB::HCKADDLIGEB) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_HJADNIAAMGJ(&mut self) -> &mut super::HCKADDLIGEB::HCKADDLIGEB {
-        if let ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(super::HCKADDLIGEB::HCKADDLIGEB::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(super::HCKADDLIGEB::HCKADDLIGEB::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -502,8 +502,8 @@ impl ChatData {
     // Take field
     pub fn take_HJADNIAAMGJ(&mut self) -> super::HCKADDLIGEB::HCKADDLIGEB {
         if self.has_HJADNIAAMGJ() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -514,36 +514,36 @@ impl ChatData {
     // .PJLMOOPKHEM MHGBFFHGFKP = 111;
 
     pub fn MHGBFFHGFKP(&self) -> &super::PJLMOOPKHEM::PJLMOOPKHEM {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(ref v)) => v,
             _ => <super::PJLMOOPKHEM::PJLMOOPKHEM as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_MHGBFFHGFKP(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_MHGBFFHGFKP(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_MHGBFFHGFKP(&mut self, v: super::PJLMOOPKHEM::PJLMOOPKHEM) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_MHGBFFHGFKP(&mut self) -> &mut super::PJLMOOPKHEM::PJLMOOPKHEM {
-        if let ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(super::PJLMOOPKHEM::PJLMOOPKHEM::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(super::PJLMOOPKHEM::PJLMOOPKHEM::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -551,8 +551,8 @@ impl ChatData {
     // Take field
     pub fn take_MHGBFFHGFKP(&mut self) -> super::PJLMOOPKHEM::PJLMOOPKHEM {
         if self.has_MHGBFFHGFKP() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -563,36 +563,36 @@ impl ChatData {
     // .LJMGDJBLLKC BALFEMJCMPK = 112;
 
     pub fn BALFEMJCMPK(&self) -> &super::LJMGDJBLLKC::LJMGDJBLLKC {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(ref v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(ref v)) => v,
             _ => <super::LJMGDJBLLKC::LJMGDJBLLKC as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_BALFEMJCMPK(&mut self) {
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
     }
 
     pub fn has_BALFEMJCMPK(&self) -> bool {
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(..)) => true,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_BALFEMJCMPK(&mut self, v: super::LJMGDJBLLKC::LJMGDJBLLKC) {
-        self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(v))
+        self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_BALFEMJCMPK(&mut self) -> &mut super::LJMGDJBLLKC::LJMGDJBLLKC {
-        if let ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(_)) = self.extend_type {
+        if let ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(_)) = self.PGBLIFDKBHK {
         } else {
-            self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(super::LJMGDJBLLKC::LJMGDJBLLKC::new()));
+            self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(super::LJMGDJBLLKC::LJMGDJBLLKC::new()));
         }
-        match self.extend_type {
-            ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(ref mut v)) => v,
+        match self.PGBLIFDKBHK {
+            ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -600,8 +600,8 @@ impl ChatData {
     // Take field
     pub fn take_BALFEMJCMPK(&mut self) -> super::LJMGDJBLLKC::LJMGDJBLLKC {
         if self.has_BALFEMJCMPK() {
-            match self.extend_type.take() {
-                ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(v)) => v,
+            match self.PGBLIFDKBHK.take() {
+                ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -694,7 +694,7 @@ impl ChatData {
             ChatData::mut_BALFEMJCMPK,
             ChatData::set_BALFEMJCMPK,
         ));
-        oneofs.push(chat_data::Extend_type::generated_oneof_descriptor_data());
+        oneofs.push(chat_data::PGBLIFDKBHK::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChatData>(
             "ChatData",
             fields,
@@ -714,40 +714,40 @@ impl ::protobuf::Message for ChatData {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 810 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::NPBOINAPJJE(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NPBOINAPJJE(is.read_message()?));
                 },
                 818 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::IBJBFODFIMN(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IBJBFODFIMN(is.read_message()?));
                 },
                 826 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::MessageText(is.read_string()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MessageText(is.read_string()?));
                 },
                 832 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::ExtraId(is.read_uint32()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ExtraId(is.read_uint32()?));
                 },
                 842 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::IALHIFELMGE(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::IALHIFELMGE(is.read_message()?));
                 },
                 850 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::ADBNPHDPPIH(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::ADBNPHDPPIH(is.read_message()?));
                 },
                 858 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::LPLCDCIFOOK(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::LPLCDCIFOOK(is.read_message()?));
                 },
                 866 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::NLHJFKGNAMB(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::NLHJFKGNAMB(is.read_message()?));
                 },
                 874 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::BCLPAMNPHNP(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BCLPAMNPHNP(is.read_message()?));
                 },
                 882 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::HJADNIAAMGJ(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::HJADNIAAMGJ(is.read_message()?));
                 },
                 890 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::MHGBFFHGFKP(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::MHGBFFHGFKP(is.read_message()?));
                 },
                 898 => {
-                    self.extend_type = ::std::option::Option::Some(chat_data::Extend_type::BALFEMJCMPK(is.read_message()?));
+                    self.PGBLIFDKBHK = ::std::option::Option::Some(chat_data::PGBLIFDKBHK::BALFEMJCMPK(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -761,51 +761,51 @@ impl ::protobuf::Message for ChatData {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let ::std::option::Option::Some(ref v) = self.extend_type {
+        if let ::std::option::Option::Some(ref v) = self.PGBLIFDKBHK {
             match v {
-                &chat_data::Extend_type::NPBOINAPJJE(ref v) => {
+                &chat_data::PGBLIFDKBHK::NPBOINAPJJE(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::IBJBFODFIMN(ref v) => {
+                &chat_data::PGBLIFDKBHK::IBJBFODFIMN(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::MessageText(ref v) => {
+                &chat_data::PGBLIFDKBHK::MessageText(ref v) => {
                     my_size += ::protobuf::rt::string_size(103, &v);
                 },
-                &chat_data::Extend_type::ExtraId(v) => {
+                &chat_data::PGBLIFDKBHK::ExtraId(v) => {
                     my_size += ::protobuf::rt::uint32_size(104, v);
                 },
-                &chat_data::Extend_type::IALHIFELMGE(ref v) => {
+                &chat_data::PGBLIFDKBHK::IALHIFELMGE(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::ADBNPHDPPIH(ref v) => {
+                &chat_data::PGBLIFDKBHK::ADBNPHDPPIH(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::LPLCDCIFOOK(ref v) => {
+                &chat_data::PGBLIFDKBHK::LPLCDCIFOOK(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::NLHJFKGNAMB(ref v) => {
+                &chat_data::PGBLIFDKBHK::NLHJFKGNAMB(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::BCLPAMNPHNP(ref v) => {
+                &chat_data::PGBLIFDKBHK::BCLPAMNPHNP(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::HJADNIAAMGJ(ref v) => {
+                &chat_data::PGBLIFDKBHK::HJADNIAAMGJ(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::MHGBFFHGFKP(ref v) => {
+                &chat_data::PGBLIFDKBHK::MHGBFFHGFKP(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chat_data::Extend_type::BALFEMJCMPK(ref v) => {
+                &chat_data::PGBLIFDKBHK::BALFEMJCMPK(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -817,42 +817,42 @@ impl ::protobuf::Message for ChatData {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let ::std::option::Option::Some(ref v) = self.extend_type {
+        if let ::std::option::Option::Some(ref v) = self.PGBLIFDKBHK {
             match v {
-                &chat_data::Extend_type::NPBOINAPJJE(ref v) => {
+                &chat_data::PGBLIFDKBHK::NPBOINAPJJE(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(101, v, os)?;
                 },
-                &chat_data::Extend_type::IBJBFODFIMN(ref v) => {
+                &chat_data::PGBLIFDKBHK::IBJBFODFIMN(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(102, v, os)?;
                 },
-                &chat_data::Extend_type::MessageText(ref v) => {
+                &chat_data::PGBLIFDKBHK::MessageText(ref v) => {
                     os.write_string(103, v)?;
                 },
-                &chat_data::Extend_type::ExtraId(v) => {
+                &chat_data::PGBLIFDKBHK::ExtraId(v) => {
                     os.write_uint32(104, v)?;
                 },
-                &chat_data::Extend_type::IALHIFELMGE(ref v) => {
+                &chat_data::PGBLIFDKBHK::IALHIFELMGE(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(105, v, os)?;
                 },
-                &chat_data::Extend_type::ADBNPHDPPIH(ref v) => {
+                &chat_data::PGBLIFDKBHK::ADBNPHDPPIH(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(106, v, os)?;
                 },
-                &chat_data::Extend_type::LPLCDCIFOOK(ref v) => {
+                &chat_data::PGBLIFDKBHK::LPLCDCIFOOK(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(107, v, os)?;
                 },
-                &chat_data::Extend_type::NLHJFKGNAMB(ref v) => {
+                &chat_data::PGBLIFDKBHK::NLHJFKGNAMB(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(108, v, os)?;
                 },
-                &chat_data::Extend_type::BCLPAMNPHNP(ref v) => {
+                &chat_data::PGBLIFDKBHK::BCLPAMNPHNP(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(109, v, os)?;
                 },
-                &chat_data::Extend_type::HJADNIAAMGJ(ref v) => {
+                &chat_data::PGBLIFDKBHK::HJADNIAAMGJ(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(110, v, os)?;
                 },
-                &chat_data::Extend_type::MHGBFFHGFKP(ref v) => {
+                &chat_data::PGBLIFDKBHK::MHGBFFHGFKP(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(111, v, os)?;
                 },
-                &chat_data::Extend_type::BALFEMJCMPK(ref v) => {
+                &chat_data::PGBLIFDKBHK::BALFEMJCMPK(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(112, v, os)?;
                 },
             };
@@ -874,24 +874,24 @@ impl ::protobuf::Message for ChatData {
     }
 
     fn clear(&mut self) {
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
-        self.extend_type = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
+        self.PGBLIFDKBHK = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChatData {
         static instance: ChatData = ChatData {
-            extend_type: ::std::option::Option::None,
+            PGBLIFDKBHK: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -920,8 +920,8 @@ pub mod chat_data {
 
     #[derive(Clone,PartialEq,Debug)]
     #[non_exhaustive]
-    // @@protoc_insertion_point(oneof:ChatData.extend_type)
-    pub enum Extend_type {
+    // @@protoc_insertion_point(oneof:ChatData.PGBLIFDKBHK)
+    pub enum PGBLIFDKBHK {
         // @@protoc_insertion_point(oneof_field:ChatData.NPBOINAPJJE)
         NPBOINAPJJE(super::super::ECCKHOLLPPC::ECCKHOLLPPC),
         // @@protoc_insertion_point(oneof_field:ChatData.IBJBFODFIMN)
@@ -948,19 +948,19 @@ pub mod chat_data {
         BALFEMJCMPK(super::super::LJMGDJBLLKC::LJMGDJBLLKC),
     }
 
-    impl ::protobuf::Oneof for Extend_type {
+    impl ::protobuf::Oneof for PGBLIFDKBHK {
     }
 
-    impl ::protobuf::OneofFull for Extend_type {
+    impl ::protobuf::OneofFull for PGBLIFDKBHK {
         fn descriptor() -> ::protobuf::reflect::OneofDescriptor {
             static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::OneofDescriptor> = ::protobuf::rt::Lazy::new();
-            descriptor.get(|| <super::ChatData as ::protobuf::MessageFull>::descriptor().oneof_by_name("extend_type").unwrap()).clone()
+            descriptor.get(|| <super::ChatData as ::protobuf::MessageFull>::descriptor().oneof_by_name("PGBLIFDKBHK").unwrap()).clone()
         }
     }
 
-    impl Extend_type {
+    impl PGBLIFDKBHK {
         pub(in super) fn generated_oneof_descriptor_data() -> ::protobuf::reflect::GeneratedOneofDescriptorData {
-            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<Extend_type>("extend_type")
+            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<PGBLIFDKBHK>("PGBLIFDKBHK")
         }
     }
 }
@@ -982,7 +982,7 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \x0bBCLPAMNPHNP\x120\n\x0bHJADNIAAMGJ\x18n\x20\x01(\x0b2\x0c.HCKADDLIGEB\
     H\0R\x0bHJADNIAAMGJ\x120\n\x0bMHGBFFHGFKP\x18o\x20\x01(\x0b2\x0c.PJLMOOP\
     KHEMH\0R\x0bMHGBFFHGFKP\x120\n\x0bBALFEMJCMPK\x18p\x20\x01(\x0b2\x0c.LJM\
-    GDJBLLKCH\0R\x0bBALFEMJCMPKB\r\n\x0bextend_typeb\x06proto3\
+    GDJBLLKCH\0R\x0bBALFEMJCMPKB\r\n\x0bPGBLIFDKBHKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

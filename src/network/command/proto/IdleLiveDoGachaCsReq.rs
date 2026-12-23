@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct IdleLiveDoGachaCsReq {
     // message fields
-    // @@protoc_insertion_point(field:IdleLiveDoGachaCsReq.gacha_count)
-    pub gacha_count: u32,
+    // @@protoc_insertion_point(field:IdleLiveDoGachaCsReq.KJIBHABMGMD)
+    pub KJIBHABMGMD: u32,
     // special fields
     // @@protoc_insertion_point(special_field:IdleLiveDoGachaCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl IdleLiveDoGachaCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "gacha_count",
-            |m: &IdleLiveDoGachaCsReq| { &m.gacha_count },
-            |m: &mut IdleLiveDoGachaCsReq| { &mut m.gacha_count },
+            "KJIBHABMGMD",
+            |m: &IdleLiveDoGachaCsReq| { &m.KJIBHABMGMD },
+            |m: &mut IdleLiveDoGachaCsReq| { &mut m.KJIBHABMGMD },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<IdleLiveDoGachaCsReq>(
             "IdleLiveDoGachaCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for IdleLiveDoGachaCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.gacha_count = is.read_uint32()?;
+                8 => {
+                    self.KJIBHABMGMD = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for IdleLiveDoGachaCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.gacha_count != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.gacha_count);
+        if self.KJIBHABMGMD != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.KJIBHABMGMD);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for IdleLiveDoGachaCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.gacha_count != 0 {
-            os.write_uint32(6, self.gacha_count)?;
+        if self.KJIBHABMGMD != 0 {
+            os.write_uint32(1, self.KJIBHABMGMD)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for IdleLiveDoGachaCsReq {
     }
 
     fn clear(&mut self) {
-        self.gacha_count = 0;
+        self.KJIBHABMGMD = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static IdleLiveDoGachaCsReq {
         static instance: IdleLiveDoGachaCsReq = IdleLiveDoGachaCsReq {
-            gacha_count: 0,
+            KJIBHABMGMD: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for IdleLiveDoGachaCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1aIdleLiveDoGachaCsReq.proto\"7\n\x14IdleLiveDoGachaCsReq\x12\x1f\n\
-    \x0bgacha_count\x18\x06\x20\x01(\rR\ngachaCountb\x06proto3\
+    \n\x1aIdleLiveDoGachaCsReq.proto\"8\n\x14IdleLiveDoGachaCsReq\x12\x20\n\
+    \x0bKJIBHABMGMD\x18\x01\x20\x01(\rR\x0bKJIBHABMGMDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

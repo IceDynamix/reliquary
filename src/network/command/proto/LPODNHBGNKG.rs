@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LPODNHBGNKG {
     // message fields
-    // @@protoc_insertion_point(field:LPODNHBGNKG.IPDDIKPHGPE)
-    pub IPDDIKPHGPE: ::protobuf::EnumOrUnknown<super::DILHPBMCOFK::DILHPBMCOFK>,
     // @@protoc_insertion_point(field:LPODNHBGNKG.DHJANOFGDNP)
     pub DHJANOFGDNP: u64,
     // @@protoc_insertion_point(field:LPODNHBGNKG.JNBIALMKFCL)
     pub JNBIALMKFCL: u32,
+    // @@protoc_insertion_point(field:LPODNHBGNKG.IPDDIKPHGPE)
+    pub IPDDIKPHGPE: ::protobuf::EnumOrUnknown<super::DILHPBMCOFK::DILHPBMCOFK>,
     // special fields
     // @@protoc_insertion_point(special_field:LPODNHBGNKG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,11 +54,6 @@ impl LPODNHBGNKG {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IPDDIKPHGPE",
-            |m: &LPODNHBGNKG| { &m.IPDDIKPHGPE },
-            |m: &mut LPODNHBGNKG| { &mut m.IPDDIKPHGPE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DHJANOFGDNP",
             |m: &LPODNHBGNKG| { &m.DHJANOFGDNP },
             |m: &mut LPODNHBGNKG| { &mut m.DHJANOFGDNP },
@@ -67,6 +62,11 @@ impl LPODNHBGNKG {
             "JNBIALMKFCL",
             |m: &LPODNHBGNKG| { &m.JNBIALMKFCL },
             |m: &mut LPODNHBGNKG| { &mut m.JNBIALMKFCL },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IPDDIKPHGPE",
+            |m: &LPODNHBGNKG| { &m.IPDDIKPHGPE },
+            |m: &mut LPODNHBGNKG| { &mut m.IPDDIKPHGPE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LPODNHBGNKG>(
             "LPODNHBGNKG",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for LPODNHBGNKG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.IPDDIKPHGPE = is.read_enum_or_unknown()?;
-                },
-                88 => {
+                8 => {
                     self.DHJANOFGDNP = is.read_uint64()?;
                 },
-                104 => {
+                56 => {
                     self.JNBIALMKFCL = is.read_uint32()?;
+                },
+                96 => {
+                    self.IPDDIKPHGPE = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for LPODNHBGNKG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
-            my_size += ::protobuf::rt::int32_size(5, self.IPDDIKPHGPE.value());
-        }
         if self.DHJANOFGDNP != 0 {
-            my_size += ::protobuf::rt::uint64_size(11, self.DHJANOFGDNP);
+            my_size += ::protobuf::rt::uint64_size(1, self.DHJANOFGDNP);
         }
         if self.JNBIALMKFCL != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.JNBIALMKFCL);
+            my_size += ::protobuf::rt::uint32_size(7, self.JNBIALMKFCL);
+        }
+        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
+            my_size += ::protobuf::rt::int32_size(12, self.IPDDIKPHGPE.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for LPODNHBGNKG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
-            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.IPDDIKPHGPE))?;
-        }
         if self.DHJANOFGDNP != 0 {
-            os.write_uint64(11, self.DHJANOFGDNP)?;
+            os.write_uint64(1, self.DHJANOFGDNP)?;
         }
         if self.JNBIALMKFCL != 0 {
-            os.write_uint32(13, self.JNBIALMKFCL)?;
+            os.write_uint32(7, self.JNBIALMKFCL)?;
+        }
+        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
+            os.write_enum(12, ::protobuf::EnumOrUnknown::value(&self.IPDDIKPHGPE))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for LPODNHBGNKG {
     }
 
     fn clear(&mut self) {
-        self.IPDDIKPHGPE = ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE);
         self.DHJANOFGDNP = 0;
         self.JNBIALMKFCL = 0;
+        self.IPDDIKPHGPE = ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LPODNHBGNKG {
         static instance: LPODNHBGNKG = LPODNHBGNKG {
-            IPDDIKPHGPE: ::protobuf::EnumOrUnknown::from_i32(0),
             DHJANOFGDNP: 0,
             JNBIALMKFCL: 0,
+            IPDDIKPHGPE: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for LPODNHBGNKG {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LPODNHBGNKG.proto\x1a\x11DILHPBMCOFK.proto\"\x81\x01\n\x0bLPODNHBG\
-    NKG\x12.\n\x0bIPDDIKPHGPE\x18\x05\x20\x01(\x0e2\x0c.DILHPBMCOFKR\x0bIPDD\
-    IKPHGPE\x12\x20\n\x0bDHJANOFGDNP\x18\x0b\x20\x01(\x04R\x0bDHJANOFGDNP\
-    \x12\x20\n\x0bJNBIALMKFCL\x18\r\x20\x01(\rR\x0bJNBIALMKFCLb\x06proto3\
+    NKG\x12\x20\n\x0bDHJANOFGDNP\x18\x01\x20\x01(\x04R\x0bDHJANOFGDNP\x12\
+    \x20\n\x0bJNBIALMKFCL\x18\x07\x20\x01(\rR\x0bJNBIALMKFCL\x12.\n\x0bIPDDI\
+    KPHGPE\x18\x0c\x20\x01(\x0e2\x0c.DILHPBMCOFKR\x0bIPDDIKPHGPEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

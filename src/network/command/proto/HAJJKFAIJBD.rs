@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HAJJKFAIJBD {
     // message fields
-    // @@protoc_insertion_point(field:HAJJKFAIJBD.NLFCABFPJHD)
-    pub NLFCABFPJHD: ::protobuf::MessageField<super::NKGAIPKINJE::NKGAIPKINJE>,
+    // @@protoc_insertion_point(field:HAJJKFAIJBD.item)
+    pub item: ::protobuf::MessageField<super::NKGAIPKINJE::NKGAIPKINJE>,
     // @@protoc_insertion_point(field:HAJJKFAIJBD.BHPCOAPAGMA)
     pub BHPCOAPAGMA: bool,
     // message oneof groups
@@ -50,32 +50,7 @@ impl HAJJKFAIJBD {
         ::std::default::Default::default()
     }
 
-    // bool DAJHCEKHNBH = 1;
-
-    pub fn DAJHCEKHNBH(&self) -> bool {
-        match self.PIEPADODEDD {
-            ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(v)) => v,
-            _ => false,
-        }
-    }
-
-    pub fn clear_DAJHCEKHNBH(&mut self) {
-        self.PIEPADODEDD = ::std::option::Option::None;
-    }
-
-    pub fn has_DAJHCEKHNBH(&self) -> bool {
-        match self.PIEPADODEDD {
-            ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_DAJHCEKHNBH(&mut self, v: bool) {
-        self.PIEPADODEDD = ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(v))
-    }
-
-    // uint32 ELGOLPLGFKJ = 2;
+    // uint32 ELGOLPLGFKJ = 3;
 
     pub fn ELGOLPLGFKJ(&self) -> u32 {
         match self.PIEPADODEDD {
@@ -100,18 +75,39 @@ impl HAJJKFAIJBD {
         self.PIEPADODEDD = ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::ELGOLPLGFKJ(v))
     }
 
+    // bool DAJHCEKHNBH = 9;
+
+    pub fn DAJHCEKHNBH(&self) -> bool {
+        match self.PIEPADODEDD {
+            ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(v)) => v,
+            _ => false,
+        }
+    }
+
+    pub fn clear_DAJHCEKHNBH(&mut self) {
+        self.PIEPADODEDD = ::std::option::Option::None;
+    }
+
+    pub fn has_DAJHCEKHNBH(&self) -> bool {
+        match self.PIEPADODEDD {
+            ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_DAJHCEKHNBH(&mut self, v: bool) {
+        self.PIEPADODEDD = ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(v))
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NKGAIPKINJE::NKGAIPKINJE>(
-            "NLFCABFPJHD",
-            |m: &HAJJKFAIJBD| { &m.NLFCABFPJHD },
-            |m: &mut HAJJKFAIJBD| { &mut m.NLFCABFPJHD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BHPCOAPAGMA",
-            |m: &HAJJKFAIJBD| { &m.BHPCOAPAGMA },
-            |m: &mut HAJJKFAIJBD| { &mut m.BHPCOAPAGMA },
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "ELGOLPLGFKJ",
+            HAJJKFAIJBD::has_ELGOLPLGFKJ,
+            HAJJKFAIJBD::ELGOLPLGFKJ,
+            HAJJKFAIJBD::set_ELGOLPLGFKJ,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "DAJHCEKHNBH",
@@ -119,11 +115,15 @@ impl HAJJKFAIJBD {
             HAJJKFAIJBD::DAJHCEKHNBH,
             HAJJKFAIJBD::set_DAJHCEKHNBH,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "ELGOLPLGFKJ",
-            HAJJKFAIJBD::has_ELGOLPLGFKJ,
-            HAJJKFAIJBD::ELGOLPLGFKJ,
-            HAJJKFAIJBD::set_ELGOLPLGFKJ,
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NKGAIPKINJE::NKGAIPKINJE>(
+            "item",
+            |m: &HAJJKFAIJBD| { &m.item },
+            |m: &mut HAJJKFAIJBD| { &mut m.item },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BHPCOAPAGMA",
+            |m: &HAJJKFAIJBD| { &m.BHPCOAPAGMA },
+            |m: &mut HAJJKFAIJBD| { &mut m.BHPCOAPAGMA },
         ));
         oneofs.push(hajjkfaijbd::PIEPADODEDD::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HAJJKFAIJBD>(
@@ -144,17 +144,17 @@ impl ::protobuf::Message for HAJJKFAIJBD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.NLFCABFPJHD)?;
+                24 => {
+                    self.PIEPADODEDD = ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::ELGOLPLGFKJ(is.read_uint32()?));
                 },
-                104 => {
-                    self.BHPCOAPAGMA = is.read_bool()?;
-                },
-                8 => {
+                72 => {
                     self.PIEPADODEDD = ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(is.read_bool()?));
                 },
-                16 => {
-                    self.PIEPADODEDD = ::std::option::Option::Some(hajjkfaijbd::PIEPADODEDD::ELGOLPLGFKJ(is.read_uint32()?));
+                34 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.item)?;
+                },
+                96 => {
+                    self.BHPCOAPAGMA = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -168,7 +168,7 @@ impl ::protobuf::Message for HAJJKFAIJBD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.NLFCABFPJHD.as_ref() {
+        if let Some(v) = self.item.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -177,11 +177,11 @@ impl ::protobuf::Message for HAJJKFAIJBD {
         }
         if let ::std::option::Option::Some(ref v) = self.PIEPADODEDD {
             match v {
+                &hajjkfaijbd::PIEPADODEDD::ELGOLPLGFKJ(v) => {
+                    my_size += ::protobuf::rt::uint32_size(3, v);
+                },
                 &hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(v) => {
                     my_size += 1 + 1;
-                },
-                &hajjkfaijbd::PIEPADODEDD::ELGOLPLGFKJ(v) => {
-                    my_size += ::protobuf::rt::uint32_size(2, v);
                 },
             };
         }
@@ -191,19 +191,19 @@ impl ::protobuf::Message for HAJJKFAIJBD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.NLFCABFPJHD.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+        if let Some(v) = self.item.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
         if self.BHPCOAPAGMA != false {
-            os.write_bool(13, self.BHPCOAPAGMA)?;
+            os.write_bool(12, self.BHPCOAPAGMA)?;
         }
         if let ::std::option::Option::Some(ref v) = self.PIEPADODEDD {
             match v {
-                &hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(v) => {
-                    os.write_bool(1, v)?;
-                },
                 &hajjkfaijbd::PIEPADODEDD::ELGOLPLGFKJ(v) => {
-                    os.write_uint32(2, v)?;
+                    os.write_uint32(3, v)?;
+                },
+                &hajjkfaijbd::PIEPADODEDD::DAJHCEKHNBH(v) => {
+                    os.write_bool(9, v)?;
                 },
             };
         }
@@ -224,16 +224,16 @@ impl ::protobuf::Message for HAJJKFAIJBD {
     }
 
     fn clear(&mut self) {
-        self.NLFCABFPJHD.clear();
+        self.PIEPADODEDD = ::std::option::Option::None;
+        self.PIEPADODEDD = ::std::option::Option::None;
+        self.item.clear();
         self.BHPCOAPAGMA = false;
-        self.PIEPADODEDD = ::std::option::Option::None;
-        self.PIEPADODEDD = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HAJJKFAIJBD {
         static instance: HAJJKFAIJBD = HAJJKFAIJBD {
-            NLFCABFPJHD: ::protobuf::MessageField::none(),
+            item: ::protobuf::MessageField::none(),
             BHPCOAPAGMA: false,
             PIEPADODEDD: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -266,10 +266,10 @@ pub mod hajjkfaijbd {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:HAJJKFAIJBD.PIEPADODEDD)
     pub enum PIEPADODEDD {
-        // @@protoc_insertion_point(oneof_field:HAJJKFAIJBD.DAJHCEKHNBH)
-        DAJHCEKHNBH(bool),
         // @@protoc_insertion_point(oneof_field:HAJJKFAIJBD.ELGOLPLGFKJ)
         ELGOLPLGFKJ(u32),
+        // @@protoc_insertion_point(oneof_field:HAJJKFAIJBD.DAJHCEKHNBH)
+        DAJHCEKHNBH(bool),
     }
 
     impl ::protobuf::Oneof for PIEPADODEDD {
@@ -290,12 +290,11 @@ pub mod hajjkfaijbd {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HAJJKFAIJBD.proto\x1a\x11NKGAIPKINJE.proto\"\xb6\x01\n\x0bHAJJKFAI\
-    JBD\x12.\n\x0bNLFCABFPJHD\x18\x03\x20\x01(\x0b2\x0c.NKGAIPKINJER\x0bNLFC\
-    ABFPJHD\x12\x20\n\x0bBHPCOAPAGMA\x18\r\x20\x01(\x08R\x0bBHPCOAPAGMA\x12\
-    \"\n\x0bDAJHCEKHNBH\x18\x01\x20\x01(\x08H\0R\x0bDAJHCEKHNBH\x12\"\n\x0bE\
-    LGOLPLGFKJ\x18\x02\x20\x01(\rH\0R\x0bELGOLPLGFKJB\r\n\x0bPIEPADODEDDb\
-    \x06proto3\
+    \n\x11HAJJKFAIJBD.proto\x1a\x11NKGAIPKINJE.proto\"\xa8\x01\n\x0bHAJJKFAI\
+    JBD\x12\"\n\x0bELGOLPLGFKJ\x18\x03\x20\x01(\rH\0R\x0bELGOLPLGFKJ\x12\"\n\
+    \x0bDAJHCEKHNBH\x18\t\x20\x01(\x08H\0R\x0bDAJHCEKHNBH\x12\x20\n\x04item\
+    \x18\x04\x20\x01(\x0b2\x0c.NKGAIPKINJER\x04item\x12\x20\n\x0bBHPCOAPAGMA\
+    \x18\x0c\x20\x01(\x08R\x0bBHPCOAPAGMAB\r\n\x0bPIEPADODEDDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

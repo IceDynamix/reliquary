@@ -28,36 +28,36 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LIJFHHMGBFE {
     // message fields
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.HFOMPEEAPCG)
-    pub HFOMPEEAPCG: ::protobuf::MessageField<super::HDHPAHIFEPM::HDHPAHIFEPM>,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.MKAKPEAHBDH)
-    pub MKAKPEAHBDH: bool,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.buff_id)
-    pub buff_id: u32,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.BBFOLEOPPPL)
-    pub BBFOLEOPPPL: ::protobuf::MessageField<super::HDHPAHIFEPM::HDHPAHIFEPM>,
     // @@protoc_insertion_point(field:LIJFHHMGBFE.level)
     pub level: u32,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.BEACPKDMGGB)
-    pub BEACPKDMGGB: bool,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.max_hp)
-    pub max_hp: i32,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.attack)
-    pub attack: i32,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.has_immune_shield)
+    pub has_immune_shield: bool,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.buff_id)
+    pub buff_id: u32,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.position)
+    pub position: ::protobuf::MessageField<super::HDHPAHIFEPM::HDHPAHIFEPM>,
     // @@protoc_insertion_point(field:LIJFHHMGBFE.hp)
     pub hp: i32,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.IHLFJOHEIME)
-    pub IHLFJOHEIME: u32,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.POLJHEKGGHN)
-    pub POLJHEKGGHN: bool,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.IDKONBFPBLH)
-    pub IDKONBFPBLH: f32,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.PAJLHNKFGEB)
-    pub PAJLHNKFGEB: bool,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.on_field)
+    pub on_field: bool,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.is_dead)
+    pub is_dead: bool,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.MKAKPEAHBDH)
+    pub MKAKPEAHBDH: bool,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.attack)
+    pub attack: i32,
     // @@protoc_insertion_point(field:LIJFHHMGBFE.id)
     pub id: u32,
-    // @@protoc_insertion_point(field:LIJFHHMGBFE.AAMBGHEEACK)
-    pub AAMBGHEEACK: bool,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.max_hp)
+    pub max_hp: i32,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.IHLFJOHEIME)
+    pub IHLFJOHEIME: u32,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.has_shield)
+    pub has_shield: bool,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.radius)
+    pub radius: f32,
+    // @@protoc_insertion_point(field:LIJFHHMGBFE.forward)
+    pub forward: ::protobuf::MessageField<super::HDHPAHIFEPM::HDHPAHIFEPM>,
     // special fields
     // @@protoc_insertion_point(special_field:LIJFHHMGBFE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -77,15 +77,15 @@ impl LIJFHHMGBFE {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(15);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HDHPAHIFEPM::HDHPAHIFEPM>(
-            "HFOMPEEAPCG",
-            |m: &LIJFHHMGBFE| { &m.HFOMPEEAPCG },
-            |m: &mut LIJFHHMGBFE| { &mut m.HFOMPEEAPCG },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "level",
+            |m: &LIJFHHMGBFE| { &m.level },
+            |m: &mut LIJFHHMGBFE| { &mut m.level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MKAKPEAHBDH",
-            |m: &LIJFHHMGBFE| { &m.MKAKPEAHBDH },
-            |m: &mut LIJFHHMGBFE| { &mut m.MKAKPEAHBDH },
+            "has_immune_shield",
+            |m: &LIJFHHMGBFE| { &m.has_immune_shield },
+            |m: &mut LIJFHHMGBFE| { &mut m.has_immune_shield },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "buff_id",
@@ -93,29 +93,9 @@ impl LIJFHHMGBFE {
             |m: &mut LIJFHHMGBFE| { &mut m.buff_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HDHPAHIFEPM::HDHPAHIFEPM>(
-            "BBFOLEOPPPL",
-            |m: &LIJFHHMGBFE| { &m.BBFOLEOPPPL },
-            |m: &mut LIJFHHMGBFE| { &mut m.BBFOLEOPPPL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &LIJFHHMGBFE| { &m.level },
-            |m: &mut LIJFHHMGBFE| { &mut m.level },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BEACPKDMGGB",
-            |m: &LIJFHHMGBFE| { &m.BEACPKDMGGB },
-            |m: &mut LIJFHHMGBFE| { &mut m.BEACPKDMGGB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "max_hp",
-            |m: &LIJFHHMGBFE| { &m.max_hp },
-            |m: &mut LIJFHHMGBFE| { &mut m.max_hp },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "attack",
-            |m: &LIJFHHMGBFE| { &m.attack },
-            |m: &mut LIJFHHMGBFE| { &mut m.attack },
+            "position",
+            |m: &LIJFHHMGBFE| { &m.position },
+            |m: &mut LIJFHHMGBFE| { &mut m.position },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "hp",
@@ -123,24 +103,24 @@ impl LIJFHHMGBFE {
             |m: &mut LIJFHHMGBFE| { &mut m.hp },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IHLFJOHEIME",
-            |m: &LIJFHHMGBFE| { &m.IHLFJOHEIME },
-            |m: &mut LIJFHHMGBFE| { &mut m.IHLFJOHEIME },
+            "on_field",
+            |m: &LIJFHHMGBFE| { &m.on_field },
+            |m: &mut LIJFHHMGBFE| { &mut m.on_field },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "POLJHEKGGHN",
-            |m: &LIJFHHMGBFE| { &m.POLJHEKGGHN },
-            |m: &mut LIJFHHMGBFE| { &mut m.POLJHEKGGHN },
+            "is_dead",
+            |m: &LIJFHHMGBFE| { &m.is_dead },
+            |m: &mut LIJFHHMGBFE| { &mut m.is_dead },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IDKONBFPBLH",
-            |m: &LIJFHHMGBFE| { &m.IDKONBFPBLH },
-            |m: &mut LIJFHHMGBFE| { &mut m.IDKONBFPBLH },
+            "MKAKPEAHBDH",
+            |m: &LIJFHHMGBFE| { &m.MKAKPEAHBDH },
+            |m: &mut LIJFHHMGBFE| { &mut m.MKAKPEAHBDH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PAJLHNKFGEB",
-            |m: &LIJFHHMGBFE| { &m.PAJLHNKFGEB },
-            |m: &mut LIJFHHMGBFE| { &mut m.PAJLHNKFGEB },
+            "attack",
+            |m: &LIJFHHMGBFE| { &m.attack },
+            |m: &mut LIJFHHMGBFE| { &mut m.attack },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "id",
@@ -148,9 +128,29 @@ impl LIJFHHMGBFE {
             |m: &mut LIJFHHMGBFE| { &mut m.id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AAMBGHEEACK",
-            |m: &LIJFHHMGBFE| { &m.AAMBGHEEACK },
-            |m: &mut LIJFHHMGBFE| { &mut m.AAMBGHEEACK },
+            "max_hp",
+            |m: &LIJFHHMGBFE| { &m.max_hp },
+            |m: &mut LIJFHHMGBFE| { &mut m.max_hp },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IHLFJOHEIME",
+            |m: &LIJFHHMGBFE| { &m.IHLFJOHEIME },
+            |m: &mut LIJFHHMGBFE| { &mut m.IHLFJOHEIME },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "has_shield",
+            |m: &LIJFHHMGBFE| { &m.has_shield },
+            |m: &mut LIJFHHMGBFE| { &mut m.has_shield },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "radius",
+            |m: &LIJFHHMGBFE| { &m.radius },
+            |m: &mut LIJFHHMGBFE| { &mut m.radius },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HDHPAHIFEPM::HDHPAHIFEPM>(
+            "forward",
+            |m: &LIJFHHMGBFE| { &m.forward },
+            |m: &mut LIJFHHMGBFE| { &mut m.forward },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LIJFHHMGBFE>(
             "LIJFHHMGBFE",
@@ -170,50 +170,50 @@ impl ::protobuf::Message for LIJFHHMGBFE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HFOMPEEAPCG)?;
+                8 => {
+                    self.level = is.read_uint32()?;
                 },
                 16 => {
-                    self.MKAKPEAHBDH = is.read_bool()?;
+                    self.has_immune_shield = is.read_bool()?;
                 },
                 24 => {
                     self.buff_id = is.read_uint32()?;
                 },
                 34 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BBFOLEOPPPL)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.position)?;
                 },
                 40 => {
-                    self.level = is.read_uint32()?;
-                },
-                48 => {
-                    self.BEACPKDMGGB = is.read_bool()?;
-                },
-                56 => {
-                    self.max_hp = is.read_int32()?;
-                },
-                64 => {
-                    self.attack = is.read_int32()?;
-                },
-                72 => {
                     self.hp = is.read_int32()?;
                 },
+                48 => {
+                    self.on_field = is.read_bool()?;
+                },
+                56 => {
+                    self.is_dead = is.read_bool()?;
+                },
+                64 => {
+                    self.MKAKPEAHBDH = is.read_bool()?;
+                },
+                72 => {
+                    self.attack = is.read_int32()?;
+                },
                 80 => {
-                    self.IHLFJOHEIME = is.read_uint32()?;
-                },
-                88 => {
-                    self.POLJHEKGGHN = is.read_bool()?;
-                },
-                101 => {
-                    self.IDKONBFPBLH = is.read_float()?;
-                },
-                104 => {
-                    self.PAJLHNKFGEB = is.read_bool()?;
-                },
-                112 => {
                     self.id = is.read_uint32()?;
                 },
-                120 => {
-                    self.AAMBGHEEACK = is.read_bool()?;
+                88 => {
+                    self.max_hp = is.read_int32()?;
+                },
+                96 => {
+                    self.IHLFJOHEIME = is.read_uint32()?;
+                },
+                104 => {
+                    self.has_shield = is.read_bool()?;
+                },
+                117 => {
+                    self.radius = is.read_float()?;
+                },
+                122 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.forward)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -227,52 +227,52 @@ impl ::protobuf::Message for LIJFHHMGBFE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.HFOMPEEAPCG.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.level);
         }
-        if self.MKAKPEAHBDH != false {
+        if self.has_immune_shield != false {
             my_size += 1 + 1;
         }
         if self.buff_id != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.buff_id);
         }
-        if let Some(v) = self.BBFOLEOPPPL.as_ref() {
+        if let Some(v) = self.position.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.level);
+        if self.hp != 0 {
+            my_size += ::protobuf::rt::int32_size(5, self.hp);
         }
-        if self.BEACPKDMGGB != false {
+        if self.on_field != false {
             my_size += 1 + 1;
         }
-        if self.max_hp != 0 {
-            my_size += ::protobuf::rt::int32_size(7, self.max_hp);
+        if self.is_dead != false {
+            my_size += 1 + 1;
+        }
+        if self.MKAKPEAHBDH != false {
+            my_size += 1 + 1;
         }
         if self.attack != 0 {
-            my_size += ::protobuf::rt::int32_size(8, self.attack);
-        }
-        if self.hp != 0 {
-            my_size += ::protobuf::rt::int32_size(9, self.hp);
-        }
-        if self.IHLFJOHEIME != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.IHLFJOHEIME);
-        }
-        if self.POLJHEKGGHN != false {
-            my_size += 1 + 1;
-        }
-        if self.IDKONBFPBLH != 0. {
-            my_size += 1 + 4;
-        }
-        if self.PAJLHNKFGEB != false {
-            my_size += 1 + 1;
+            my_size += ::protobuf::rt::int32_size(9, self.attack);
         }
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.id);
+            my_size += ::protobuf::rt::uint32_size(10, self.id);
         }
-        if self.AAMBGHEEACK != false {
+        if self.max_hp != 0 {
+            my_size += ::protobuf::rt::int32_size(11, self.max_hp);
+        }
+        if self.IHLFJOHEIME != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.IHLFJOHEIME);
+        }
+        if self.has_shield != false {
             my_size += 1 + 1;
+        }
+        if self.radius != 0. {
+            my_size += 1 + 4;
+        }
+        if let Some(v) = self.forward.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -280,50 +280,50 @@ impl ::protobuf::Message for LIJFHHMGBFE {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.HFOMPEEAPCG.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+        if self.level != 0 {
+            os.write_uint32(1, self.level)?;
         }
-        if self.MKAKPEAHBDH != false {
-            os.write_bool(2, self.MKAKPEAHBDH)?;
+        if self.has_immune_shield != false {
+            os.write_bool(2, self.has_immune_shield)?;
         }
         if self.buff_id != 0 {
             os.write_uint32(3, self.buff_id)?;
         }
-        if let Some(v) = self.BBFOLEOPPPL.as_ref() {
+        if let Some(v) = self.position.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
-        if self.level != 0 {
-            os.write_uint32(5, self.level)?;
+        if self.hp != 0 {
+            os.write_int32(5, self.hp)?;
         }
-        if self.BEACPKDMGGB != false {
-            os.write_bool(6, self.BEACPKDMGGB)?;
+        if self.on_field != false {
+            os.write_bool(6, self.on_field)?;
         }
-        if self.max_hp != 0 {
-            os.write_int32(7, self.max_hp)?;
+        if self.is_dead != false {
+            os.write_bool(7, self.is_dead)?;
+        }
+        if self.MKAKPEAHBDH != false {
+            os.write_bool(8, self.MKAKPEAHBDH)?;
         }
         if self.attack != 0 {
-            os.write_int32(8, self.attack)?;
-        }
-        if self.hp != 0 {
-            os.write_int32(9, self.hp)?;
-        }
-        if self.IHLFJOHEIME != 0 {
-            os.write_uint32(10, self.IHLFJOHEIME)?;
-        }
-        if self.POLJHEKGGHN != false {
-            os.write_bool(11, self.POLJHEKGGHN)?;
-        }
-        if self.IDKONBFPBLH != 0. {
-            os.write_float(12, self.IDKONBFPBLH)?;
-        }
-        if self.PAJLHNKFGEB != false {
-            os.write_bool(13, self.PAJLHNKFGEB)?;
+            os.write_int32(9, self.attack)?;
         }
         if self.id != 0 {
-            os.write_uint32(14, self.id)?;
+            os.write_uint32(10, self.id)?;
         }
-        if self.AAMBGHEEACK != false {
-            os.write_bool(15, self.AAMBGHEEACK)?;
+        if self.max_hp != 0 {
+            os.write_int32(11, self.max_hp)?;
+        }
+        if self.IHLFJOHEIME != 0 {
+            os.write_uint32(12, self.IHLFJOHEIME)?;
+        }
+        if self.has_shield != false {
+            os.write_bool(13, self.has_shield)?;
+        }
+        if self.radius != 0. {
+            os.write_float(14, self.radius)?;
+        }
+        if let Some(v) = self.forward.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -342,41 +342,41 @@ impl ::protobuf::Message for LIJFHHMGBFE {
     }
 
     fn clear(&mut self) {
-        self.HFOMPEEAPCG.clear();
-        self.MKAKPEAHBDH = false;
-        self.buff_id = 0;
-        self.BBFOLEOPPPL.clear();
         self.level = 0;
-        self.BEACPKDMGGB = false;
-        self.max_hp = 0;
-        self.attack = 0;
+        self.has_immune_shield = false;
+        self.buff_id = 0;
+        self.position.clear();
         self.hp = 0;
-        self.IHLFJOHEIME = 0;
-        self.POLJHEKGGHN = false;
-        self.IDKONBFPBLH = 0.;
-        self.PAJLHNKFGEB = false;
+        self.on_field = false;
+        self.is_dead = false;
+        self.MKAKPEAHBDH = false;
+        self.attack = 0;
         self.id = 0;
-        self.AAMBGHEEACK = false;
+        self.max_hp = 0;
+        self.IHLFJOHEIME = 0;
+        self.has_shield = false;
+        self.radius = 0.;
+        self.forward.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LIJFHHMGBFE {
         static instance: LIJFHHMGBFE = LIJFHHMGBFE {
-            HFOMPEEAPCG: ::protobuf::MessageField::none(),
-            MKAKPEAHBDH: false,
-            buff_id: 0,
-            BBFOLEOPPPL: ::protobuf::MessageField::none(),
             level: 0,
-            BEACPKDMGGB: false,
-            max_hp: 0,
-            attack: 0,
+            has_immune_shield: false,
+            buff_id: 0,
+            position: ::protobuf::MessageField::none(),
             hp: 0,
-            IHLFJOHEIME: 0,
-            POLJHEKGGHN: false,
-            IDKONBFPBLH: 0.,
-            PAJLHNKFGEB: false,
+            on_field: false,
+            is_dead: false,
+            MKAKPEAHBDH: false,
+            attack: 0,
             id: 0,
-            AAMBGHEEACK: false,
+            max_hp: 0,
+            IHLFJOHEIME: 0,
+            has_shield: false,
+            radius: 0.,
+            forward: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -401,20 +401,19 @@ impl ::protobuf::reflect::ProtobufValue for LIJFHHMGBFE {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11LIJFHHMGBFE.proto\x1a\x11HDHPAHIFEPM.proto\"\xd9\x03\n\x0bLIJFHHMG\
-    BFE\x12.\n\x0bHFOMPEEAPCG\x18\x01\x20\x01(\x0b2\x0c.HDHPAHIFEPMR\x0bHFOM\
-    PEEAPCG\x12\x20\n\x0bMKAKPEAHBDH\x18\x02\x20\x01(\x08R\x0bMKAKPEAHBDH\
-    \x12\x17\n\x07buff_id\x18\x03\x20\x01(\rR\x06buffId\x12.\n\x0bBBFOLEOPPP\
-    L\x18\x04\x20\x01(\x0b2\x0c.HDHPAHIFEPMR\x0bBBFOLEOPPPL\x12\x14\n\x05lev\
-    el\x18\x05\x20\x01(\rR\x05level\x12\x20\n\x0bBEACPKDMGGB\x18\x06\x20\x01\
-    (\x08R\x0bBEACPKDMGGB\x12\x15\n\x06max_hp\x18\x07\x20\x01(\x05R\x05maxHp\
-    \x12\x16\n\x06attack\x18\x08\x20\x01(\x05R\x06attack\x12\x0e\n\x02hp\x18\
-    \t\x20\x01(\x05R\x02hp\x12\x20\n\x0bIHLFJOHEIME\x18\n\x20\x01(\rR\x0bIHL\
-    FJOHEIME\x12\x20\n\x0bPOLJHEKGGHN\x18\x0b\x20\x01(\x08R\x0bPOLJHEKGGHN\
-    \x12\x20\n\x0bIDKONBFPBLH\x18\x0c\x20\x01(\x02R\x0bIDKONBFPBLH\x12\x20\n\
-    \x0bPAJLHNKFGEB\x18\r\x20\x01(\x08R\x0bPAJLHNKFGEB\x12\x0e\n\x02id\x18\
-    \x0e\x20\x01(\rR\x02id\x12\x20\n\x0bAAMBGHEEACK\x18\x0f\x20\x01(\x08R\
-    \x0bAAMBGHEEACKb\x06proto3\
+    \n\x11LIJFHHMGBFE.proto\x1a\x11HDHPAHIFEPM.proto\"\xb8\x03\n\x0bLIJFHHMG\
+    BFE\x12\x14\n\x05level\x18\x01\x20\x01(\rR\x05level\x12*\n\x11has_immune\
+    _shield\x18\x02\x20\x01(\x08R\x0fhasImmuneShield\x12\x17\n\x07buff_id\
+    \x18\x03\x20\x01(\rR\x06buffId\x12(\n\x08position\x18\x04\x20\x01(\x0b2\
+    \x0c.HDHPAHIFEPMR\x08position\x12\x0e\n\x02hp\x18\x05\x20\x01(\x05R\x02h\
+    p\x12\x19\n\x08on_field\x18\x06\x20\x01(\x08R\x07onField\x12\x17\n\x07is\
+    _dead\x18\x07\x20\x01(\x08R\x06isDead\x12\x20\n\x0bMKAKPEAHBDH\x18\x08\
+    \x20\x01(\x08R\x0bMKAKPEAHBDH\x12\x16\n\x06attack\x18\t\x20\x01(\x05R\
+    \x06attack\x12\x0e\n\x02id\x18\n\x20\x01(\rR\x02id\x12\x15\n\x06max_hp\
+    \x18\x0b\x20\x01(\x05R\x05maxHp\x12\x20\n\x0bIHLFJOHEIME\x18\x0c\x20\x01\
+    (\rR\x0bIHLFJOHEIME\x12\x1d\n\nhas_shield\x18\r\x20\x01(\x08R\thasShield\
+    \x12\x16\n\x06radius\x18\x0e\x20\x01(\x02R\x06radius\x12&\n\x07forward\
+    \x18\x0f\x20\x01(\x0b2\x0c.HDHPAHIFEPMR\x07forwardb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

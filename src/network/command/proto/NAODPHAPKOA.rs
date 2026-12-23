@@ -79,13 +79,13 @@ impl ::protobuf::Message for NAODPHAPKOA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                72 => {
                     self.source = is.read_enum_or_unknown()?;
                 },
-                82 => {
+                90 => {
                     is.read_repeated_packed_uint32_into(&mut self.JHGCJKCHNCO)?;
                 },
-                80 => {
+                88 => {
                     self.JHGCJKCHNCO.push(is.read_uint32()?);
                 },
                 tag => {
@@ -101,9 +101,9 @@ impl ::protobuf::Message for NAODPHAPKOA {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.source != ::protobuf::EnumOrUnknown::new(super::DFNHMOGNJGJ::DFNHMOGNJGJ::DFNHMOGNJGJ_NCOCLMJIIEH) {
-            my_size += ::protobuf::rt::int32_size(2, self.source.value());
+            my_size += ::protobuf::rt::int32_size(9, self.source.value());
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.JHGCJKCHNCO);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.JHGCJKCHNCO);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -111,9 +111,9 @@ impl ::protobuf::Message for NAODPHAPKOA {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.source != ::protobuf::EnumOrUnknown::new(super::DFNHMOGNJGJ::DFNHMOGNJGJ::DFNHMOGNJGJ_NCOCLMJIIEH) {
-            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.source))?;
+            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.source))?;
         }
-        os.write_repeated_packed_uint32(10, &self.JHGCJKCHNCO)?;
+        os.write_repeated_packed_uint32(11, &self.JHGCJKCHNCO)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -165,8 +165,8 @@ impl ::protobuf::reflect::ProtobufValue for NAODPHAPKOA {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NAODPHAPKOA.proto\x1a\x11DFNHMOGNJGJ.proto\"U\n\x0bNAODPHAPKOA\x12\
-    $\n\x06source\x18\x02\x20\x01(\x0e2\x0c.DFNHMOGNJGJR\x06source\x12\x20\n\
-    \x0bJHGCJKCHNCO\x18\n\x20\x03(\rR\x0bJHGCJKCHNCOb\x06proto3\
+    $\n\x06source\x18\t\x20\x01(\x0e2\x0c.DFNHMOGNJGJR\x06source\x12\x20\n\
+    \x0bJHGCJKCHNCO\x18\x0b\x20\x03(\rR\x0bJHGCJKCHNCOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

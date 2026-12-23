@@ -79,10 +79,10 @@ impl ::protobuf::Message for JFJDMGOMJOF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                32 => {
                     self.JNIEIKOKBGK = is.read_enum_or_unknown()?;
                 },
-                98 => {
+                58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.KGOCFEINBIN)?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for JFJDMGOMJOF {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.JNIEIKOKBGK != ::protobuf::EnumOrUnknown::new(super::ABLCCPHIOMI::ABLCCPHIOMI::ABLCCPHIOMI_KFIKMPOPBFD) {
-            my_size += ::protobuf::rt::int32_size(6, self.JNIEIKOKBGK.value());
+            my_size += ::protobuf::rt::int32_size(4, self.JNIEIKOKBGK.value());
         }
         if let Some(v) = self.KGOCFEINBIN.as_ref() {
             let len = v.compute_size();
@@ -111,10 +111,10 @@ impl ::protobuf::Message for JFJDMGOMJOF {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.JNIEIKOKBGK != ::protobuf::EnumOrUnknown::new(super::ABLCCPHIOMI::ABLCCPHIOMI::ABLCCPHIOMI_KFIKMPOPBFD) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.JNIEIKOKBGK))?;
+            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.JNIEIKOKBGK))?;
         }
         if let Some(v) = self.KGOCFEINBIN.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for JFJDMGOMJOF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JFJDMGOMJOF.proto\x1a\x11ABLCCPHIOMI.proto\x1a\x11IPGIJFNAFLC.prot\
-    o\"m\n\x0bJFJDMGOMJOF\x12.\n\x0bJNIEIKOKBGK\x18\x06\x20\x01(\x0e2\x0c.AB\
-    LCCPHIOMIR\x0bJNIEIKOKBGK\x12.\n\x0bKGOCFEINBIN\x18\x0c\x20\x01(\x0b2\
+    o\"m\n\x0bJFJDMGOMJOF\x12.\n\x0bJNIEIKOKBGK\x18\x04\x20\x01(\x0e2\x0c.AB\
+    LCCPHIOMIR\x0bJNIEIKOKBGK\x12.\n\x0bKGOCFEINBIN\x18\x07\x20\x01(\x0b2\
     \x0c.IPGIJFNAFLCR\x0bKGOCFEINBINb\x06proto3\
 ";
 

@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LineupAvatar {
     // message fields
-    // @@protoc_insertion_point(field:LineupAvatar.avatar_type)
-    pub avatar_type: ::protobuf::EnumOrUnknown<super::AvatarType::AvatarType>,
+    // @@protoc_insertion_point(field:LineupAvatar.satiety)
+    pub satiety: u32,
     // @@protoc_insertion_point(field:LineupAvatar.sp_bar)
     pub sp_bar: ::protobuf::MessageField<super::SpBarInfo::SpBarInfo>,
     // @@protoc_insertion_point(field:LineupAvatar.hp)
     pub hp: u32,
-    // @@protoc_insertion_point(field:LineupAvatar.satiety)
-    pub satiety: u32,
     // @@protoc_insertion_point(field:LineupAvatar.id)
     pub id: u32,
+    // @@protoc_insertion_point(field:LineupAvatar.avatar_type)
+    pub avatar_type: ::protobuf::EnumOrUnknown<super::AvatarType::AvatarType>,
     // @@protoc_insertion_point(field:LineupAvatar.slot)
     pub slot: u32,
     // special fields
@@ -60,9 +60,9 @@ impl LineupAvatar {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "avatar_type",
-            |m: &LineupAvatar| { &m.avatar_type },
-            |m: &mut LineupAvatar| { &mut m.avatar_type },
+            "satiety",
+            |m: &LineupAvatar| { &m.satiety },
+            |m: &mut LineupAvatar| { &mut m.satiety },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::SpBarInfo::SpBarInfo>(
             "sp_bar",
@@ -75,14 +75,14 @@ impl LineupAvatar {
             |m: &mut LineupAvatar| { &mut m.hp },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "satiety",
-            |m: &LineupAvatar| { &m.satiety },
-            |m: &mut LineupAvatar| { &mut m.satiety },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "id",
             |m: &LineupAvatar| { &m.id },
             |m: &mut LineupAvatar| { &mut m.id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "avatar_type",
+            |m: &LineupAvatar| { &m.avatar_type },
+            |m: &mut LineupAvatar| { &mut m.avatar_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "slot",
@@ -107,20 +107,20 @@ impl ::protobuf::Message for LineupAvatar {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.avatar_type = is.read_enum_or_unknown()?;
-                },
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.sp_bar)?;
-                },
-                48 => {
-                    self.hp = is.read_uint32()?;
-                },
-                56 => {
+                40 => {
                     self.satiety = is.read_uint32()?;
                 },
+                58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.sp_bar)?;
+                },
                 64 => {
+                    self.hp = is.read_uint32()?;
+                },
+                72 => {
                     self.id = is.read_uint32()?;
+                },
+                96 => {
+                    self.avatar_type = is.read_enum_or_unknown()?;
                 },
                 112 => {
                     self.slot = is.read_uint32()?;
@@ -137,21 +137,21 @@ impl ::protobuf::Message for LineupAvatar {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
-            my_size += ::protobuf::rt::int32_size(1, self.avatar_type.value());
+        if self.satiety != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.satiety);
         }
         if let Some(v) = self.sp_bar.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.hp != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.hp);
-        }
-        if self.satiety != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.satiety);
+            my_size += ::protobuf::rt::uint32_size(8, self.hp);
         }
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.id);
+            my_size += ::protobuf::rt::uint32_size(9, self.id);
+        }
+        if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
+            my_size += ::protobuf::rt::int32_size(12, self.avatar_type.value());
         }
         if self.slot != 0 {
             my_size += ::protobuf::rt::uint32_size(14, self.slot);
@@ -162,20 +162,20 @@ impl ::protobuf::Message for LineupAvatar {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
-            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.avatar_type))?;
+        if self.satiety != 0 {
+            os.write_uint32(5, self.satiety)?;
         }
         if let Some(v) = self.sp_bar.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         if self.hp != 0 {
-            os.write_uint32(6, self.hp)?;
-        }
-        if self.satiety != 0 {
-            os.write_uint32(7, self.satiety)?;
+            os.write_uint32(8, self.hp)?;
         }
         if self.id != 0 {
-            os.write_uint32(8, self.id)?;
+            os.write_uint32(9, self.id)?;
+        }
+        if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
+            os.write_enum(12, ::protobuf::EnumOrUnknown::value(&self.avatar_type))?;
         }
         if self.slot != 0 {
             os.write_uint32(14, self.slot)?;
@@ -197,22 +197,22 @@ impl ::protobuf::Message for LineupAvatar {
     }
 
     fn clear(&mut self) {
-        self.avatar_type = ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None);
+        self.satiety = 0;
         self.sp_bar.clear();
         self.hp = 0;
-        self.satiety = 0;
         self.id = 0;
+        self.avatar_type = ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None);
         self.slot = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LineupAvatar {
         static instance: LineupAvatar = LineupAvatar {
-            avatar_type: ::protobuf::EnumOrUnknown::from_i32(0),
+            satiety: 0,
             sp_bar: ::protobuf::MessageField::none(),
             hp: 0,
-            satiety: 0,
             id: 0,
+            avatar_type: ::protobuf::EnumOrUnknown::from_i32(0),
             slot: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -239,11 +239,11 @@ impl ::protobuf::reflect::ProtobufValue for LineupAvatar {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x12LineupAvatar.proto\x1a\x10AvatarType.proto\x1a\x0fSpBarInfo.proto\
-    \"\xad\x01\n\x0cLineupAvatar\x12,\n\x0bavatar_type\x18\x01\x20\x01(\x0e2\
-    \x0b.AvatarTypeR\navatarType\x12!\n\x06sp_bar\x18\x02\x20\x01(\x0b2\n.Sp\
-    BarInfoR\x05spBar\x12\x0e\n\x02hp\x18\x06\x20\x01(\rR\x02hp\x12\x18\n\
-    \x07satiety\x18\x07\x20\x01(\rR\x07satiety\x12\x0e\n\x02id\x18\x08\x20\
-    \x01(\rR\x02id\x12\x12\n\x04slot\x18\x0e\x20\x01(\rR\x04slotb\x06proto3\
+    \"\xad\x01\n\x0cLineupAvatar\x12\x18\n\x07satiety\x18\x05\x20\x01(\rR\
+    \x07satiety\x12!\n\x06sp_bar\x18\x07\x20\x01(\x0b2\n.SpBarInfoR\x05spBar\
+    \x12\x0e\n\x02hp\x18\x08\x20\x01(\rR\x02hp\x12\x0e\n\x02id\x18\t\x20\x01\
+    (\rR\x02id\x12,\n\x0bavatar_type\x18\x0c\x20\x01(\x0e2\x0b.AvatarTypeR\n\
+    avatarType\x12\x12\n\x04slot\x18\x0e\x20\x01(\rR\x04slotb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

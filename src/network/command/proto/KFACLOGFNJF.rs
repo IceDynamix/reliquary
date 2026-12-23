@@ -28,38 +28,38 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct KFACLOGFNJF {
     // message fields
+    // @@protoc_insertion_point(field:KFACLOGFNJF.FLADMNIKGEI)
+    pub FLADMNIKGEI: u32,
     // @@protoc_insertion_point(field:KFACLOGFNJF.OACDALINONI)
     pub OACDALINONI: ::protobuf::EnumOrUnknown<super::ChessRogueDiceStatus::ChessRogueDiceStatus>,
-    // @@protoc_insertion_point(field:KFACLOGFNJF.JDLKMDFFMGP)
-    pub JDLKMDFFMGP: u32,
     // @@protoc_insertion_point(field:KFACLOGFNJF.BMLMHPPLDDE)
     pub BMLMHPPLDDE: u32,
-    // @@protoc_insertion_point(field:KFACLOGFNJF.DGHEPBKLKDP)
-    pub DGHEPBKLKDP: u32,
+    // @@protoc_insertion_point(field:KFACLOGFNJF.CEBDDDJMJIJ)
+    pub CEBDDDJMJIJ: ::protobuf::EnumOrUnknown<super::ChessRogueDiceType::ChessRogueDiceType>,
     // @@protoc_insertion_point(field:KFACLOGFNJF.BGDHHJLICFA)
     pub BGDHHJLICFA: bool,
     // @@protoc_insertion_point(field:KFACLOGFNJF.ONCIOGBKPPI)
     pub ONCIOGBKPPI: u32,
-    // @@protoc_insertion_point(field:KFACLOGFNJF.CEBDDDJMJIJ)
-    pub CEBDDDJMJIJ: ::protobuf::EnumOrUnknown<super::ChessRogueDiceType::ChessRogueDiceType>,
-    // @@protoc_insertion_point(field:KFACLOGFNJF.FLADMNIKGEI)
-    pub FLADMNIKGEI: u32,
     // @@protoc_insertion_point(field:KFACLOGFNJF.EFDMLFGILKK)
     pub EFDMLFGILKK: u32,
     // @@protoc_insertion_point(field:KFACLOGFNJF.DGLIOIEKGNP)
     pub DGLIOIEKGNP: u32,
+    // @@protoc_insertion_point(field:KFACLOGFNJF.DGHEPBKLKDP)
+    pub DGHEPBKLKDP: u32,
+    // @@protoc_insertion_point(field:KFACLOGFNJF.JDLKMDFFMGP)
+    pub JDLKMDFFMGP: u32,
+    // @@protoc_insertion_point(field:KFACLOGFNJF.BDGMPDLBDGN)
+    pub BDGMPDLBDGN: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:KFACLOGFNJF.CMDDPMHCALK)
+    pub CMDDPMHCALK: i32,
     // @@protoc_insertion_point(field:KFACLOGFNJF.BOPGHOPCFHF)
     pub BOPGHOPCFHF: ::protobuf::MessageField<super::LMNCBIDKHLF::LMNCBIDKHLF>,
+    // @@protoc_insertion_point(field:KFACLOGFNJF.GMDKBGODBCB)
+    pub GMDKBGODBCB: ::protobuf::MessageField<super::HGCIAPKELAF::HGCIAPKELAF>,
     // @@protoc_insertion_point(field:KFACLOGFNJF.IHCAMLMFAOH)
     pub IHCAMLMFAOH: bool,
     // @@protoc_insertion_point(field:KFACLOGFNJF.OBLADGDFCCN)
     pub OBLADGDFCCN: ::protobuf::MessageField<super::BMCNDLNONMO::BMCNDLNONMO>,
-    // @@protoc_insertion_point(field:KFACLOGFNJF.CMDDPMHCALK)
-    pub CMDDPMHCALK: i32,
-    // @@protoc_insertion_point(field:KFACLOGFNJF.GMDKBGODBCB)
-    pub GMDKBGODBCB: ::protobuf::MessageField<super::HGCIAPKELAF::HGCIAPKELAF>,
-    // @@protoc_insertion_point(field:KFACLOGFNJF.BDGMPDLBDGN)
-    pub BDGMPDLBDGN: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:KFACLOGFNJF.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -80,14 +80,14 @@ impl KFACLOGFNJF {
         let mut fields = ::std::vec::Vec::with_capacity(16);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FLADMNIKGEI",
+            |m: &KFACLOGFNJF| { &m.FLADMNIKGEI },
+            |m: &mut KFACLOGFNJF| { &mut m.FLADMNIKGEI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OACDALINONI",
             |m: &KFACLOGFNJF| { &m.OACDALINONI },
             |m: &mut KFACLOGFNJF| { &mut m.OACDALINONI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JDLKMDFFMGP",
-            |m: &KFACLOGFNJF| { &m.JDLKMDFFMGP },
-            |m: &mut KFACLOGFNJF| { &mut m.JDLKMDFFMGP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BMLMHPPLDDE",
@@ -95,9 +95,9 @@ impl KFACLOGFNJF {
             |m: &mut KFACLOGFNJF| { &mut m.BMLMHPPLDDE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DGHEPBKLKDP",
-            |m: &KFACLOGFNJF| { &m.DGHEPBKLKDP },
-            |m: &mut KFACLOGFNJF| { &mut m.DGHEPBKLKDP },
+            "CEBDDDJMJIJ",
+            |m: &KFACLOGFNJF| { &m.CEBDDDJMJIJ },
+            |m: &mut KFACLOGFNJF| { &mut m.CEBDDDJMJIJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BGDHHJLICFA",
@@ -110,16 +110,6 @@ impl KFACLOGFNJF {
             |m: &mut KFACLOGFNJF| { &mut m.ONCIOGBKPPI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CEBDDDJMJIJ",
-            |m: &KFACLOGFNJF| { &m.CEBDDDJMJIJ },
-            |m: &mut KFACLOGFNJF| { &mut m.CEBDDDJMJIJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FLADMNIKGEI",
-            |m: &KFACLOGFNJF| { &m.FLADMNIKGEI },
-            |m: &mut KFACLOGFNJF| { &mut m.FLADMNIKGEI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "EFDMLFGILKK",
             |m: &KFACLOGFNJF| { &m.EFDMLFGILKK },
             |m: &mut KFACLOGFNJF| { &mut m.EFDMLFGILKK },
@@ -129,10 +119,35 @@ impl KFACLOGFNJF {
             |m: &KFACLOGFNJF| { &m.DGLIOIEKGNP },
             |m: &mut KFACLOGFNJF| { &mut m.DGLIOIEKGNP },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DGHEPBKLKDP",
+            |m: &KFACLOGFNJF| { &m.DGHEPBKLKDP },
+            |m: &mut KFACLOGFNJF| { &mut m.DGHEPBKLKDP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "JDLKMDFFMGP",
+            |m: &KFACLOGFNJF| { &m.JDLKMDFFMGP },
+            |m: &mut KFACLOGFNJF| { &mut m.JDLKMDFFMGP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "BDGMPDLBDGN",
+            |m: &KFACLOGFNJF| { &m.BDGMPDLBDGN },
+            |m: &mut KFACLOGFNJF| { &mut m.BDGMPDLBDGN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CMDDPMHCALK",
+            |m: &KFACLOGFNJF| { &m.CMDDPMHCALK },
+            |m: &mut KFACLOGFNJF| { &mut m.CMDDPMHCALK },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LMNCBIDKHLF::LMNCBIDKHLF>(
             "BOPGHOPCFHF",
             |m: &KFACLOGFNJF| { &m.BOPGHOPCFHF },
             |m: &mut KFACLOGFNJF| { &mut m.BOPGHOPCFHF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HGCIAPKELAF::HGCIAPKELAF>(
+            "GMDKBGODBCB",
+            |m: &KFACLOGFNJF| { &m.GMDKBGODBCB },
+            |m: &mut KFACLOGFNJF| { &mut m.GMDKBGODBCB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IHCAMLMFAOH",
@@ -143,21 +158,6 @@ impl KFACLOGFNJF {
             "OBLADGDFCCN",
             |m: &KFACLOGFNJF| { &m.OBLADGDFCCN },
             |m: &mut KFACLOGFNJF| { &mut m.OBLADGDFCCN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CMDDPMHCALK",
-            |m: &KFACLOGFNJF| { &m.CMDDPMHCALK },
-            |m: &mut KFACLOGFNJF| { &mut m.CMDDPMHCALK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HGCIAPKELAF::HGCIAPKELAF>(
-            "GMDKBGODBCB",
-            |m: &KFACLOGFNJF| { &m.GMDKBGODBCB },
-            |m: &mut KFACLOGFNJF| { &mut m.GMDKBGODBCB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BDGMPDLBDGN",
-            |m: &KFACLOGFNJF| { &m.BDGMPDLBDGN },
-            |m: &mut KFACLOGFNJF| { &mut m.BDGMPDLBDGN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<KFACLOGFNJF>(
             "KFACLOGFNJF",
@@ -178,55 +178,55 @@ impl ::protobuf::Message for KFACLOGFNJF {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
+                    self.FLADMNIKGEI = is.read_uint32()?;
+                },
+                24 => {
                     self.OACDALINONI = is.read_enum_or_unknown()?;
                 },
-                16 => {
-                    self.JDLKMDFFMGP = is.read_uint32()?;
-                },
-                32 => {
+                48 => {
                     self.BMLMHPPLDDE = is.read_uint32()?;
                 },
-                48 => {
-                    self.DGHEPBKLKDP = is.read_uint32()?;
-                },
                 56 => {
+                    self.CEBDDDJMJIJ = is.read_enum_or_unknown()?;
+                },
+                64 => {
                     self.BGDHHJLICFA = is.read_bool()?;
                 },
                 72 => {
                     self.ONCIOGBKPPI = is.read_uint32()?;
                 },
                 88 => {
-                    self.CEBDDDJMJIJ = is.read_enum_or_unknown()?;
-                },
-                96 => {
-                    self.FLADMNIKGEI = is.read_uint32()?;
-                },
-                112 => {
                     self.EFDMLFGILKK = is.read_uint32()?;
                 },
-                120 => {
+                96 => {
                     self.DGLIOIEKGNP = is.read_uint32()?;
                 },
-                450 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BOPGHOPCFHF)?;
+                112 => {
+                    self.DGHEPBKLKDP = is.read_uint32()?;
                 },
-                800 => {
-                    self.IHCAMLMFAOH = is.read_bool()?;
+                120 => {
+                    self.JDLKMDFFMGP = is.read_uint32()?;
                 },
-                3178 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.OBLADGDFCCN)?;
-                },
-                9232 => {
-                    self.CMDDPMHCALK = is.read_int32()?;
-                },
-                9578 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GMDKBGODBCB)?;
-                },
-                15682 => {
+                210 => {
                     is.read_repeated_packed_uint32_into(&mut self.BDGMPDLBDGN)?;
                 },
-                15680 => {
+                208 => {
                     self.BDGMPDLBDGN.push(is.read_uint32()?);
+                },
+                5080 => {
+                    self.CMDDPMHCALK = is.read_int32()?;
+                },
+                6698 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BOPGHOPCFHF)?;
+                },
+                7410 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GMDKBGODBCB)?;
+                },
+                8992 => {
+                    self.IHCAMLMFAOH = is.read_bool()?;
+                },
+                12834 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.OBLADGDFCCN)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -240,17 +240,17 @@ impl ::protobuf::Message for KFACLOGFNJF {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.OACDALINONI != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceStatus::ChessRogueDiceStatus::ChessRogueDiceStatus_ChessRogueDiceIdle) {
-            my_size += ::protobuf::rt::int32_size(1, self.OACDALINONI.value());
+        if self.FLADMNIKGEI != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.FLADMNIKGEI);
         }
-        if self.JDLKMDFFMGP != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.JDLKMDFFMGP);
+        if self.OACDALINONI != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceStatus::ChessRogueDiceStatus::ChessRogueDiceStatus_ChessRogueDiceIdle) {
+            my_size += ::protobuf::rt::int32_size(3, self.OACDALINONI.value());
         }
         if self.BMLMHPPLDDE != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.BMLMHPPLDDE);
+            my_size += ::protobuf::rt::uint32_size(6, self.BMLMHPPLDDE);
         }
-        if self.DGHEPBKLKDP != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.DGHEPBKLKDP);
+        if self.CEBDDDJMJIJ != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceType::ChessRogueDiceType::ChessRogueDiceType_ChessRogueDiceFixed) {
+            my_size += ::protobuf::rt::int32_size(7, self.CEBDDDJMJIJ.value());
         }
         if self.BGDHHJLICFA != false {
             my_size += 1 + 1;
@@ -258,19 +258,27 @@ impl ::protobuf::Message for KFACLOGFNJF {
         if self.ONCIOGBKPPI != 0 {
             my_size += ::protobuf::rt::uint32_size(9, self.ONCIOGBKPPI);
         }
-        if self.CEBDDDJMJIJ != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceType::ChessRogueDiceType::ChessRogueDiceType_ChessRogueDiceFixed) {
-            my_size += ::protobuf::rt::int32_size(11, self.CEBDDDJMJIJ.value());
-        }
-        if self.FLADMNIKGEI != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.FLADMNIKGEI);
-        }
         if self.EFDMLFGILKK != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.EFDMLFGILKK);
+            my_size += ::protobuf::rt::uint32_size(11, self.EFDMLFGILKK);
         }
         if self.DGLIOIEKGNP != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.DGLIOIEKGNP);
+            my_size += ::protobuf::rt::uint32_size(12, self.DGLIOIEKGNP);
+        }
+        if self.DGHEPBKLKDP != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.DGHEPBKLKDP);
+        }
+        if self.JDLKMDFFMGP != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.JDLKMDFFMGP);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(26, &self.BDGMPDLBDGN);
+        if self.CMDDPMHCALK != 0 {
+            my_size += ::protobuf::rt::int32_size(635, self.CMDDPMHCALK);
         }
         if let Some(v) = self.BOPGHOPCFHF.as_ref() {
+            let len = v.compute_size();
+            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.GMDKBGODBCB.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -281,66 +289,58 @@ impl ::protobuf::Message for KFACLOGFNJF {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.CMDDPMHCALK != 0 {
-            my_size += ::protobuf::rt::int32_size(1154, self.CMDDPMHCALK);
-        }
-        if let Some(v) = self.GMDKBGODBCB.as_ref() {
-            let len = v.compute_size();
-            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(1960, &self.BDGMPDLBDGN);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.OACDALINONI != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceStatus::ChessRogueDiceStatus::ChessRogueDiceStatus_ChessRogueDiceIdle) {
-            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.OACDALINONI))?;
+        if self.FLADMNIKGEI != 0 {
+            os.write_uint32(1, self.FLADMNIKGEI)?;
         }
-        if self.JDLKMDFFMGP != 0 {
-            os.write_uint32(2, self.JDLKMDFFMGP)?;
+        if self.OACDALINONI != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceStatus::ChessRogueDiceStatus::ChessRogueDiceStatus_ChessRogueDiceIdle) {
+            os.write_enum(3, ::protobuf::EnumOrUnknown::value(&self.OACDALINONI))?;
         }
         if self.BMLMHPPLDDE != 0 {
-            os.write_uint32(4, self.BMLMHPPLDDE)?;
+            os.write_uint32(6, self.BMLMHPPLDDE)?;
         }
-        if self.DGHEPBKLKDP != 0 {
-            os.write_uint32(6, self.DGHEPBKLKDP)?;
+        if self.CEBDDDJMJIJ != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceType::ChessRogueDiceType::ChessRogueDiceType_ChessRogueDiceFixed) {
+            os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.CEBDDDJMJIJ))?;
         }
         if self.BGDHHJLICFA != false {
-            os.write_bool(7, self.BGDHHJLICFA)?;
+            os.write_bool(8, self.BGDHHJLICFA)?;
         }
         if self.ONCIOGBKPPI != 0 {
             os.write_uint32(9, self.ONCIOGBKPPI)?;
         }
-        if self.CEBDDDJMJIJ != ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceType::ChessRogueDiceType::ChessRogueDiceType_ChessRogueDiceFixed) {
-            os.write_enum(11, ::protobuf::EnumOrUnknown::value(&self.CEBDDDJMJIJ))?;
-        }
-        if self.FLADMNIKGEI != 0 {
-            os.write_uint32(12, self.FLADMNIKGEI)?;
-        }
         if self.EFDMLFGILKK != 0 {
-            os.write_uint32(14, self.EFDMLFGILKK)?;
+            os.write_uint32(11, self.EFDMLFGILKK)?;
         }
         if self.DGLIOIEKGNP != 0 {
-            os.write_uint32(15, self.DGLIOIEKGNP)?;
+            os.write_uint32(12, self.DGLIOIEKGNP)?;
+        }
+        if self.DGHEPBKLKDP != 0 {
+            os.write_uint32(14, self.DGHEPBKLKDP)?;
+        }
+        if self.JDLKMDFFMGP != 0 {
+            os.write_uint32(15, self.JDLKMDFFMGP)?;
+        }
+        os.write_repeated_packed_uint32(26, &self.BDGMPDLBDGN)?;
+        if self.CMDDPMHCALK != 0 {
+            os.write_int32(635, self.CMDDPMHCALK)?;
         }
         if let Some(v) = self.BOPGHOPCFHF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(56, v, os)?;
-        }
-        if self.IHCAMLMFAOH != false {
-            os.write_bool(100, self.IHCAMLMFAOH)?;
-        }
-        if let Some(v) = self.OBLADGDFCCN.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(397, v, os)?;
-        }
-        if self.CMDDPMHCALK != 0 {
-            os.write_int32(1154, self.CMDDPMHCALK)?;
+            ::protobuf::rt::write_message_field_with_cached_size(837, v, os)?;
         }
         if let Some(v) = self.GMDKBGODBCB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1197, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(926, v, os)?;
         }
-        os.write_repeated_packed_uint32(1960, &self.BDGMPDLBDGN)?;
+        if self.IHCAMLMFAOH != false {
+            os.write_bool(1124, self.IHCAMLMFAOH)?;
+        }
+        if let Some(v) = self.OBLADGDFCCN.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1604, v, os)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -358,43 +358,43 @@ impl ::protobuf::Message for KFACLOGFNJF {
     }
 
     fn clear(&mut self) {
+        self.FLADMNIKGEI = 0;
         self.OACDALINONI = ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceStatus::ChessRogueDiceStatus::ChessRogueDiceStatus_ChessRogueDiceIdle);
-        self.JDLKMDFFMGP = 0;
         self.BMLMHPPLDDE = 0;
-        self.DGHEPBKLKDP = 0;
+        self.CEBDDDJMJIJ = ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceType::ChessRogueDiceType::ChessRogueDiceType_ChessRogueDiceFixed);
         self.BGDHHJLICFA = false;
         self.ONCIOGBKPPI = 0;
-        self.CEBDDDJMJIJ = ::protobuf::EnumOrUnknown::new(super::ChessRogueDiceType::ChessRogueDiceType::ChessRogueDiceType_ChessRogueDiceFixed);
-        self.FLADMNIKGEI = 0;
         self.EFDMLFGILKK = 0;
         self.DGLIOIEKGNP = 0;
+        self.DGHEPBKLKDP = 0;
+        self.JDLKMDFFMGP = 0;
+        self.BDGMPDLBDGN.clear();
+        self.CMDDPMHCALK = 0;
         self.BOPGHOPCFHF.clear();
+        self.GMDKBGODBCB.clear();
         self.IHCAMLMFAOH = false;
         self.OBLADGDFCCN.clear();
-        self.CMDDPMHCALK = 0;
-        self.GMDKBGODBCB.clear();
-        self.BDGMPDLBDGN.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static KFACLOGFNJF {
         static instance: KFACLOGFNJF = KFACLOGFNJF {
+            FLADMNIKGEI: 0,
             OACDALINONI: ::protobuf::EnumOrUnknown::from_i32(0),
-            JDLKMDFFMGP: 0,
             BMLMHPPLDDE: 0,
-            DGHEPBKLKDP: 0,
+            CEBDDDJMJIJ: ::protobuf::EnumOrUnknown::from_i32(0),
             BGDHHJLICFA: false,
             ONCIOGBKPPI: 0,
-            CEBDDDJMJIJ: ::protobuf::EnumOrUnknown::from_i32(0),
-            FLADMNIKGEI: 0,
             EFDMLFGILKK: 0,
             DGLIOIEKGNP: 0,
+            DGHEPBKLKDP: 0,
+            JDLKMDFFMGP: 0,
+            BDGMPDLBDGN: ::std::vec::Vec::new(),
+            CMDDPMHCALK: 0,
             BOPGHOPCFHF: ::protobuf::MessageField::none(),
+            GMDKBGODBCB: ::protobuf::MessageField::none(),
             IHCAMLMFAOH: false,
             OBLADGDFCCN: ::protobuf::MessageField::none(),
-            CMDDPMHCALK: 0,
-            GMDKBGODBCB: ::protobuf::MessageField::none(),
-            BDGMPDLBDGN: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -421,22 +421,22 @@ impl ::protobuf::reflect::ProtobufValue for KFACLOGFNJF {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KFACLOGFNJF.proto\x1a\x11BMCNDLNONMO.proto\x1a\x1aChessRogueDiceSt\
     atus.proto\x1a\x18ChessRogueDiceType.proto\x1a\x11HGCIAPKELAF.proto\x1a\
-    \x11LMNCBIDKHLF.proto\"\x87\x05\n\x0bKFACLOGFNJF\x127\n\x0bOACDALINONI\
-    \x18\x01\x20\x01(\x0e2\x15.ChessRogueDiceStatusR\x0bOACDALINONI\x12\x20\
-    \n\x0bJDLKMDFFMGP\x18\x02\x20\x01(\rR\x0bJDLKMDFFMGP\x12\x20\n\x0bBMLMHP\
-    PLDDE\x18\x04\x20\x01(\rR\x0bBMLMHPPLDDE\x12\x20\n\x0bDGHEPBKLKDP\x18\
-    \x06\x20\x01(\rR\x0bDGHEPBKLKDP\x12\x20\n\x0bBGDHHJLICFA\x18\x07\x20\x01\
-    (\x08R\x0bBGDHHJLICFA\x12\x20\n\x0bONCIOGBKPPI\x18\t\x20\x01(\rR\x0bONCI\
-    OGBKPPI\x125\n\x0bCEBDDDJMJIJ\x18\x0b\x20\x01(\x0e2\x13.ChessRogueDiceTy\
-    peR\x0bCEBDDDJMJIJ\x12\x20\n\x0bFLADMNIKGEI\x18\x0c\x20\x01(\rR\x0bFLADM\
-    NIKGEI\x12\x20\n\x0bEFDMLFGILKK\x18\x0e\x20\x01(\rR\x0bEFDMLFGILKK\x12\
-    \x20\n\x0bDGLIOIEKGNP\x18\x0f\x20\x01(\rR\x0bDGLIOIEKGNP\x12.\n\x0bBOPGH\
-    OPCFHF\x188\x20\x01(\x0b2\x0c.LMNCBIDKHLFR\x0bBOPGHOPCFHF\x12\x20\n\x0bI\
-    HCAMLMFAOH\x18d\x20\x01(\x08R\x0bIHCAMLMFAOH\x12/\n\x0bOBLADGDFCCN\x18\
-    \x8d\x03\x20\x01(\x0b2\x0c.BMCNDLNONMOR\x0bOBLADGDFCCN\x12!\n\x0bCMDDPMH\
-    CALK\x18\x82\t\x20\x01(\x05R\x0bCMDDPMHCALK\x12/\n\x0bGMDKBGODBCB\x18\
-    \xad\t\x20\x01(\x0b2\x0c.HGCIAPKELAFR\x0bGMDKBGODBCB\x12!\n\x0bBDGMPDLBD\
-    GN\x18\xa8\x0f\x20\x03(\rR\x0bBDGMPDLBDGNb\x06proto3\
+    \x11LMNCBIDKHLF.proto\"\x88\x05\n\x0bKFACLOGFNJF\x12\x20\n\x0bFLADMNIKGE\
+    I\x18\x01\x20\x01(\rR\x0bFLADMNIKGEI\x127\n\x0bOACDALINONI\x18\x03\x20\
+    \x01(\x0e2\x15.ChessRogueDiceStatusR\x0bOACDALINONI\x12\x20\n\x0bBMLMHPP\
+    LDDE\x18\x06\x20\x01(\rR\x0bBMLMHPPLDDE\x125\n\x0bCEBDDDJMJIJ\x18\x07\
+    \x20\x01(\x0e2\x13.ChessRogueDiceTypeR\x0bCEBDDDJMJIJ\x12\x20\n\x0bBGDHH\
+    JLICFA\x18\x08\x20\x01(\x08R\x0bBGDHHJLICFA\x12\x20\n\x0bONCIOGBKPPI\x18\
+    \t\x20\x01(\rR\x0bONCIOGBKPPI\x12\x20\n\x0bEFDMLFGILKK\x18\x0b\x20\x01(\
+    \rR\x0bEFDMLFGILKK\x12\x20\n\x0bDGLIOIEKGNP\x18\x0c\x20\x01(\rR\x0bDGLIO\
+    IEKGNP\x12\x20\n\x0bDGHEPBKLKDP\x18\x0e\x20\x01(\rR\x0bDGHEPBKLKDP\x12\
+    \x20\n\x0bJDLKMDFFMGP\x18\x0f\x20\x01(\rR\x0bJDLKMDFFMGP\x12\x20\n\x0bBD\
+    GMPDLBDGN\x18\x1a\x20\x03(\rR\x0bBDGMPDLBDGN\x12!\n\x0bCMDDPMHCALK\x18\
+    \xfb\x04\x20\x01(\x05R\x0bCMDDPMHCALK\x12/\n\x0bBOPGHOPCFHF\x18\xc5\x06\
+    \x20\x01(\x0b2\x0c.LMNCBIDKHLFR\x0bBOPGHOPCFHF\x12/\n\x0bGMDKBGODBCB\x18\
+    \x9e\x07\x20\x01(\x0b2\x0c.HGCIAPKELAFR\x0bGMDKBGODBCB\x12!\n\x0bIHCAMLM\
+    FAOH\x18\xe4\x08\x20\x01(\x08R\x0bIHCAMLMFAOH\x12/\n\x0bOBLADGDFCCN\x18\
+    \xc4\x0c\x20\x01(\x0b2\x0c.BMCNDLNONMOR\x0bOBLADGDFCCNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

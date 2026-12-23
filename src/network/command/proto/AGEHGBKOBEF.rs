@@ -79,10 +79,10 @@ impl ::protobuf::Message for AGEHGBKOBEF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10946 => {
+                1354 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CFDIKLBINHK)?;
                 },
-                15522 => {
+                3162 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.LFLCDNGALME)?;
                 },
                 tag => {
@@ -112,10 +112,10 @@ impl ::protobuf::Message for AGEHGBKOBEF {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.CFDIKLBINHK.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1368, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(169, v, os)?;
         }
         if let Some(v) = self.LFLCDNGALME.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1940, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(395, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -168,9 +168,9 @@ impl ::protobuf::reflect::ProtobufValue for AGEHGBKOBEF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11AGEHGBKOBEF.proto\x1a\x11EDOIEMCFFCA.proto\x1a\x11HNKAOFDGLIE.prot\
-    o\"o\n\x0bAGEHGBKOBEF\x12/\n\x0bCFDIKLBINHK\x18\xd8\n\x20\x01(\x0b2\x0c.\
-    HNKAOFDGLIER\x0bCFDIKLBINHK\x12/\n\x0bLFLCDNGALME\x18\x94\x0f\x20\x01(\
-    \x0b2\x0c.EDOIEMCFFCAR\x0bLFLCDNGALMEb\x06proto3\
+    o\"o\n\x0bAGEHGBKOBEF\x12/\n\x0bCFDIKLBINHK\x18\xa9\x01\x20\x01(\x0b2\
+    \x0c.HNKAOFDGLIER\x0bCFDIKLBINHK\x12/\n\x0bLFLCDNGALME\x18\x8b\x03\x20\
+    \x01(\x0b2\x0c.EDOIEMCFFCAR\x0bLFLCDNGALMEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

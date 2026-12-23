@@ -45,81 +45,7 @@ impl JPGKBLDLADF {
         ::std::default::Default::default()
     }
 
-    // .GEPAFBJBGBH KBBOAJPMNCN = 3;
-
-    pub fn KBBOAJPMNCN(&self) -> &super::GEPAFBJBGBH::GEPAFBJBGBH {
-        match self.MNLCHEJKDHO {
-            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(ref v)) => v,
-            _ => <super::GEPAFBJBGBH::GEPAFBJBGBH as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_KBBOAJPMNCN(&mut self) {
-        self.MNLCHEJKDHO = ::std::option::Option::None;
-    }
-
-    pub fn has_KBBOAJPMNCN(&self) -> bool {
-        match self.MNLCHEJKDHO {
-            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_KBBOAJPMNCN(&mut self, v: super::GEPAFBJBGBH::GEPAFBJBGBH) {
-        self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_KBBOAJPMNCN(&mut self) -> &mut super::GEPAFBJBGBH::GEPAFBJBGBH {
-        if let ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(_)) = self.MNLCHEJKDHO {
-        } else {
-            self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(super::GEPAFBJBGBH::GEPAFBJBGBH::new()));
-        }
-        match self.MNLCHEJKDHO {
-            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_KBBOAJPMNCN(&mut self) -> super::GEPAFBJBGBH::GEPAFBJBGBH {
-        if self.has_KBBOAJPMNCN() {
-            match self.MNLCHEJKDHO.take() {
-                ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::GEPAFBJBGBH::GEPAFBJBGBH::new()
-        }
-    }
-
-    // uint32 AOKPCNJJBAO = 10;
-
-    pub fn AOKPCNJJBAO(&self) -> u32 {
-        match self.MNLCHEJKDHO {
-            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_AOKPCNJJBAO(&mut self) {
-        self.MNLCHEJKDHO = ::std::option::Option::None;
-    }
-
-    pub fn has_AOKPCNJJBAO(&self) -> bool {
-        match self.MNLCHEJKDHO {
-            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_AOKPCNJJBAO(&mut self, v: u32) {
-        self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(v))
-    }
-
-    // uint32 CEPEHNEOIOH = 11;
+    // uint32 CEPEHNEOIOH = 1;
 
     pub fn CEPEHNEOIOH(&self) -> u32 {
         match self.MNLCHEJKDHO {
@@ -144,15 +70,88 @@ impl JPGKBLDLADF {
         self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::CEPEHNEOIOH(v))
     }
 
+    // uint32 AOKPCNJJBAO = 4;
+
+    pub fn AOKPCNJJBAO(&self) -> u32 {
+        match self.MNLCHEJKDHO {
+            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_AOKPCNJJBAO(&mut self) {
+        self.MNLCHEJKDHO = ::std::option::Option::None;
+    }
+
+    pub fn has_AOKPCNJJBAO(&self) -> bool {
+        match self.MNLCHEJKDHO {
+            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_AOKPCNJJBAO(&mut self, v: u32) {
+        self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(v))
+    }
+
+    // .GridFightCurrentTask KBBOAJPMNCN = 6;
+
+    pub fn KBBOAJPMNCN(&self) -> &super::GridFightCurrentTask::GridFightCurrentTask {
+        match self.MNLCHEJKDHO {
+            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(ref v)) => v,
+            _ => <super::GridFightCurrentTask::GridFightCurrentTask as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_KBBOAJPMNCN(&mut self) {
+        self.MNLCHEJKDHO = ::std::option::Option::None;
+    }
+
+    pub fn has_KBBOAJPMNCN(&self) -> bool {
+        match self.MNLCHEJKDHO {
+            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_KBBOAJPMNCN(&mut self, v: super::GridFightCurrentTask::GridFightCurrentTask) {
+        self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_KBBOAJPMNCN(&mut self) -> &mut super::GridFightCurrentTask::GridFightCurrentTask {
+        if let ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(_)) = self.MNLCHEJKDHO {
+        } else {
+            self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(super::GridFightCurrentTask::GridFightCurrentTask::new()));
+        }
+        match self.MNLCHEJKDHO {
+            ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_KBBOAJPMNCN(&mut self) -> super::GridFightCurrentTask::GridFightCurrentTask {
+        if self.has_KBBOAJPMNCN() {
+            match self.MNLCHEJKDHO.take() {
+                ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::GridFightCurrentTask::GridFightCurrentTask::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GEPAFBJBGBH::GEPAFBJBGBH>(
-            "KBBOAJPMNCN",
-            JPGKBLDLADF::has_KBBOAJPMNCN,
-            JPGKBLDLADF::KBBOAJPMNCN,
-            JPGKBLDLADF::mut_KBBOAJPMNCN,
-            JPGKBLDLADF::set_KBBOAJPMNCN,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "CEPEHNEOIOH",
+            JPGKBLDLADF::has_CEPEHNEOIOH,
+            JPGKBLDLADF::CEPEHNEOIOH,
+            JPGKBLDLADF::set_CEPEHNEOIOH,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "AOKPCNJJBAO",
@@ -160,11 +159,12 @@ impl JPGKBLDLADF {
             JPGKBLDLADF::AOKPCNJJBAO,
             JPGKBLDLADF::set_AOKPCNJJBAO,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "CEPEHNEOIOH",
-            JPGKBLDLADF::has_CEPEHNEOIOH,
-            JPGKBLDLADF::CEPEHNEOIOH,
-            JPGKBLDLADF::set_CEPEHNEOIOH,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GridFightCurrentTask::GridFightCurrentTask>(
+            "KBBOAJPMNCN",
+            JPGKBLDLADF::has_KBBOAJPMNCN,
+            JPGKBLDLADF::KBBOAJPMNCN,
+            JPGKBLDLADF::mut_KBBOAJPMNCN,
+            JPGKBLDLADF::set_KBBOAJPMNCN,
         ));
         oneofs.push(jpgkbldladf::MNLCHEJKDHO::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JPGKBLDLADF>(
@@ -185,14 +185,14 @@ impl ::protobuf::Message for JPGKBLDLADF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(is.read_message()?));
+                8 => {
+                    self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::CEPEHNEOIOH(is.read_uint32()?));
                 },
-                80 => {
+                32 => {
                     self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(is.read_uint32()?));
                 },
-                88 => {
-                    self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::CEPEHNEOIOH(is.read_uint32()?));
+                50 => {
+                    self.MNLCHEJKDHO = ::std::option::Option::Some(jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -208,15 +208,15 @@ impl ::protobuf::Message for JPGKBLDLADF {
         let mut my_size = 0;
         if let ::std::option::Option::Some(ref v) = self.MNLCHEJKDHO {
             match v {
+                &jpgkbldladf::MNLCHEJKDHO::CEPEHNEOIOH(v) => {
+                    my_size += ::protobuf::rt::uint32_size(1, v);
+                },
+                &jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(v) => {
+                    my_size += ::protobuf::rt::uint32_size(4, v);
+                },
                 &jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(v) => {
-                    my_size += ::protobuf::rt::uint32_size(10, v);
-                },
-                &jpgkbldladf::MNLCHEJKDHO::CEPEHNEOIOH(v) => {
-                    my_size += ::protobuf::rt::uint32_size(11, v);
                 },
             };
         }
@@ -228,14 +228,14 @@ impl ::protobuf::Message for JPGKBLDLADF {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let ::std::option::Option::Some(ref v) = self.MNLCHEJKDHO {
             match v {
-                &jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+                &jpgkbldladf::MNLCHEJKDHO::CEPEHNEOIOH(v) => {
+                    os.write_uint32(1, v)?;
                 },
                 &jpgkbldladf::MNLCHEJKDHO::AOKPCNJJBAO(v) => {
-                    os.write_uint32(10, v)?;
+                    os.write_uint32(4, v)?;
                 },
-                &jpgkbldladf::MNLCHEJKDHO::CEPEHNEOIOH(v) => {
-                    os.write_uint32(11, v)?;
+                &jpgkbldladf::MNLCHEJKDHO::KBBOAJPMNCN(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
                 },
             };
         }
@@ -295,12 +295,12 @@ pub mod jpgkbldladf {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:JPGKBLDLADF.MNLCHEJKDHO)
     pub enum MNLCHEJKDHO {
-        // @@protoc_insertion_point(oneof_field:JPGKBLDLADF.KBBOAJPMNCN)
-        KBBOAJPMNCN(super::super::GEPAFBJBGBH::GEPAFBJBGBH),
-        // @@protoc_insertion_point(oneof_field:JPGKBLDLADF.AOKPCNJJBAO)
-        AOKPCNJJBAO(u32),
         // @@protoc_insertion_point(oneof_field:JPGKBLDLADF.CEPEHNEOIOH)
         CEPEHNEOIOH(u32),
+        // @@protoc_insertion_point(oneof_field:JPGKBLDLADF.AOKPCNJJBAO)
+        AOKPCNJJBAO(u32),
+        // @@protoc_insertion_point(oneof_field:JPGKBLDLADF.KBBOAJPMNCN)
+        KBBOAJPMNCN(super::super::GridFightCurrentTask::GridFightCurrentTask),
     }
 
     impl ::protobuf::Oneof for MNLCHEJKDHO {
@@ -321,11 +321,11 @@ pub mod jpgkbldladf {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11JPGKBLDLADF.proto\x1a\x11GEPAFBJBGBH.proto\"\x96\x01\n\x0bJPGKBLDL\
-    ADF\x120\n\x0bKBBOAJPMNCN\x18\x03\x20\x01(\x0b2\x0c.GEPAFBJBGBHH\0R\x0bK\
-    BBOAJPMNCN\x12\"\n\x0bAOKPCNJJBAO\x18\n\x20\x01(\rH\0R\x0bAOKPCNJJBAO\
-    \x12\"\n\x0bCEPEHNEOIOH\x18\x0b\x20\x01(\rH\0R\x0bCEPEHNEOIOHB\r\n\x0bMN\
-    LCHEJKDHOb\x06proto3\
+    \n\x11JPGKBLDLADF.proto\x1a\x1aGridFightCurrentTask.proto\"\x9f\x01\n\
+    \x0bJPGKBLDLADF\x12\"\n\x0bCEPEHNEOIOH\x18\x01\x20\x01(\rH\0R\x0bCEPEHNE\
+    OIOH\x12\"\n\x0bAOKPCNJJBAO\x18\x04\x20\x01(\rH\0R\x0bAOKPCNJJBAO\x129\n\
+    \x0bKBBOAJPMNCN\x18\x06\x20\x01(\x0b2\x15.GridFightCurrentTaskH\0R\x0bKB\
+    BOAJPMNCNB\r\n\x0bMNLCHEJKDHOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -343,7 +343,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::GEPAFBJBGBH::file_descriptor().clone());
+            deps.push(super::GridFightCurrentTask::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(JPGKBLDLADF::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

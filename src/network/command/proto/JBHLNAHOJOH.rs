@@ -86,13 +86,13 @@ impl ::protobuf::Message for JBHLNAHOJOH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                8 => {
                     self.uid = is.read_uint32()?;
                 },
-                64 => {
+                56 => {
                     self.FOGJIBONACG = is.read_uint32()?;
                 },
-                88 => {
+                64 => {
                     self.JNBEGEOPGFJ = is.read_uint32()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for JBHLNAHOJOH {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.uid != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.uid);
+            my_size += ::protobuf::rt::uint32_size(1, self.uid);
         }
         if self.FOGJIBONACG != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.FOGJIBONACG);
+            my_size += ::protobuf::rt::uint32_size(7, self.FOGJIBONACG);
         }
         if self.JNBEGEOPGFJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.JNBEGEOPGFJ);
+            my_size += ::protobuf::rt::uint32_size(8, self.JNBEGEOPGFJ);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for JBHLNAHOJOH {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.uid != 0 {
-            os.write_uint32(3, self.uid)?;
+            os.write_uint32(1, self.uid)?;
         }
         if self.FOGJIBONACG != 0 {
-            os.write_uint32(8, self.FOGJIBONACG)?;
+            os.write_uint32(7, self.FOGJIBONACG)?;
         }
         if self.JNBEGEOPGFJ != 0 {
-            os.write_uint32(11, self.JNBEGEOPGFJ)?;
+            os.write_uint32(8, self.JNBEGEOPGFJ)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for JBHLNAHOJOH {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11JBHLNAHOJOH.proto\"c\n\x0bJBHLNAHOJOH\x12\x10\n\x03uid\x18\x03\x20\
-    \x01(\rR\x03uid\x12\x20\n\x0bFOGJIBONACG\x18\x08\x20\x01(\rR\x0bFOGJIBON\
-    ACG\x12\x20\n\x0bJNBEGEOPGFJ\x18\x0b\x20\x01(\rR\x0bJNBEGEOPGFJb\x06prot\
+    \n\x11JBHLNAHOJOH.proto\"c\n\x0bJBHLNAHOJOH\x12\x10\n\x03uid\x18\x01\x20\
+    \x01(\rR\x03uid\x12\x20\n\x0bFOGJIBONACG\x18\x07\x20\x01(\rR\x0bFOGJIBON\
+    ACG\x12\x20\n\x0bJNBEGEOPGFJ\x18\x08\x20\x01(\rR\x0bJNBEGEOPGFJb\x06prot\
     o3\
 ";
 

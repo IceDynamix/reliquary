@@ -30,10 +30,10 @@ pub struct HCHNKKNDJCN {
     // message fields
     // @@protoc_insertion_point(field:HCHNKKNDJCN.KPJHKDOMEMJ)
     pub KPJHKDOMEMJ: u32,
-    // @@protoc_insertion_point(field:HCHNKKNDJCN.DKPKFELCMIC)
-    pub DKPKFELCMIC: u32,
-    // @@protoc_insertion_point(field:HCHNKKNDJCN.CFNNMOCBBFM)
-    pub CFNNMOCBBFM: ::std::vec::Vec<super::LBBGLAHFJKN::LBBGLAHFJKN>,
+    // @@protoc_insertion_point(field:HCHNKKNDJCN.mood)
+    pub mood: u32,
+    // @@protoc_insertion_point(field:HCHNKKNDJCN.status_list)
+    pub status_list: ::std::vec::Vec<super::LBBGLAHFJKN::LBBGLAHFJKN>,
     // special fields
     // @@protoc_insertion_point(special_field:HCHNKKNDJCN.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl HCHNKKNDJCN {
             |m: &mut HCHNKKNDJCN| { &mut m.KPJHKDOMEMJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DKPKFELCMIC",
-            |m: &HCHNKKNDJCN| { &m.DKPKFELCMIC },
-            |m: &mut HCHNKKNDJCN| { &mut m.DKPKFELCMIC },
+            "mood",
+            |m: &HCHNKKNDJCN| { &m.mood },
+            |m: &mut HCHNKKNDJCN| { &mut m.mood },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "CFNNMOCBBFM",
-            |m: &HCHNKKNDJCN| { &m.CFNNMOCBBFM },
-            |m: &mut HCHNKKNDJCN| { &mut m.CFNNMOCBBFM },
+            "status_list",
+            |m: &HCHNKKNDJCN| { &m.status_list },
+            |m: &mut HCHNKKNDJCN| { &mut m.status_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HCHNKKNDJCN>(
             "HCHNKKNDJCN",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for HCHNKKNDJCN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                8 => {
                     self.KPJHKDOMEMJ = is.read_uint32()?;
                 },
-                72 => {
-                    self.DKPKFELCMIC = is.read_uint32()?;
+                48 => {
+                    self.mood = is.read_uint32()?;
                 },
-                82 => {
-                    self.CFNNMOCBBFM.push(is.read_message()?);
+                66 => {
+                    self.status_list.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,12 +108,12 @@ impl ::protobuf::Message for HCHNKKNDJCN {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.KPJHKDOMEMJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.KPJHKDOMEMJ);
+            my_size += ::protobuf::rt::uint32_size(1, self.KPJHKDOMEMJ);
         }
-        if self.DKPKFELCMIC != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.DKPKFELCMIC);
+        if self.mood != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.mood);
         }
-        for value in &self.CFNNMOCBBFM {
+        for value in &self.status_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -124,13 +124,13 @@ impl ::protobuf::Message for HCHNKKNDJCN {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.KPJHKDOMEMJ != 0 {
-            os.write_uint32(2, self.KPJHKDOMEMJ)?;
+            os.write_uint32(1, self.KPJHKDOMEMJ)?;
         }
-        if self.DKPKFELCMIC != 0 {
-            os.write_uint32(9, self.DKPKFELCMIC)?;
+        if self.mood != 0 {
+            os.write_uint32(6, self.mood)?;
         }
-        for v in &self.CFNNMOCBBFM {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        for v in &self.status_list {
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,16 +150,16 @@ impl ::protobuf::Message for HCHNKKNDJCN {
 
     fn clear(&mut self) {
         self.KPJHKDOMEMJ = 0;
-        self.DKPKFELCMIC = 0;
-        self.CFNNMOCBBFM.clear();
+        self.mood = 0;
+        self.status_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HCHNKKNDJCN {
         static instance: HCHNKKNDJCN = HCHNKKNDJCN {
             KPJHKDOMEMJ: 0,
-            DKPKFELCMIC: 0,
-            CFNNMOCBBFM: ::std::vec::Vec::new(),
+            mood: 0,
+            status_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,10 +184,10 @@ impl ::protobuf::reflect::ProtobufValue for HCHNKKNDJCN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HCHNKKNDJCN.proto\x1a\x11LBBGLAHFJKN.proto\"\x81\x01\n\x0bHCHNKKND\
-    JCN\x12\x20\n\x0bKPJHKDOMEMJ\x18\x02\x20\x01(\rR\x0bKPJHKDOMEMJ\x12\x20\
-    \n\x0bDKPKFELCMIC\x18\t\x20\x01(\rR\x0bDKPKFELCMIC\x12.\n\x0bCFNNMOCBBFM\
-    \x18\n\x20\x03(\x0b2\x0c.LBBGLAHFJKNR\x0bCFNNMOCBBFMb\x06proto3\
+    \n\x11HCHNKKNDJCN.proto\x1a\x11LBBGLAHFJKN.proto\"r\n\x0bHCHNKKNDJCN\x12\
+    \x20\n\x0bKPJHKDOMEMJ\x18\x01\x20\x01(\rR\x0bKPJHKDOMEMJ\x12\x12\n\x04mo\
+    od\x18\x06\x20\x01(\rR\x04mood\x12-\n\x0bstatus_list\x18\x08\x20\x03(\
+    \x0b2\x0c.LBBGLAHFJKNR\nstatusListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

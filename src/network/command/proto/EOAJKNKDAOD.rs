@@ -79,10 +79,10 @@ impl ::protobuf::Message for EOAJKNKDAOD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                42 => {
                     self.DJNDMMIKFHN.push(is.read_message()?);
                 },
-                112 => {
+                56 => {
                     self.group_id = is.read_uint32()?;
                 },
                 tag => {
@@ -102,7 +102,7 @@ impl ::protobuf::Message for EOAJKNKDAOD {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.group_id);
+            my_size += ::protobuf::rt::uint32_size(7, self.group_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -111,10 +111,10 @@ impl ::protobuf::Message for EOAJKNKDAOD {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.DJNDMMIKFHN {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         };
         if self.group_id != 0 {
-            os.write_uint32(14, self.group_id)?;
+            os.write_uint32(7, self.group_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for EOAJKNKDAOD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EOAJKNKDAOD.proto\x1a\x11HBFODNLIBFI.proto\"X\n\x0bEOAJKNKDAOD\x12\
-    .\n\x0bDJNDMMIKFHN\x18\x01\x20\x03(\x0b2\x0c.HBFODNLIBFIR\x0bDJNDMMIKFHN\
-    \x12\x19\n\x08group_id\x18\x0e\x20\x01(\rR\x07groupIdb\x06proto3\
+    .\n\x0bDJNDMMIKFHN\x18\x05\x20\x03(\x0b2\x0c.HBFODNLIBFIR\x0bDJNDMMIKFHN\
+    \x12\x19\n\x08group_id\x18\x07\x20\x01(\rR\x07groupIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

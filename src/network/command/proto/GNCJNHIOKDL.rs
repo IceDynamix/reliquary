@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GNCJNHIOKDL {
     // message fields
-    // @@protoc_insertion_point(field:GNCJNHIOKDL.CKHCLKOALKE)
-    pub CKHCLKOALKE: u32,
     // @@protoc_insertion_point(field:GNCJNHIOKDL.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:GNCJNHIOKDL.CKHCLKOALKE)
+    pub CKHCLKOALKE: u32,
     // message oneof groups
     pub PGNIENCDODA: ::std::option::Option<gncjnhiokdl::PGNIENCDODA>,
     // special fields
@@ -48,6 +48,31 @@ impl<'a> ::std::default::Default for &'a GNCJNHIOKDL {
 impl GNCJNHIOKDL {
     pub fn new() -> GNCJNHIOKDL {
         ::std::default::Default::default()
+    }
+
+    // uint32 NDEDLLMEFBJ = 1;
+
+    pub fn NDEDLLMEFBJ(&self) -> u32 {
+        match self.PGNIENCDODA {
+            ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_NDEDLLMEFBJ(&mut self) {
+        self.PGNIENCDODA = ::std::option::Option::None;
+    }
+
+    pub fn has_NDEDLLMEFBJ(&self) -> bool {
+        match self.PGNIENCDODA {
+            ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_NDEDLLMEFBJ(&mut self, v: u32) {
+        self.PGNIENCDODA = ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v))
     }
 
     // uint32 ECHFGJHHGOG = 2;
@@ -75,7 +100,7 @@ impl GNCJNHIOKDL {
         self.PGNIENCDODA = ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::ECHFGJHHGOG(v))
     }
 
-    // .KVP CJKEIMBCMEP = 12;
+    // .KVP CJKEIMBCMEP = 13;
 
     pub fn CJKEIMBCMEP(&self) -> &super::KVP::KVP {
         match self.PGNIENCDODA {
@@ -124,43 +149,14 @@ impl GNCJNHIOKDL {
         }
     }
 
-    // uint32 NDEDLLMEFBJ = 13;
-
-    pub fn NDEDLLMEFBJ(&self) -> u32 {
-        match self.PGNIENCDODA {
-            ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_NDEDLLMEFBJ(&mut self) {
-        self.PGNIENCDODA = ::std::option::Option::None;
-    }
-
-    pub fn has_NDEDLLMEFBJ(&self) -> bool {
-        match self.PGNIENCDODA {
-            ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_NDEDLLMEFBJ(&mut self, v: u32) {
-        self.PGNIENCDODA = ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v))
-    }
-
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CKHCLKOALKE",
-            |m: &GNCJNHIOKDL| { &m.CKHCLKOALKE },
-            |m: &mut GNCJNHIOKDL| { &mut m.CKHCLKOALKE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GNCJNHIOKDL| { &m.retcode },
-            |m: &mut GNCJNHIOKDL| { &mut m.retcode },
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "NDEDLLMEFBJ",
+            GNCJNHIOKDL::has_NDEDLLMEFBJ,
+            GNCJNHIOKDL::NDEDLLMEFBJ,
+            GNCJNHIOKDL::set_NDEDLLMEFBJ,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "ECHFGJHHGOG",
@@ -175,11 +171,15 @@ impl GNCJNHIOKDL {
             GNCJNHIOKDL::mut_CJKEIMBCMEP,
             GNCJNHIOKDL::set_CJKEIMBCMEP,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "NDEDLLMEFBJ",
-            GNCJNHIOKDL::has_NDEDLLMEFBJ,
-            GNCJNHIOKDL::NDEDLLMEFBJ,
-            GNCJNHIOKDL::set_NDEDLLMEFBJ,
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GNCJNHIOKDL| { &m.retcode },
+            |m: &mut GNCJNHIOKDL| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CKHCLKOALKE",
+            |m: &GNCJNHIOKDL| { &m.CKHCLKOALKE },
+            |m: &mut GNCJNHIOKDL| { &mut m.CKHCLKOALKE },
         ));
         oneofs.push(gncjnhiokdl::PGNIENCDODA::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GNCJNHIOKDL>(
@@ -200,20 +200,20 @@ impl ::protobuf::Message for GNCJNHIOKDL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.CKHCLKOALKE = is.read_uint32()?;
-                },
-                64 => {
-                    self.retcode = is.read_uint32()?;
+                8 => {
+                    self.PGNIENCDODA = ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(is.read_uint32()?));
                 },
                 16 => {
                     self.PGNIENCDODA = ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::ECHFGJHHGOG(is.read_uint32()?));
                 },
-                98 => {
+                106 => {
                     self.PGNIENCDODA = ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::CJKEIMBCMEP(is.read_message()?));
                 },
-                104 => {
-                    self.PGNIENCDODA = ::std::option::Option::Some(gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(is.read_uint32()?));
+                32 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                56 => {
+                    self.CKHCLKOALKE = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -227,23 +227,23 @@ impl ::protobuf::Message for GNCJNHIOKDL {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CKHCLKOALKE != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.CKHCLKOALKE);
-        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
+        }
+        if self.CKHCLKOALKE != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.CKHCLKOALKE);
         }
         if let ::std::option::Option::Some(ref v) = self.PGNIENCDODA {
             match v {
+                &gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v) => {
+                    my_size += ::protobuf::rt::uint32_size(1, v);
+                },
                 &gncjnhiokdl::PGNIENCDODA::ECHFGJHHGOG(v) => {
                     my_size += ::protobuf::rt::uint32_size(2, v);
                 },
                 &gncjnhiokdl::PGNIENCDODA::CJKEIMBCMEP(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v) => {
-                    my_size += ::protobuf::rt::uint32_size(13, v);
                 },
             };
         }
@@ -253,22 +253,22 @@ impl ::protobuf::Message for GNCJNHIOKDL {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CKHCLKOALKE != 0 {
-            os.write_uint32(5, self.CKHCLKOALKE)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(8, self.retcode)?;
+            os.write_uint32(4, self.retcode)?;
+        }
+        if self.CKHCLKOALKE != 0 {
+            os.write_uint32(7, self.CKHCLKOALKE)?;
         }
         if let ::std::option::Option::Some(ref v) = self.PGNIENCDODA {
             match v {
+                &gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v) => {
+                    os.write_uint32(1, v)?;
+                },
                 &gncjnhiokdl::PGNIENCDODA::ECHFGJHHGOG(v) => {
                     os.write_uint32(2, v)?;
                 },
                 &gncjnhiokdl::PGNIENCDODA::CJKEIMBCMEP(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
-                },
-                &gncjnhiokdl::PGNIENCDODA::NDEDLLMEFBJ(v) => {
-                    os.write_uint32(13, v)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
             };
         }
@@ -289,18 +289,18 @@ impl ::protobuf::Message for GNCJNHIOKDL {
     }
 
     fn clear(&mut self) {
-        self.CKHCLKOALKE = 0;
+        self.PGNIENCDODA = ::std::option::Option::None;
+        self.PGNIENCDODA = ::std::option::Option::None;
+        self.PGNIENCDODA = ::std::option::Option::None;
         self.retcode = 0;
-        self.PGNIENCDODA = ::std::option::Option::None;
-        self.PGNIENCDODA = ::std::option::Option::None;
-        self.PGNIENCDODA = ::std::option::Option::None;
+        self.CKHCLKOALKE = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GNCJNHIOKDL {
         static instance: GNCJNHIOKDL = GNCJNHIOKDL {
-            CKHCLKOALKE: 0,
             retcode: 0,
+            CKHCLKOALKE: 0,
             PGNIENCDODA: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -332,12 +332,12 @@ pub mod gncjnhiokdl {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:GNCJNHIOKDL.PGNIENCDODA)
     pub enum PGNIENCDODA {
+        // @@protoc_insertion_point(oneof_field:GNCJNHIOKDL.NDEDLLMEFBJ)
+        NDEDLLMEFBJ(u32),
         // @@protoc_insertion_point(oneof_field:GNCJNHIOKDL.ECHFGJHHGOG)
         ECHFGJHHGOG(u32),
         // @@protoc_insertion_point(oneof_field:GNCJNHIOKDL.CJKEIMBCMEP)
         CJKEIMBCMEP(super::super::KVP::KVP),
-        // @@protoc_insertion_point(oneof_field:GNCJNHIOKDL.NDEDLLMEFBJ)
-        NDEDLLMEFBJ(u32),
     }
 
     impl ::protobuf::Oneof for PGNIENCDODA {
@@ -358,12 +358,12 @@ pub mod gncjnhiokdl {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GNCJNHIOKDL.proto\x1a\tKVP.proto\"\xca\x01\n\x0bGNCJNHIOKDL\x12\
-    \x20\n\x0bCKHCLKOALKE\x18\x05\x20\x01(\rR\x0bCKHCLKOALKE\x12\x18\n\x07re\
-    tcode\x18\x08\x20\x01(\rR\x07retcode\x12\"\n\x0bECHFGJHHGOG\x18\x02\x20\
-    \x01(\rH\0R\x0bECHFGJHHGOG\x12(\n\x0bCJKEIMBCMEP\x18\x0c\x20\x01(\x0b2\
-    \x04.KVPH\0R\x0bCJKEIMBCMEP\x12\"\n\x0bNDEDLLMEFBJ\x18\r\x20\x01(\rH\0R\
-    \x0bNDEDLLMEFBJB\r\n\x0bPGNIENCDODAb\x06proto3\
+    \n\x11GNCJNHIOKDL.proto\x1a\tKVP.proto\"\xca\x01\n\x0bGNCJNHIOKDL\x12\"\
+    \n\x0bNDEDLLMEFBJ\x18\x01\x20\x01(\rH\0R\x0bNDEDLLMEFBJ\x12\"\n\x0bECHFG\
+    JHHGOG\x18\x02\x20\x01(\rH\0R\x0bECHFGJHHGOG\x12(\n\x0bCJKEIMBCMEP\x18\r\
+    \x20\x01(\x0b2\x04.KVPH\0R\x0bCJKEIMBCMEP\x12\x18\n\x07retcode\x18\x04\
+    \x20\x01(\rR\x07retcode\x12\x20\n\x0bCKHCLKOALKE\x18\x07\x20\x01(\rR\x0b\
+    CKHCLKOALKEB\r\n\x0bPGNIENCDODAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

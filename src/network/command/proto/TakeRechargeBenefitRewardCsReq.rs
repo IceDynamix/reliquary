@@ -30,6 +30,8 @@ pub struct TakeRechargeBenefitRewardCsReq {
     // message fields
     // @@protoc_insertion_point(field:TakeRechargeBenefitRewardCsReq.id)
     pub id: u32,
+    // @@protoc_insertion_point(field:TakeRechargeBenefitRewardCsReq.EIKKALADEHM)
+    pub EIKKALADEHM: ::std::vec::Vec<super::DOLMCHMNEIL::DOLMCHMNEIL>,
     // special fields
     // @@protoc_insertion_point(special_field:TakeRechargeBenefitRewardCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -47,12 +49,17 @@ impl TakeRechargeBenefitRewardCsReq {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(1);
+        let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "id",
             |m: &TakeRechargeBenefitRewardCsReq| { &m.id },
             |m: &mut TakeRechargeBenefitRewardCsReq| { &mut m.id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "EIKKALADEHM",
+            |m: &TakeRechargeBenefitRewardCsReq| { &m.EIKKALADEHM },
+            |m: &mut TakeRechargeBenefitRewardCsReq| { &mut m.EIKKALADEHM },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TakeRechargeBenefitRewardCsReq>(
             "TakeRechargeBenefitRewardCsReq",
@@ -72,8 +79,11 @@ impl ::protobuf::Message for TakeRechargeBenefitRewardCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                80 => {
                     self.id = is.read_uint32()?;
+                },
+                114 => {
+                    self.EIKKALADEHM.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -88,8 +98,12 @@ impl ::protobuf::Message for TakeRechargeBenefitRewardCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.id);
+            my_size += ::protobuf::rt::uint32_size(10, self.id);
         }
+        for value in &self.EIKKALADEHM {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -97,8 +111,11 @@ impl ::protobuf::Message for TakeRechargeBenefitRewardCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.id != 0 {
-            os.write_uint32(1, self.id)?;
+            os.write_uint32(10, self.id)?;
         }
+        for v in &self.EIKKALADEHM {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -117,12 +134,14 @@ impl ::protobuf::Message for TakeRechargeBenefitRewardCsReq {
 
     fn clear(&mut self) {
         self.id = 0;
+        self.EIKKALADEHM.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TakeRechargeBenefitRewardCsReq {
         static instance: TakeRechargeBenefitRewardCsReq = TakeRechargeBenefitRewardCsReq {
             id: 0,
+            EIKKALADEHM: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +166,10 @@ impl ::protobuf::reflect::ProtobufValue for TakeRechargeBenefitRewardCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n$TakeRechargeBenefitRewardCsReq.proto\"0\n\x1eTakeRechargeBenefitRewar\
-    dCsReq\x12\x0e\n\x02id\x18\x01\x20\x01(\rR\x02idb\x06proto3\
+    \n$TakeRechargeBenefitRewardCsReq.proto\x1a\x11DOLMCHMNEIL.proto\"`\n\
+    \x1eTakeRechargeBenefitRewardCsReq\x12\x0e\n\x02id\x18\n\x20\x01(\rR\x02\
+    id\x12.\n\x0bEIKKALADEHM\x18\x0e\x20\x03(\x0b2\x0c.DOLMCHMNEILR\x0bEIKKA\
+    LADEHMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -165,7 +186,8 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     static file_descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::FileDescriptor> = ::protobuf::rt::Lazy::new();
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
-            let mut deps = ::std::vec::Vec::with_capacity(0);
+            let mut deps = ::std::vec::Vec::with_capacity(1);
+            deps.push(super::DOLMCHMNEIL::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(TakeRechargeBenefitRewardCsReq::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

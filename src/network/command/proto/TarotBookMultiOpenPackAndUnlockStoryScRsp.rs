@@ -28,22 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TarotBookMultiOpenPackAndUnlockStoryScRsp {
     // message fields
-    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.LNOAAOAFJJE)
-    pub LNOAAOAFJJE: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.energy_info)
-    pub energy_info: u32,
-    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.BBEMIGELGJC)
-    pub BBEMIGELGJC: ::protobuf::MessageField<super::OHCFIOOIKND::OHCFIOOIKND>,
-    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.IJOJMJOMELA)
-    pub IJOJMJOMELA: ::std::collections::HashMap<u32, u32>,
-    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.IMNNLHCAKML)
-    pub IMNNLHCAKML: ::std::collections::HashMap<u32, u32>,
-    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.HBLKMBHGLNO)
-    pub HBLKMBHGLNO: u32,
     // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.LOCEBOCJGEC)
     pub LOCEBOCJGEC: u32,
+    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.energy_info)
+    pub energy_info: u32,
     // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.IJOJMJOMELA)
+    pub IJOJMJOMELA: ::std::collections::HashMap<u32, u32>,
+    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.LNOAAOAFJJE)
+    pub LNOAAOAFJJE: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.HBLKMBHGLNO)
+    pub HBLKMBHGLNO: u32,
+    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.IMNNLHCAKML)
+    pub IMNNLHCAKML: ::std::collections::HashMap<u32, u32>,
+    // @@protoc_insertion_point(field:TarotBookMultiOpenPackAndUnlockStoryScRsp.BBEMIGELGJC)
+    pub BBEMIGELGJC: ::protobuf::MessageField<super::OHCFIOOIKND::OHCFIOOIKND>,
     // special fields
     // @@protoc_insertion_point(special_field:TarotBookMultiOpenPackAndUnlockStoryScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,45 +63,45 @@ impl TarotBookMultiOpenPackAndUnlockStoryScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(8);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LNOAAOAFJJE",
-            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.LNOAAOAFJJE },
-            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.LNOAAOAFJJE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "energy_info",
-            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.energy_info },
-            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.energy_info },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OHCFIOOIKND::OHCFIOOIKND>(
-            "BBEMIGELGJC",
-            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.BBEMIGELGJC },
-            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.BBEMIGELGJC },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "IJOJMJOMELA",
-            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.IJOJMJOMELA },
-            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.IJOJMJOMELA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "IMNNLHCAKML",
-            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.IMNNLHCAKML },
-            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.IMNNLHCAKML },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HBLKMBHGLNO",
-            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.HBLKMBHGLNO },
-            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.HBLKMBHGLNO },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LOCEBOCJGEC",
             |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.LOCEBOCJGEC },
             |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.LOCEBOCJGEC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "energy_info",
+            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.energy_info },
+            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.energy_info },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.retcode },
             |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "IJOJMJOMELA",
+            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.IJOJMJOMELA },
+            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.IJOJMJOMELA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "LNOAAOAFJJE",
+            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.LNOAAOAFJJE },
+            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.LNOAAOAFJJE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HBLKMBHGLNO",
+            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.HBLKMBHGLNO },
+            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.HBLKMBHGLNO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "IMNNLHCAKML",
+            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.IMNNLHCAKML },
+            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.IMNNLHCAKML },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OHCFIOOIKND::OHCFIOOIKND>(
+            "BBEMIGELGJC",
+            |m: &TarotBookMultiOpenPackAndUnlockStoryScRsp| { &m.BBEMIGELGJC },
+            |m: &mut TarotBookMultiOpenPackAndUnlockStoryScRsp| { &mut m.BBEMIGELGJC },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TarotBookMultiOpenPackAndUnlockStoryScRsp>(
             "TarotBookMultiOpenPackAndUnlockStoryScRsp",
@@ -121,32 +121,14 @@ impl ::protobuf::Message for TarotBookMultiOpenPackAndUnlockStoryScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    is.read_repeated_packed_uint32_into(&mut self.LNOAAOAFJJE)?;
-                },
-                8 => {
-                    self.LNOAAOAFJJE.push(is.read_uint32()?);
-                },
                 16 => {
+                    self.LOCEBOCJGEC = is.read_uint32()?;
+                },
+                24 => {
                     self.energy_info = is.read_uint32()?;
                 },
-                34 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BBEMIGELGJC)?;
-                },
-                50 => {
-                    let len = is.read_raw_varint32()?;
-                    let old_limit = is.push_limit(len as u64)?;
-                    let mut key = ::std::default::Default::default();
-                    let mut value = ::std::default::Default::default();
-                    while let Some(tag) = is.read_raw_tag_or_eof()? {
-                        match tag {
-                            8 => key = is.read_uint32()?,
-                            16 => value = is.read_uint32()?,
-                            _ => ::protobuf::rt::skip_field_for_tag(tag, is)?,
-                        };
-                    }
-                    is.pop_limit(old_limit);
-                    self.IJOJMJOMELA.insert(key, value);
+                48 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 58 => {
                     let len = is.read_raw_varint32()?;
@@ -161,16 +143,34 @@ impl ::protobuf::Message for TarotBookMultiOpenPackAndUnlockStoryScRsp {
                         };
                     }
                     is.pop_limit(old_limit);
-                    self.IMNNLHCAKML.insert(key, value);
+                    self.IJOJMJOMELA.insert(key, value);
                 },
-                72 => {
+                66 => {
+                    is.read_repeated_packed_uint32_into(&mut self.LNOAAOAFJJE)?;
+                },
+                64 => {
+                    self.LNOAAOAFJJE.push(is.read_uint32()?);
+                },
+                88 => {
                     self.HBLKMBHGLNO = is.read_uint32()?;
                 },
-                96 => {
-                    self.LOCEBOCJGEC = is.read_uint32()?;
+                106 => {
+                    let len = is.read_raw_varint32()?;
+                    let old_limit = is.push_limit(len as u64)?;
+                    let mut key = ::std::default::Default::default();
+                    let mut value = ::std::default::Default::default();
+                    while let Some(tag) = is.read_raw_tag_or_eof()? {
+                        match tag {
+                            8 => key = is.read_uint32()?,
+                            16 => value = is.read_uint32()?,
+                            _ => ::protobuf::rt::skip_field_for_tag(tag, is)?,
+                        };
+                    }
+                    is.pop_limit(old_limit);
+                    self.IMNNLHCAKML.insert(key, value);
                 },
-                120 => {
-                    self.retcode = is.read_uint32()?;
+                114 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BBEMIGELGJC)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -184,13 +184,14 @@ impl ::protobuf::Message for TarotBookMultiOpenPackAndUnlockStoryScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.LNOAAOAFJJE);
-        if self.energy_info != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.energy_info);
+        if self.LOCEBOCJGEC != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.LOCEBOCJGEC);
         }
-        if let Some(v) = self.BBEMIGELGJC.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        if self.energy_info != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.energy_info);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
         for (k, v) in &self.IJOJMJOMELA {
             let mut entry_size = 0;
@@ -198,20 +199,19 @@ impl ::protobuf::Message for TarotBookMultiOpenPackAndUnlockStoryScRsp {
             entry_size += ::protobuf::rt::uint32_size(2, *v);
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.LNOAAOAFJJE);
+        if self.HBLKMBHGLNO != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.HBLKMBHGLNO);
+        }
         for (k, v) in &self.IMNNLHCAKML {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
-        if self.HBLKMBHGLNO != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.HBLKMBHGLNO);
-        }
-        if self.LOCEBOCJGEC != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.LOCEBOCJGEC);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
+        if let Some(v) = self.BBEMIGELGJC.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -219,23 +219,16 @@ impl ::protobuf::Message for TarotBookMultiOpenPackAndUnlockStoryScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(1, &self.LNOAAOAFJJE)?;
-        if self.energy_info != 0 {
-            os.write_uint32(2, self.energy_info)?;
+        if self.LOCEBOCJGEC != 0 {
+            os.write_uint32(2, self.LOCEBOCJGEC)?;
         }
-        if let Some(v) = self.BBEMIGELGJC.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        if self.energy_info != 0 {
+            os.write_uint32(3, self.energy_info)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(6, self.retcode)?;
         }
         for (k, v) in &self.IJOJMJOMELA {
-            let mut entry_size = 0;
-            entry_size += ::protobuf::rt::uint32_size(1, *k);
-            entry_size += ::protobuf::rt::uint32_size(2, *v);
-            os.write_raw_varint32(50)?; // Tag.
-            os.write_raw_varint32(entry_size as u32)?;
-            os.write_uint32(1, *k)?;
-            os.write_uint32(2, *v)?;
-        };
-        for (k, v) in &self.IMNNLHCAKML {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
@@ -244,14 +237,21 @@ impl ::protobuf::Message for TarotBookMultiOpenPackAndUnlockStoryScRsp {
             os.write_uint32(1, *k)?;
             os.write_uint32(2, *v)?;
         };
+        os.write_repeated_packed_uint32(8, &self.LNOAAOAFJJE)?;
         if self.HBLKMBHGLNO != 0 {
-            os.write_uint32(9, self.HBLKMBHGLNO)?;
+            os.write_uint32(11, self.HBLKMBHGLNO)?;
         }
-        if self.LOCEBOCJGEC != 0 {
-            os.write_uint32(12, self.LOCEBOCJGEC)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(15, self.retcode)?;
+        for (k, v) in &self.IMNNLHCAKML {
+            let mut entry_size = 0;
+            entry_size += ::protobuf::rt::uint32_size(1, *k);
+            entry_size += ::protobuf::rt::uint32_size(2, *v);
+            os.write_raw_varint32(106)?; // Tag.
+            os.write_raw_varint32(entry_size as u32)?;
+            os.write_uint32(1, *k)?;
+            os.write_uint32(2, *v)?;
+        };
+        if let Some(v) = self.BBEMIGELGJC.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -270,14 +270,14 @@ impl ::protobuf::Message for TarotBookMultiOpenPackAndUnlockStoryScRsp {
     }
 
     fn clear(&mut self) {
-        self.LNOAAOAFJJE.clear();
-        self.energy_info = 0;
-        self.BBEMIGELGJC.clear();
-        self.IJOJMJOMELA.clear();
-        self.IMNNLHCAKML.clear();
-        self.HBLKMBHGLNO = 0;
         self.LOCEBOCJGEC = 0;
+        self.energy_info = 0;
         self.retcode = 0;
+        self.IJOJMJOMELA.clear();
+        self.LNOAAOAFJJE.clear();
+        self.HBLKMBHGLNO = 0;
+        self.IMNNLHCAKML.clear();
+        self.BBEMIGELGJC.clear();
         self.special_fields.clear();
     }
 
@@ -307,15 +307,15 @@ impl ::protobuf::reflect::ProtobufValue for TarotBookMultiOpenPackAndUnlockStory
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n/TarotBookMultiOpenPackAndUnlockStoryScRsp.proto\x1a\x11OHCFIOOIKND.pr\
     oto\"\xba\x04\n)TarotBookMultiOpenPackAndUnlockStoryScRsp\x12\x20\n\x0bL\
-    NOAAOAFJJE\x18\x01\x20\x03(\rR\x0bLNOAAOAFJJE\x12\x1f\n\x0benergy_info\
-    \x18\x02\x20\x01(\rR\nenergyInfo\x12.\n\x0bBBEMIGELGJC\x18\x04\x20\x01(\
-    \x0b2\x0c.OHCFIOOIKNDR\x0bBBEMIGELGJC\x12]\n\x0bIJOJMJOMELA\x18\x06\x20\
-    \x03(\x0b2;.TarotBookMultiOpenPackAndUnlockStoryScRsp.IJOJMJOMELAEntryR\
-    \x0bIJOJMJOMELA\x12]\n\x0bIMNNLHCAKML\x18\x07\x20\x03(\x0b2;.TarotBookMu\
-    ltiOpenPackAndUnlockStoryScRsp.IMNNLHCAKMLEntryR\x0bIMNNLHCAKML\x12\x20\
-    \n\x0bHBLKMBHGLNO\x18\t\x20\x01(\rR\x0bHBLKMBHGLNO\x12\x20\n\x0bLOCEBOCJ\
-    GEC\x18\x0c\x20\x01(\rR\x0bLOCEBOCJGEC\x12\x18\n\x07retcode\x18\x0f\x20\
-    \x01(\rR\x07retcode\x1a>\n\x10IJOJMJOMELAEntry\x12\x10\n\x03key\x18\x01\
+    OCEBOCJGEC\x18\x02\x20\x01(\rR\x0bLOCEBOCJGEC\x12\x1f\n\x0benergy_info\
+    \x18\x03\x20\x01(\rR\nenergyInfo\x12\x18\n\x07retcode\x18\x06\x20\x01(\r\
+    R\x07retcode\x12]\n\x0bIJOJMJOMELA\x18\x07\x20\x03(\x0b2;.TarotBookMulti\
+    OpenPackAndUnlockStoryScRsp.IJOJMJOMELAEntryR\x0bIJOJMJOMELA\x12\x20\n\
+    \x0bLNOAAOAFJJE\x18\x08\x20\x03(\rR\x0bLNOAAOAFJJE\x12\x20\n\x0bHBLKMBHG\
+    LNO\x18\x0b\x20\x01(\rR\x0bHBLKMBHGLNO\x12]\n\x0bIMNNLHCAKML\x18\r\x20\
+    \x03(\x0b2;.TarotBookMultiOpenPackAndUnlockStoryScRsp.IMNNLHCAKMLEntryR\
+    \x0bIMNNLHCAKML\x12.\n\x0bBBEMIGELGJC\x18\x0e\x20\x01(\x0b2\x0c.OHCFIOOI\
+    KNDR\x0bBBEMIGELGJC\x1a>\n\x10IJOJMJOMELAEntry\x12\x10\n\x03key\x18\x01\
     \x20\x01(\rR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\rR\x05value:\x02\
     8\x01\x1a>\n\x10IMNNLHCAKMLEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\
     \x03key\x12\x14\n\x05value\x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06pr\

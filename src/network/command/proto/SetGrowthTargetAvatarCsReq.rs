@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SetGrowthTargetAvatarCsReq {
     // message fields
-    // @@protoc_insertion_point(field:SetGrowthTargetAvatarCsReq.avatar_id)
-    pub avatar_id: u32,
-    // @@protoc_insertion_point(field:SetGrowthTargetAvatarCsReq.FLINDJJJFLB)
-    pub FLINDJJJFLB: ::std::vec::Vec<::protobuf::EnumOrUnknown<super::CFMDKNCDDAL::CFMDKNCDDAL>>,
-    // @@protoc_insertion_point(field:SetGrowthTargetAvatarCsReq.source)
-    pub source: ::protobuf::EnumOrUnknown<super::GrowthTargetState::GrowthTargetState>,
     // @@protoc_insertion_point(field:SetGrowthTargetAvatarCsReq.FCACACLEJNM)
     pub FCACACLEJNM: u32,
+    // @@protoc_insertion_point(field:SetGrowthTargetAvatarCsReq.avatar_id)
+    pub avatar_id: u32,
+    // @@protoc_insertion_point(field:SetGrowthTargetAvatarCsReq.source)
+    pub source: ::protobuf::EnumOrUnknown<super::GrowthTargetState::GrowthTargetState>,
+    // @@protoc_insertion_point(field:SetGrowthTargetAvatarCsReq.FLINDJJJFLB)
+    pub FLINDJJJFLB: ::std::vec::Vec<::protobuf::EnumOrUnknown<super::CFMDKNCDDAL::CFMDKNCDDAL>>,
     // special fields
     // @@protoc_insertion_point(special_field:SetGrowthTargetAvatarCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,24 +56,24 @@ impl SetGrowthTargetAvatarCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FCACACLEJNM",
+            |m: &SetGrowthTargetAvatarCsReq| { &m.FCACACLEJNM },
+            |m: &mut SetGrowthTargetAvatarCsReq| { &mut m.FCACACLEJNM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "avatar_id",
             |m: &SetGrowthTargetAvatarCsReq| { &m.avatar_id },
             |m: &mut SetGrowthTargetAvatarCsReq| { &mut m.avatar_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "FLINDJJJFLB",
-            |m: &SetGrowthTargetAvatarCsReq| { &m.FLINDJJJFLB },
-            |m: &mut SetGrowthTargetAvatarCsReq| { &mut m.FLINDJJJFLB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "source",
             |m: &SetGrowthTargetAvatarCsReq| { &m.source },
             |m: &mut SetGrowthTargetAvatarCsReq| { &mut m.source },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FCACACLEJNM",
-            |m: &SetGrowthTargetAvatarCsReq| { &m.FCACACLEJNM },
-            |m: &mut SetGrowthTargetAvatarCsReq| { &mut m.FCACACLEJNM },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "FLINDJJJFLB",
+            |m: &SetGrowthTargetAvatarCsReq| { &m.FLINDJJJFLB },
+            |m: &mut SetGrowthTargetAvatarCsReq| { &mut m.FLINDJJJFLB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SetGrowthTargetAvatarCsReq>(
             "SetGrowthTargetAvatarCsReq",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for SetGrowthTargetAvatarCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                24 => {
+                    self.FCACACLEJNM = is.read_uint32()?;
+                },
+                40 => {
                     self.avatar_id = is.read_uint32()?;
                 },
-                16 => {
-                    self.FLINDJJJFLB.push(is.read_enum_or_unknown()?);
-                },
-                18 => {
-                    ::protobuf::rt::read_repeated_packed_enum_or_unknown_into(is, &mut self.FLINDJJJFLB)?
-                },
-                24 => {
+                72 => {
                     self.source = is.read_enum_or_unknown()?;
                 },
-                48 => {
-                    self.FCACACLEJNM = is.read_uint32()?;
+                104 => {
+                    self.FLINDJJJFLB.push(is.read_enum_or_unknown()?);
+                },
+                106 => {
+                    ::protobuf::rt::read_repeated_packed_enum_or_unknown_into(is, &mut self.FLINDJJJFLB)?
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,32 +120,32 @@ impl ::protobuf::Message for SetGrowthTargetAvatarCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.avatar_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.avatar_id);
-        }
-        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(2, &self.FLINDJJJFLB);
-        if self.source != ::protobuf::EnumOrUnknown::new(super::GrowthTargetState::GrowthTargetState::GrowthTargetState_MMBDGPMCJKH) {
-            my_size += ::protobuf::rt::int32_size(3, self.source.value());
-        }
         if self.FCACACLEJNM != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.FCACACLEJNM);
+            my_size += ::protobuf::rt::uint32_size(3, self.FCACACLEJNM);
         }
+        if self.avatar_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.avatar_id);
+        }
+        if self.source != ::protobuf::EnumOrUnknown::new(super::GrowthTargetState::GrowthTargetState::GrowthTargetState_MMBDGPMCJKH) {
+            my_size += ::protobuf::rt::int32_size(9, self.source.value());
+        }
+        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(13, &self.FLINDJJJFLB);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.avatar_id != 0 {
-            os.write_uint32(1, self.avatar_id)?;
-        }
-        os.write_repeated_packed_enum_or_unknown(2, &self.FLINDJJJFLB)?;
-        if self.source != ::protobuf::EnumOrUnknown::new(super::GrowthTargetState::GrowthTargetState::GrowthTargetState_MMBDGPMCJKH) {
-            os.write_enum(3, ::protobuf::EnumOrUnknown::value(&self.source))?;
-        }
         if self.FCACACLEJNM != 0 {
-            os.write_uint32(6, self.FCACACLEJNM)?;
+            os.write_uint32(3, self.FCACACLEJNM)?;
         }
+        if self.avatar_id != 0 {
+            os.write_uint32(5, self.avatar_id)?;
+        }
+        if self.source != ::protobuf::EnumOrUnknown::new(super::GrowthTargetState::GrowthTargetState::GrowthTargetState_MMBDGPMCJKH) {
+            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.source))?;
+        }
+        os.write_repeated_packed_enum_or_unknown(13, &self.FLINDJJJFLB)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -163,19 +163,19 @@ impl ::protobuf::Message for SetGrowthTargetAvatarCsReq {
     }
 
     fn clear(&mut self) {
-        self.avatar_id = 0;
-        self.FLINDJJJFLB.clear();
-        self.source = ::protobuf::EnumOrUnknown::new(super::GrowthTargetState::GrowthTargetState::GrowthTargetState_MMBDGPMCJKH);
         self.FCACACLEJNM = 0;
+        self.avatar_id = 0;
+        self.source = ::protobuf::EnumOrUnknown::new(super::GrowthTargetState::GrowthTargetState::GrowthTargetState_MMBDGPMCJKH);
+        self.FLINDJJJFLB.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SetGrowthTargetAvatarCsReq {
         static instance: SetGrowthTargetAvatarCsReq = SetGrowthTargetAvatarCsReq {
-            avatar_id: 0,
-            FLINDJJJFLB: ::std::vec::Vec::new(),
-            source: ::protobuf::EnumOrUnknown::from_i32(0),
             FCACACLEJNM: 0,
+            avatar_id: 0,
+            source: ::protobuf::EnumOrUnknown::from_i32(0),
+            FLINDJJJFLB: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for SetGrowthTargetAvatarCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20SetGrowthTargetAvatarCsReq.proto\x1a\x11CFMDKNCDDAL.proto\x1a\x17G\
-    rowthTargetState.proto\"\xb7\x01\n\x1aSetGrowthTargetAvatarCsReq\x12\x1b\
-    \n\tavatar_id\x18\x01\x20\x01(\rR\x08avatarId\x12.\n\x0bFLINDJJJFLB\x18\
-    \x02\x20\x03(\x0e2\x0c.CFMDKNCDDALR\x0bFLINDJJJFLB\x12*\n\x06source\x18\
-    \x03\x20\x01(\x0e2\x12.GrowthTargetStateR\x06source\x12\x20\n\x0bFCACACL\
-    EJNM\x18\x06\x20\x01(\rR\x0bFCACACLEJNMb\x06proto3\
+    rowthTargetState.proto\"\xb7\x01\n\x1aSetGrowthTargetAvatarCsReq\x12\x20\
+    \n\x0bFCACACLEJNM\x18\x03\x20\x01(\rR\x0bFCACACLEJNM\x12\x1b\n\tavatar_i\
+    d\x18\x05\x20\x01(\rR\x08avatarId\x12*\n\x06source\x18\t\x20\x01(\x0e2\
+    \x12.GrowthTargetStateR\x06source\x12.\n\x0bFLINDJJJFLB\x18\r\x20\x03(\
+    \x0e2\x0c.CFMDKNCDDALR\x0bFLINDJJJFLBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

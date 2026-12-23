@@ -52,7 +52,7 @@ impl HGCIPBFBNKO {
         ::std::default::Default::default()
     }
 
-    // .JLIFGIMBMBD AENBOONOFLC = 13;
+    // .JLIFGIMBMBD AENBOONOFLC = 6;
 
     pub fn AENBOONOFLC(&self) -> &super::JLIFGIMBMBD::JLIFGIMBMBD {
         match self.AEJNJCELNOE {
@@ -109,6 +109,13 @@ impl HGCIPBFBNKO {
             |m: &HGCIPBFBNKO| { &m.unique_id },
             |m: &mut HGCIPBFBNKO| { &mut m.unique_id },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::JLIFGIMBMBD::JLIFGIMBMBD>(
+            "AENBOONOFLC",
+            HGCIPBFBNKO::has_AENBOONOFLC,
+            HGCIPBFBNKO::AENBOONOFLC,
+            HGCIPBFBNKO::mut_AENBOONOFLC,
+            HGCIPBFBNKO::set_AENBOONOFLC,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "config_id",
             |m: &HGCIPBFBNKO| { &m.config_id },
@@ -118,13 +125,6 @@ impl HGCIPBFBNKO {
             "source",
             |m: &HGCIPBFBNKO| { &m.source },
             |m: &mut HGCIPBFBNKO| { &mut m.source },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::JLIFGIMBMBD::JLIFGIMBMBD>(
-            "AENBOONOFLC",
-            HGCIPBFBNKO::has_AENBOONOFLC,
-            HGCIPBFBNKO::AENBOONOFLC,
-            HGCIPBFBNKO::mut_AENBOONOFLC,
-            HGCIPBFBNKO::set_AENBOONOFLC,
         ));
         oneofs.push(hgcipbfbnko::AEJNJCELNOE::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HGCIPBFBNKO>(
@@ -145,17 +145,17 @@ impl ::protobuf::Message for HGCIPBFBNKO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                8 => {
                     self.unique_id = is.read_uint64()?;
                 },
-                112 => {
+                50 => {
+                    self.AEJNJCELNOE = ::std::option::Option::Some(hgcipbfbnko::AEJNJCELNOE::AENBOONOFLC(is.read_message()?));
+                },
+                72 => {
                     self.config_id = is.read_uint32()?;
                 },
-                122 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.source)?;
-                },
-                106 => {
-                    self.AEJNJCELNOE = ::std::option::Option::Some(hgcipbfbnko::AEJNJCELNOE::AENBOONOFLC(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -170,10 +170,10 @@ impl ::protobuf::Message for HGCIPBFBNKO {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint64_size(6, self.unique_id);
+            my_size += ::protobuf::rt::uint64_size(1, self.unique_id);
         }
         if self.config_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.config_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.config_id);
         }
         if let Some(v) = self.source.as_ref() {
             let len = v.compute_size();
@@ -194,18 +194,18 @@ impl ::protobuf::Message for HGCIPBFBNKO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.unique_id != 0 {
-            os.write_uint64(6, self.unique_id)?;
+            os.write_uint64(1, self.unique_id)?;
         }
         if self.config_id != 0 {
-            os.write_uint32(14, self.config_id)?;
+            os.write_uint32(9, self.config_id)?;
         }
         if let Some(v) = self.source.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         if let ::std::option::Option::Some(ref v) = self.AEJNJCELNOE {
             match v {
                 &hgcipbfbnko::AEJNJCELNOE::AENBOONOFLC(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
                 },
             };
         }
@@ -227,9 +227,9 @@ impl ::protobuf::Message for HGCIPBFBNKO {
 
     fn clear(&mut self) {
         self.unique_id = 0;
+        self.AEJNJCELNOE = ::std::option::Option::None;
         self.config_id = 0;
         self.source.clear();
-        self.AEJNJCELNOE = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
@@ -292,10 +292,10 @@ pub mod hgcipbfbnko {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11HGCIPBFBNKO.proto\x1a\x11JLIFGIMBMBD.proto\x1a\x11JLPEICPFLMC.prot\
-    o\"\xae\x01\n\x0bHGCIPBFBNKO\x12\x1b\n\tunique_id\x18\x06\x20\x01(\x04R\
-    \x08uniqueId\x12\x1b\n\tconfig_id\x18\x0e\x20\x01(\rR\x08configId\x12$\n\
-    \x06source\x18\x0f\x20\x01(\x0b2\x0c.JLPEICPFLMCR\x06source\x120\n\x0bAE\
-    NBOONOFLC\x18\r\x20\x01(\x0b2\x0c.JLIFGIMBMBDH\0R\x0bAENBOONOFLCB\r\n\
+    o\"\xae\x01\n\x0bHGCIPBFBNKO\x12\x1b\n\tunique_id\x18\x01\x20\x01(\x04R\
+    \x08uniqueId\x120\n\x0bAENBOONOFLC\x18\x06\x20\x01(\x0b2\x0c.JLIFGIMBMBD\
+    H\0R\x0bAENBOONOFLC\x12\x1b\n\tconfig_id\x18\t\x20\x01(\rR\x08configId\
+    \x12$\n\x06source\x18\n\x20\x01(\x0b2\x0c.JLPEICPFLMCR\x06sourceB\r\n\
     \x0bAEJNJCELNOEb\x06proto3\
 ";
 

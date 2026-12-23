@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DestroyItemCsReq {
     // message fields
-    // @@protoc_insertion_point(field:DestroyItemCsReq.ADOIMNBAGKC)
-    pub ADOIMNBAGKC: u32,
-    // @@protoc_insertion_point(field:DestroyItemCsReq.item_count)
-    pub item_count: u32,
     // @@protoc_insertion_point(field:DestroyItemCsReq.item_id)
     pub item_id: u32,
+    // @@protoc_insertion_point(field:DestroyItemCsReq.item_count)
+    pub item_count: u32,
+    // @@protoc_insertion_point(field:DestroyItemCsReq.ADOIMNBAGKC)
+    pub ADOIMNBAGKC: u32,
     // special fields
     // @@protoc_insertion_point(special_field:DestroyItemCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl DestroyItemCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ADOIMNBAGKC",
-            |m: &DestroyItemCsReq| { &m.ADOIMNBAGKC },
-            |m: &mut DestroyItemCsReq| { &mut m.ADOIMNBAGKC },
+            "item_id",
+            |m: &DestroyItemCsReq| { &m.item_id },
+            |m: &mut DestroyItemCsReq| { &mut m.item_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "item_count",
@@ -64,9 +64,9 @@ impl DestroyItemCsReq {
             |m: &mut DestroyItemCsReq| { &mut m.item_count },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "item_id",
-            |m: &DestroyItemCsReq| { &m.item_id },
-            |m: &mut DestroyItemCsReq| { &mut m.item_id },
+            "ADOIMNBAGKC",
+            |m: &DestroyItemCsReq| { &m.ADOIMNBAGKC },
+            |m: &mut DestroyItemCsReq| { &mut m.ADOIMNBAGKC },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DestroyItemCsReq>(
             "DestroyItemCsReq",
@@ -87,13 +87,13 @@ impl ::protobuf::Message for DestroyItemCsReq {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.ADOIMNBAGKC = is.read_uint32()?;
+                    self.item_id = is.read_uint32()?;
                 },
-                24 => {
+                96 => {
                     self.item_count = is.read_uint32()?;
                 },
-                64 => {
-                    self.item_id = is.read_uint32()?;
+                104 => {
+                    self.ADOIMNBAGKC = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for DestroyItemCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.ADOIMNBAGKC != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.ADOIMNBAGKC);
+        if self.item_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.item_id);
         }
         if self.item_count != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.item_count);
+            my_size += ::protobuf::rt::uint32_size(12, self.item_count);
         }
-        if self.item_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.item_id);
+        if self.ADOIMNBAGKC != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.ADOIMNBAGKC);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for DestroyItemCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.ADOIMNBAGKC != 0 {
-            os.write_uint32(1, self.ADOIMNBAGKC)?;
+        if self.item_id != 0 {
+            os.write_uint32(1, self.item_id)?;
         }
         if self.item_count != 0 {
-            os.write_uint32(3, self.item_count)?;
+            os.write_uint32(12, self.item_count)?;
         }
-        if self.item_id != 0 {
-            os.write_uint32(8, self.item_id)?;
+        if self.ADOIMNBAGKC != 0 {
+            os.write_uint32(13, self.ADOIMNBAGKC)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for DestroyItemCsReq {
     }
 
     fn clear(&mut self) {
-        self.ADOIMNBAGKC = 0;
-        self.item_count = 0;
         self.item_id = 0;
+        self.item_count = 0;
+        self.ADOIMNBAGKC = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DestroyItemCsReq {
         static instance: DestroyItemCsReq = DestroyItemCsReq {
-            ADOIMNBAGKC: 0,
-            item_count: 0,
             item_id: 0,
+            item_count: 0,
+            ADOIMNBAGKC: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for DestroyItemCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x16DestroyItemCsReq.proto\"l\n\x10DestroyItemCsReq\x12\x20\n\x0bADOIM\
-    NBAGKC\x18\x01\x20\x01(\rR\x0bADOIMNBAGKC\x12\x1d\n\nitem_count\x18\x03\
-    \x20\x01(\rR\titemCount\x12\x17\n\x07item_id\x18\x08\x20\x01(\rR\x06item\
-    Idb\x06proto3\
+    \n\x16DestroyItemCsReq.proto\"l\n\x10DestroyItemCsReq\x12\x17\n\x07item_\
+    id\x18\x01\x20\x01(\rR\x06itemId\x12\x1d\n\nitem_count\x18\x0c\x20\x01(\
+    \rR\titemCount\x12\x20\n\x0bADOIMNBAGKC\x18\r\x20\x01(\rR\x0bADOIMNBAGKC\
+    b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

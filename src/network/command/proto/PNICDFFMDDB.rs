@@ -79,10 +79,10 @@ impl ::protobuf::Message for PNICDFFMDDB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
+                32 => {
                     self.ADGCOJLMGAH = is.read_bool()?;
                 },
-                120 => {
+                80 => {
                     self.entity_id = is.read_uint32()?;
                 },
                 tag => {
@@ -101,7 +101,7 @@ impl ::protobuf::Message for PNICDFFMDDB {
             my_size += 1 + 1;
         }
         if self.entity_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.entity_id);
+            my_size += ::protobuf::rt::uint32_size(10, self.entity_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for PNICDFFMDDB {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.ADGCOJLMGAH != false {
-            os.write_bool(10, self.ADGCOJLMGAH)?;
+            os.write_bool(4, self.ADGCOJLMGAH)?;
         }
         if self.entity_id != 0 {
-            os.write_uint32(15, self.entity_id)?;
+            os.write_uint32(10, self.entity_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for PNICDFFMDDB {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PNICDFFMDDB.proto\"L\n\x0bPNICDFFMDDB\x12\x20\n\x0bADGCOJLMGAH\x18\
-    \n\x20\x01(\x08R\x0bADGCOJLMGAH\x12\x1b\n\tentity_id\x18\x0f\x20\x01(\rR\
+    \x04\x20\x01(\x08R\x0bADGCOJLMGAH\x12\x1b\n\tentity_id\x18\n\x20\x01(\rR\
     \x08entityIdb\x06proto3\
 ";
 

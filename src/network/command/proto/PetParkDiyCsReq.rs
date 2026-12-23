@@ -72,7 +72,7 @@ impl ::protobuf::Message for PetParkDiyCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                114 => {
+                106 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.IAPPNHBCEKO)?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for PetParkDiyCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.IAPPNHBCEKO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,8 +149,8 @@ impl ::protobuf::reflect::ProtobufValue for PetParkDiyCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x15PetParkDiyCsReq.proto\x1a\x11HANFHCOHGBP.proto\"A\n\x0fPetParkDiyC\
-    sReq\x12.\n\x0bIAPPNHBCEKO\x18\x0e\x20\x01(\x0b2\x0c.HANFHCOHGBPR\x0bIAP\
-    PNHBCEKOb\x06proto3\
+    sReq\x12.\n\x0bIAPPNHBCEKO\x18\r\x20\x01(\x0b2\x0c.HANFHCOHGBPR\x0bIAPPN\
+    HBCEKOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

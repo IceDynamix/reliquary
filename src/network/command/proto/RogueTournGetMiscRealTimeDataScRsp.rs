@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RogueTournGetMiscRealTimeDataScRsp {
     // message fields
-    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.AOMHPLHONJA)
-    pub AOMHPLHONJA: ::protobuf::MessageField<super::BJLNEBBMMOE::BJLNEBBMMOE>,
-    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.JJLFKNPEPFP)
-    pub JJLFKNPEPFP: ::protobuf::MessageField<super::GKHFFKMFMEN::GKHFFKMFMEN>,
-    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.BNLLEJPCIGD)
-    pub BNLLEJPCIGD: ::protobuf::MessageField<super::FBBOKKLGKGL::FBBOKKLGKGL>,
     // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.CPOLAHJPGFE)
     pub CPOLAHJPGFE: ::protobuf::MessageField<super::JGMDJIENFFH::JGMDJIENFFH>,
+    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.AOMHPLHONJA)
+    pub AOMHPLHONJA: ::protobuf::MessageField<super::BJLNEBBMMOE::BJLNEBBMMOE>,
     // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.AOGOHOCFFNE)
     pub AOGOHOCFFNE: ::protobuf::MessageField<super::DCDMPLJNBJC::DCDMPLJNBJC>,
+    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.JJLFKNPEPFP)
+    pub JJLFKNPEPFP: ::protobuf::MessageField<super::GKHFFKMFMEN::GKHFFKMFMEN>,
+    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:RogueTournGetMiscRealTimeDataScRsp.BNLLEJPCIGD)
+    pub BNLLEJPCIGD: ::protobuf::MessageField<super::FBBOKKLGKGL::FBBOKKLGKGL>,
     // special fields
     // @@protoc_insertion_point(special_field:RogueTournGetMiscRealTimeDataScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,35 +59,35 @@ impl RogueTournGetMiscRealTimeDataScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::JGMDJIENFFH::JGMDJIENFFH>(
+            "CPOLAHJPGFE",
+            |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.CPOLAHJPGFE },
+            |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.CPOLAHJPGFE },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BJLNEBBMMOE::BJLNEBBMMOE>(
             "AOMHPLHONJA",
             |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.AOMHPLHONJA },
             |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.AOMHPLHONJA },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.retcode },
-            |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.retcode },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DCDMPLJNBJC::DCDMPLJNBJC>(
+            "AOGOHOCFFNE",
+            |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.AOGOHOCFFNE },
+            |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.AOGOHOCFFNE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GKHFFKMFMEN::GKHFFKMFMEN>(
             "JJLFKNPEPFP",
             |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.JJLFKNPEPFP },
             |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.JJLFKNPEPFP },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.retcode },
+            |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.retcode },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::FBBOKKLGKGL::FBBOKKLGKGL>(
             "BNLLEJPCIGD",
             |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.BNLLEJPCIGD },
             |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.BNLLEJPCIGD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::JGMDJIENFFH::JGMDJIENFFH>(
-            "CPOLAHJPGFE",
-            |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.CPOLAHJPGFE },
-            |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.CPOLAHJPGFE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DCDMPLJNBJC::DCDMPLJNBJC>(
-            "AOGOHOCFFNE",
-            |m: &RogueTournGetMiscRealTimeDataScRsp| { &m.AOGOHOCFFNE },
-            |m: &mut RogueTournGetMiscRealTimeDataScRsp| { &mut m.AOGOHOCFFNE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RogueTournGetMiscRealTimeDataScRsp>(
             "RogueTournGetMiscRealTimeDataScRsp",
@@ -107,23 +107,23 @@ impl ::protobuf::Message for RogueTournGetMiscRealTimeDataScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.AOMHPLHONJA)?;
-                },
-                16 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                34 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JJLFKNPEPFP)?;
-                },
-                42 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BNLLEJPCIGD)?;
-                },
-                82 => {
+                26 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CPOLAHJPGFE)?;
                 },
-                122 => {
+                42 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.AOMHPLHONJA)?;
+                },
+                74 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.AOGOHOCFFNE)?;
+                },
+                98 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JJLFKNPEPFP)?;
+                },
+                112 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                122 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BNLLEJPCIGD)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -137,26 +137,26 @@ impl ::protobuf::Message for RogueTournGetMiscRealTimeDataScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if let Some(v) = self.CPOLAHJPGFE.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
         if let Some(v) = self.AOMHPLHONJA.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+        if let Some(v) = self.AOGOHOCFFNE.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if let Some(v) = self.JJLFKNPEPFP.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
+        }
         if let Some(v) = self.BNLLEJPCIGD.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.CPOLAHJPGFE.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.AOGOHOCFFNE.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -166,22 +166,22 @@ impl ::protobuf::Message for RogueTournGetMiscRealTimeDataScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if let Some(v) = self.CPOLAHJPGFE.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+        }
         if let Some(v) = self.AOMHPLHONJA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
-        }
-        if let Some(v) = self.JJLFKNPEPFP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-        }
-        if let Some(v) = self.BNLLEJPCIGD.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         }
-        if let Some(v) = self.CPOLAHJPGFE.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
-        }
         if let Some(v) = self.AOGOHOCFFNE.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+        }
+        if let Some(v) = self.JJLFKNPEPFP.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(14, self.retcode)?;
+        }
+        if let Some(v) = self.BNLLEJPCIGD.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
@@ -201,23 +201,23 @@ impl ::protobuf::Message for RogueTournGetMiscRealTimeDataScRsp {
     }
 
     fn clear(&mut self) {
-        self.AOMHPLHONJA.clear();
-        self.retcode = 0;
-        self.JJLFKNPEPFP.clear();
-        self.BNLLEJPCIGD.clear();
         self.CPOLAHJPGFE.clear();
+        self.AOMHPLHONJA.clear();
         self.AOGOHOCFFNE.clear();
+        self.JJLFKNPEPFP.clear();
+        self.retcode = 0;
+        self.BNLLEJPCIGD.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RogueTournGetMiscRealTimeDataScRsp {
         static instance: RogueTournGetMiscRealTimeDataScRsp = RogueTournGetMiscRealTimeDataScRsp {
-            AOMHPLHONJA: ::protobuf::MessageField::none(),
-            retcode: 0,
-            JJLFKNPEPFP: ::protobuf::MessageField::none(),
-            BNLLEJPCIGD: ::protobuf::MessageField::none(),
             CPOLAHJPGFE: ::protobuf::MessageField::none(),
+            AOMHPLHONJA: ::protobuf::MessageField::none(),
             AOGOHOCFFNE: ::protobuf::MessageField::none(),
+            JJLFKNPEPFP: ::protobuf::MessageField::none(),
+            retcode: 0,
+            BNLLEJPCIGD: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -245,12 +245,12 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n(RogueTournGetMiscRealTimeDataScRsp.proto\x1a\x11BJLNEBBMMOE.proto\x1a\
     \x11DCDMPLJNBJC.proto\x1a\x11FBBOKKLGKGL.proto\x1a\x11GKHFFKMFMEN.proto\
     \x1a\x11JGMDJIENFFH.proto\"\xae\x02\n\"RogueTournGetMiscRealTimeDataScRs\
-    p\x12.\n\x0bAOMHPLHONJA\x18\x01\x20\x01(\x0b2\x0c.BJLNEBBMMOER\x0bAOMHPL\
-    HONJA\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\x12.\n\x0bJJLF\
-    KNPEPFP\x18\x04\x20\x01(\x0b2\x0c.GKHFFKMFMENR\x0bJJLFKNPEPFP\x12.\n\x0b\
-    BNLLEJPCIGD\x18\x05\x20\x01(\x0b2\x0c.FBBOKKLGKGLR\x0bBNLLEJPCIGD\x12.\n\
-    \x0bCPOLAHJPGFE\x18\n\x20\x01(\x0b2\x0c.JGMDJIENFFHR\x0bCPOLAHJPGFE\x12.\
-    \n\x0bAOGOHOCFFNE\x18\x0f\x20\x01(\x0b2\x0c.DCDMPLJNBJCR\x0bAOGOHOCFFNEb\
+    p\x12.\n\x0bCPOLAHJPGFE\x18\x03\x20\x01(\x0b2\x0c.JGMDJIENFFHR\x0bCPOLAH\
+    JPGFE\x12.\n\x0bAOMHPLHONJA\x18\x05\x20\x01(\x0b2\x0c.BJLNEBBMMOER\x0bAO\
+    MHPLHONJA\x12.\n\x0bAOGOHOCFFNE\x18\t\x20\x01(\x0b2\x0c.DCDMPLJNBJCR\x0b\
+    AOGOHOCFFNE\x12.\n\x0bJJLFKNPEPFP\x18\x0c\x20\x01(\x0b2\x0c.GKHFFKMFMENR\
+    \x0bJJLFKNPEPFP\x12\x18\n\x07retcode\x18\x0e\x20\x01(\rR\x07retcode\x12.\
+    \n\x0bBNLLEJPCIGD\x18\x0f\x20\x01(\x0b2\x0c.FBBOKKLGKGLR\x0bBNLLEJPCIGDb\
     \x06proto3\
 ";
 

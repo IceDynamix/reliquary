@@ -30,12 +30,12 @@ pub struct CJOCEJLPADK {
     // message fields
     // @@protoc_insertion_point(field:CJOCEJLPADK.monster_battle_type)
     pub monster_battle_type: u32,
-    // @@protoc_insertion_point(field:CJOCEJLPADK.CKLCDAGMFKP)
-    pub CKLCDAGMFKP: u64,
+    // @@protoc_insertion_point(field:CJOCEJLPADK.room_uid)
+    pub room_uid: u64,
     // @@protoc_insertion_point(field:CJOCEJLPADK.level_id)
     pub level_id: u32,
-    // @@protoc_insertion_point(field:CJOCEJLPADK.GNAMNBDIEKG)
-    pub GNAMNBDIEKG: u32,
+    // @@protoc_insertion_point(field:CJOCEJLPADK.match_id)
+    pub match_id: u32,
     // @@protoc_insertion_point(field:CJOCEJLPADK.BJODJNFGMCB)
     pub BJODJNFGMCB: ::std::vec::Vec<super::OGHAIFPHMPE::OGHAIFPHMPE>,
     // @@protoc_insertion_point(field:CJOCEJLPADK.rank)
@@ -71,9 +71,9 @@ impl CJOCEJLPADK {
             |m: &mut CJOCEJLPADK| { &mut m.monster_battle_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CKLCDAGMFKP",
-            |m: &CJOCEJLPADK| { &m.CKLCDAGMFKP },
-            |m: &mut CJOCEJLPADK| { &mut m.CKLCDAGMFKP },
+            "room_uid",
+            |m: &CJOCEJLPADK| { &m.room_uid },
+            |m: &mut CJOCEJLPADK| { &mut m.room_uid },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "level_id",
@@ -81,9 +81,9 @@ impl CJOCEJLPADK {
             |m: &mut CJOCEJLPADK| { &mut m.level_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GNAMNBDIEKG",
-            |m: &CJOCEJLPADK| { &m.GNAMNBDIEKG },
-            |m: &mut CJOCEJLPADK| { &mut m.GNAMNBDIEKG },
+            "match_id",
+            |m: &CJOCEJLPADK| { &m.match_id },
+            |m: &mut CJOCEJLPADK| { &mut m.match_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BJODJNFGMCB",
@@ -132,13 +132,13 @@ impl ::protobuf::Message for CJOCEJLPADK {
                     self.monster_battle_type = is.read_uint32()?;
                 },
                 16 => {
-                    self.CKLCDAGMFKP = is.read_uint64()?;
+                    self.room_uid = is.read_uint64()?;
                 },
                 24 => {
                     self.level_id = is.read_uint32()?;
                 },
                 32 => {
-                    self.GNAMNBDIEKG = is.read_uint32()?;
+                    self.match_id = is.read_uint32()?;
                 },
                 42 => {
                     self.BJODJNFGMCB.push(is.read_message()?);
@@ -170,14 +170,14 @@ impl ::protobuf::Message for CJOCEJLPADK {
         if self.monster_battle_type != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.monster_battle_type);
         }
-        if self.CKLCDAGMFKP != 0 {
-            my_size += ::protobuf::rt::uint64_size(2, self.CKLCDAGMFKP);
+        if self.room_uid != 0 {
+            my_size += ::protobuf::rt::uint64_size(2, self.room_uid);
         }
         if self.level_id != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.level_id);
         }
-        if self.GNAMNBDIEKG != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.GNAMNBDIEKG);
+        if self.match_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.match_id);
         }
         for value in &self.BJODJNFGMCB {
             let len = value.compute_size();
@@ -205,14 +205,14 @@ impl ::protobuf::Message for CJOCEJLPADK {
         if self.monster_battle_type != 0 {
             os.write_uint32(1, self.monster_battle_type)?;
         }
-        if self.CKLCDAGMFKP != 0 {
-            os.write_uint64(2, self.CKLCDAGMFKP)?;
+        if self.room_uid != 0 {
+            os.write_uint64(2, self.room_uid)?;
         }
         if self.level_id != 0 {
             os.write_uint32(3, self.level_id)?;
         }
-        if self.GNAMNBDIEKG != 0 {
-            os.write_uint32(4, self.GNAMNBDIEKG)?;
+        if self.match_id != 0 {
+            os.write_uint32(4, self.match_id)?;
         }
         for v in &self.BJODJNFGMCB {
             ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
@@ -247,9 +247,9 @@ impl ::protobuf::Message for CJOCEJLPADK {
 
     fn clear(&mut self) {
         self.monster_battle_type = 0;
-        self.CKLCDAGMFKP = 0;
+        self.room_uid = 0;
         self.level_id = 0;
-        self.GNAMNBDIEKG = 0;
+        self.match_id = 0;
         self.BJODJNFGMCB.clear();
         self.rank = 0;
         self.GAENFKKAKOI = 0;
@@ -261,9 +261,9 @@ impl ::protobuf::Message for CJOCEJLPADK {
     fn default_instance() -> &'static CJOCEJLPADK {
         static instance: CJOCEJLPADK = CJOCEJLPADK {
             monster_battle_type: 0,
-            CKLCDAGMFKP: 0,
+            room_uid: 0,
             level_id: 0,
-            GNAMNBDIEKG: 0,
+            match_id: 0,
             BJODJNFGMCB: ::std::vec::Vec::new(),
             rank: 0,
             GAENFKKAKOI: 0,
@@ -293,16 +293,15 @@ impl ::protobuf::reflect::ProtobufValue for CJOCEJLPADK {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CJOCEJLPADK.proto\x1a\x11OGHAIFPHMPE.proto\"\xd4\x02\n\x0bCJOCEJLP\
+    \n\x11CJOCEJLPADK.proto\x1a\x11OGHAIFPHMPE.proto\"\xc6\x02\n\x0bCJOCEJLP\
     ADK\x12.\n\x13monster_battle_type\x18\x01\x20\x01(\rR\x11monsterBattleTy\
-    pe\x12\x20\n\x0bCKLCDAGMFKP\x18\x02\x20\x01(\x04R\x0bCKLCDAGMFKP\x12\x19\
-    \n\x08level_id\x18\x03\x20\x01(\rR\x07levelId\x12\x20\n\x0bGNAMNBDIEKG\
-    \x18\x04\x20\x01(\rR\x0bGNAMNBDIEKG\x12.\n\x0bBJODJNFGMCB\x18\x05\x20\
-    \x03(\x0b2\x0c.OGHAIFPHMPER\x0bBJODJNFGMCB\x12\x12\n\x04rank\x18\x06\x20\
-    \x01(\rR\x04rank\x12\x20\n\x0bGAENFKKAKOI\x18\x07\x20\x01(\x04R\x0bGAENF\
-    KKAKOI\x12.\n\x0bALHIONICLCM\x18\x08\x20\x03(\x0b2\x0c.OGHAIFPHMPER\x0bA\
-    LHIONICLCM\x12\x20\n\x0bILLEDJLNGNF\x18\t\x20\x01(\rR\x0bILLEDJLNGNFb\
-    \x06proto3\
+    pe\x12\x19\n\x08room_uid\x18\x02\x20\x01(\x04R\x07roomUid\x12\x19\n\x08l\
+    evel_id\x18\x03\x20\x01(\rR\x07levelId\x12\x19\n\x08match_id\x18\x04\x20\
+    \x01(\rR\x07matchId\x12.\n\x0bBJODJNFGMCB\x18\x05\x20\x03(\x0b2\x0c.OGHA\
+    IFPHMPER\x0bBJODJNFGMCB\x12\x12\n\x04rank\x18\x06\x20\x01(\rR\x04rank\
+    \x12\x20\n\x0bGAENFKKAKOI\x18\x07\x20\x01(\x04R\x0bGAENFKKAKOI\x12.\n\
+    \x0bALHIONICLCM\x18\x08\x20\x03(\x0b2\x0c.OGHAIFPHMPER\x0bALHIONICLCM\
+    \x12\x20\n\x0bILLEDJLNGNF\x18\t\x20\x01(\rR\x0bILLEDJLNGNFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

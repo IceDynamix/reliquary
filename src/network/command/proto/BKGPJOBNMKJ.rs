@@ -30,10 +30,10 @@ pub struct BKGPJOBNMKJ {
     // message fields
     // @@protoc_insertion_point(field:BKGPJOBNMKJ.expire_time)
     pub expire_time: u64,
-    // @@protoc_insertion_point(field:BKGPJOBNMKJ.num)
-    pub num: u32,
     // @@protoc_insertion_point(field:BKGPJOBNMKJ.tid)
     pub tid: u32,
+    // @@protoc_insertion_point(field:BKGPJOBNMKJ.num)
+    pub num: u32,
     // special fields
     // @@protoc_insertion_point(special_field:BKGPJOBNMKJ.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl BKGPJOBNMKJ {
             |m: &mut BKGPJOBNMKJ| { &mut m.expire_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "num",
-            |m: &BKGPJOBNMKJ| { &m.num },
-            |m: &mut BKGPJOBNMKJ| { &mut m.num },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "tid",
             |m: &BKGPJOBNMKJ| { &m.tid },
             |m: &mut BKGPJOBNMKJ| { &mut m.tid },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "num",
+            |m: &BKGPJOBNMKJ| { &m.num },
+            |m: &mut BKGPJOBNMKJ| { &mut m.num },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BKGPJOBNMKJ>(
             "BKGPJOBNMKJ",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for BKGPJOBNMKJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                40 => {
                     self.expire_time = is.read_uint64()?;
                 },
-                112 => {
-                    self.num = is.read_uint32()?;
-                },
-                120 => {
+                80 => {
                     self.tid = is.read_uint32()?;
+                },
+                104 => {
+                    self.num = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for BKGPJOBNMKJ {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.expire_time != 0 {
-            my_size += ::protobuf::rt::uint64_size(3, self.expire_time);
-        }
-        if self.num != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.num);
+            my_size += ::protobuf::rt::uint64_size(5, self.expire_time);
         }
         if self.tid != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.tid);
+            my_size += ::protobuf::rt::uint32_size(10, self.tid);
+        }
+        if self.num != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.num);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for BKGPJOBNMKJ {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.expire_time != 0 {
-            os.write_uint64(3, self.expire_time)?;
-        }
-        if self.num != 0 {
-            os.write_uint32(14, self.num)?;
+            os.write_uint64(5, self.expire_time)?;
         }
         if self.tid != 0 {
-            os.write_uint32(15, self.tid)?;
+            os.write_uint32(10, self.tid)?;
+        }
+        if self.num != 0 {
+            os.write_uint32(13, self.num)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for BKGPJOBNMKJ {
 
     fn clear(&mut self) {
         self.expire_time = 0;
-        self.num = 0;
         self.tid = 0;
+        self.num = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BKGPJOBNMKJ {
         static instance: BKGPJOBNMKJ = BKGPJOBNMKJ {
             expire_time: 0,
-            num: 0,
             tid: 0,
+            num: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,8 +184,8 @@ impl ::protobuf::reflect::ProtobufValue for BKGPJOBNMKJ {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BKGPJOBNMKJ.proto\"R\n\x0bBKGPJOBNMKJ\x12\x1f\n\x0bexpire_time\x18\
-    \x03\x20\x01(\x04R\nexpireTime\x12\x10\n\x03num\x18\x0e\x20\x01(\rR\x03n\
-    um\x12\x10\n\x03tid\x18\x0f\x20\x01(\rR\x03tidb\x06proto3\
+    \x05\x20\x01(\x04R\nexpireTime\x12\x10\n\x03tid\x18\n\x20\x01(\rR\x03tid\
+    \x12\x10\n\x03num\x18\r\x20\x01(\rR\x03numb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

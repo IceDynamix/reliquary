@@ -28,24 +28,24 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct JBILGCPCJOD {
     // message fields
-    // @@protoc_insertion_point(field:JBILGCPCJOD.IFOCJCOCDBH)
-    pub IFOCJCOCDBH: u32,
-    // @@protoc_insertion_point(field:JBILGCPCJOD.score_id)
-    pub score_id: u32,
-    // @@protoc_insertion_point(field:JBILGCPCJOD.hp)
-    pub hp: u32,
-    // @@protoc_insertion_point(field:JBILGCPCJOD.OPHFDHGBLPJ)
-    pub OPHFDHGBLPJ: u32,
     // @@protoc_insertion_point(field:JBILGCPCJOD.state)
     pub state: ::protobuf::EnumOrUnknown<super::NHHJAONHDDG::NHHJAONHDDG>,
+    // @@protoc_insertion_point(field:JBILGCPCJOD.IFOCJCOCDBH)
+    pub IFOCJCOCDBH: u32,
+    // @@protoc_insertion_point(field:JBILGCPCJOD.OPHFDHGBLPJ)
+    pub OPHFDHGBLPJ: u32,
     // @@protoc_insertion_point(field:JBILGCPCJOD.DHJANOFGDNP)
     pub DHJANOFGDNP: u32,
     // @@protoc_insertion_point(field:JBILGCPCJOD.item_list)
     pub item_list: ::std::vec::Vec<super::DLBGONGJBNC::DLBGONGJBNC>,
-    // @@protoc_insertion_point(field:JBILGCPCJOD.BKFONKNLCHP)
-    pub BKFONKNLCHP: bool,
     // @@protoc_insertion_point(field:JBILGCPCJOD.rank)
     pub rank: u32,
+    // @@protoc_insertion_point(field:JBILGCPCJOD.BKFONKNLCHP)
+    pub BKFONKNLCHP: bool,
+    // @@protoc_insertion_point(field:JBILGCPCJOD.hp)
+    pub hp: u32,
+    // @@protoc_insertion_point(field:JBILGCPCJOD.score_id)
+    pub score_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:JBILGCPCJOD.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -66,29 +66,19 @@ impl JBILGCPCJOD {
         let mut fields = ::std::vec::Vec::with_capacity(9);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "state",
+            |m: &JBILGCPCJOD| { &m.state },
+            |m: &mut JBILGCPCJOD| { &mut m.state },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IFOCJCOCDBH",
             |m: &JBILGCPCJOD| { &m.IFOCJCOCDBH },
             |m: &mut JBILGCPCJOD| { &mut m.IFOCJCOCDBH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "score_id",
-            |m: &JBILGCPCJOD| { &m.score_id },
-            |m: &mut JBILGCPCJOD| { &mut m.score_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "hp",
-            |m: &JBILGCPCJOD| { &m.hp },
-            |m: &mut JBILGCPCJOD| { &mut m.hp },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OPHFDHGBLPJ",
             |m: &JBILGCPCJOD| { &m.OPHFDHGBLPJ },
             |m: &mut JBILGCPCJOD| { &mut m.OPHFDHGBLPJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "state",
-            |m: &JBILGCPCJOD| { &m.state },
-            |m: &mut JBILGCPCJOD| { &mut m.state },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DHJANOFGDNP",
@@ -101,14 +91,24 @@ impl JBILGCPCJOD {
             |m: &mut JBILGCPCJOD| { &mut m.item_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rank",
+            |m: &JBILGCPCJOD| { &m.rank },
+            |m: &mut JBILGCPCJOD| { &mut m.rank },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BKFONKNLCHP",
             |m: &JBILGCPCJOD| { &m.BKFONKNLCHP },
             |m: &mut JBILGCPCJOD| { &mut m.BKFONKNLCHP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "rank",
-            |m: &JBILGCPCJOD| { &m.rank },
-            |m: &mut JBILGCPCJOD| { &mut m.rank },
+            "hp",
+            |m: &JBILGCPCJOD| { &m.hp },
+            |m: &mut JBILGCPCJOD| { &mut m.hp },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "score_id",
+            |m: &JBILGCPCJOD| { &m.score_id },
+            |m: &mut JBILGCPCJOD| { &mut m.score_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JBILGCPCJOD>(
             "JBILGCPCJOD",
@@ -128,32 +128,32 @@ impl ::protobuf::Message for JBILGCPCJOD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.IFOCJCOCDBH = is.read_uint32()?;
-                },
                 16 => {
-                    self.score_id = is.read_uint32()?;
-                },
-                56 => {
-                    self.hp = is.read_uint32()?;
-                },
-                64 => {
-                    self.OPHFDHGBLPJ = is.read_uint32()?;
-                },
-                72 => {
                     self.state = is.read_enum_or_unknown()?;
                 },
-                80 => {
+                32 => {
+                    self.IFOCJCOCDBH = is.read_uint32()?;
+                },
+                40 => {
+                    self.OPHFDHGBLPJ = is.read_uint32()?;
+                },
+                56 => {
                     self.DHJANOFGDNP = is.read_uint32()?;
                 },
-                90 => {
+                66 => {
                     self.item_list.push(is.read_message()?);
                 },
-                112 => {
+                72 => {
+                    self.rank = is.read_uint32()?;
+                },
+                80 => {
                     self.BKFONKNLCHP = is.read_bool()?;
                 },
-                120 => {
-                    self.rank = is.read_uint32()?;
+                88 => {
+                    self.hp = is.read_uint32()?;
+                },
+                104 => {
+                    self.score_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -167,33 +167,33 @@ impl ::protobuf::Message for JBILGCPCJOD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.state != ::protobuf::EnumOrUnknown::new(super::NHHJAONHDDG::NHHJAONHDDG::NHHJAONHDDG_LCNJHOKLMPN) {
+            my_size += ::protobuf::rt::int32_size(2, self.state.value());
+        }
         if self.IFOCJCOCDBH != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.IFOCJCOCDBH);
-        }
-        if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.score_id);
-        }
-        if self.hp != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.hp);
+            my_size += ::protobuf::rt::uint32_size(4, self.IFOCJCOCDBH);
         }
         if self.OPHFDHGBLPJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.OPHFDHGBLPJ);
-        }
-        if self.state != ::protobuf::EnumOrUnknown::new(super::NHHJAONHDDG::NHHJAONHDDG::NHHJAONHDDG_LCNJHOKLMPN) {
-            my_size += ::protobuf::rt::int32_size(9, self.state.value());
+            my_size += ::protobuf::rt::uint32_size(5, self.OPHFDHGBLPJ);
         }
         if self.DHJANOFGDNP != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.DHJANOFGDNP);
+            my_size += ::protobuf::rt::uint32_size(7, self.DHJANOFGDNP);
         }
         for value in &self.item_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.rank != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.rank);
+        }
         if self.BKFONKNLCHP != false {
             my_size += 1 + 1;
         }
-        if self.rank != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.rank);
+        if self.hp != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.hp);
+        }
+        if self.score_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.score_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -201,32 +201,32 @@ impl ::protobuf::Message for JBILGCPCJOD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.state != ::protobuf::EnumOrUnknown::new(super::NHHJAONHDDG::NHHJAONHDDG::NHHJAONHDDG_LCNJHOKLMPN) {
+            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.state))?;
+        }
         if self.IFOCJCOCDBH != 0 {
-            os.write_uint32(1, self.IFOCJCOCDBH)?;
-        }
-        if self.score_id != 0 {
-            os.write_uint32(2, self.score_id)?;
-        }
-        if self.hp != 0 {
-            os.write_uint32(7, self.hp)?;
+            os.write_uint32(4, self.IFOCJCOCDBH)?;
         }
         if self.OPHFDHGBLPJ != 0 {
-            os.write_uint32(8, self.OPHFDHGBLPJ)?;
-        }
-        if self.state != ::protobuf::EnumOrUnknown::new(super::NHHJAONHDDG::NHHJAONHDDG::NHHJAONHDDG_LCNJHOKLMPN) {
-            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.state))?;
+            os.write_uint32(5, self.OPHFDHGBLPJ)?;
         }
         if self.DHJANOFGDNP != 0 {
-            os.write_uint32(10, self.DHJANOFGDNP)?;
+            os.write_uint32(7, self.DHJANOFGDNP)?;
         }
         for v in &self.item_list {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
-        if self.BKFONKNLCHP != false {
-            os.write_bool(14, self.BKFONKNLCHP)?;
-        }
         if self.rank != 0 {
-            os.write_uint32(15, self.rank)?;
+            os.write_uint32(9, self.rank)?;
+        }
+        if self.BKFONKNLCHP != false {
+            os.write_bool(10, self.BKFONKNLCHP)?;
+        }
+        if self.hp != 0 {
+            os.write_uint32(11, self.hp)?;
+        }
+        if self.score_id != 0 {
+            os.write_uint32(13, self.score_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -245,29 +245,29 @@ impl ::protobuf::Message for JBILGCPCJOD {
     }
 
     fn clear(&mut self) {
-        self.IFOCJCOCDBH = 0;
-        self.score_id = 0;
-        self.hp = 0;
-        self.OPHFDHGBLPJ = 0;
         self.state = ::protobuf::EnumOrUnknown::new(super::NHHJAONHDDG::NHHJAONHDDG::NHHJAONHDDG_LCNJHOKLMPN);
+        self.IFOCJCOCDBH = 0;
+        self.OPHFDHGBLPJ = 0;
         self.DHJANOFGDNP = 0;
         self.item_list.clear();
-        self.BKFONKNLCHP = false;
         self.rank = 0;
+        self.BKFONKNLCHP = false;
+        self.hp = 0;
+        self.score_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JBILGCPCJOD {
         static instance: JBILGCPCJOD = JBILGCPCJOD {
-            IFOCJCOCDBH: 0,
-            score_id: 0,
-            hp: 0,
-            OPHFDHGBLPJ: 0,
             state: ::protobuf::EnumOrUnknown::from_i32(0),
+            IFOCJCOCDBH: 0,
+            OPHFDHGBLPJ: 0,
             DHJANOFGDNP: 0,
             item_list: ::std::vec::Vec::new(),
-            BKFONKNLCHP: false,
             rank: 0,
+            BKFONKNLCHP: false,
+            hp: 0,
+            score_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -293,14 +293,14 @@ impl ::protobuf::reflect::ProtobufValue for JBILGCPCJOD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JBILGCPCJOD.proto\x1a\x11DLBGONGJBNC.proto\x1a\x11NHHJAONHDDG.prot\
-    o\"\xa3\x02\n\x0bJBILGCPCJOD\x12\x20\n\x0bIFOCJCOCDBH\x18\x01\x20\x01(\r\
-    R\x0bIFOCJCOCDBH\x12\x19\n\x08score_id\x18\x02\x20\x01(\rR\x07scoreId\
-    \x12\x0e\n\x02hp\x18\x07\x20\x01(\rR\x02hp\x12\x20\n\x0bOPHFDHGBLPJ\x18\
-    \x08\x20\x01(\rR\x0bOPHFDHGBLPJ\x12\"\n\x05state\x18\t\x20\x01(\x0e2\x0c\
-    .NHHJAONHDDGR\x05state\x12\x20\n\x0bDHJANOFGDNP\x18\n\x20\x01(\rR\x0bDHJ\
-    ANOFGDNP\x12)\n\titem_list\x18\x0b\x20\x03(\x0b2\x0c.DLBGONGJBNCR\x08ite\
-    mList\x12\x20\n\x0bBKFONKNLCHP\x18\x0e\x20\x01(\x08R\x0bBKFONKNLCHP\x12\
-    \x12\n\x04rank\x18\x0f\x20\x01(\rR\x04rankb\x06proto3\
+    o\"\xa3\x02\n\x0bJBILGCPCJOD\x12\"\n\x05state\x18\x02\x20\x01(\x0e2\x0c.\
+    NHHJAONHDDGR\x05state\x12\x20\n\x0bIFOCJCOCDBH\x18\x04\x20\x01(\rR\x0bIF\
+    OCJCOCDBH\x12\x20\n\x0bOPHFDHGBLPJ\x18\x05\x20\x01(\rR\x0bOPHFDHGBLPJ\
+    \x12\x20\n\x0bDHJANOFGDNP\x18\x07\x20\x01(\rR\x0bDHJANOFGDNP\x12)\n\tite\
+    m_list\x18\x08\x20\x03(\x0b2\x0c.DLBGONGJBNCR\x08itemList\x12\x12\n\x04r\
+    ank\x18\t\x20\x01(\rR\x04rank\x12\x20\n\x0bBKFONKNLCHP\x18\n\x20\x01(\
+    \x08R\x0bBKFONKNLCHP\x12\x0e\n\x02hp\x18\x0b\x20\x01(\rR\x02hp\x12\x19\n\
+    \x08score_id\x18\r\x20\x01(\rR\x07scoreIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

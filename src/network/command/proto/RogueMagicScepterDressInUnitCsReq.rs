@@ -32,8 +32,8 @@ pub struct RogueMagicScepterDressInUnitCsReq {
     pub LPOLPDBELON: u32,
     // @@protoc_insertion_point(field:RogueMagicScepterDressInUnitCsReq.GCAHKLNGFCK)
     pub GCAHKLNGFCK: u32,
-    // @@protoc_insertion_point(field:RogueMagicScepterDressInUnitCsReq.dice_slot_id)
-    pub dice_slot_id: u32,
+    // @@protoc_insertion_point(field:RogueMagicScepterDressInUnitCsReq.slot_id)
+    pub slot_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:RogueMagicScepterDressInUnitCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,9 +64,9 @@ impl RogueMagicScepterDressInUnitCsReq {
             |m: &mut RogueMagicScepterDressInUnitCsReq| { &mut m.GCAHKLNGFCK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "dice_slot_id",
-            |m: &RogueMagicScepterDressInUnitCsReq| { &m.dice_slot_id },
-            |m: &mut RogueMagicScepterDressInUnitCsReq| { &mut m.dice_slot_id },
+            "slot_id",
+            |m: &RogueMagicScepterDressInUnitCsReq| { &m.slot_id },
+            |m: &mut RogueMagicScepterDressInUnitCsReq| { &mut m.slot_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RogueMagicScepterDressInUnitCsReq>(
             "RogueMagicScepterDressInUnitCsReq",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for RogueMagicScepterDressInUnitCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                16 => {
                     self.LPOLPDBELON = is.read_uint32()?;
                 },
-                88 => {
+                32 => {
                     self.GCAHKLNGFCK = is.read_uint32()?;
                 },
-                112 => {
-                    self.dice_slot_id = is.read_uint32()?;
+                104 => {
+                    self.slot_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for RogueMagicScepterDressInUnitCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LPOLPDBELON != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.LPOLPDBELON);
+            my_size += ::protobuf::rt::uint32_size(2, self.LPOLPDBELON);
         }
         if self.GCAHKLNGFCK != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.GCAHKLNGFCK);
+            my_size += ::protobuf::rt::uint32_size(4, self.GCAHKLNGFCK);
         }
-        if self.dice_slot_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.dice_slot_id);
+        if self.slot_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.slot_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for RogueMagicScepterDressInUnitCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LPOLPDBELON != 0 {
-            os.write_uint32(6, self.LPOLPDBELON)?;
+            os.write_uint32(2, self.LPOLPDBELON)?;
         }
         if self.GCAHKLNGFCK != 0 {
-            os.write_uint32(11, self.GCAHKLNGFCK)?;
+            os.write_uint32(4, self.GCAHKLNGFCK)?;
         }
-        if self.dice_slot_id != 0 {
-            os.write_uint32(14, self.dice_slot_id)?;
+        if self.slot_id != 0 {
+            os.write_uint32(13, self.slot_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,7 +150,7 @@ impl ::protobuf::Message for RogueMagicScepterDressInUnitCsReq {
     fn clear(&mut self) {
         self.LPOLPDBELON = 0;
         self.GCAHKLNGFCK = 0;
-        self.dice_slot_id = 0;
+        self.slot_id = 0;
         self.special_fields.clear();
     }
 
@@ -158,7 +158,7 @@ impl ::protobuf::Message for RogueMagicScepterDressInUnitCsReq {
         static instance: RogueMagicScepterDressInUnitCsReq = RogueMagicScepterDressInUnitCsReq {
             LPOLPDBELON: 0,
             GCAHKLNGFCK: 0,
-            dice_slot_id: 0,
+            slot_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for RogueMagicScepterDressInUnitCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n'RogueMagicScepterDressInUnitCsReq.proto\"\x89\x01\n!RogueMagicScepter\
-    DressInUnitCsReq\x12\x20\n\x0bLPOLPDBELON\x18\x06\x20\x01(\rR\x0bLPOLPDB\
-    ELON\x12\x20\n\x0bGCAHKLNGFCK\x18\x0b\x20\x01(\rR\x0bGCAHKLNGFCK\x12\x20\
-    \n\x0cdice_slot_id\x18\x0e\x20\x01(\rR\ndiceSlotIdb\x06proto3\
+    \n'RogueMagicScepterDressInUnitCsReq.proto\"\x80\x01\n!RogueMagicScepter\
+    DressInUnitCsReq\x12\x20\n\x0bLPOLPDBELON\x18\x02\x20\x01(\rR\x0bLPOLPDB\
+    ELON\x12\x20\n\x0bGCAHKLNGFCK\x18\x04\x20\x01(\rR\x0bGCAHKLNGFCK\x12\x17\
+    \n\x07slot_id\x18\r\x20\x01(\rR\x06slotIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

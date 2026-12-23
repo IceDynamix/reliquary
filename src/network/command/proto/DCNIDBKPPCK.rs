@@ -30,10 +30,10 @@ pub struct DCNIDBKPPCK {
     // message fields
     // @@protoc_insertion_point(field:DCNIDBKPPCK.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:DCNIDBKPPCK.order_list)
+    pub order_list: ::std::vec::Vec<super::NMEGIPHFFDA::NMEGIPHFFDA>,
     // @@protoc_insertion_point(field:DCNIDBKPPCK.IKJOGIDIBPK)
     pub IKJOGIDIBPK: ::std::vec::Vec<u64>,
-    // @@protoc_insertion_point(field:DCNIDBKPPCK.BECJDIGOOOF)
-    pub BECJDIGOOOF: ::std::vec::Vec<super::NMEGIPHFFDA::NMEGIPHFFDA>,
     // special fields
     // @@protoc_insertion_point(special_field:DCNIDBKPPCK.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl DCNIDBKPPCK {
             |m: &mut DCNIDBKPPCK| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "order_list",
+            |m: &DCNIDBKPPCK| { &m.order_list },
+            |m: &mut DCNIDBKPPCK| { &mut m.order_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "IKJOGIDIBPK",
             |m: &DCNIDBKPPCK| { &m.IKJOGIDIBPK },
             |m: &mut DCNIDBKPPCK| { &mut m.IKJOGIDIBPK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BECJDIGOOOF",
-            |m: &DCNIDBKPPCK| { &m.BECJDIGOOOF },
-            |m: &mut DCNIDBKPPCK| { &mut m.BECJDIGOOOF },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DCNIDBKPPCK>(
             "DCNIDBKPPCK",
@@ -86,17 +86,17 @@ impl ::protobuf::Message for DCNIDBKPPCK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
+                24 => {
                     self.retcode = is.read_uint32()?;
                 },
-                114 => {
-                    is.read_repeated_packed_uint64_into(&mut self.IKJOGIDIBPK)?;
-                },
-                112 => {
-                    self.IKJOGIDIBPK.push(is.read_uint64()?);
+                90 => {
+                    self.order_list.push(is.read_message()?);
                 },
                 122 => {
-                    self.BECJDIGOOOF.push(is.read_message()?);
+                    is.read_repeated_packed_uint64_into(&mut self.IKJOGIDIBPK)?;
+                },
+                120 => {
+                    self.IKJOGIDIBPK.push(is.read_uint64()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -111,13 +111,13 @@ impl ::protobuf::Message for DCNIDBKPPCK {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
         }
-        my_size += ::protobuf::rt::vec_packed_uint64_size(14, &self.IKJOGIDIBPK);
-        for value in &self.BECJDIGOOOF {
+        for value in &self.order_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        my_size += ::protobuf::rt::vec_packed_uint64_size(15, &self.IKJOGIDIBPK);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -125,12 +125,12 @@ impl ::protobuf::Message for DCNIDBKPPCK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(3, self.retcode)?;
         }
-        os.write_repeated_packed_uint64(14, &self.IKJOGIDIBPK)?;
-        for v in &self.BECJDIGOOOF {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        for v in &self.order_list {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         };
+        os.write_repeated_packed_uint64(15, &self.IKJOGIDIBPK)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -149,16 +149,16 @@ impl ::protobuf::Message for DCNIDBKPPCK {
 
     fn clear(&mut self) {
         self.retcode = 0;
+        self.order_list.clear();
         self.IKJOGIDIBPK.clear();
-        self.BECJDIGOOOF.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DCNIDBKPPCK {
         static instance: DCNIDBKPPCK = DCNIDBKPPCK {
             retcode: 0,
+            order_list: ::std::vec::Vec::new(),
             IKJOGIDIBPK: ::std::vec::Vec::new(),
-            BECJDIGOOOF: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for DCNIDBKPPCK {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DCNIDBKPPCK.proto\x1a\x11NMEGIPHFFDA.proto\"y\n\x0bDCNIDBKPPCK\x12\
-    \x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\x12\x20\n\x0bIKJOGIDIBPK\
-    \x18\x0e\x20\x03(\x04R\x0bIKJOGIDIBPK\x12.\n\x0bBECJDIGOOOF\x18\x0f\x20\
-    \x03(\x0b2\x0c.NMEGIPHFFDAR\x0bBECJDIGOOOFb\x06proto3\
+    \n\x11DCNIDBKPPCK.proto\x1a\x11NMEGIPHFFDA.proto\"v\n\x0bDCNIDBKPPCK\x12\
+    \x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12+\n\norder_list\x18\
+    \x0b\x20\x03(\x0b2\x0c.NMEGIPHFFDAR\torderList\x12\x20\n\x0bIKJOGIDIBPK\
+    \x18\x0f\x20\x03(\x04R\x0bIKJOGIDIBPKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

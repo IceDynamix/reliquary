@@ -29,22 +29,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 pub enum MCBFOMIGMLA {
     // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_NLCDGIPGFDJ)
     MCBFOMIGMLA_NLCDGIPGFDJ = 0,
-    // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_LCMADDIMION)
-    MCBFOMIGMLA_LCMADDIMION = 403,
-    // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_BNGOOKFJFLF)
-    MCBFOMIGMLA_BNGOOKFJFLF = 404,
     // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_PAGPNOKLNOM)
     MCBFOMIGMLA_PAGPNOKLNOM = 401,
     // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_BBGPAAMECAC)
     MCBFOMIGMLA_BBGPAAMECAC = 402,
+    // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_LCMADDIMION)
+    MCBFOMIGMLA_LCMADDIMION = 403,
+    // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_BNGOOKFJFLF)
+    MCBFOMIGMLA_BNGOOKFJFLF = 404,
     // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_MGNNCJCHCFM)
     MCBFOMIGMLA_MGNNCJCHCFM = 2300,
     // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_NEAMPNCBGNK)
     MCBFOMIGMLA_NEAMPNCBGNK = 3100,
-    // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_KMGKEHBIGFB)
-    MCBFOMIGMLA_KMGKEHBIGFB = 4100,
     // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_CPKIFFOLBDL)
     MCBFOMIGMLA_CPKIFFOLBDL = 3700,
+    // @@protoc_insertion_point(enum_value:MCBFOMIGMLA.MCBFOMIGMLA_KMGKEHBIGFB)
+    MCBFOMIGMLA_KMGKEHBIGFB = 4100,
 }
 
 impl ::protobuf::Enum for MCBFOMIGMLA {
@@ -57,14 +57,14 @@ impl ::protobuf::Enum for MCBFOMIGMLA {
     fn from_i32(value: i32) -> ::std::option::Option<MCBFOMIGMLA> {
         match value {
             0 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_NLCDGIPGFDJ),
-            403 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION),
-            404 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF),
             401 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_PAGPNOKLNOM),
             402 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_BBGPAAMECAC),
+            403 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION),
+            404 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF),
             2300 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_MGNNCJCHCFM),
             3100 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_NEAMPNCBGNK),
-            4100 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB),
             3700 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_CPKIFFOLBDL),
+            4100 => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB),
             _ => ::std::option::Option::None
         }
     }
@@ -72,28 +72,28 @@ impl ::protobuf::Enum for MCBFOMIGMLA {
     fn from_str(str: &str) -> ::std::option::Option<MCBFOMIGMLA> {
         match str {
             "MCBFOMIGMLA_NLCDGIPGFDJ" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_NLCDGIPGFDJ),
-            "MCBFOMIGMLA_LCMADDIMION" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION),
-            "MCBFOMIGMLA_BNGOOKFJFLF" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF),
             "MCBFOMIGMLA_PAGPNOKLNOM" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_PAGPNOKLNOM),
             "MCBFOMIGMLA_BBGPAAMECAC" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_BBGPAAMECAC),
+            "MCBFOMIGMLA_LCMADDIMION" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION),
+            "MCBFOMIGMLA_BNGOOKFJFLF" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF),
             "MCBFOMIGMLA_MGNNCJCHCFM" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_MGNNCJCHCFM),
             "MCBFOMIGMLA_NEAMPNCBGNK" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_NEAMPNCBGNK),
-            "MCBFOMIGMLA_KMGKEHBIGFB" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB),
             "MCBFOMIGMLA_CPKIFFOLBDL" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_CPKIFFOLBDL),
+            "MCBFOMIGMLA_KMGKEHBIGFB" => ::std::option::Option::Some(MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [MCBFOMIGMLA] = &[
         MCBFOMIGMLA::MCBFOMIGMLA_NLCDGIPGFDJ,
-        MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION,
-        MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF,
         MCBFOMIGMLA::MCBFOMIGMLA_PAGPNOKLNOM,
         MCBFOMIGMLA::MCBFOMIGMLA_BBGPAAMECAC,
+        MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION,
+        MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF,
         MCBFOMIGMLA::MCBFOMIGMLA_MGNNCJCHCFM,
         MCBFOMIGMLA::MCBFOMIGMLA_NEAMPNCBGNK,
-        MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB,
         MCBFOMIGMLA::MCBFOMIGMLA_CPKIFFOLBDL,
+        MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB,
     ];
 }
 
@@ -106,14 +106,14 @@ impl ::protobuf::EnumFull for MCBFOMIGMLA {
     fn descriptor(&self) -> ::protobuf::reflect::EnumValueDescriptor {
         let index = match self {
             MCBFOMIGMLA::MCBFOMIGMLA_NLCDGIPGFDJ => 0,
-            MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION => 1,
-            MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF => 2,
-            MCBFOMIGMLA::MCBFOMIGMLA_PAGPNOKLNOM => 3,
-            MCBFOMIGMLA::MCBFOMIGMLA_BBGPAAMECAC => 4,
+            MCBFOMIGMLA::MCBFOMIGMLA_PAGPNOKLNOM => 1,
+            MCBFOMIGMLA::MCBFOMIGMLA_BBGPAAMECAC => 2,
+            MCBFOMIGMLA::MCBFOMIGMLA_LCMADDIMION => 3,
+            MCBFOMIGMLA::MCBFOMIGMLA_BNGOOKFJFLF => 4,
             MCBFOMIGMLA::MCBFOMIGMLA_MGNNCJCHCFM => 5,
             MCBFOMIGMLA::MCBFOMIGMLA_NEAMPNCBGNK => 6,
-            MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB => 7,
-            MCBFOMIGMLA::MCBFOMIGMLA_CPKIFFOLBDL => 8,
+            MCBFOMIGMLA::MCBFOMIGMLA_CPKIFFOLBDL => 7,
+            MCBFOMIGMLA::MCBFOMIGMLA_KMGKEHBIGFB => 8,
         };
         Self::enum_descriptor().value_by_index(index)
     }
@@ -133,12 +133,12 @@ impl MCBFOMIGMLA {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11MCBFOMIGMLA.proto*\x9a\x02\n\x0bMCBFOMIGMLA\x12\x1b\n\x17MCBFOMIGM\
-    LA_NLCDGIPGFDJ\x10\0\x12\x1c\n\x17MCBFOMIGMLA_LCMADDIMION\x10\x93\x03\
-    \x12\x1c\n\x17MCBFOMIGMLA_BNGOOKFJFLF\x10\x94\x03\x12\x1c\n\x17MCBFOMIGM\
-    LA_PAGPNOKLNOM\x10\x91\x03\x12\x1c\n\x17MCBFOMIGMLA_BBGPAAMECAC\x10\x92\
+    LA_NLCDGIPGFDJ\x10\0\x12\x1c\n\x17MCBFOMIGMLA_PAGPNOKLNOM\x10\x91\x03\
+    \x12\x1c\n\x17MCBFOMIGMLA_BBGPAAMECAC\x10\x92\x03\x12\x1c\n\x17MCBFOMIGM\
+    LA_LCMADDIMION\x10\x93\x03\x12\x1c\n\x17MCBFOMIGMLA_BNGOOKFJFLF\x10\x94\
     \x03\x12\x1c\n\x17MCBFOMIGMLA_MGNNCJCHCFM\x10\xfc\x11\x12\x1c\n\x17MCBFO\
-    MIGMLA_NEAMPNCBGNK\x10\x9c\x18\x12\x1c\n\x17MCBFOMIGMLA_KMGKEHBIGFB\x10\
-    \x84\x20\x12\x1c\n\x17MCBFOMIGMLA_CPKIFFOLBDL\x10\xf4\x1cb\x06proto3\
+    MIGMLA_NEAMPNCBGNK\x10\x9c\x18\x12\x1c\n\x17MCBFOMIGMLA_CPKIFFOLBDL\x10\
+    \xf4\x1c\x12\x1c\n\x17MCBFOMIGMLA_KMGKEHBIGFB\x10\x84\x20b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

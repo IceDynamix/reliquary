@@ -30,8 +30,8 @@ pub struct MonopolyGameRaiseRatioScRsp {
     // message fields
     // @@protoc_insertion_point(field:MonopolyGameRaiseRatioScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:MonopolyGameRaiseRatioScRsp.AFDNFCBCFBF)
-    pub AFDNFCBCFBF: u32,
+    // @@protoc_insertion_point(field:MonopolyGameRaiseRatioScRsp.ratio)
+    pub ratio: u32,
     // special fields
     // @@protoc_insertion_point(special_field:MonopolyGameRaiseRatioScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl MonopolyGameRaiseRatioScRsp {
             |m: &mut MonopolyGameRaiseRatioScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AFDNFCBCFBF",
-            |m: &MonopolyGameRaiseRatioScRsp| { &m.AFDNFCBCFBF },
-            |m: &mut MonopolyGameRaiseRatioScRsp| { &mut m.AFDNFCBCFBF },
+            "ratio",
+            |m: &MonopolyGameRaiseRatioScRsp| { &m.ratio },
+            |m: &mut MonopolyGameRaiseRatioScRsp| { &mut m.ratio },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MonopolyGameRaiseRatioScRsp>(
             "MonopolyGameRaiseRatioScRsp",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for MonopolyGameRaiseRatioScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                64 => {
                     self.retcode = is.read_uint32()?;
                 },
-                120 => {
-                    self.AFDNFCBCFBF = is.read_uint32()?;
+                112 => {
+                    self.ratio = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -98,10 +98,10 @@ impl ::protobuf::Message for MonopolyGameRaiseRatioScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
         }
-        if self.AFDNFCBCFBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.AFDNFCBCFBF);
+        if self.ratio != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.ratio);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for MonopolyGameRaiseRatioScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
+            os.write_uint32(8, self.retcode)?;
         }
-        if self.AFDNFCBCFBF != 0 {
-            os.write_uint32(15, self.AFDNFCBCFBF)?;
+        if self.ratio != 0 {
+            os.write_uint32(14, self.ratio)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for MonopolyGameRaiseRatioScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
-        self.AFDNFCBCFBF = 0;
+        self.ratio = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MonopolyGameRaiseRatioScRsp {
         static instance: MonopolyGameRaiseRatioScRsp = MonopolyGameRaiseRatioScRsp {
             retcode: 0,
-            AFDNFCBCFBF: 0,
+            ratio: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for MonopolyGameRaiseRatioScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n!MonopolyGameRaiseRatioScRsp.proto\"Y\n\x1bMonopolyGameRaiseRatioScRsp\
-    \x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12\x20\n\x0bAFDNFC\
-    BCFBF\x18\x0f\x20\x01(\rR\x0bAFDNFCBCFBFb\x06proto3\
+    \n!MonopolyGameRaiseRatioScRsp.proto\"M\n\x1bMonopolyGameRaiseRatioScRsp\
+    \x12\x18\n\x07retcode\x18\x08\x20\x01(\rR\x07retcode\x12\x14\n\x05ratio\
+    \x18\x0e\x20\x01(\rR\x05ratiob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

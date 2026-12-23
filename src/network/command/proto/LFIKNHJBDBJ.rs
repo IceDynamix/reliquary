@@ -30,20 +30,18 @@ pub struct LFIKNHJBDBJ {
     // message fields
     // @@protoc_insertion_point(field:LFIKNHJBDBJ.challenge_id)
     pub challenge_id: u32,
-    // @@protoc_insertion_point(field:LFIKNHJBDBJ.CNEJKLABHDG)
-    pub CNEJKLABHDG: u32,
-    // @@protoc_insertion_point(field:LFIKNHJBDBJ.MNIBAEDPCHA)
-    pub MNIBAEDPCHA: u32,
-    // @@protoc_insertion_point(field:LFIKNHJBDBJ.KICHNDEDGIO)
-    pub KICHNDEDGIO: u32,
-    // @@protoc_insertion_point(field:LFIKNHJBDBJ.LIHEPONEGOB)
-    pub LIHEPONEGOB: u32,
+    // @@protoc_insertion_point(field:LFIKNHJBDBJ.KHBJOAHCCCE)
+    pub KHBJOAHCCCE: ::std::vec::Vec<super::KPNHGDGLICN::KPNHGDGLICN>,
     // @@protoc_insertion_point(field:LFIKNHJBDBJ.LMINNGCDDOK)
     pub LMINNGCDDOK: bool,
+    // @@protoc_insertion_point(field:LFIKNHJBDBJ.CNEJKLABHDG)
+    pub CNEJKLABHDG: u32,
+    // @@protoc_insertion_point(field:LFIKNHJBDBJ.LIHEPONEGOB)
+    pub LIHEPONEGOB: f64,
+    // @@protoc_insertion_point(field:LFIKNHJBDBJ.MNIBAEDPCHA)
+    pub MNIBAEDPCHA: u32,
     // @@protoc_insertion_point(field:LFIKNHJBDBJ.HAGDKKBAAKK)
     pub HAGDKKBAAKK: u32,
-    // @@protoc_insertion_point(field:LFIKNHJBDBJ.peak_avatar_id_list)
-    pub peak_avatar_id_list: ::std::vec::Vec<super::KPNHGDGLICN::KPNHGDGLICN>,
     // special fields
     // @@protoc_insertion_point(special_field:LFIKNHJBDBJ.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,32 +59,17 @@ impl LFIKNHJBDBJ {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(8);
+        let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "challenge_id",
             |m: &LFIKNHJBDBJ| { &m.challenge_id },
             |m: &mut LFIKNHJBDBJ| { &mut m.challenge_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CNEJKLABHDG",
-            |m: &LFIKNHJBDBJ| { &m.CNEJKLABHDG },
-            |m: &mut LFIKNHJBDBJ| { &mut m.CNEJKLABHDG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MNIBAEDPCHA",
-            |m: &LFIKNHJBDBJ| { &m.MNIBAEDPCHA },
-            |m: &mut LFIKNHJBDBJ| { &mut m.MNIBAEDPCHA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KICHNDEDGIO",
-            |m: &LFIKNHJBDBJ| { &m.KICHNDEDGIO },
-            |m: &mut LFIKNHJBDBJ| { &mut m.KICHNDEDGIO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LIHEPONEGOB",
-            |m: &LFIKNHJBDBJ| { &m.LIHEPONEGOB },
-            |m: &mut LFIKNHJBDBJ| { &mut m.LIHEPONEGOB },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "KHBJOAHCCCE",
+            |m: &LFIKNHJBDBJ| { &m.KHBJOAHCCCE },
+            |m: &mut LFIKNHJBDBJ| { &mut m.KHBJOAHCCCE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LMINNGCDDOK",
@@ -94,14 +77,24 @@ impl LFIKNHJBDBJ {
             |m: &mut LFIKNHJBDBJ| { &mut m.LMINNGCDDOK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CNEJKLABHDG",
+            |m: &LFIKNHJBDBJ| { &m.CNEJKLABHDG },
+            |m: &mut LFIKNHJBDBJ| { &mut m.CNEJKLABHDG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LIHEPONEGOB",
+            |m: &LFIKNHJBDBJ| { &m.LIHEPONEGOB },
+            |m: &mut LFIKNHJBDBJ| { &mut m.LIHEPONEGOB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MNIBAEDPCHA",
+            |m: &LFIKNHJBDBJ| { &m.MNIBAEDPCHA },
+            |m: &mut LFIKNHJBDBJ| { &mut m.MNIBAEDPCHA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HAGDKKBAAKK",
             |m: &LFIKNHJBDBJ| { &m.HAGDKKBAAKK },
             |m: &mut LFIKNHJBDBJ| { &mut m.HAGDKKBAAKK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "peak_avatar_id_list",
-            |m: &LFIKNHJBDBJ| { &m.peak_avatar_id_list },
-            |m: &mut LFIKNHJBDBJ| { &mut m.peak_avatar_id_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LFIKNHJBDBJ>(
             "LFIKNHJBDBJ",
@@ -121,29 +114,26 @@ impl ::protobuf::Message for LFIKNHJBDBJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                16 => {
                     self.challenge_id = is.read_uint32()?;
                 },
-                40 => {
-                    self.CNEJKLABHDG = is.read_uint32()?;
+                34 => {
+                    self.KHBJOAHCCCE.push(is.read_message()?);
                 },
                 48 => {
-                    self.MNIBAEDPCHA = is.read_uint32()?;
-                },
-                56 => {
-                    self.KICHNDEDGIO = is.read_uint32()?;
-                },
-                72 => {
-                    self.LIHEPONEGOB = is.read_uint32()?;
-                },
-                80 => {
                     self.LMINNGCDDOK = is.read_bool()?;
                 },
-                104 => {
-                    self.HAGDKKBAAKK = is.read_uint32()?;
+                64 => {
+                    self.CNEJKLABHDG = is.read_uint32()?;
                 },
-                114 => {
-                    self.peak_avatar_id_list.push(is.read_message()?);
+                73 => {
+                    self.LIHEPONEGOB = is.read_double()?;
+                },
+                96 => {
+                    self.MNIBAEDPCHA = is.read_uint32()?;
+                },
+                112 => {
+                    self.HAGDKKBAAKK = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -158,30 +148,27 @@ impl ::protobuf::Message for LFIKNHJBDBJ {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.challenge_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.challenge_id);
+            my_size += ::protobuf::rt::uint32_size(2, self.challenge_id);
         }
-        if self.CNEJKLABHDG != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.CNEJKLABHDG);
-        }
-        if self.MNIBAEDPCHA != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.MNIBAEDPCHA);
-        }
-        if self.KICHNDEDGIO != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.KICHNDEDGIO);
-        }
-        if self.LIHEPONEGOB != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.LIHEPONEGOB);
-        }
-        if self.LMINNGCDDOK != false {
-            my_size += 1 + 1;
-        }
-        if self.HAGDKKBAAKK != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.HAGDKKBAAKK);
-        }
-        for value in &self.peak_avatar_id_list {
+        for value in &self.KHBJOAHCCCE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.LMINNGCDDOK != false {
+            my_size += 1 + 1;
+        }
+        if self.CNEJKLABHDG != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.CNEJKLABHDG);
+        }
+        if self.LIHEPONEGOB != 0. {
+            my_size += 1 + 8;
+        }
+        if self.MNIBAEDPCHA != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.MNIBAEDPCHA);
+        }
+        if self.HAGDKKBAAKK != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.HAGDKKBAAKK);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -189,29 +176,26 @@ impl ::protobuf::Message for LFIKNHJBDBJ {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.challenge_id != 0 {
-            os.write_uint32(3, self.challenge_id)?;
+            os.write_uint32(2, self.challenge_id)?;
+        }
+        for v in &self.KHBJOAHCCCE {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        };
+        if self.LMINNGCDDOK != false {
+            os.write_bool(6, self.LMINNGCDDOK)?;
         }
         if self.CNEJKLABHDG != 0 {
-            os.write_uint32(5, self.CNEJKLABHDG)?;
+            os.write_uint32(8, self.CNEJKLABHDG)?;
+        }
+        if self.LIHEPONEGOB != 0. {
+            os.write_double(9, self.LIHEPONEGOB)?;
         }
         if self.MNIBAEDPCHA != 0 {
-            os.write_uint32(6, self.MNIBAEDPCHA)?;
-        }
-        if self.KICHNDEDGIO != 0 {
-            os.write_uint32(7, self.KICHNDEDGIO)?;
-        }
-        if self.LIHEPONEGOB != 0 {
-            os.write_uint32(9, self.LIHEPONEGOB)?;
-        }
-        if self.LMINNGCDDOK != false {
-            os.write_bool(10, self.LMINNGCDDOK)?;
+            os.write_uint32(12, self.MNIBAEDPCHA)?;
         }
         if self.HAGDKKBAAKK != 0 {
-            os.write_uint32(13, self.HAGDKKBAAKK)?;
+            os.write_uint32(14, self.HAGDKKBAAKK)?;
         }
-        for v in &self.peak_avatar_id_list {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
-        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -230,26 +214,24 @@ impl ::protobuf::Message for LFIKNHJBDBJ {
 
     fn clear(&mut self) {
         self.challenge_id = 0;
-        self.CNEJKLABHDG = 0;
-        self.MNIBAEDPCHA = 0;
-        self.KICHNDEDGIO = 0;
-        self.LIHEPONEGOB = 0;
+        self.KHBJOAHCCCE.clear();
         self.LMINNGCDDOK = false;
+        self.CNEJKLABHDG = 0;
+        self.LIHEPONEGOB = 0.;
+        self.MNIBAEDPCHA = 0;
         self.HAGDKKBAAKK = 0;
-        self.peak_avatar_id_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LFIKNHJBDBJ {
         static instance: LFIKNHJBDBJ = LFIKNHJBDBJ {
             challenge_id: 0,
-            CNEJKLABHDG: 0,
-            MNIBAEDPCHA: 0,
-            KICHNDEDGIO: 0,
-            LIHEPONEGOB: 0,
+            KHBJOAHCCCE: ::std::vec::Vec::new(),
             LMINNGCDDOK: false,
+            CNEJKLABHDG: 0,
+            LIHEPONEGOB: 0.,
+            MNIBAEDPCHA: 0,
             HAGDKKBAAKK: 0,
-            peak_avatar_id_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -274,15 +256,14 @@ impl ::protobuf::reflect::ProtobufValue for LFIKNHJBDBJ {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11LFIKNHJBDBJ.proto\x1a\x11KPNHGDGLICN.proto\"\xb9\x02\n\x0bLFIKNHJB\
-    DBJ\x12!\n\x0cchallenge_id\x18\x03\x20\x01(\rR\x0bchallengeId\x12\x20\n\
-    \x0bCNEJKLABHDG\x18\x05\x20\x01(\rR\x0bCNEJKLABHDG\x12\x20\n\x0bMNIBAEDP\
-    CHA\x18\x06\x20\x01(\rR\x0bMNIBAEDPCHA\x12\x20\n\x0bKICHNDEDGIO\x18\x07\
-    \x20\x01(\rR\x0bKICHNDEDGIO\x12\x20\n\x0bLIHEPONEGOB\x18\t\x20\x01(\rR\
-    \x0bLIHEPONEGOB\x12\x20\n\x0bLMINNGCDDOK\x18\n\x20\x01(\x08R\x0bLMINNGCD\
-    DOK\x12\x20\n\x0bHAGDKKBAAKK\x18\r\x20\x01(\rR\x0bHAGDKKBAAKK\x12;\n\x13\
-    peak_avatar_id_list\x18\x0e\x20\x03(\x0b2\x0c.KPNHGDGLICNR\x10peakAvatar\
-    IdListb\x06proto3\
+    \n\x11LFIKNHJBDBJ.proto\x1a\x11KPNHGDGLICN.proto\"\x8a\x02\n\x0bLFIKNHJB\
+    DBJ\x12!\n\x0cchallenge_id\x18\x02\x20\x01(\rR\x0bchallengeId\x12.\n\x0b\
+    KHBJOAHCCCE\x18\x04\x20\x03(\x0b2\x0c.KPNHGDGLICNR\x0bKHBJOAHCCCE\x12\
+    \x20\n\x0bLMINNGCDDOK\x18\x06\x20\x01(\x08R\x0bLMINNGCDDOK\x12\x20\n\x0b\
+    CNEJKLABHDG\x18\x08\x20\x01(\rR\x0bCNEJKLABHDG\x12\x20\n\x0bLIHEPONEGOB\
+    \x18\t\x20\x01(\x01R\x0bLIHEPONEGOB\x12\x20\n\x0bMNIBAEDPCHA\x18\x0c\x20\
+    \x01(\rR\x0bMNIBAEDPCHA\x12\x20\n\x0bHAGDKKBAAKK\x18\x0e\x20\x01(\rR\x0b\
+    HAGDKKBAAKKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

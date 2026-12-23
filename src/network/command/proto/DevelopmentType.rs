@@ -59,12 +59,12 @@ pub enum DevelopmentType {
     DevelopmentType_DevelopmentChallengePeak = 14,
     // @@protoc_insertion_point(enum_value:DevelopmentType.DevelopmentType_DevelopmentRogueTournDivision)
     DevelopmentType_DevelopmentRogueTournDivision = 15,
-    // @@protoc_insertion_point(enum_value:DevelopmentType.H_6b0783e4)
-    H_6b0783e4 = 16,
-    // @@protoc_insertion_point(enum_value:DevelopmentType.H_df614e4e)
-    H_df614e4e = 17,
-    // @@protoc_insertion_point(enum_value:DevelopmentType.H_96eca8e0)
-    H_96eca8e0 = 18,
+    // @@protoc_insertion_point(enum_value:DevelopmentType.DevelopmentType_DevelopmentGridFightDivision)
+    DevelopmentType_DevelopmentGridFightDivision = 16,
+    // @@protoc_insertion_point(enum_value:DevelopmentType.DevelopmentType_DevelopmentGridFightGameplay)
+    DevelopmentType_DevelopmentGridFightGameplay = 17,
+    // @@protoc_insertion_point(enum_value:DevelopmentType.DevelopmentType_DevelopmentGridFightGameplayOcMode)
+    DevelopmentType_DevelopmentGridFightGameplayOcMode = 18,
 }
 
 impl ::protobuf::Enum for DevelopmentType {
@@ -92,9 +92,9 @@ impl ::protobuf::Enum for DevelopmentType {
             13 => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentRogueMagic),
             14 => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentChallengePeak),
             15 => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentRogueTournDivision),
-            16 => ::std::option::Option::Some(DevelopmentType::H_6b0783e4),
-            17 => ::std::option::Option::Some(DevelopmentType::H_df614e4e),
-            18 => ::std::option::Option::Some(DevelopmentType::H_96eca8e0),
+            16 => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentGridFightDivision),
+            17 => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentGridFightGameplay),
+            18 => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentGridFightGameplayOcMode),
             _ => ::std::option::Option::None
         }
     }
@@ -117,9 +117,9 @@ impl ::protobuf::Enum for DevelopmentType {
             "DevelopmentType_DevelopmentRogueMagic" => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentRogueMagic),
             "DevelopmentType_DevelopmentChallengePeak" => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentChallengePeak),
             "DevelopmentType_DevelopmentRogueTournDivision" => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentRogueTournDivision),
-            "H_6b0783e4" => ::std::option::Option::Some(DevelopmentType::H_6b0783e4),
-            "H_df614e4e" => ::std::option::Option::Some(DevelopmentType::H_df614e4e),
-            "H_96eca8e0" => ::std::option::Option::Some(DevelopmentType::H_96eca8e0),
+            "DevelopmentType_DevelopmentGridFightDivision" => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentGridFightDivision),
+            "DevelopmentType_DevelopmentGridFightGameplay" => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentGridFightGameplay),
+            "DevelopmentType_DevelopmentGridFightGameplayOcMode" => ::std::option::Option::Some(DevelopmentType::DevelopmentType_DevelopmentGridFightGameplayOcMode),
             _ => ::std::option::Option::None
         }
     }
@@ -141,9 +141,9 @@ impl ::protobuf::Enum for DevelopmentType {
         DevelopmentType::DevelopmentType_DevelopmentRogueMagic,
         DevelopmentType::DevelopmentType_DevelopmentChallengePeak,
         DevelopmentType::DevelopmentType_DevelopmentRogueTournDivision,
-        DevelopmentType::H_6b0783e4,
-        DevelopmentType::H_df614e4e,
-        DevelopmentType::H_96eca8e0,
+        DevelopmentType::DevelopmentType_DevelopmentGridFightDivision,
+        DevelopmentType::DevelopmentType_DevelopmentGridFightGameplay,
+        DevelopmentType::DevelopmentType_DevelopmentGridFightGameplayOcMode,
     ];
 }
 
@@ -172,7 +172,7 @@ impl DevelopmentType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x15DevelopmentType.proto*\x96\x06\n\x0fDevelopmentType\x12#\n\x1fDeve\
+    \n\x15DevelopmentType.proto*\x82\x07\n\x0fDevelopmentType\x12#\n\x1fDeve\
     lopmentType_DevelopmentNone\x10\0\x12*\n&DevelopmentType_DevelopmentRogu\
     eCosmos\x10\x01\x12)\n%DevelopmentType_DevelopmentRogueChess\x10\x02\x12\
     -\n)DevelopmentType_DevelopmentRogueChessNous\x10\x03\x12.\n*Development\
@@ -185,8 +185,9 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n)DevelopmentType_DevelopmentRogueTournWeek\x10\x0c\x12)\n%DevelopmentT\
     ype_DevelopmentRogueMagic\x10\r\x12,\n(DevelopmentType_DevelopmentChalle\
     ngePeak\x10\x0e\x121\n-DevelopmentType_DevelopmentRogueTournDivision\x10\
-    \x0f\x12\x0e\n\nH_6b0783e4\x10\x10\x12\x0e\n\nH_df614e4e\x10\x11\x12\x0e\
-    \n\nH_96eca8e0\x10\x12b\x06proto3\
+    \x0f\x120\n,DevelopmentType_DevelopmentGridFightDivision\x10\x10\x120\n,\
+    DevelopmentType_DevelopmentGridFightGameplay\x10\x11\x126\n2DevelopmentT\
+    ype_DevelopmentGridFightGameplayOcMode\x10\x12b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

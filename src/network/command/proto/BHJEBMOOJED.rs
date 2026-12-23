@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BHJEBMOOJED {
     // message fields
-    // @@protoc_insertion_point(field:BHJEBMOOJED.is_new)
-    pub is_new: bool,
-    // @@protoc_insertion_point(field:BHJEBMOOJED.item_list)
-    pub item_list: ::protobuf::MessageField<super::ItemList::ItemList>,
+    // @@protoc_insertion_point(field:BHJEBMOOJED.NEBMGALCMFL)
+    pub NEBMGALCMFL: bool,
+    // @@protoc_insertion_point(field:BHJEBMOOJED.KJPFENPNFBP)
+    pub KJPFENPNFBP: ::protobuf::MessageField<super::ItemList::ItemList>,
     // special fields
     // @@protoc_insertion_point(special_field:BHJEBMOOJED.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl BHJEBMOOJED {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_new",
-            |m: &BHJEBMOOJED| { &m.is_new },
-            |m: &mut BHJEBMOOJED| { &mut m.is_new },
+            "NEBMGALCMFL",
+            |m: &BHJEBMOOJED| { &m.NEBMGALCMFL },
+            |m: &mut BHJEBMOOJED| { &mut m.NEBMGALCMFL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
-            "item_list",
-            |m: &BHJEBMOOJED| { &m.item_list },
-            |m: &mut BHJEBMOOJED| { &mut m.item_list },
+            "KJPFENPNFBP",
+            |m: &BHJEBMOOJED| { &m.KJPFENPNFBP },
+            |m: &mut BHJEBMOOJED| { &mut m.KJPFENPNFBP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BHJEBMOOJED>(
             "BHJEBMOOJED",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for BHJEBMOOJED {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.is_new = is.read_bool()?;
+                32 => {
+                    self.NEBMGALCMFL = is.read_bool()?;
                 },
-                82 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.item_list)?;
+                50 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KJPFENPNFBP)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,10 +97,10 @@ impl ::protobuf::Message for BHJEBMOOJED {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.is_new != false {
+        if self.NEBMGALCMFL != false {
             my_size += 1 + 1;
         }
-        if let Some(v) = self.item_list.as_ref() {
+        if let Some(v) = self.KJPFENPNFBP.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -110,11 +110,11 @@ impl ::protobuf::Message for BHJEBMOOJED {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.is_new != false {
-            os.write_bool(3, self.is_new)?;
+        if self.NEBMGALCMFL != false {
+            os.write_bool(4, self.NEBMGALCMFL)?;
         }
-        if let Some(v) = self.item_list.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        if let Some(v) = self.KJPFENPNFBP.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,15 +133,15 @@ impl ::protobuf::Message for BHJEBMOOJED {
     }
 
     fn clear(&mut self) {
-        self.is_new = false;
-        self.item_list.clear();
+        self.NEBMGALCMFL = false;
+        self.KJPFENPNFBP.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BHJEBMOOJED {
         static instance: BHJEBMOOJED = BHJEBMOOJED {
-            is_new: false,
-            item_list: ::protobuf::MessageField::none(),
+            NEBMGALCMFL: false,
+            KJPFENPNFBP: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,9 +166,9 @@ impl ::protobuf::reflect::ProtobufValue for BHJEBMOOJED {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BHJEBMOOJED.proto\x1a\x0eItemList.proto\"L\n\x0bBHJEBMOOJED\x12\
-    \x15\n\x06is_new\x18\x03\x20\x01(\x08R\x05isNew\x12&\n\titem_list\x18\n\
-    \x20\x01(\x0b2\t.ItemListR\x08itemListb\x06proto3\
+    \n\x11BHJEBMOOJED.proto\x1a\x0eItemList.proto\"\\\n\x0bBHJEBMOOJED\x12\
+    \x20\n\x0bNEBMGALCMFL\x18\x04\x20\x01(\x08R\x0bNEBMGALCMFL\x12+\n\x0bKJP\
+    FENPNFBP\x18\x06\x20\x01(\x0b2\t.ItemListR\x0bKJPFENPNFBPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

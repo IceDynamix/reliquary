@@ -28,42 +28,42 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingFesBusinessDayEndCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.HPHHKJHGMPJ)
-    pub HPHHKJHGMPJ: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.FENKLBPKOAL)
-    pub FENKLBPKOAL: f64,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.FBNBEMECJIJ)
-    pub FBNBEMECJIJ: ::std::vec::Vec<super::AABJNONNLML::AABJNONNLML>,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.PJGODPMGMEO)
-    pub PJGODPMGMEO: ::std::vec::Vec<super::HDLMAPACKNH::HDLMAPACKNH>,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.MNLCAOLGEMM)
-    pub MNLCAOLGEMM: ::std::vec::Vec<super::PGEDFOBAEBC::PGEDFOBAEBC>,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.GOKMDCOJPHC)
-    pub GOKMDCOJPHC: ::std::vec::Vec<super::NPNAEPOKPNE::NPNAEPOKPNE>,
     // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.BAOPBDDEBKP)
     pub BAOPBDDEBKP: ::std::vec::Vec<super::LECPPIEIENH::LECPPIEIENH>,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.EJEOGKPEIBF)
-    pub EJEOGKPEIBF: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.COJGECEMCFN)
-    pub COJGECEMCFN: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.DBODBBOMJAD)
-    pub DBODBBOMJAD: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.OCLLAPEHDDH)
-    pub OCLLAPEHDDH: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.happy_progress)
+    pub happy_progress: f64,
     // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.HDNGJJILDCE)
     pub HDNGJJILDCE: ::std::vec::Vec<super::EDHOBLLOBNP::EDHOBLLOBNP>,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.LFKDANGNJIM)
-    pub LFKDANGNJIM: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.MNLCAOLGEMM)
+    pub MNLCAOLGEMM: ::std::vec::Vec<super::PGEDFOBAEBC::PGEDFOBAEBC>,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.DBODBBOMJAD)
+    pub DBODBBOMJAD: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.HPHHKJHGMPJ)
+    pub HPHHKJHGMPJ: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.FBNBEMECJIJ)
+    pub FBNBEMECJIJ: ::std::vec::Vec<super::AABJNONNLML::AABJNONNLML>,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.business_day)
+    pub business_day: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.EJEOGKPEIBF)
+    pub EJEOGKPEIBF: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.OCLLAPEHDDH)
+    pub OCLLAPEHDDH: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.GOKMDCOJPHC)
+    pub GOKMDCOJPHC: ::std::vec::Vec<super::NPNAEPOKPNE::NPNAEPOKPNE>,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.PJGODPMGMEO)
+    pub PJGODPMGMEO: ::std::vec::Vec<super::HDLMAPACKNH::HDLMAPACKNH>,
     // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.MBFLDKEDBHN)
     pub MBFLDKEDBHN: ::std::vec::Vec<super::PGIEBMKMECE::PGIEBMKMECE>,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.DBHHIKAFMPP)
-    pub DBHHIKAFMPP: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.KHBJGLKMHFP)
-    pub KHBJGLKMHFP: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.BMPABCGHPFG)
-    pub BMPABCGHPFG: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.CEHJOHCGOKE)
-    pub CEHJOHCGOKE: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.COJGECEMCFN)
+    pub COJGECEMCFN: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.fever)
+    pub fever: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.business_time)
+    pub business_time: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.fever_cnt_today)
+    pub fever_cnt_today: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndCsReq.play_time)
+    pub play_time: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ChenLingFesBusinessDayEndCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -83,50 +83,25 @@ impl ChenLingFesBusinessDayEndCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(18);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HPHHKJHGMPJ",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.HPHHKJHGMPJ },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.HPHHKJHGMPJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FENKLBPKOAL",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.FENKLBPKOAL },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.FENKLBPKOAL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "FBNBEMECJIJ",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.FBNBEMECJIJ },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.FBNBEMECJIJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "PJGODPMGMEO",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.PJGODPMGMEO },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.PJGODPMGMEO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "MNLCAOLGEMM",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.MNLCAOLGEMM },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.MNLCAOLGEMM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "GOKMDCOJPHC",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.GOKMDCOJPHC },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.GOKMDCOJPHC },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BAOPBDDEBKP",
             |m: &ChenLingFesBusinessDayEndCsReq| { &m.BAOPBDDEBKP },
             |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.BAOPBDDEBKP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EJEOGKPEIBF",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.EJEOGKPEIBF },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.EJEOGKPEIBF },
+            "happy_progress",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.happy_progress },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.happy_progress },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "COJGECEMCFN",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.COJGECEMCFN },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.COJGECEMCFN },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "HDNGJJILDCE",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.HDNGJJILDCE },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.HDNGJJILDCE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "MNLCAOLGEMM",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.MNLCAOLGEMM },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.MNLCAOLGEMM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DBODBBOMJAD",
@@ -134,19 +109,39 @@ impl ChenLingFesBusinessDayEndCsReq {
             |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.DBODBBOMJAD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HPHHKJHGMPJ",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.HPHHKJHGMPJ },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.HPHHKJHGMPJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "FBNBEMECJIJ",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.FBNBEMECJIJ },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.FBNBEMECJIJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "business_day",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.business_day },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.business_day },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EJEOGKPEIBF",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.EJEOGKPEIBF },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.EJEOGKPEIBF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OCLLAPEHDDH",
             |m: &ChenLingFesBusinessDayEndCsReq| { &m.OCLLAPEHDDH },
             |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.OCLLAPEHDDH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HDNGJJILDCE",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.HDNGJJILDCE },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.HDNGJJILDCE },
+            "GOKMDCOJPHC",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.GOKMDCOJPHC },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.GOKMDCOJPHC },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LFKDANGNJIM",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.LFKDANGNJIM },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.LFKDANGNJIM },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "PJGODPMGMEO",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.PJGODPMGMEO },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.PJGODPMGMEO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "MBFLDKEDBHN",
@@ -154,24 +149,29 @@ impl ChenLingFesBusinessDayEndCsReq {
             |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.MBFLDKEDBHN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DBHHIKAFMPP",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.DBHHIKAFMPP },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.DBHHIKAFMPP },
+            "COJGECEMCFN",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.COJGECEMCFN },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.COJGECEMCFN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KHBJGLKMHFP",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.KHBJGLKMHFP },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.KHBJGLKMHFP },
+            "fever",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.fever },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.fever },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BMPABCGHPFG",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.BMPABCGHPFG },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.BMPABCGHPFG },
+            "business_time",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.business_time },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.business_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CEHJOHCGOKE",
-            |m: &ChenLingFesBusinessDayEndCsReq| { &m.CEHJOHCGOKE },
-            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.CEHJOHCGOKE },
+            "fever_cnt_today",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.fever_cnt_today },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.fever_cnt_today },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "play_time",
+            |m: &ChenLingFesBusinessDayEndCsReq| { &m.play_time },
+            |m: &mut ChenLingFesBusinessDayEndCsReq| { &mut m.play_time },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingFesBusinessDayEndCsReq>(
             "ChenLingFesBusinessDayEndCsReq",
@@ -191,59 +191,59 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.HPHHKJHGMPJ = is.read_uint32()?;
-                },
-                25 => {
-                    self.FENKLBPKOAL = is.read_double()?;
-                },
-                34 => {
-                    self.FBNBEMECJIJ.push(is.read_message()?);
-                },
-                42 => {
-                    self.PJGODPMGMEO.push(is.read_message()?);
-                },
-                50 => {
-                    self.MNLCAOLGEMM.push(is.read_message()?);
-                },
-                58 => {
-                    self.GOKMDCOJPHC.push(is.read_message()?);
-                },
-                66 => {
+                10 => {
                     self.BAOPBDDEBKP.push(is.read_message()?);
                 },
-                72 => {
-                    self.EJEOGKPEIBF = is.read_uint32()?;
+                17 => {
+                    self.happy_progress = is.read_double()?;
                 },
-                80 => {
-                    self.COJGECEMCFN = is.read_uint32()?;
-                },
-                88 => {
-                    self.DBODBBOMJAD = is.read_uint32()?;
-                },
-                96 => {
-                    self.OCLLAPEHDDH = is.read_uint32()?;
-                },
-                106 => {
+                34 => {
                     self.HDNGJJILDCE.push(is.read_message()?);
                 },
-                112 => {
-                    self.LFKDANGNJIM = is.read_uint32()?;
+                42 => {
+                    self.MNLCAOLGEMM.push(is.read_message()?);
                 },
-                122 => {
+                48 => {
+                    self.DBODBBOMJAD = is.read_uint32()?;
+                },
+                56 => {
+                    self.HPHHKJHGMPJ = is.read_uint32()?;
+                },
+                66 => {
+                    self.FBNBEMECJIJ.push(is.read_message()?);
+                },
+                72 => {
+                    self.business_day = is.read_uint32()?;
+                },
+                80 => {
+                    self.EJEOGKPEIBF = is.read_uint32()?;
+                },
+                88 => {
+                    self.OCLLAPEHDDH = is.read_uint32()?;
+                },
+                98 => {
+                    self.GOKMDCOJPHC.push(is.read_message()?);
+                },
+                106 => {
+                    self.PJGODPMGMEO.push(is.read_message()?);
+                },
+                114 => {
                     self.MBFLDKEDBHN.push(is.read_message()?);
                 },
-                3456 => {
-                    self.DBHHIKAFMPP = is.read_uint32()?;
+                120 => {
+                    self.COJGECEMCFN = is.read_uint32()?;
                 },
-                6976 => {
-                    self.KHBJGLKMHFP = is.read_uint32()?;
+                1176 => {
+                    self.fever = is.read_uint32()?;
                 },
-                12184 => {
-                    self.BMPABCGHPFG = is.read_uint32()?;
+                3936 => {
+                    self.business_time = is.read_uint32()?;
                 },
-                15576 => {
-                    self.CEHJOHCGOKE = is.read_uint32()?;
+                10128 => {
+                    self.fever_cnt_today = is.read_uint32()?;
+                },
+                13952 => {
+                    self.play_time = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -257,17 +257,14 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.HPHHKJHGMPJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.HPHHKJHGMPJ);
-        }
-        if self.FENKLBPKOAL != 0. {
-            my_size += 1 + 8;
-        }
-        for value in &self.FBNBEMECJIJ {
+        for value in &self.BAOPBDDEBKP {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for value in &self.PJGODPMGMEO {
+        if self.happy_progress != 0. {
+            my_size += 1 + 8;
+        }
+        for value in &self.HDNGJJILDCE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -275,48 +272,51 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndCsReq {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.DBODBBOMJAD != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.DBODBBOMJAD);
+        }
+        if self.HPHHKJHGMPJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.HPHHKJHGMPJ);
+        }
+        for value in &self.FBNBEMECJIJ {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        if self.business_day != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.business_day);
+        }
+        if self.EJEOGKPEIBF != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.EJEOGKPEIBF);
+        }
+        if self.OCLLAPEHDDH != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.OCLLAPEHDDH);
+        }
         for value in &self.GOKMDCOJPHC {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for value in &self.BAOPBDDEBKP {
+        for value in &self.PJGODPMGMEO {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.EJEOGKPEIBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.EJEOGKPEIBF);
-        }
-        if self.COJGECEMCFN != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.COJGECEMCFN);
-        }
-        if self.DBODBBOMJAD != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.DBODBBOMJAD);
-        }
-        if self.OCLLAPEHDDH != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.OCLLAPEHDDH);
-        }
-        for value in &self.HDNGJJILDCE {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        if self.LFKDANGNJIM != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.LFKDANGNJIM);
-        }
         for value in &self.MBFLDKEDBHN {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.DBHHIKAFMPP != 0 {
-            my_size += ::protobuf::rt::uint32_size(432, self.DBHHIKAFMPP);
+        if self.COJGECEMCFN != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.COJGECEMCFN);
         }
-        if self.KHBJGLKMHFP != 0 {
-            my_size += ::protobuf::rt::uint32_size(872, self.KHBJGLKMHFP);
+        if self.fever != 0 {
+            my_size += ::protobuf::rt::uint32_size(147, self.fever);
         }
-        if self.BMPABCGHPFG != 0 {
-            my_size += ::protobuf::rt::uint32_size(1523, self.BMPABCGHPFG);
+        if self.business_time != 0 {
+            my_size += ::protobuf::rt::uint32_size(492, self.business_time);
         }
-        if self.CEHJOHCGOKE != 0 {
-            my_size += ::protobuf::rt::uint32_size(1947, self.CEHJOHCGOKE);
+        if self.fever_cnt_today != 0 {
+            my_size += ::protobuf::rt::uint32_size(1266, self.fever_cnt_today);
+        }
+        if self.play_time != 0 {
+            my_size += ::protobuf::rt::uint32_size(1744, self.play_time);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -324,59 +324,59 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.HPHHKJHGMPJ != 0 {
-            os.write_uint32(2, self.HPHHKJHGMPJ)?;
-        }
-        if self.FENKLBPKOAL != 0. {
-            os.write_double(3, self.FENKLBPKOAL)?;
-        }
-        for v in &self.FBNBEMECJIJ {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-        };
-        for v in &self.PJGODPMGMEO {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        };
-        for v in &self.MNLCAOLGEMM {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
-        };
-        for v in &self.GOKMDCOJPHC {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-        };
         for v in &self.BAOPBDDEBKP {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
-        if self.EJEOGKPEIBF != 0 {
-            os.write_uint32(9, self.EJEOGKPEIBF)?;
-        }
-        if self.COJGECEMCFN != 0 {
-            os.write_uint32(10, self.COJGECEMCFN)?;
-        }
-        if self.DBODBBOMJAD != 0 {
-            os.write_uint32(11, self.DBODBBOMJAD)?;
-        }
-        if self.OCLLAPEHDDH != 0 {
-            os.write_uint32(12, self.OCLLAPEHDDH)?;
+        if self.happy_progress != 0. {
+            os.write_double(2, self.happy_progress)?;
         }
         for v in &self.HDNGJJILDCE {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        };
+        for v in &self.MNLCAOLGEMM {
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+        };
+        if self.DBODBBOMJAD != 0 {
+            os.write_uint32(6, self.DBODBBOMJAD)?;
+        }
+        if self.HPHHKJHGMPJ != 0 {
+            os.write_uint32(7, self.HPHHKJHGMPJ)?;
+        }
+        for v in &self.FBNBEMECJIJ {
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+        };
+        if self.business_day != 0 {
+            os.write_uint32(9, self.business_day)?;
+        }
+        if self.EJEOGKPEIBF != 0 {
+            os.write_uint32(10, self.EJEOGKPEIBF)?;
+        }
+        if self.OCLLAPEHDDH != 0 {
+            os.write_uint32(11, self.OCLLAPEHDDH)?;
+        }
+        for v in &self.GOKMDCOJPHC {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        };
+        for v in &self.PJGODPMGMEO {
             ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
-        if self.LFKDANGNJIM != 0 {
-            os.write_uint32(14, self.LFKDANGNJIM)?;
-        }
         for v in &self.MBFLDKEDBHN {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
-        if self.DBHHIKAFMPP != 0 {
-            os.write_uint32(432, self.DBHHIKAFMPP)?;
+        if self.COJGECEMCFN != 0 {
+            os.write_uint32(15, self.COJGECEMCFN)?;
         }
-        if self.KHBJGLKMHFP != 0 {
-            os.write_uint32(872, self.KHBJGLKMHFP)?;
+        if self.fever != 0 {
+            os.write_uint32(147, self.fever)?;
         }
-        if self.BMPABCGHPFG != 0 {
-            os.write_uint32(1523, self.BMPABCGHPFG)?;
+        if self.business_time != 0 {
+            os.write_uint32(492, self.business_time)?;
         }
-        if self.CEHJOHCGOKE != 0 {
-            os.write_uint32(1947, self.CEHJOHCGOKE)?;
+        if self.fever_cnt_today != 0 {
+            os.write_uint32(1266, self.fever_cnt_today)?;
+        }
+        if self.play_time != 0 {
+            os.write_uint32(1744, self.play_time)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -395,47 +395,47 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndCsReq {
     }
 
     fn clear(&mut self) {
-        self.HPHHKJHGMPJ = 0;
-        self.FENKLBPKOAL = 0.;
-        self.FBNBEMECJIJ.clear();
-        self.PJGODPMGMEO.clear();
-        self.MNLCAOLGEMM.clear();
-        self.GOKMDCOJPHC.clear();
         self.BAOPBDDEBKP.clear();
-        self.EJEOGKPEIBF = 0;
-        self.COJGECEMCFN = 0;
-        self.DBODBBOMJAD = 0;
-        self.OCLLAPEHDDH = 0;
+        self.happy_progress = 0.;
         self.HDNGJJILDCE.clear();
-        self.LFKDANGNJIM = 0;
+        self.MNLCAOLGEMM.clear();
+        self.DBODBBOMJAD = 0;
+        self.HPHHKJHGMPJ = 0;
+        self.FBNBEMECJIJ.clear();
+        self.business_day = 0;
+        self.EJEOGKPEIBF = 0;
+        self.OCLLAPEHDDH = 0;
+        self.GOKMDCOJPHC.clear();
+        self.PJGODPMGMEO.clear();
         self.MBFLDKEDBHN.clear();
-        self.DBHHIKAFMPP = 0;
-        self.KHBJGLKMHFP = 0;
-        self.BMPABCGHPFG = 0;
-        self.CEHJOHCGOKE = 0;
+        self.COJGECEMCFN = 0;
+        self.fever = 0;
+        self.business_time = 0;
+        self.fever_cnt_today = 0;
+        self.play_time = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingFesBusinessDayEndCsReq {
         static instance: ChenLingFesBusinessDayEndCsReq = ChenLingFesBusinessDayEndCsReq {
-            HPHHKJHGMPJ: 0,
-            FENKLBPKOAL: 0.,
-            FBNBEMECJIJ: ::std::vec::Vec::new(),
-            PJGODPMGMEO: ::std::vec::Vec::new(),
-            MNLCAOLGEMM: ::std::vec::Vec::new(),
-            GOKMDCOJPHC: ::std::vec::Vec::new(),
             BAOPBDDEBKP: ::std::vec::Vec::new(),
-            EJEOGKPEIBF: 0,
-            COJGECEMCFN: 0,
-            DBODBBOMJAD: 0,
-            OCLLAPEHDDH: 0,
+            happy_progress: 0.,
             HDNGJJILDCE: ::std::vec::Vec::new(),
-            LFKDANGNJIM: 0,
+            MNLCAOLGEMM: ::std::vec::Vec::new(),
+            DBODBBOMJAD: 0,
+            HPHHKJHGMPJ: 0,
+            FBNBEMECJIJ: ::std::vec::Vec::new(),
+            business_day: 0,
+            EJEOGKPEIBF: 0,
+            OCLLAPEHDDH: 0,
+            GOKMDCOJPHC: ::std::vec::Vec::new(),
+            PJGODPMGMEO: ::std::vec::Vec::new(),
             MBFLDKEDBHN: ::std::vec::Vec::new(),
-            DBHHIKAFMPP: 0,
-            KHBJGLKMHFP: 0,
-            BMPABCGHPFG: 0,
-            CEHJOHCGOKE: 0,
+            COJGECEMCFN: 0,
+            fever: 0,
+            business_time: 0,
+            fever_cnt_today: 0,
+            play_time: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -463,24 +463,24 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n$ChenLingFesBusinessDayEndCsReq.proto\x1a\x11AABJNONNLML.proto\x1a\x11\
     EDHOBLLOBNP.proto\x1a\x11HDLMAPACKNH.proto\x1a\x11LECPPIEIENH.proto\x1a\
     \x11NPNAEPOKPNE.proto\x1a\x11PGEDFOBAEBC.proto\x1a\x11PGIEBMKMECE.proto\
-    \"\xea\x05\n\x1eChenLingFesBusinessDayEndCsReq\x12\x20\n\x0bHPHHKJHGMPJ\
-    \x18\x02\x20\x01(\rR\x0bHPHHKJHGMPJ\x12\x20\n\x0bFENKLBPKOAL\x18\x03\x20\
-    \x01(\x01R\x0bFENKLBPKOAL\x12.\n\x0bFBNBEMECJIJ\x18\x04\x20\x03(\x0b2\
-    \x0c.AABJNONNLMLR\x0bFBNBEMECJIJ\x12.\n\x0bPJGODPMGMEO\x18\x05\x20\x03(\
-    \x0b2\x0c.HDLMAPACKNHR\x0bPJGODPMGMEO\x12.\n\x0bMNLCAOLGEMM\x18\x06\x20\
-    \x03(\x0b2\x0c.PGEDFOBAEBCR\x0bMNLCAOLGEMM\x12.\n\x0bGOKMDCOJPHC\x18\x07\
-    \x20\x03(\x0b2\x0c.NPNAEPOKPNER\x0bGOKMDCOJPHC\x12.\n\x0bBAOPBDDEBKP\x18\
-    \x08\x20\x03(\x0b2\x0c.LECPPIEIENHR\x0bBAOPBDDEBKP\x12\x20\n\x0bEJEOGKPE\
-    IBF\x18\t\x20\x01(\rR\x0bEJEOGKPEIBF\x12\x20\n\x0bCOJGECEMCFN\x18\n\x20\
-    \x01(\rR\x0bCOJGECEMCFN\x12\x20\n\x0bDBODBBOMJAD\x18\x0b\x20\x01(\rR\x0b\
-    DBODBBOMJAD\x12\x20\n\x0bOCLLAPEHDDH\x18\x0c\x20\x01(\rR\x0bOCLLAPEHDDH\
-    \x12.\n\x0bHDNGJJILDCE\x18\r\x20\x03(\x0b2\x0c.EDHOBLLOBNPR\x0bHDNGJJILD\
-    CE\x12\x20\n\x0bLFKDANGNJIM\x18\x0e\x20\x01(\rR\x0bLFKDANGNJIM\x12.\n\
-    \x0bMBFLDKEDBHN\x18\x0f\x20\x03(\x0b2\x0c.PGIEBMKMECER\x0bMBFLDKEDBHN\
-    \x12!\n\x0bDBHHIKAFMPP\x18\xb0\x03\x20\x01(\rR\x0bDBHHIKAFMPP\x12!\n\x0b\
-    KHBJGLKMHFP\x18\xe8\x06\x20\x01(\rR\x0bKHBJGLKMHFP\x12!\n\x0bBMPABCGHPFG\
-    \x18\xf3\x0b\x20\x01(\rR\x0bBMPABCGHPFG\x12!\n\x0bCEHJOHCGOKE\x18\x9b\
-    \x0f\x20\x01(\rR\x0bCEHJOHCGOKEb\x06proto3\
+    \"\xe8\x05\n\x1eChenLingFesBusinessDayEndCsReq\x12.\n\x0bBAOPBDDEBKP\x18\
+    \x01\x20\x03(\x0b2\x0c.LECPPIEIENHR\x0bBAOPBDDEBKP\x12%\n\x0ehappy_progr\
+    ess\x18\x02\x20\x01(\x01R\rhappyProgress\x12.\n\x0bHDNGJJILDCE\x18\x04\
+    \x20\x03(\x0b2\x0c.EDHOBLLOBNPR\x0bHDNGJJILDCE\x12.\n\x0bMNLCAOLGEMM\x18\
+    \x05\x20\x03(\x0b2\x0c.PGEDFOBAEBCR\x0bMNLCAOLGEMM\x12\x20\n\x0bDBODBBOM\
+    JAD\x18\x06\x20\x01(\rR\x0bDBODBBOMJAD\x12\x20\n\x0bHPHHKJHGMPJ\x18\x07\
+    \x20\x01(\rR\x0bHPHHKJHGMPJ\x12.\n\x0bFBNBEMECJIJ\x18\x08\x20\x03(\x0b2\
+    \x0c.AABJNONNLMLR\x0bFBNBEMECJIJ\x12!\n\x0cbusiness_day\x18\t\x20\x01(\r\
+    R\x0bbusinessDay\x12\x20\n\x0bEJEOGKPEIBF\x18\n\x20\x01(\rR\x0bEJEOGKPEI\
+    BF\x12\x20\n\x0bOCLLAPEHDDH\x18\x0b\x20\x01(\rR\x0bOCLLAPEHDDH\x12.\n\
+    \x0bGOKMDCOJPHC\x18\x0c\x20\x03(\x0b2\x0c.NPNAEPOKPNER\x0bGOKMDCOJPHC\
+    \x12.\n\x0bPJGODPMGMEO\x18\r\x20\x03(\x0b2\x0c.HDLMAPACKNHR\x0bPJGODPMGM\
+    EO\x12.\n\x0bMBFLDKEDBHN\x18\x0e\x20\x03(\x0b2\x0c.PGIEBMKMECER\x0bMBFLD\
+    KEDBHN\x12\x20\n\x0bCOJGECEMCFN\x18\x0f\x20\x01(\rR\x0bCOJGECEMCFN\x12\
+    \x15\n\x05fever\x18\x93\x01\x20\x01(\rR\x05fever\x12$\n\rbusiness_time\
+    \x18\xec\x03\x20\x01(\rR\x0cbusinessTime\x12'\n\x0ffever_cnt_today\x18\
+    \xf2\t\x20\x01(\rR\rfeverCntToday\x12\x1c\n\tplay_time\x18\xd0\r\x20\x01\
+    (\rR\x08playTimeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

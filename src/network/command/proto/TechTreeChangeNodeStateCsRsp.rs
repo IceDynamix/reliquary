@@ -89,10 +89,10 @@ impl ::protobuf::Message for TechTreeChangeNodeStateCsRsp {
                 16 => {
                     self.retcode = is.read_uint32()?;
                 },
-                32 => {
+                24 => {
                     self.CDMFHNGEFCN = is.read_uint32()?;
                 },
-                56 => {
+                64 => {
                     self.op_type = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -111,10 +111,10 @@ impl ::protobuf::Message for TechTreeChangeNodeStateCsRsp {
             my_size += ::protobuf::rt::uint32_size(2, self.retcode);
         }
         if self.CDMFHNGEFCN != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.CDMFHNGEFCN);
+            my_size += ::protobuf::rt::uint32_size(3, self.CDMFHNGEFCN);
         }
         if self.op_type != ::protobuf::EnumOrUnknown::new(super::OEDABANAJEK::OEDABANAJEK::OEDABANAJEK_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(7, self.op_type.value());
+            my_size += ::protobuf::rt::int32_size(8, self.op_type.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -126,10 +126,10 @@ impl ::protobuf::Message for TechTreeChangeNodeStateCsRsp {
             os.write_uint32(2, self.retcode)?;
         }
         if self.CDMFHNGEFCN != 0 {
-            os.write_uint32(4, self.CDMFHNGEFCN)?;
+            os.write_uint32(3, self.CDMFHNGEFCN)?;
         }
         if self.op_type != ::protobuf::EnumOrUnknown::new(super::OEDABANAJEK::OEDABANAJEK::OEDABANAJEK_NLCDGIPGFDJ) {
-            os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.op_type))?;
+            os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.op_type))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,8 +185,8 @@ impl ::protobuf::reflect::ProtobufValue for TechTreeChangeNodeStateCsRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\"TechTreeChangeNodeStateCsRsp.proto\x1a\x11OEDABANAJEK.proto\"\x81\
     \x01\n\x1cTechTreeChangeNodeStateCsRsp\x12\x18\n\x07retcode\x18\x02\x20\
-    \x01(\rR\x07retcode\x12\x20\n\x0bCDMFHNGEFCN\x18\x04\x20\x01(\rR\x0bCDMF\
-    HNGEFCN\x12%\n\x07op_type\x18\x07\x20\x01(\x0e2\x0c.OEDABANAJEKR\x06opTy\
+    \x01(\rR\x07retcode\x12\x20\n\x0bCDMFHNGEFCN\x18\x03\x20\x01(\rR\x0bCDMF\
+    HNGEFCN\x12%\n\x07op_type\x18\x08\x20\x01(\x0e2\x0c.OEDABANAJEKR\x06opTy\
     peb\x06proto3\
 ";
 

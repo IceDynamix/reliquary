@@ -30,8 +30,8 @@ pub struct OHLGEHNPAAL {
     // message fields
     // @@protoc_insertion_point(field:OHLGEHNPAAL.IICLNAGKNPP)
     pub IICLNAGKNPP: ::protobuf::EnumOrUnknown<super::LJLPAIMJJLE::LJLPAIMJJLE>,
-    // @@protoc_insertion_point(field:OHLGEHNPAAL.begin_time)
-    pub begin_time: i64,
+    // @@protoc_insertion_point(field:OHLGEHNPAAL.JPLIJJFCAOO)
+    pub JPLIJJFCAOO: i64,
     // @@protoc_insertion_point(field:OHLGEHNPAAL.end_time)
     pub end_time: i64,
     // special fields
@@ -59,9 +59,9 @@ impl OHLGEHNPAAL {
             |m: &mut OHLGEHNPAAL| { &mut m.IICLNAGKNPP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "begin_time",
-            |m: &OHLGEHNPAAL| { &m.begin_time },
-            |m: &mut OHLGEHNPAAL| { &mut m.begin_time },
+            "JPLIJJFCAOO",
+            |m: &OHLGEHNPAAL| { &m.JPLIJJFCAOO },
+            |m: &mut OHLGEHNPAAL| { &mut m.JPLIJJFCAOO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "end_time",
@@ -90,7 +90,7 @@ impl ::protobuf::Message for OHLGEHNPAAL {
                     self.IICLNAGKNPP = is.read_enum_or_unknown()?;
                 },
                 16 => {
-                    self.begin_time = is.read_int64()?;
+                    self.JPLIJJFCAOO = is.read_int64()?;
                 },
                 24 => {
                     self.end_time = is.read_int64()?;
@@ -110,8 +110,8 @@ impl ::protobuf::Message for OHLGEHNPAAL {
         if self.IICLNAGKNPP != ::protobuf::EnumOrUnknown::new(super::LJLPAIMJJLE::LJLPAIMJJLE::LJLPAIMJJLE_OJPLDOMGBHI) {
             my_size += ::protobuf::rt::int32_size(1, self.IICLNAGKNPP.value());
         }
-        if self.begin_time != 0 {
-            my_size += ::protobuf::rt::int64_size(2, self.begin_time);
+        if self.JPLIJJFCAOO != 0 {
+            my_size += ::protobuf::rt::int64_size(2, self.JPLIJJFCAOO);
         }
         if self.end_time != 0 {
             my_size += ::protobuf::rt::int64_size(3, self.end_time);
@@ -125,8 +125,8 @@ impl ::protobuf::Message for OHLGEHNPAAL {
         if self.IICLNAGKNPP != ::protobuf::EnumOrUnknown::new(super::LJLPAIMJJLE::LJLPAIMJJLE::LJLPAIMJJLE_OJPLDOMGBHI) {
             os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.IICLNAGKNPP))?;
         }
-        if self.begin_time != 0 {
-            os.write_int64(2, self.begin_time)?;
+        if self.JPLIJJFCAOO != 0 {
+            os.write_int64(2, self.JPLIJJFCAOO)?;
         }
         if self.end_time != 0 {
             os.write_int64(3, self.end_time)?;
@@ -149,7 +149,7 @@ impl ::protobuf::Message for OHLGEHNPAAL {
 
     fn clear(&mut self) {
         self.IICLNAGKNPP = ::protobuf::EnumOrUnknown::new(super::LJLPAIMJJLE::LJLPAIMJJLE::LJLPAIMJJLE_OJPLDOMGBHI);
-        self.begin_time = 0;
+        self.JPLIJJFCAOO = 0;
         self.end_time = 0;
         self.special_fields.clear();
     }
@@ -157,7 +157,7 @@ impl ::protobuf::Message for OHLGEHNPAAL {
     fn default_instance() -> &'static OHLGEHNPAAL {
         static instance: OHLGEHNPAAL = OHLGEHNPAAL {
             IICLNAGKNPP: ::protobuf::EnumOrUnknown::from_i32(0),
-            begin_time: 0,
+            JPLIJJFCAOO: 0,
             end_time: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for OHLGEHNPAAL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OHLGEHNPAAL.proto\x1a\x11LJLPAIMJJLE.proto\"w\n\x0bOHLGEHNPAAL\x12\
+    \n\x11OHLGEHNPAAL.proto\x1a\x11LJLPAIMJJLE.proto\"z\n\x0bOHLGEHNPAAL\x12\
     .\n\x0bIICLNAGKNPP\x18\x01\x20\x01(\x0e2\x0c.LJLPAIMJJLER\x0bIICLNAGKNPP\
-    \x12\x1d\n\nbegin_time\x18\x02\x20\x01(\x03R\tbeginTime\x12\x19\n\x08end\
-    _time\x18\x03\x20\x01(\x03R\x07endTimeb\x06proto3\
+    \x12\x20\n\x0bJPLIJJFCAOO\x18\x02\x20\x01(\x03R\x0bJPLIJJFCAOO\x12\x19\n\
+    \x08end_time\x18\x03\x20\x01(\x03R\x07endTimeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

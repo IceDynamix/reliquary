@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HGLDJBNCABP {
     // message fields
-    // @@protoc_insertion_point(field:HGLDJBNCABP.page_type)
-    pub page_type: u32,
+    // @@protoc_insertion_point(field:HGLDJBNCABP.mode)
+    pub mode: u32,
     // @@protoc_insertion_point(field:HGLDJBNCABP.JDJHFJKPLCN)
     pub JDJHFJKPLCN: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:HGLDJBNCABP.LEEDAHHKCPE)
@@ -54,9 +54,9 @@ impl HGLDJBNCABP {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "page_type",
-            |m: &HGLDJBNCABP| { &m.page_type },
-            |m: &mut HGLDJBNCABP| { &mut m.page_type },
+            "mode",
+            |m: &HGLDJBNCABP| { &m.mode },
+            |m: &mut HGLDJBNCABP| { &mut m.mode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "JDJHFJKPLCN",
@@ -87,7 +87,7 @@ impl ::protobuf::Message for HGLDJBNCABP {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.page_type = is.read_uint32()?;
+                    self.mode = is.read_uint32()?;
                 },
                 18 => {
                     is.read_repeated_packed_uint32_into(&mut self.JDJHFJKPLCN)?;
@@ -110,8 +110,8 @@ impl ::protobuf::Message for HGLDJBNCABP {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.page_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.page_type);
+        if self.mode != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.mode);
         }
         my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.JDJHFJKPLCN);
         if self.LEEDAHHKCPE != 0 {
@@ -123,8 +123,8 @@ impl ::protobuf::Message for HGLDJBNCABP {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.page_type != 0 {
-            os.write_uint32(1, self.page_type)?;
+        if self.mode != 0 {
+            os.write_uint32(1, self.mode)?;
         }
         os.write_repeated_packed_uint32(2, &self.JDJHFJKPLCN)?;
         if self.LEEDAHHKCPE != 0 {
@@ -147,7 +147,7 @@ impl ::protobuf::Message for HGLDJBNCABP {
     }
 
     fn clear(&mut self) {
-        self.page_type = 0;
+        self.mode = 0;
         self.JDJHFJKPLCN.clear();
         self.LEEDAHHKCPE = 0;
         self.special_fields.clear();
@@ -155,7 +155,7 @@ impl ::protobuf::Message for HGLDJBNCABP {
 
     fn default_instance() -> &'static HGLDJBNCABP {
         static instance: HGLDJBNCABP = HGLDJBNCABP {
-            page_type: 0,
+            mode: 0,
             JDJHFJKPLCN: ::std::vec::Vec::new(),
             LEEDAHHKCPE: 0,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -182,10 +182,10 @@ impl ::protobuf::reflect::ProtobufValue for HGLDJBNCABP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HGLDJBNCABP.proto\"n\n\x0bHGLDJBNCABP\x12\x1b\n\tpage_type\x18\x01\
-    \x20\x01(\rR\x08pageType\x12\x20\n\x0bJDJHFJKPLCN\x18\x02\x20\x03(\rR\
-    \x0bJDJHFJKPLCN\x12\x20\n\x0bLEEDAHHKCPE\x18\x03\x20\x01(\x03R\x0bLEEDAH\
-    HKCPEb\x06proto3\
+    \n\x11HGLDJBNCABP.proto\"e\n\x0bHGLDJBNCABP\x12\x12\n\x04mode\x18\x01\
+    \x20\x01(\rR\x04mode\x12\x20\n\x0bJDJHFJKPLCN\x18\x02\x20\x03(\rR\x0bJDJ\
+    HFJKPLCN\x12\x20\n\x0bLEEDAHHKCPE\x18\x03\x20\x01(\x03R\x0bLEEDAHHKCPEb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

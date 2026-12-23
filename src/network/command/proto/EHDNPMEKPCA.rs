@@ -48,32 +48,7 @@ impl EHDNPMEKPCA {
         ::std::default::Default::default()
     }
 
-    // uint32 ODNGMIJLKKA = 1;
-
-    pub fn ODNGMIJLKKA(&self) -> u32 {
-        match self.HGEOKHHJAIE {
-            ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_ODNGMIJLKKA(&mut self) {
-        self.HGEOKHHJAIE = ::std::option::Option::None;
-    }
-
-    pub fn has_ODNGMIJLKKA(&self) -> bool {
-        match self.HGEOKHHJAIE {
-            ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_ODNGMIJLKKA(&mut self, v: u32) {
-        self.HGEOKHHJAIE = ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v))
-    }
-
-    // uint64 EBAAFDHEPLO = 15;
+    // uint64 EBAAFDHEPLO = 10;
 
     pub fn EBAAFDHEPLO(&self) -> u64 {
         match self.HGEOKHHJAIE {
@@ -98,6 +73,31 @@ impl EHDNPMEKPCA {
         self.HGEOKHHJAIE = ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::EBAAFDHEPLO(v))
     }
 
+    // uint32 ODNGMIJLKKA = 14;
+
+    pub fn ODNGMIJLKKA(&self) -> u32 {
+        match self.HGEOKHHJAIE {
+            ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_ODNGMIJLKKA(&mut self) {
+        self.HGEOKHHJAIE = ::std::option::Option::None;
+    }
+
+    pub fn has_ODNGMIJLKKA(&self) -> bool {
+        match self.HGEOKHHJAIE {
+            ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_ODNGMIJLKKA(&mut self, v: u32) {
+        self.HGEOKHHJAIE = ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v))
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
@@ -107,16 +107,16 @@ impl EHDNPMEKPCA {
             |m: &mut EHDNPMEKPCA| { &mut m.LLGIIPALELD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "ODNGMIJLKKA",
-            EHDNPMEKPCA::has_ODNGMIJLKKA,
-            EHDNPMEKPCA::ODNGMIJLKKA,
-            EHDNPMEKPCA::set_ODNGMIJLKKA,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "EBAAFDHEPLO",
             EHDNPMEKPCA::has_EBAAFDHEPLO,
             EHDNPMEKPCA::EBAAFDHEPLO,
             EHDNPMEKPCA::set_EBAAFDHEPLO,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "ODNGMIJLKKA",
+            EHDNPMEKPCA::has_ODNGMIJLKKA,
+            EHDNPMEKPCA::ODNGMIJLKKA,
+            EHDNPMEKPCA::set_ODNGMIJLKKA,
         ));
         oneofs.push(ehdnpmekpca::HGEOKHHJAIE::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EHDNPMEKPCA>(
@@ -140,11 +140,11 @@ impl ::protobuf::Message for EHDNPMEKPCA {
                 32 => {
                     self.LLGIIPALELD = is.read_enum_or_unknown()?;
                 },
-                8 => {
-                    self.HGEOKHHJAIE = ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(is.read_uint32()?));
-                },
-                120 => {
+                80 => {
                     self.HGEOKHHJAIE = ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::EBAAFDHEPLO(is.read_uint64()?));
+                },
+                112 => {
+                    self.HGEOKHHJAIE = ::std::option::Option::Some(ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(is.read_uint32()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -163,11 +163,11 @@ impl ::protobuf::Message for EHDNPMEKPCA {
         }
         if let ::std::option::Option::Some(ref v) = self.HGEOKHHJAIE {
             match v {
-                &ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v) => {
-                    my_size += ::protobuf::rt::uint32_size(1, v);
-                },
                 &ehdnpmekpca::HGEOKHHJAIE::EBAAFDHEPLO(v) => {
-                    my_size += ::protobuf::rt::uint64_size(15, v);
+                    my_size += ::protobuf::rt::uint64_size(10, v);
+                },
+                &ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v) => {
+                    my_size += ::protobuf::rt::uint32_size(14, v);
                 },
             };
         }
@@ -182,11 +182,11 @@ impl ::protobuf::Message for EHDNPMEKPCA {
         }
         if let ::std::option::Option::Some(ref v) = self.HGEOKHHJAIE {
             match v {
-                &ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v) => {
-                    os.write_uint32(1, v)?;
-                },
                 &ehdnpmekpca::HGEOKHHJAIE::EBAAFDHEPLO(v) => {
-                    os.write_uint64(15, v)?;
+                    os.write_uint64(10, v)?;
+                },
+                &ehdnpmekpca::HGEOKHHJAIE::ODNGMIJLKKA(v) => {
+                    os.write_uint32(14, v)?;
                 },
             };
         }
@@ -247,10 +247,10 @@ pub mod ehdnpmekpca {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:EHDNPMEKPCA.HGEOKHHJAIE)
     pub enum HGEOKHHJAIE {
-        // @@protoc_insertion_point(oneof_field:EHDNPMEKPCA.ODNGMIJLKKA)
-        ODNGMIJLKKA(u32),
         // @@protoc_insertion_point(oneof_field:EHDNPMEKPCA.EBAAFDHEPLO)
         EBAAFDHEPLO(u64),
+        // @@protoc_insertion_point(oneof_field:EHDNPMEKPCA.ODNGMIJLKKA)
+        ODNGMIJLKKA(u32),
     }
 
     impl ::protobuf::Oneof for HGEOKHHJAIE {
@@ -273,9 +273,9 @@ pub mod ehdnpmekpca {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EHDNPMEKPCA.proto\x1a\x11EOGNOEJHAGN.proto\"\x94\x01\n\x0bEHDNPMEK\
     PCA\x12.\n\x0bLLGIIPALELD\x18\x04\x20\x01(\x0e2\x0c.EOGNOEJHAGNR\x0bLLGI\
-    IPALELD\x12\"\n\x0bODNGMIJLKKA\x18\x01\x20\x01(\rH\0R\x0bODNGMIJLKKA\x12\
-    \"\n\x0bEBAAFDHEPLO\x18\x0f\x20\x01(\x04H\0R\x0bEBAAFDHEPLOB\r\n\x0bHGEO\
-    KHHJAIEb\x06proto3\
+    IPALELD\x12\"\n\x0bEBAAFDHEPLO\x18\n\x20\x01(\x04H\0R\x0bEBAAFDHEPLO\x12\
+    \"\n\x0bODNGMIJLKKA\x18\x0e\x20\x01(\rH\0R\x0bODNGMIJLKKAB\r\n\x0bHGEOKH\
+    HJAIEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

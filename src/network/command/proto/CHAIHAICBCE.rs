@@ -72,7 +72,7 @@ impl ::protobuf::Message for CHAIHAICBCE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                32 => {
                     self.type_ = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -88,7 +88,7 @@ impl ::protobuf::Message for CHAIHAICBCE {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::HOIDGPICBOJ::HOIDGPICBOJ::HOIDGPICBOJ_PBLLGELFECN) {
-            my_size += ::protobuf::rt::int32_size(2, self.type_.value());
+            my_size += ::protobuf::rt::int32_size(4, self.type_.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -97,7 +97,7 @@ impl ::protobuf::Message for CHAIHAICBCE {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::HOIDGPICBOJ::HOIDGPICBOJ::HOIDGPICBOJ_PBLLGELFECN) {
-            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.type_))?;
+            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.type_))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for CHAIHAICBCE {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CHAIHAICBCE.proto\x1a\x11HOIDGPICBOJ.proto\"/\n\x0bCHAIHAICBCE\x12\
-    \x20\n\x04type\x18\x02\x20\x01(\x0e2\x0c.HOIDGPICBOJR\x04typeb\x06proto3\
+    \x20\n\x04type\x18\x04\x20\x01(\x0e2\x0c.HOIDGPICBOJR\x04typeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

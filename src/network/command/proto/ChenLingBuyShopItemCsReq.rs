@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingBuyShopItemCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingBuyShopItemCsReq.NCHPDFCFFCK)
-    pub NCHPDFCFFCK: u32,
+    // @@protoc_insertion_point(field:ChenLingBuyShopItemCsReq.BCFJGDPGKAB)
+    pub BCFJGDPGKAB: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ChenLingBuyShopItemCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl ChenLingBuyShopItemCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NCHPDFCFFCK",
-            |m: &ChenLingBuyShopItemCsReq| { &m.NCHPDFCFFCK },
-            |m: &mut ChenLingBuyShopItemCsReq| { &mut m.NCHPDFCFFCK },
+            "BCFJGDPGKAB",
+            |m: &ChenLingBuyShopItemCsReq| { &m.BCFJGDPGKAB },
+            |m: &mut ChenLingBuyShopItemCsReq| { &mut m.BCFJGDPGKAB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingBuyShopItemCsReq>(
             "ChenLingBuyShopItemCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for ChenLingBuyShopItemCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.NCHPDFCFFCK = is.read_uint32()?;
+                72 => {
+                    self.BCFJGDPGKAB = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for ChenLingBuyShopItemCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.NCHPDFCFFCK != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.NCHPDFCFFCK);
+        if self.BCFJGDPGKAB != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.BCFJGDPGKAB);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for ChenLingBuyShopItemCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.NCHPDFCFFCK != 0 {
-            os.write_uint32(1, self.NCHPDFCFFCK)?;
+        if self.BCFJGDPGKAB != 0 {
+            os.write_uint32(9, self.BCFJGDPGKAB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for ChenLingBuyShopItemCsReq {
     }
 
     fn clear(&mut self) {
-        self.NCHPDFCFFCK = 0;
+        self.BCFJGDPGKAB = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingBuyShopItemCsReq {
         static instance: ChenLingBuyShopItemCsReq = ChenLingBuyShopItemCsReq {
-            NCHPDFCFFCK: 0,
+            BCFJGDPGKAB: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for ChenLingBuyShopItemCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1eChenLingBuyShopItemCsReq.proto\"<\n\x18ChenLingBuyShopItemCsReq\
-    \x12\x20\n\x0bNCHPDFCFFCK\x18\x01\x20\x01(\rR\x0bNCHPDFCFFCKb\x06proto3\
+    \x12\x20\n\x0bBCFJGDPGKAB\x18\t\x20\x01(\rR\x0bBCFJGDPGKABb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

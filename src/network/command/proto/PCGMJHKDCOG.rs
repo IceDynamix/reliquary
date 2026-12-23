@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PCGMJHKDCOG {
     // message fields
+    // @@protoc_insertion_point(field:PCGMJHKDCOG.OILPEBPLDBG)
+    pub OILPEBPLDBG: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:PCGMJHKDCOG.IHJJKABIEPC)
     pub IHJJKABIEPC: ::std::vec::Vec<super::KVP::KVP>,
     // @@protoc_insertion_point(field:PCGMJHKDCOG.KIDBGNPHGBI)
     pub KIDBGNPHGBI: ::std::vec::Vec<super::CBNNMKNBLDI::CBNNMKNBLDI>,
-    // @@protoc_insertion_point(field:PCGMJHKDCOG.OILPEBPLDBG)
-    pub OILPEBPLDBG: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:PCGMJHKDCOG.H_37e3a39e)
-    pub H_37e3a39e: ::std::vec::Vec<super::CBNNMKNBLDI::CBNNMKNBLDI>,
+    // @@protoc_insertion_point(field:PCGMJHKDCOG.grid_fight_equipment_list)
+    pub grid_fight_equipment_list: ::std::vec::Vec<super::CBNNMKNBLDI::CBNNMKNBLDI>,
     // special fields
     // @@protoc_insertion_point(special_field:PCGMJHKDCOG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,6 +56,11 @@ impl PCGMJHKDCOG {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "OILPEBPLDBG",
+            |m: &PCGMJHKDCOG| { &m.OILPEBPLDBG },
+            |m: &mut PCGMJHKDCOG| { &mut m.OILPEBPLDBG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "IHJJKABIEPC",
             |m: &PCGMJHKDCOG| { &m.IHJJKABIEPC },
             |m: &mut PCGMJHKDCOG| { &mut m.IHJJKABIEPC },
@@ -66,14 +71,9 @@ impl PCGMJHKDCOG {
             |m: &mut PCGMJHKDCOG| { &mut m.KIDBGNPHGBI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "OILPEBPLDBG",
-            |m: &PCGMJHKDCOG| { &m.OILPEBPLDBG },
-            |m: &mut PCGMJHKDCOG| { &mut m.OILPEBPLDBG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "H_37e3a39e",
-            |m: &PCGMJHKDCOG| { &m.H_37e3a39e },
-            |m: &mut PCGMJHKDCOG| { &mut m.H_37e3a39e },
+            "grid_fight_equipment_list",
+            |m: &PCGMJHKDCOG| { &m.grid_fight_equipment_list },
+            |m: &mut PCGMJHKDCOG| { &mut m.grid_fight_equipment_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PCGMJHKDCOG>(
             "PCGMJHKDCOG",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for PCGMJHKDCOG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                58 => {
+                    is.read_repeated_packed_uint32_into(&mut self.OILPEBPLDBG)?;
+                },
+                56 => {
+                    self.OILPEBPLDBG.push(is.read_uint32()?);
+                },
                 66 => {
                     self.IHJJKABIEPC.push(is.read_message()?);
                 },
-                74 => {
+                90 => {
                     self.KIDBGNPHGBI.push(is.read_message()?);
                 },
-                106 => {
-                    is.read_repeated_packed_uint32_into(&mut self.OILPEBPLDBG)?;
-                },
-                104 => {
-                    self.OILPEBPLDBG.push(is.read_uint32()?);
-                },
                 114 => {
-                    self.H_37e3a39e.push(is.read_message()?);
+                    self.grid_fight_equipment_list.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,6 +120,7 @@ impl ::protobuf::Message for PCGMJHKDCOG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.OILPEBPLDBG);
         for value in &self.IHJJKABIEPC {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -128,8 +129,7 @@ impl ::protobuf::Message for PCGMJHKDCOG {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.OILPEBPLDBG);
-        for value in &self.H_37e3a39e {
+        for value in &self.grid_fight_equipment_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -139,14 +139,14 @@ impl ::protobuf::Message for PCGMJHKDCOG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        os.write_repeated_packed_uint32(7, &self.OILPEBPLDBG)?;
         for v in &self.IHJJKABIEPC {
             ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
         for v in &self.KIDBGNPHGBI {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         };
-        os.write_repeated_packed_uint32(13, &self.OILPEBPLDBG)?;
-        for v in &self.H_37e3a39e {
+        for v in &self.grid_fight_equipment_list {
             ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
@@ -166,19 +166,19 @@ impl ::protobuf::Message for PCGMJHKDCOG {
     }
 
     fn clear(&mut self) {
+        self.OILPEBPLDBG.clear();
         self.IHJJKABIEPC.clear();
         self.KIDBGNPHGBI.clear();
-        self.OILPEBPLDBG.clear();
-        self.H_37e3a39e.clear();
+        self.grid_fight_equipment_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PCGMJHKDCOG {
         static instance: PCGMJHKDCOG = PCGMJHKDCOG {
+            OILPEBPLDBG: ::std::vec::Vec::new(),
             IHJJKABIEPC: ::std::vec::Vec::new(),
             KIDBGNPHGBI: ::std::vec::Vec::new(),
-            OILPEBPLDBG: ::std::vec::Vec::new(),
-            H_37e3a39e: ::std::vec::Vec::new(),
+            grid_fight_equipment_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -203,12 +203,12 @@ impl ::protobuf::reflect::ProtobufValue for PCGMJHKDCOG {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PCGMJHKDCOG.proto\x1a\x11CBNNMKNBLDI.proto\x1a\tKVP.proto\"\xb4\
-    \x01\n\x0bPCGMJHKDCOG\x12&\n\x0bIHJJKABIEPC\x18\x08\x20\x03(\x0b2\x04.KV\
-    PR\x0bIHJJKABIEPC\x12.\n\x0bKIDBGNPHGBI\x18\t\x20\x03(\x0b2\x0c.CBNNMKNB\
-    LDIR\x0bKIDBGNPHGBI\x12\x20\n\x0bOILPEBPLDBG\x18\r\x20\x03(\rR\x0bOILPEB\
-    PLDBG\x12+\n\nH_37e3a39e\x18\x0e\x20\x03(\x0b2\x0c.CBNNMKNBLDIR\tH37e3a3\
-    9eb\x06proto3\
+    \n\x11PCGMJHKDCOG.proto\x1a\x11CBNNMKNBLDI.proto\x1a\tKVP.proto\"\xd0\
+    \x01\n\x0bPCGMJHKDCOG\x12\x20\n\x0bOILPEBPLDBG\x18\x07\x20\x03(\rR\x0bOI\
+    LPEBPLDBG\x12&\n\x0bIHJJKABIEPC\x18\x08\x20\x03(\x0b2\x04.KVPR\x0bIHJJKA\
+    BIEPC\x12.\n\x0bKIDBGNPHGBI\x18\x0b\x20\x03(\x0b2\x0c.CBNNMKNBLDIR\x0bKI\
+    DBGNPHGBI\x12G\n\x19grid_fight_equipment_list\x18\x0e\x20\x03(\x0b2\x0c.\
+    CBNNMKNBLDIR\x16gridFightEquipmentListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

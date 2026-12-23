@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetFriendLoginInfoScRsp {
     // message fields
-    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp.KCGCEPPMOKM)
-    pub KCGCEPPMOKM: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp.OMFOMBGFHPA)
-    pub OMFOMBGFHPA: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp.EHBJFGPDPJF)
-    pub EHBJFGPDPJF: bool,
-    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp.BHEICCGPBLG)
-    pub BHEICCGPBLG: bool,
+    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp.show_red_dot_flag)
+    pub show_red_dot_flag: bool,
+    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp._black_uid_list)
+    pub _black_uid_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp.is_allow_other_apply)
+    pub is_allow_other_apply: bool,
+    // @@protoc_insertion_point(field:GetFriendLoginInfoScRsp._friend_uid_list)
+    pub _friend_uid_list: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:GetFriendLoginInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,30 +57,30 @@ impl GetFriendLoginInfoScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "KCGCEPPMOKM",
-            |m: &GetFriendLoginInfoScRsp| { &m.KCGCEPPMOKM },
-            |m: &mut GetFriendLoginInfoScRsp| { &mut m.KCGCEPPMOKM },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &GetFriendLoginInfoScRsp| { &m.retcode },
             |m: &mut GetFriendLoginInfoScRsp| { &mut m.retcode },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "show_red_dot_flag",
+            |m: &GetFriendLoginInfoScRsp| { &m.show_red_dot_flag },
+            |m: &mut GetFriendLoginInfoScRsp| { &mut m.show_red_dot_flag },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "OMFOMBGFHPA",
-            |m: &GetFriendLoginInfoScRsp| { &m.OMFOMBGFHPA },
-            |m: &mut GetFriendLoginInfoScRsp| { &mut m.OMFOMBGFHPA },
+            "_black_uid_list",
+            |m: &GetFriendLoginInfoScRsp| { &m._black_uid_list },
+            |m: &mut GetFriendLoginInfoScRsp| { &mut m._black_uid_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EHBJFGPDPJF",
-            |m: &GetFriendLoginInfoScRsp| { &m.EHBJFGPDPJF },
-            |m: &mut GetFriendLoginInfoScRsp| { &mut m.EHBJFGPDPJF },
+            "is_allow_other_apply",
+            |m: &GetFriendLoginInfoScRsp| { &m.is_allow_other_apply },
+            |m: &mut GetFriendLoginInfoScRsp| { &mut m.is_allow_other_apply },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BHEICCGPBLG",
-            |m: &GetFriendLoginInfoScRsp| { &m.BHEICCGPBLG },
-            |m: &mut GetFriendLoginInfoScRsp| { &mut m.BHEICCGPBLG },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "_friend_uid_list",
+            |m: &GetFriendLoginInfoScRsp| { &m._friend_uid_list },
+            |m: &mut GetFriendLoginInfoScRsp| { &mut m._friend_uid_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetFriendLoginInfoScRsp>(
             "GetFriendLoginInfoScRsp",
@@ -100,26 +100,26 @@ impl ::protobuf::Message for GetFriendLoginInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                50 => {
-                    is.read_repeated_packed_uint32_into(&mut self.KCGCEPPMOKM)?;
-                },
                 48 => {
-                    self.KCGCEPPMOKM.push(is.read_uint32()?);
-                },
-                72 => {
                     self.retcode = is.read_uint32()?;
                 },
+                64 => {
+                    self.show_red_dot_flag = is.read_bool()?;
+                },
+                74 => {
+                    is.read_repeated_packed_uint32_into(&mut self._black_uid_list)?;
+                },
+                72 => {
+                    self._black_uid_list.push(is.read_uint32()?);
+                },
+                80 => {
+                    self.is_allow_other_apply = is.read_bool()?;
+                },
                 98 => {
-                    is.read_repeated_packed_uint32_into(&mut self.OMFOMBGFHPA)?;
+                    is.read_repeated_packed_uint32_into(&mut self._friend_uid_list)?;
                 },
                 96 => {
-                    self.OMFOMBGFHPA.push(is.read_uint32()?);
-                },
-                104 => {
-                    self.EHBJFGPDPJF = is.read_bool()?;
-                },
-                112 => {
-                    self.BHEICCGPBLG = is.read_bool()?;
+                    self._friend_uid_list.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -133,34 +133,34 @@ impl ::protobuf::Message for GetFriendLoginInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.KCGCEPPMOKM);
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.OMFOMBGFHPA);
-        if self.EHBJFGPDPJF != false {
+        if self.show_red_dot_flag != false {
             my_size += 1 + 1;
         }
-        if self.BHEICCGPBLG != false {
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self._black_uid_list);
+        if self.is_allow_other_apply != false {
             my_size += 1 + 1;
         }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self._friend_uid_list);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(6, &self.KCGCEPPMOKM)?;
         if self.retcode != 0 {
-            os.write_uint32(9, self.retcode)?;
+            os.write_uint32(6, self.retcode)?;
         }
-        os.write_repeated_packed_uint32(12, &self.OMFOMBGFHPA)?;
-        if self.EHBJFGPDPJF != false {
-            os.write_bool(13, self.EHBJFGPDPJF)?;
+        if self.show_red_dot_flag != false {
+            os.write_bool(8, self.show_red_dot_flag)?;
         }
-        if self.BHEICCGPBLG != false {
-            os.write_bool(14, self.BHEICCGPBLG)?;
+        os.write_repeated_packed_uint32(9, &self._black_uid_list)?;
+        if self.is_allow_other_apply != false {
+            os.write_bool(10, self.is_allow_other_apply)?;
         }
+        os.write_repeated_packed_uint32(12, &self._friend_uid_list)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -178,21 +178,21 @@ impl ::protobuf::Message for GetFriendLoginInfoScRsp {
     }
 
     fn clear(&mut self) {
-        self.KCGCEPPMOKM.clear();
         self.retcode = 0;
-        self.OMFOMBGFHPA.clear();
-        self.EHBJFGPDPJF = false;
-        self.BHEICCGPBLG = false;
+        self.show_red_dot_flag = false;
+        self._black_uid_list.clear();
+        self.is_allow_other_apply = false;
+        self._friend_uid_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetFriendLoginInfoScRsp {
         static instance: GetFriendLoginInfoScRsp = GetFriendLoginInfoScRsp {
-            KCGCEPPMOKM: ::std::vec::Vec::new(),
             retcode: 0,
-            OMFOMBGFHPA: ::std::vec::Vec::new(),
-            EHBJFGPDPJF: false,
-            BHEICCGPBLG: false,
+            show_red_dot_flag: false,
+            _black_uid_list: ::std::vec::Vec::new(),
+            is_allow_other_apply: false,
+            _friend_uid_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -217,12 +217,12 @@ impl ::protobuf::reflect::ProtobufValue for GetFriendLoginInfoScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1dGetFriendLoginInfoScRsp.proto\"\xbb\x01\n\x17GetFriendLoginInfoScR\
-    sp\x12\x20\n\x0bKCGCEPPMOKM\x18\x06\x20\x03(\rR\x0bKCGCEPPMOKM\x12\x18\n\
-    \x07retcode\x18\t\x20\x01(\rR\x07retcode\x12\x20\n\x0bOMFOMBGFHPA\x18\
-    \x0c\x20\x03(\rR\x0bOMFOMBGFHPA\x12\x20\n\x0bEHBJFGPDPJF\x18\r\x20\x01(\
-    \x08R\x0bEHBJFGPDPJF\x12\x20\n\x0bBHEICCGPBLG\x18\x0e\x20\x01(\x08R\x0bB\
-    HEICCGPBLGb\x06proto3\
+    \n\x1dGetFriendLoginInfoScRsp.proto\"\xdf\x01\n\x17GetFriendLoginInfoScR\
+    sp\x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12)\n\x11show_re\
+    d_dot_flag\x18\x08\x20\x01(\x08R\x0eshowRedDotFlag\x12%\n\x0f_black_uid_\
+    list\x18\t\x20\x03(\rR\x0cBlackUidList\x12/\n\x14is_allow_other_apply\
+    \x18\n\x20\x01(\x08R\x11isAllowOtherApply\x12'\n\x10_friend_uid_list\x18\
+    \x0c\x20\x03(\rR\rFriendUidListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

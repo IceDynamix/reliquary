@@ -30,8 +30,8 @@ pub struct JLPEICPFLMC {
     // message fields
     // @@protoc_insertion_point(field:JLPEICPFLMC.BNEFLBPCPOI)
     pub BNEFLBPCPOI: u64,
-    // @@protoc_insertion_point(field:JLPEICPFLMC.NFMKOFNEKLA)
-    pub NFMKOFNEKLA: ::protobuf::EnumOrUnknown<super::BCAMANFJINC::BCAMANFJINC>,
+    // @@protoc_insertion_point(field:JLPEICPFLMC.source_type)
+    pub source_type: ::protobuf::EnumOrUnknown<super::BCAMANFJINC::BCAMANFJINC>,
     // message oneof groups
     pub KLLMJCCOMNF: ::std::option::Option<jlpeicpflmc::KLLMJCCOMNF>,
     // special fields
@@ -50,107 +50,7 @@ impl JLPEICPFLMC {
         ::std::default::Default::default()
     }
 
-    // uint32 GCPPLLLHBBJ = 1;
-
-    pub fn GCPPLLLHBBJ(&self) -> u32 {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_GCPPLLLHBBJ(&mut self) {
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-    }
-
-    pub fn has_GCPPLLLHBBJ(&self) -> bool {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_GCPPLLLHBBJ(&mut self, v: u32) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v))
-    }
-
-    // uint32 BFCNALJDHMP = 6;
-
-    pub fn BFCNALJDHMP(&self) -> u32 {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_BFCNALJDHMP(&mut self) {
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-    }
-
-    pub fn has_BFCNALJDHMP(&self) -> bool {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_BFCNALJDHMP(&mut self, v: u32) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v))
-    }
-
-    // uint32 HPDFGFBLDOG = 7;
-
-    pub fn HPDFGFBLDOG(&self) -> u32 {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_HPDFGFBLDOG(&mut self) {
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-    }
-
-    pub fn has_HPDFGFBLDOG(&self) -> bool {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_HPDFGFBLDOG(&mut self, v: u32) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v))
-    }
-
-    // uint32 PBHFMIIIPBD = 8;
-
-    pub fn PBHFMIIIPBD(&self) -> u32 {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_PBHFMIIIPBD(&mut self) {
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-    }
-
-    pub fn has_PBHFMIIIPBD(&self) -> bool {
-        match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_PBHFMIIIPBD(&mut self, v: u32) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(v))
-    }
-
-    // uint32 DJODEIMGKGK = 14;
+    // uint32 DJODEIMGKGK = 1;
 
     pub fn DJODEIMGKGK(&self) -> u32 {
         match self.KLLMJCCOMNF {
@@ -175,107 +75,107 @@ impl JLPEICPFLMC {
         self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::DJODEIMGKGK(v))
     }
 
-    // uint32 LEEMKAMANJN = 349;
+    // uint32 GCPPLLLHBBJ = 10;
 
-    pub fn LEEMKAMANJN(&self) -> u32 {
+    pub fn GCPPLLLHBBJ(&self) -> u32 {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v)) => v,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v)) => v,
             _ => 0,
         }
     }
 
-    pub fn clear_LEEMKAMANJN(&mut self) {
+    pub fn clear_GCPPLLLHBBJ(&mut self) {
         self.KLLMJCCOMNF = ::std::option::Option::None;
     }
 
-    pub fn has_LEEMKAMANJN(&self) -> bool {
+    pub fn has_GCPPLLLHBBJ(&self) -> bool {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(..)) => true,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_LEEMKAMANJN(&mut self, v: u32) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v))
+    pub fn set_GCPPLLLHBBJ(&mut self, v: u32) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v))
     }
 
-    // uint32 NKDDBPGDAEE = 657;
+    // uint32 PBHFMIIIPBD = 11;
 
-    pub fn NKDDBPGDAEE(&self) -> u32 {
+    pub fn PBHFMIIIPBD(&self) -> u32 {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(v)) => v,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(v)) => v,
             _ => 0,
         }
     }
 
-    pub fn clear_NKDDBPGDAEE(&mut self) {
+    pub fn clear_PBHFMIIIPBD(&mut self) {
         self.KLLMJCCOMNF = ::std::option::Option::None;
     }
 
-    pub fn has_NKDDBPGDAEE(&self) -> bool {
+    pub fn has_PBHFMIIIPBD(&self) -> bool {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(..)) => true,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_NKDDBPGDAEE(&mut self, v: u32) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(v))
+    pub fn set_PBHFMIIIPBD(&mut self, v: u32) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(v))
     }
 
-    // uint32 EFEENOFADFC = 1005;
+    // uint32 BFCNALJDHMP = 12;
 
-    pub fn EFEENOFADFC(&self) -> u32 {
+    pub fn BFCNALJDHMP(&self) -> u32 {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(v)) => v,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v)) => v,
             _ => 0,
         }
     }
 
-    pub fn clear_EFEENOFADFC(&mut self) {
+    pub fn clear_BFCNALJDHMP(&mut self) {
         self.KLLMJCCOMNF = ::std::option::Option::None;
     }
 
-    pub fn has_EFEENOFADFC(&self) -> bool {
+    pub fn has_BFCNALJDHMP(&self) -> bool {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(..)) => true,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_EFEENOFADFC(&mut self, v: u32) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(v))
+    pub fn set_BFCNALJDHMP(&mut self, v: u32) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v))
     }
 
-    // uint64 CHFNDAGCEBK = 1097;
+    // uint32 HPDFGFBLDOG = 14;
 
-    pub fn CHFNDAGCEBK(&self) -> u64 {
+    pub fn HPDFGFBLDOG(&self) -> u32 {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(v)) => v,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v)) => v,
             _ => 0,
         }
     }
 
-    pub fn clear_CHFNDAGCEBK(&mut self) {
+    pub fn clear_HPDFGFBLDOG(&mut self) {
         self.KLLMJCCOMNF = ::std::option::Option::None;
     }
 
-    pub fn has_CHFNDAGCEBK(&self) -> bool {
+    pub fn has_HPDFGFBLDOG(&self) -> bool {
         match self.KLLMJCCOMNF {
-            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(..)) => true,
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_CHFNDAGCEBK(&mut self, v: u64) {
-        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(v))
+    pub fn set_HPDFGFBLDOG(&mut self, v: u32) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v))
     }
 
-    // .PFPPACPMFDJ DJNOLLDHPHJ = 1812;
+    // .PFPPACPMFDJ DJNOLLDHPHJ = 212;
 
     pub fn DJNOLLDHPHJ(&self) -> &super::PFPPACPMFDJ::PFPPACPMFDJ {
         match self.KLLMJCCOMNF {
@@ -324,24 +224,126 @@ impl JLPEICPFLMC {
         }
     }
 
+    // uint32 NKDDBPGDAEE = 829;
+
+    pub fn NKDDBPGDAEE(&self) -> u32 {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_NKDDBPGDAEE(&mut self) {
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+    }
+
+    pub fn has_NKDDBPGDAEE(&self) -> bool {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_NKDDBPGDAEE(&mut self, v: u32) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(v))
+    }
+
+    // uint32 LEEMKAMANJN = 1168;
+
+    pub fn LEEMKAMANJN(&self) -> u32 {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_LEEMKAMANJN(&mut self) {
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+    }
+
+    pub fn has_LEEMKAMANJN(&self) -> bool {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_LEEMKAMANJN(&mut self, v: u32) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v))
+    }
+
+    // uint32 EFEENOFADFC = 1300;
+
+    pub fn EFEENOFADFC(&self) -> u32 {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_EFEENOFADFC(&mut self) {
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+    }
+
+    pub fn has_EFEENOFADFC(&self) -> bool {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_EFEENOFADFC(&mut self, v: u32) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(v))
+    }
+
+    // uint64 CHFNDAGCEBK = 1682;
+
+    pub fn CHFNDAGCEBK(&self) -> u64 {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_CHFNDAGCEBK(&mut self) {
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+    }
+
+    pub fn has_CHFNDAGCEBK(&self) -> bool {
+        match self.KLLMJCCOMNF {
+            ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_CHFNDAGCEBK(&mut self, v: u64) {
+        self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(v))
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(12);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BNEFLBPCPOI",
-            |m: &JLPEICPFLMC| { &m.BNEFLBPCPOI },
-            |m: &mut JLPEICPFLMC| { &mut m.BNEFLBPCPOI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NFMKOFNEKLA",
-            |m: &JLPEICPFLMC| { &m.NFMKOFNEKLA },
-            |m: &mut JLPEICPFLMC| { &mut m.NFMKOFNEKLA },
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "DJODEIMGKGK",
+            JLPEICPFLMC::has_DJODEIMGKGK,
+            JLPEICPFLMC::DJODEIMGKGK,
+            JLPEICPFLMC::set_DJODEIMGKGK,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "GCPPLLLHBBJ",
             JLPEICPFLMC::has_GCPPLLLHBBJ,
             JLPEICPFLMC::GCPPLLLHBBJ,
             JLPEICPFLMC::set_GCPPLLLHBBJ,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "PBHFMIIIPBD",
+            JLPEICPFLMC::has_PBHFMIIIPBD,
+            JLPEICPFLMC::PBHFMIIIPBD,
+            JLPEICPFLMC::set_PBHFMIIIPBD,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "BFCNALJDHMP",
@@ -355,29 +357,24 @@ impl JLPEICPFLMC {
             JLPEICPFLMC::HPDFGFBLDOG,
             JLPEICPFLMC::set_HPDFGFBLDOG,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "PBHFMIIIPBD",
-            JLPEICPFLMC::has_PBHFMIIIPBD,
-            JLPEICPFLMC::PBHFMIIIPBD,
-            JLPEICPFLMC::set_PBHFMIIIPBD,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "DJODEIMGKGK",
-            JLPEICPFLMC::has_DJODEIMGKGK,
-            JLPEICPFLMC::DJODEIMGKGK,
-            JLPEICPFLMC::set_DJODEIMGKGK,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "LEEMKAMANJN",
-            JLPEICPFLMC::has_LEEMKAMANJN,
-            JLPEICPFLMC::LEEMKAMANJN,
-            JLPEICPFLMC::set_LEEMKAMANJN,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PFPPACPMFDJ::PFPPACPMFDJ>(
+            "DJNOLLDHPHJ",
+            JLPEICPFLMC::has_DJNOLLDHPHJ,
+            JLPEICPFLMC::DJNOLLDHPHJ,
+            JLPEICPFLMC::mut_DJNOLLDHPHJ,
+            JLPEICPFLMC::set_DJNOLLDHPHJ,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "NKDDBPGDAEE",
             JLPEICPFLMC::has_NKDDBPGDAEE,
             JLPEICPFLMC::NKDDBPGDAEE,
             JLPEICPFLMC::set_NKDDBPGDAEE,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "LEEMKAMANJN",
+            JLPEICPFLMC::has_LEEMKAMANJN,
+            JLPEICPFLMC::LEEMKAMANJN,
+            JLPEICPFLMC::set_LEEMKAMANJN,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "EFEENOFADFC",
@@ -391,12 +388,15 @@ impl JLPEICPFLMC {
             JLPEICPFLMC::CHFNDAGCEBK,
             JLPEICPFLMC::set_CHFNDAGCEBK,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PFPPACPMFDJ::PFPPACPMFDJ>(
-            "DJNOLLDHPHJ",
-            JLPEICPFLMC::has_DJNOLLDHPHJ,
-            JLPEICPFLMC::DJNOLLDHPHJ,
-            JLPEICPFLMC::mut_DJNOLLDHPHJ,
-            JLPEICPFLMC::set_DJNOLLDHPHJ,
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BNEFLBPCPOI",
+            |m: &JLPEICPFLMC| { &m.BNEFLBPCPOI },
+            |m: &mut JLPEICPFLMC| { &mut m.BNEFLBPCPOI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "source_type",
+            |m: &JLPEICPFLMC| { &m.source_type },
+            |m: &mut JLPEICPFLMC| { &mut m.source_type },
         ));
         oneofs.push(jlpeicpflmc::KLLMJCCOMNF::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JLPEICPFLMC>(
@@ -417,41 +417,41 @@ impl ::protobuf::Message for JLPEICPFLMC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.BNEFLBPCPOI = is.read_uint64()?;
-                },
-                120 => {
-                    self.NFMKOFNEKLA = is.read_enum_or_unknown()?;
-                },
                 8 => {
-                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(is.read_uint32()?));
-                },
-                48 => {
-                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(is.read_uint32()?));
-                },
-                56 => {
-                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(is.read_uint32()?));
-                },
-                64 => {
-                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(is.read_uint32()?));
-                },
-                112 => {
                     self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::DJODEIMGKGK(is.read_uint32()?));
                 },
-                2792 => {
-                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(is.read_uint32()?));
+                80 => {
+                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(is.read_uint32()?));
                 },
-                5256 => {
+                88 => {
+                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(is.read_uint32()?));
+                },
+                96 => {
+                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(is.read_uint32()?));
+                },
+                112 => {
+                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(is.read_uint32()?));
+                },
+                1698 => {
+                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::DJNOLLDHPHJ(is.read_message()?));
+                },
+                6632 => {
                     self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(is.read_uint32()?));
                 },
-                8040 => {
+                9344 => {
+                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(is.read_uint32()?));
+                },
+                10400 => {
                     self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(is.read_uint32()?));
                 },
-                8776 => {
+                13456 => {
                     self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(is.read_uint64()?));
                 },
-                14498 => {
-                    self.KLLMJCCOMNF = ::std::option::Option::Some(jlpeicpflmc::KLLMJCCOMNF::DJNOLLDHPHJ(is.read_message()?));
+                56 => {
+                    self.BNEFLBPCPOI = is.read_uint64()?;
+                },
+                72 => {
+                    self.source_type = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -466,43 +466,43 @@ impl ::protobuf::Message for JLPEICPFLMC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.BNEFLBPCPOI != 0 {
-            my_size += ::protobuf::rt::uint64_size(4, self.BNEFLBPCPOI);
+            my_size += ::protobuf::rt::uint64_size(7, self.BNEFLBPCPOI);
         }
-        if self.NFMKOFNEKLA != ::protobuf::EnumOrUnknown::new(super::BCAMANFJINC::BCAMANFJINC::BCAMANFJINC_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(15, self.NFMKOFNEKLA.value());
+        if self.source_type != ::protobuf::EnumOrUnknown::new(super::BCAMANFJINC::BCAMANFJINC::BCAMANFJINC_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(9, self.source_type.value());
         }
         if let ::std::option::Option::Some(ref v) = self.KLLMJCCOMNF {
             match v {
-                &jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v) => {
+                &jlpeicpflmc::KLLMJCCOMNF::DJODEIMGKGK(v) => {
                     my_size += ::protobuf::rt::uint32_size(1, v);
                 },
-                &jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v) => {
-                    my_size += ::protobuf::rt::uint32_size(6, v);
-                },
-                &jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v) => {
-                    my_size += ::protobuf::rt::uint32_size(7, v);
+                &jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v) => {
+                    my_size += ::protobuf::rt::uint32_size(10, v);
                 },
                 &jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(v) => {
-                    my_size += ::protobuf::rt::uint32_size(8, v);
+                    my_size += ::protobuf::rt::uint32_size(11, v);
                 },
-                &jlpeicpflmc::KLLMJCCOMNF::DJODEIMGKGK(v) => {
+                &jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v) => {
+                    my_size += ::protobuf::rt::uint32_size(12, v);
+                },
+                &jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v) => {
                     my_size += ::protobuf::rt::uint32_size(14, v);
-                },
-                &jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v) => {
-                    my_size += ::protobuf::rt::uint32_size(349, v);
-                },
-                &jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(v) => {
-                    my_size += ::protobuf::rt::uint32_size(657, v);
-                },
-                &jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(v) => {
-                    my_size += ::protobuf::rt::uint32_size(1005, v);
-                },
-                &jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(v) => {
-                    my_size += ::protobuf::rt::uint64_size(1097, v);
                 },
                 &jlpeicpflmc::KLLMJCCOMNF::DJNOLLDHPHJ(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(v) => {
+                    my_size += ::protobuf::rt::uint32_size(829, v);
+                },
+                &jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v) => {
+                    my_size += ::protobuf::rt::uint32_size(1168, v);
+                },
+                &jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(v) => {
+                    my_size += ::protobuf::rt::uint32_size(1300, v);
+                },
+                &jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(v) => {
+                    my_size += ::protobuf::rt::uint64_size(1682, v);
                 },
             };
         }
@@ -513,42 +513,42 @@ impl ::protobuf::Message for JLPEICPFLMC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.BNEFLBPCPOI != 0 {
-            os.write_uint64(4, self.BNEFLBPCPOI)?;
+            os.write_uint64(7, self.BNEFLBPCPOI)?;
         }
-        if self.NFMKOFNEKLA != ::protobuf::EnumOrUnknown::new(super::BCAMANFJINC::BCAMANFJINC::BCAMANFJINC_NLCDGIPGFDJ) {
-            os.write_enum(15, ::protobuf::EnumOrUnknown::value(&self.NFMKOFNEKLA))?;
+        if self.source_type != ::protobuf::EnumOrUnknown::new(super::BCAMANFJINC::BCAMANFJINC::BCAMANFJINC_NLCDGIPGFDJ) {
+            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.source_type))?;
         }
         if let ::std::option::Option::Some(ref v) = self.KLLMJCCOMNF {
             match v {
-                &jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v) => {
+                &jlpeicpflmc::KLLMJCCOMNF::DJODEIMGKGK(v) => {
                     os.write_uint32(1, v)?;
                 },
-                &jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v) => {
-                    os.write_uint32(6, v)?;
-                },
-                &jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v) => {
-                    os.write_uint32(7, v)?;
+                &jlpeicpflmc::KLLMJCCOMNF::GCPPLLLHBBJ(v) => {
+                    os.write_uint32(10, v)?;
                 },
                 &jlpeicpflmc::KLLMJCCOMNF::PBHFMIIIPBD(v) => {
-                    os.write_uint32(8, v)?;
+                    os.write_uint32(11, v)?;
                 },
-                &jlpeicpflmc::KLLMJCCOMNF::DJODEIMGKGK(v) => {
+                &jlpeicpflmc::KLLMJCCOMNF::BFCNALJDHMP(v) => {
+                    os.write_uint32(12, v)?;
+                },
+                &jlpeicpflmc::KLLMJCCOMNF::HPDFGFBLDOG(v) => {
                     os.write_uint32(14, v)?;
                 },
-                &jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v) => {
-                    os.write_uint32(349, v)?;
+                &jlpeicpflmc::KLLMJCCOMNF::DJNOLLDHPHJ(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(212, v, os)?;
                 },
                 &jlpeicpflmc::KLLMJCCOMNF::NKDDBPGDAEE(v) => {
-                    os.write_uint32(657, v)?;
+                    os.write_uint32(829, v)?;
+                },
+                &jlpeicpflmc::KLLMJCCOMNF::LEEMKAMANJN(v) => {
+                    os.write_uint32(1168, v)?;
                 },
                 &jlpeicpflmc::KLLMJCCOMNF::EFEENOFADFC(v) => {
-                    os.write_uint32(1005, v)?;
+                    os.write_uint32(1300, v)?;
                 },
                 &jlpeicpflmc::KLLMJCCOMNF::CHFNDAGCEBK(v) => {
-                    os.write_uint64(1097, v)?;
-                },
-                &jlpeicpflmc::KLLMJCCOMNF::DJNOLLDHPHJ(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1812, v, os)?;
+                    os.write_uint64(1682, v)?;
                 },
             };
         }
@@ -569,25 +569,25 @@ impl ::protobuf::Message for JLPEICPFLMC {
     }
 
     fn clear(&mut self) {
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.KLLMJCCOMNF = ::std::option::Option::None;
         self.BNEFLBPCPOI = 0;
-        self.NFMKOFNEKLA = ::protobuf::EnumOrUnknown::new(super::BCAMANFJINC::BCAMANFJINC::BCAMANFJINC_NLCDGIPGFDJ);
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
-        self.KLLMJCCOMNF = ::std::option::Option::None;
+        self.source_type = ::protobuf::EnumOrUnknown::new(super::BCAMANFJINC::BCAMANFJINC::BCAMANFJINC_NLCDGIPGFDJ);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JLPEICPFLMC {
         static instance: JLPEICPFLMC = JLPEICPFLMC {
             BNEFLBPCPOI: 0,
-            NFMKOFNEKLA: ::protobuf::EnumOrUnknown::from_i32(0),
+            source_type: ::protobuf::EnumOrUnknown::from_i32(0),
             KLLMJCCOMNF: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -619,26 +619,26 @@ pub mod jlpeicpflmc {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:JLPEICPFLMC.KLLMJCCOMNF)
     pub enum KLLMJCCOMNF {
+        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.DJODEIMGKGK)
+        DJODEIMGKGK(u32),
         // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.GCPPLLLHBBJ)
         GCPPLLLHBBJ(u32),
+        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.PBHFMIIIPBD)
+        PBHFMIIIPBD(u32),
         // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.BFCNALJDHMP)
         BFCNALJDHMP(u32),
         // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.HPDFGFBLDOG)
         HPDFGFBLDOG(u32),
-        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.PBHFMIIIPBD)
-        PBHFMIIIPBD(u32),
-        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.DJODEIMGKGK)
-        DJODEIMGKGK(u32),
-        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.LEEMKAMANJN)
-        LEEMKAMANJN(u32),
+        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.DJNOLLDHPHJ)
+        DJNOLLDHPHJ(super::super::PFPPACPMFDJ::PFPPACPMFDJ),
         // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.NKDDBPGDAEE)
         NKDDBPGDAEE(u32),
+        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.LEEMKAMANJN)
+        LEEMKAMANJN(u32),
         // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.EFEENOFADFC)
         EFEENOFADFC(u32),
         // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.CHFNDAGCEBK)
         CHFNDAGCEBK(u64),
-        // @@protoc_insertion_point(oneof_field:JLPEICPFLMC.DJNOLLDHPHJ)
-        DJNOLLDHPHJ(super::super::PFPPACPMFDJ::PFPPACPMFDJ),
     }
 
     impl ::protobuf::Oneof for KLLMJCCOMNF {
@@ -660,18 +660,18 @@ pub mod jlpeicpflmc {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JLPEICPFLMC.proto\x1a\x11BCAMANFJINC.proto\x1a\x11PFPPACPMFDJ.prot\
-    o\"\xe9\x03\n\x0bJLPEICPFLMC\x12\x20\n\x0bBNEFLBPCPOI\x18\x04\x20\x01(\
-    \x04R\x0bBNEFLBPCPOI\x12.\n\x0bNFMKOFNEKLA\x18\x0f\x20\x01(\x0e2\x0c.BCA\
-    MANFJINCR\x0bNFMKOFNEKLA\x12\"\n\x0bGCPPLLLHBBJ\x18\x01\x20\x01(\rH\0R\
-    \x0bGCPPLLLHBBJ\x12\"\n\x0bBFCNALJDHMP\x18\x06\x20\x01(\rH\0R\x0bBFCNALJ\
-    DHMP\x12\"\n\x0bHPDFGFBLDOG\x18\x07\x20\x01(\rH\0R\x0bHPDFGFBLDOG\x12\"\
-    \n\x0bPBHFMIIIPBD\x18\x08\x20\x01(\rH\0R\x0bPBHFMIIIPBD\x12\"\n\x0bDJODE\
-    IMGKGK\x18\x0e\x20\x01(\rH\0R\x0bDJODEIMGKGK\x12#\n\x0bLEEMKAMANJN\x18\
-    \xdd\x02\x20\x01(\rH\0R\x0bLEEMKAMANJN\x12#\n\x0bNKDDBPGDAEE\x18\x91\x05\
-    \x20\x01(\rH\0R\x0bNKDDBPGDAEE\x12#\n\x0bEFEENOFADFC\x18\xed\x07\x20\x01\
-    (\rH\0R\x0bEFEENOFADFC\x12#\n\x0bCHFNDAGCEBK\x18\xc9\x08\x20\x01(\x04H\0\
-    R\x0bCHFNDAGCEBK\x121\n\x0bDJNOLLDHPHJ\x18\x94\x0e\x20\x01(\x0b2\x0c.PFP\
-    PACPMFDJH\0R\x0bDJNOLLDHPHJB\r\n\x0bKLLMJCCOMNFb\x06proto3\
+    o\"\xe8\x03\n\x0bJLPEICPFLMC\x12\"\n\x0bDJODEIMGKGK\x18\x01\x20\x01(\rH\
+    \0R\x0bDJODEIMGKGK\x12\"\n\x0bGCPPLLLHBBJ\x18\n\x20\x01(\rH\0R\x0bGCPPLL\
+    LHBBJ\x12\"\n\x0bPBHFMIIIPBD\x18\x0b\x20\x01(\rH\0R\x0bPBHFMIIIPBD\x12\"\
+    \n\x0bBFCNALJDHMP\x18\x0c\x20\x01(\rH\0R\x0bBFCNALJDHMP\x12\"\n\x0bHPDFG\
+    FBLDOG\x18\x0e\x20\x01(\rH\0R\x0bHPDFGFBLDOG\x121\n\x0bDJNOLLDHPHJ\x18\
+    \xd4\x01\x20\x01(\x0b2\x0c.PFPPACPMFDJH\0R\x0bDJNOLLDHPHJ\x12#\n\x0bNKDD\
+    BPGDAEE\x18\xbd\x06\x20\x01(\rH\0R\x0bNKDDBPGDAEE\x12#\n\x0bLEEMKAMANJN\
+    \x18\x90\t\x20\x01(\rH\0R\x0bLEEMKAMANJN\x12#\n\x0bEFEENOFADFC\x18\x94\n\
+    \x20\x01(\rH\0R\x0bEFEENOFADFC\x12#\n\x0bCHFNDAGCEBK\x18\x92\r\x20\x01(\
+    \x04H\0R\x0bCHFNDAGCEBK\x12\x20\n\x0bBNEFLBPCPOI\x18\x07\x20\x01(\x04R\
+    \x0bBNEFLBPCPOI\x12-\n\x0bsource_type\x18\t\x20\x01(\x0e2\x0c.BCAMANFJIN\
+    CR\nsourceTypeB\r\n\x0bKLLMJCCOMNFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

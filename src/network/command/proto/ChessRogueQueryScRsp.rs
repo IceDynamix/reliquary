@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChessRogueQueryScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ChessRogueQueryScRsp.IHNENEGKEPO)
-    pub IHNENEGKEPO: ::protobuf::MessageField<super::HIMJKAMHLMJ::HIMJKAMHLMJ>,
     // @@protoc_insertion_point(field:ChessRogueQueryScRsp.LFLCDNGALME)
     pub LFLCDNGALME: ::protobuf::MessageField<super::PPAGCEGGCAK::PPAGCEGGCAK>,
-    // @@protoc_insertion_point(field:ChessRogueQueryScRsp.CIKPBGDIABO)
-    pub CIKPBGDIABO: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
-    // @@protoc_insertion_point(field:ChessRogueQueryScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:ChessRogueQueryScRsp.MINFCKLKLNJ)
     pub MINFCKLKLNJ: ::protobuf::MessageField<super::OGHPKFMNNHL::OGHPKFMNNHL>,
+    // @@protoc_insertion_point(field:ChessRogueQueryScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:ChessRogueQueryScRsp.IHNENEGKEPO)
+    pub IHNENEGKEPO: ::protobuf::MessageField<super::HIMJKAMHLMJ::HIMJKAMHLMJ>,
+    // @@protoc_insertion_point(field:ChessRogueQueryScRsp.info)
+    pub info: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
     // special fields
     // @@protoc_insertion_point(special_field:ChessRogueQueryScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,30 +57,30 @@ impl ChessRogueQueryScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HIMJKAMHLMJ::HIMJKAMHLMJ>(
-            "IHNENEGKEPO",
-            |m: &ChessRogueQueryScRsp| { &m.IHNENEGKEPO },
-            |m: &mut ChessRogueQueryScRsp| { &mut m.IHNENEGKEPO },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PPAGCEGGCAK::PPAGCEGGCAK>(
             "LFLCDNGALME",
             |m: &ChessRogueQueryScRsp| { &m.LFLCDNGALME },
             |m: &mut ChessRogueQueryScRsp| { &mut m.LFLCDNGALME },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
-            "CIKPBGDIABO",
-            |m: &ChessRogueQueryScRsp| { &m.CIKPBGDIABO },
-            |m: &mut ChessRogueQueryScRsp| { &mut m.CIKPBGDIABO },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OGHPKFMNNHL::OGHPKFMNNHL>(
+            "MINFCKLKLNJ",
+            |m: &ChessRogueQueryScRsp| { &m.MINFCKLKLNJ },
+            |m: &mut ChessRogueQueryScRsp| { &mut m.MINFCKLKLNJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &ChessRogueQueryScRsp| { &m.retcode },
             |m: &mut ChessRogueQueryScRsp| { &mut m.retcode },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OGHPKFMNNHL::OGHPKFMNNHL>(
-            "MINFCKLKLNJ",
-            |m: &ChessRogueQueryScRsp| { &m.MINFCKLKLNJ },
-            |m: &mut ChessRogueQueryScRsp| { &mut m.MINFCKLKLNJ },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HIMJKAMHLMJ::HIMJKAMHLMJ>(
+            "IHNENEGKEPO",
+            |m: &ChessRogueQueryScRsp| { &m.IHNENEGKEPO },
+            |m: &mut ChessRogueQueryScRsp| { &mut m.IHNENEGKEPO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
+            "info",
+            |m: &ChessRogueQueryScRsp| { &m.info },
+            |m: &mut ChessRogueQueryScRsp| { &mut m.info },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChessRogueQueryScRsp>(
             "ChessRogueQueryScRsp",
@@ -101,19 +101,19 @@ impl ::protobuf::Message for ChessRogueQueryScRsp {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.IHNENEGKEPO)?;
-                },
-                42 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.LFLCDNGALME)?;
                 },
-                82 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CIKPBGDIABO)?;
+                26 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MINFCKLKLNJ)?;
                 },
-                96 => {
+                80 => {
                     self.retcode = is.read_uint32()?;
                 },
+                98 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.IHNENEGKEPO)?;
+                },
                 106 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MINFCKLKLNJ)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.info)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,22 +127,22 @@ impl ::protobuf::Message for ChessRogueQueryScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.IHNENEGKEPO.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
         if let Some(v) = self.LFLCDNGALME.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
+        if let Some(v) = self.MINFCKLKLNJ.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
         }
-        if let Some(v) = self.MINFCKLKLNJ.as_ref() {
+        if let Some(v) = self.IHNENEGKEPO.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -152,19 +152,19 @@ impl ::protobuf::Message for ChessRogueQueryScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.IHNENEGKEPO.as_ref() {
+        if let Some(v) = self.LFLCDNGALME.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
-        if let Some(v) = self.LFLCDNGALME.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        }
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        if let Some(v) = self.MINFCKLKLNJ.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(12, self.retcode)?;
+            os.write_uint32(10, self.retcode)?;
         }
-        if let Some(v) = self.MINFCKLKLNJ.as_ref() {
+        if let Some(v) = self.IHNENEGKEPO.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        }
+        if let Some(v) = self.info.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
@@ -184,21 +184,21 @@ impl ::protobuf::Message for ChessRogueQueryScRsp {
     }
 
     fn clear(&mut self) {
-        self.IHNENEGKEPO.clear();
         self.LFLCDNGALME.clear();
-        self.CIKPBGDIABO.clear();
-        self.retcode = 0;
         self.MINFCKLKLNJ.clear();
+        self.retcode = 0;
+        self.IHNENEGKEPO.clear();
+        self.info.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChessRogueQueryScRsp {
         static instance: ChessRogueQueryScRsp = ChessRogueQueryScRsp {
-            IHNENEGKEPO: ::protobuf::MessageField::none(),
             LFLCDNGALME: ::protobuf::MessageField::none(),
-            CIKPBGDIABO: ::protobuf::MessageField::none(),
-            retcode: 0,
             MINFCKLKLNJ: ::protobuf::MessageField::none(),
+            retcode: 0,
+            IHNENEGKEPO: ::protobuf::MessageField::none(),
+            info: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -224,13 +224,13 @@ impl ::protobuf::reflect::ProtobufValue for ChessRogueQueryScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aChessRogueQueryScRsp.proto\x1a\x11DJEKEGMEHLK.proto\x1a\x11HIMJKAM\
-    HLMJ.proto\x1a\x11OGHPKFMNNHL.proto\x1a\x11PPAGCEGGCAK.proto\"\xf0\x01\n\
-    \x14ChessRogueQueryScRsp\x12.\n\x0bIHNENEGKEPO\x18\x02\x20\x01(\x0b2\x0c\
-    .HIMJKAMHLMJR\x0bIHNENEGKEPO\x12.\n\x0bLFLCDNGALME\x18\x05\x20\x01(\x0b2\
-    \x0c.PPAGCEGGCAKR\x0bLFLCDNGALME\x12.\n\x0bCIKPBGDIABO\x18\n\x20\x01(\
-    \x0b2\x0c.DJEKEGMEHLKR\x0bCIKPBGDIABO\x12\x18\n\x07retcode\x18\x0c\x20\
-    \x01(\rR\x07retcode\x12.\n\x0bMINFCKLKLNJ\x18\r\x20\x01(\x0b2\x0c.OGHPKF\
-    MNNHLR\x0bMINFCKLKLNJb\x06proto3\
+    HLMJ.proto\x1a\x11OGHPKFMNNHL.proto\x1a\x11PPAGCEGGCAK.proto\"\xe2\x01\n\
+    \x14ChessRogueQueryScRsp\x12.\n\x0bLFLCDNGALME\x18\x02\x20\x01(\x0b2\x0c\
+    .PPAGCEGGCAKR\x0bLFLCDNGALME\x12.\n\x0bMINFCKLKLNJ\x18\x03\x20\x01(\x0b2\
+    \x0c.OGHPKFMNNHLR\x0bMINFCKLKLNJ\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\
+    \x07retcode\x12.\n\x0bIHNENEGKEPO\x18\x0c\x20\x01(\x0b2\x0c.HIMJKAMHLMJR\
+    \x0bIHNENEGKEPO\x12\x20\n\x04info\x18\r\x20\x01(\x0b2\x0c.DJEKEGMEHLKR\
+    \x04infob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

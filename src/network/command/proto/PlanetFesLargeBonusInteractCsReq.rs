@@ -86,13 +86,13 @@ impl ::protobuf::Message for PlanetFesLargeBonusInteractCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                24 => {
                     self.DNBKKDBFFAJ = is.read_uint32()?;
                 },
-                64 => {
+                32 => {
                     self.IABOGPKEAGF = is.read_uint32()?;
                 },
-                104 => {
+                64 => {
                     self.MMKABABENKE = is.read_uint32()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for PlanetFesLargeBonusInteractCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.DNBKKDBFFAJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.DNBKKDBFFAJ);
+            my_size += ::protobuf::rt::uint32_size(3, self.DNBKKDBFFAJ);
         }
         if self.IABOGPKEAGF != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.IABOGPKEAGF);
+            my_size += ::protobuf::rt::uint32_size(4, self.IABOGPKEAGF);
         }
         if self.MMKABABENKE != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.MMKABABENKE);
+            my_size += ::protobuf::rt::uint32_size(8, self.MMKABABENKE);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for PlanetFesLargeBonusInteractCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.DNBKKDBFFAJ != 0 {
-            os.write_uint32(1, self.DNBKKDBFFAJ)?;
+            os.write_uint32(3, self.DNBKKDBFFAJ)?;
         }
         if self.IABOGPKEAGF != 0 {
-            os.write_uint32(8, self.IABOGPKEAGF)?;
+            os.write_uint32(4, self.IABOGPKEAGF)?;
         }
         if self.MMKABABENKE != 0 {
-            os.write_uint32(13, self.MMKABABENKE)?;
+            os.write_uint32(8, self.MMKABABENKE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for PlanetFesLargeBonusInteractCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n&PlanetFesLargeBonusInteractCsReq.proto\"\x88\x01\n\x20PlanetFesLargeB\
-    onusInteractCsReq\x12\x20\n\x0bDNBKKDBFFAJ\x18\x01\x20\x01(\rR\x0bDNBKKD\
-    BFFAJ\x12\x20\n\x0bIABOGPKEAGF\x18\x08\x20\x01(\rR\x0bIABOGPKEAGF\x12\
-    \x20\n\x0bMMKABABENKE\x18\r\x20\x01(\rR\x0bMMKABABENKEb\x06proto3\
+    onusInteractCsReq\x12\x20\n\x0bDNBKKDBFFAJ\x18\x03\x20\x01(\rR\x0bDNBKKD\
+    BFFAJ\x12\x20\n\x0bIABOGPKEAGF\x18\x04\x20\x01(\rR\x0bIABOGPKEAGF\x12\
+    \x20\n\x0bMMKABABENKE\x18\x08\x20\x01(\rR\x0bMMKABABENKEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

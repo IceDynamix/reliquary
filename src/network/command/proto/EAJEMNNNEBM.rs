@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EAJEMNNNEBM {
     // message fields
-    // @@protoc_insertion_point(field:EAJEMNNNEBM.script_id)
-    pub script_id: u32,
     // @@protoc_insertion_point(field:EAJEMNNNEBM.LLIOEMOBFGD)
     pub LLIOEMOBFGD: u32,
+    // @@protoc_insertion_point(field:EAJEMNNNEBM.CNHLAAHDPGA)
+    pub CNHLAAHDPGA: u32,
     // special fields
     // @@protoc_insertion_point(special_field:EAJEMNNNEBM.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl EAJEMNNNEBM {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "script_id",
-            |m: &EAJEMNNNEBM| { &m.script_id },
-            |m: &mut EAJEMNNNEBM| { &mut m.script_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LLIOEMOBFGD",
             |m: &EAJEMNNNEBM| { &m.LLIOEMOBFGD },
             |m: &mut EAJEMNNNEBM| { &mut m.LLIOEMOBFGD },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CNHLAAHDPGA",
+            |m: &EAJEMNNNEBM| { &m.CNHLAAHDPGA },
+            |m: &mut EAJEMNNNEBM| { &mut m.CNHLAAHDPGA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EAJEMNNNEBM>(
             "EAJEMNNNEBM",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for EAJEMNNNEBM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.script_id = is.read_uint32()?;
-                },
-                104 => {
+                24 => {
                     self.LLIOEMOBFGD = is.read_uint32()?;
+                },
+                112 => {
+                    self.CNHLAAHDPGA = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for EAJEMNNNEBM {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.script_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.script_id);
-        }
         if self.LLIOEMOBFGD != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.LLIOEMOBFGD);
+            my_size += ::protobuf::rt::uint32_size(3, self.LLIOEMOBFGD);
+        }
+        if self.CNHLAAHDPGA != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.CNHLAAHDPGA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for EAJEMNNNEBM {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.script_id != 0 {
-            os.write_uint32(7, self.script_id)?;
-        }
         if self.LLIOEMOBFGD != 0 {
-            os.write_uint32(13, self.LLIOEMOBFGD)?;
+            os.write_uint32(3, self.LLIOEMOBFGD)?;
+        }
+        if self.CNHLAAHDPGA != 0 {
+            os.write_uint32(14, self.CNHLAAHDPGA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for EAJEMNNNEBM {
     }
 
     fn clear(&mut self) {
-        self.script_id = 0;
         self.LLIOEMOBFGD = 0;
+        self.CNHLAAHDPGA = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EAJEMNNNEBM {
         static instance: EAJEMNNNEBM = EAJEMNNNEBM {
-            script_id: 0,
             LLIOEMOBFGD: 0,
+            CNHLAAHDPGA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for EAJEMNNNEBM {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11EAJEMNNNEBM.proto\"L\n\x0bEAJEMNNNEBM\x12\x1b\n\tscript_id\x18\x07\
-    \x20\x01(\rR\x08scriptId\x12\x20\n\x0bLLIOEMOBFGD\x18\r\x20\x01(\rR\x0bL\
-    LIOEMOBFGDb\x06proto3\
+    \n\x11EAJEMNNNEBM.proto\"Q\n\x0bEAJEMNNNEBM\x12\x20\n\x0bLLIOEMOBFGD\x18\
+    \x03\x20\x01(\rR\x0bLLIOEMOBFGD\x12\x20\n\x0bCNHLAAHDPGA\x18\x0e\x20\x01\
+    (\rR\x0bCNHLAAHDPGAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct AddRelicFilterPlanCsReq {
     // message fields
-    // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.MJPKBIGCFOM)
-    pub MJPKBIGCFOM: ::protobuf::MessageField<super::KJDLIPEIAAK::KJDLIPEIAAK>,
-    // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.LJKNDCIOOCG)
-    pub LJKNDCIOOCG: ::protobuf::MessageField<super::BNAILMNNGIF::BNAILMNNGIF>,
-    // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.GFEENEDNJGF)
-    pub GFEENEDNJGF: u32,
     // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.is_marked)
     pub is_marked: bool,
+    // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.GFEENEDNJGF)
+    pub GFEENEDNJGF: u32,
     // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.name)
     pub name: ::std::string::String,
+    // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.settings)
+    pub settings: ::protobuf::MessageField<super::BNAILMNNGIF::BNAILMNNGIF>,
+    // @@protoc_insertion_point(field:AddRelicFilterPlanCsReq.icon)
+    pub icon: ::protobuf::MessageField<super::KJDLIPEIAAK::KJDLIPEIAAK>,
     // special fields
     // @@protoc_insertion_point(special_field:AddRelicFilterPlanCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,15 +57,10 @@ impl AddRelicFilterPlanCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KJDLIPEIAAK::KJDLIPEIAAK>(
-            "MJPKBIGCFOM",
-            |m: &AddRelicFilterPlanCsReq| { &m.MJPKBIGCFOM },
-            |m: &mut AddRelicFilterPlanCsReq| { &mut m.MJPKBIGCFOM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BNAILMNNGIF::BNAILMNNGIF>(
-            "LJKNDCIOOCG",
-            |m: &AddRelicFilterPlanCsReq| { &m.LJKNDCIOOCG },
-            |m: &mut AddRelicFilterPlanCsReq| { &mut m.LJKNDCIOOCG },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_marked",
+            |m: &AddRelicFilterPlanCsReq| { &m.is_marked },
+            |m: &mut AddRelicFilterPlanCsReq| { &mut m.is_marked },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GFEENEDNJGF",
@@ -73,14 +68,19 @@ impl AddRelicFilterPlanCsReq {
             |m: &mut AddRelicFilterPlanCsReq| { &mut m.GFEENEDNJGF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_marked",
-            |m: &AddRelicFilterPlanCsReq| { &m.is_marked },
-            |m: &mut AddRelicFilterPlanCsReq| { &mut m.is_marked },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "name",
             |m: &AddRelicFilterPlanCsReq| { &m.name },
             |m: &mut AddRelicFilterPlanCsReq| { &mut m.name },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BNAILMNNGIF::BNAILMNNGIF>(
+            "settings",
+            |m: &AddRelicFilterPlanCsReq| { &m.settings },
+            |m: &mut AddRelicFilterPlanCsReq| { &mut m.settings },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KJDLIPEIAAK::KJDLIPEIAAK>(
+            "icon",
+            |m: &AddRelicFilterPlanCsReq| { &m.icon },
+            |m: &mut AddRelicFilterPlanCsReq| { &mut m.icon },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<AddRelicFilterPlanCsReq>(
             "AddRelicFilterPlanCsReq",
@@ -100,20 +100,20 @@ impl ::protobuf::Message for AddRelicFilterPlanCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MJPKBIGCFOM)?;
-                },
-                58 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LJKNDCIOOCG)?;
-                },
-                64 => {
-                    self.GFEENEDNJGF = is.read_uint32()?;
-                },
-                80 => {
+                8 => {
                     self.is_marked = is.read_bool()?;
                 },
-                114 => {
+                16 => {
+                    self.GFEENEDNJGF = is.read_uint32()?;
+                },
+                42 => {
                     self.name = is.read_string()?;
+                },
+                58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.settings)?;
+                },
+                74 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.icon)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,22 +127,22 @@ impl ::protobuf::Message for AddRelicFilterPlanCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.MJPKBIGCFOM.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.LJKNDCIOOCG.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.GFEENEDNJGF != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.GFEENEDNJGF);
-        }
         if self.is_marked != false {
             my_size += 1 + 1;
         }
+        if self.GFEENEDNJGF != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.GFEENEDNJGF);
+        }
         if !self.name.is_empty() {
-            my_size += ::protobuf::rt::string_size(14, &self.name);
+            my_size += ::protobuf::rt::string_size(5, &self.name);
+        }
+        if let Some(v) = self.settings.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.icon.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -150,20 +150,20 @@ impl ::protobuf::Message for AddRelicFilterPlanCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.MJPKBIGCFOM.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        }
-        if let Some(v) = self.LJKNDCIOOCG.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        if self.is_marked != false {
+            os.write_bool(1, self.is_marked)?;
         }
         if self.GFEENEDNJGF != 0 {
-            os.write_uint32(8, self.GFEENEDNJGF)?;
-        }
-        if self.is_marked != false {
-            os.write_bool(10, self.is_marked)?;
+            os.write_uint32(2, self.GFEENEDNJGF)?;
         }
         if !self.name.is_empty() {
-            os.write_string(14, &self.name)?;
+            os.write_string(5, &self.name)?;
+        }
+        if let Some(v) = self.settings.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        }
+        if let Some(v) = self.icon.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -182,21 +182,21 @@ impl ::protobuf::Message for AddRelicFilterPlanCsReq {
     }
 
     fn clear(&mut self) {
-        self.MJPKBIGCFOM.clear();
-        self.LJKNDCIOOCG.clear();
-        self.GFEENEDNJGF = 0;
         self.is_marked = false;
+        self.GFEENEDNJGF = 0;
         self.name.clear();
+        self.settings.clear();
+        self.icon.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static AddRelicFilterPlanCsReq {
         static instance: AddRelicFilterPlanCsReq = AddRelicFilterPlanCsReq {
-            MJPKBIGCFOM: ::protobuf::MessageField::none(),
-            LJKNDCIOOCG: ::protobuf::MessageField::none(),
-            GFEENEDNJGF: 0,
             is_marked: false,
+            GFEENEDNJGF: 0,
             name: ::std::string::String::new(),
+            settings: ::protobuf::MessageField::none(),
+            icon: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -222,12 +222,12 @@ impl ::protobuf::reflect::ProtobufValue for AddRelicFilterPlanCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dAddRelicFilterPlanCsReq.proto\x1a\x11BNAILMNNGIF.proto\x1a\x11KJDL\
-    IPEIAAK.proto\"\xcc\x01\n\x17AddRelicFilterPlanCsReq\x12.\n\x0bMJPKBIGCF\
-    OM\x18\x02\x20\x01(\x0b2\x0c.KJDLIPEIAAKR\x0bMJPKBIGCFOM\x12.\n\x0bLJKND\
-    CIOOCG\x18\x07\x20\x01(\x0b2\x0c.BNAILMNNGIFR\x0bLJKNDCIOOCG\x12\x20\n\
-    \x0bGFEENEDNJGF\x18\x08\x20\x01(\rR\x0bGFEENEDNJGF\x12\x1b\n\tis_marked\
-    \x18\n\x20\x01(\x08R\x08isMarked\x12\x12\n\x04name\x18\x0e\x20\x01(\tR\
-    \x04nameb\x06proto3\
+    IPEIAAK.proto\"\xb8\x01\n\x17AddRelicFilterPlanCsReq\x12\x1b\n\tis_marke\
+    d\x18\x01\x20\x01(\x08R\x08isMarked\x12\x20\n\x0bGFEENEDNJGF\x18\x02\x20\
+    \x01(\rR\x0bGFEENEDNJGF\x12\x12\n\x04name\x18\x05\x20\x01(\tR\x04name\
+    \x12(\n\x08settings\x18\x07\x20\x01(\x0b2\x0c.BNAILMNNGIFR\x08settings\
+    \x12\x20\n\x04icon\x18\t\x20\x01(\x0b2\x0c.KJDLIPEIAAKR\x04iconb\x06prot\
+    o3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

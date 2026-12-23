@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TakeTrialActivityRewardScRsp {
     // message fields
-    // @@protoc_insertion_point(field:TakeTrialActivityRewardScRsp.stage_id)
-    pub stage_id: u32,
     // @@protoc_insertion_point(field:TakeTrialActivityRewardScRsp.reward)
     pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
+    // @@protoc_insertion_point(field:TakeTrialActivityRewardScRsp.stage_id)
+    pub stage_id: u32,
     // @@protoc_insertion_point(field:TakeTrialActivityRewardScRsp.retcode)
     pub retcode: u32,
     // special fields
@@ -53,15 +53,15 @@ impl TakeTrialActivityRewardScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "stage_id",
-            |m: &TakeTrialActivityRewardScRsp| { &m.stage_id },
-            |m: &mut TakeTrialActivityRewardScRsp| { &mut m.stage_id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "reward",
             |m: &TakeTrialActivityRewardScRsp| { &m.reward },
             |m: &mut TakeTrialActivityRewardScRsp| { &mut m.reward },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "stage_id",
+            |m: &TakeTrialActivityRewardScRsp| { &m.stage_id },
+            |m: &mut TakeTrialActivityRewardScRsp| { &mut m.stage_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
@@ -86,11 +86,11 @@ impl ::protobuf::Message for TakeTrialActivityRewardScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.stage_id = is.read_uint32()?;
-                },
-                58 => {
+                18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                },
+                72 => {
+                    self.stage_id = is.read_uint32()?;
                 },
                 96 => {
                     self.retcode = is.read_uint32()?;
@@ -107,12 +107,12 @@ impl ::protobuf::Message for TakeTrialActivityRewardScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.stage_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.stage_id);
-        }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.stage_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.stage_id);
         }
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(12, self.retcode);
@@ -123,11 +123,11 @@ impl ::protobuf::Message for TakeTrialActivityRewardScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.stage_id != 0 {
-            os.write_uint32(4, self.stage_id)?;
-        }
         if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+        }
+        if self.stage_id != 0 {
+            os.write_uint32(9, self.stage_id)?;
         }
         if self.retcode != 0 {
             os.write_uint32(12, self.retcode)?;
@@ -149,16 +149,16 @@ impl ::protobuf::Message for TakeTrialActivityRewardScRsp {
     }
 
     fn clear(&mut self) {
-        self.stage_id = 0;
         self.reward.clear();
+        self.stage_id = 0;
         self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TakeTrialActivityRewardScRsp {
         static instance: TakeTrialActivityRewardScRsp = TakeTrialActivityRewardScRsp {
-            stage_id: 0,
             reward: ::protobuf::MessageField::none(),
+            stage_id: 0,
             retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -185,8 +185,8 @@ impl ::protobuf::reflect::ProtobufValue for TakeTrialActivityRewardScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\"TakeTrialActivityRewardScRsp.proto\x1a\x0eItemList.proto\"v\n\x1cTak\
-    eTrialActivityRewardScRsp\x12\x19\n\x08stage_id\x18\x04\x20\x01(\rR\x07s\
-    tageId\x12!\n\x06reward\x18\x07\x20\x01(\x0b2\t.ItemListR\x06reward\x12\
+    eTrialActivityRewardScRsp\x12!\n\x06reward\x18\x02\x20\x01(\x0b2\t.ItemL\
+    istR\x06reward\x12\x19\n\x08stage_id\x18\t\x20\x01(\rR\x07stageId\x12\
     \x18\n\x07retcode\x18\x0c\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 

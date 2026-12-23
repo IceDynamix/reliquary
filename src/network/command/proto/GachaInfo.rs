@@ -30,28 +30,28 @@ pub struct GachaInfo {
     // message fields
     // @@protoc_insertion_point(field:GachaInfo.end_time)
     pub end_time: i64,
-    // @@protoc_insertion_point(field:GachaInfo.gacha_id)
-    pub gacha_id: u32,
+    // @@protoc_insertion_point(field:GachaInfo.prize_item_list)
+    pub prize_item_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GachaInfo.ONIHOMCELJK)
+    pub ONIHOMCELJK: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GachaInfo.history_url)
+    pub history_url: ::std::string::String,
     // @@protoc_insertion_point(field:GachaInfo.gacha_ceiling)
     pub gacha_ceiling: ::protobuf::MessageField<super::GachaCeiling::GachaCeiling>,
-    // @@protoc_insertion_point(field:GachaInfo.MMELNCHIDNC)
-    pub MMELNCHIDNC: u32,
+    // @@protoc_insertion_point(field:GachaInfo.GLLJFPENLHD)
+    pub GLLJFPENLHD: u32,
     // @@protoc_insertion_point(field:GachaInfo.begin_time)
     pub begin_time: i64,
     // @@protoc_insertion_point(field:GachaInfo.NHBBHEMPJJM)
     pub NHBBHEMPJJM: u32,
     // @@protoc_insertion_point(field:GachaInfo.detail_url)
     pub detail_url: ::std::string::String,
-    // @@protoc_insertion_point(field:GachaInfo.prize_item_list)
-    pub prize_item_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GachaInfo.MMELNCHIDNC)
+    pub MMELNCHIDNC: u32,
     // @@protoc_insertion_point(field:GachaInfo.item_detail_list)
     pub item_detail_list: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GachaInfo.ONIHOMCELJK)
-    pub ONIHOMCELJK: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GachaInfo.history_url)
-    pub history_url: ::std::string::String,
-    // @@protoc_insertion_point(field:GachaInfo.GLLJFPENLHD)
-    pub GLLJFPENLHD: u32,
+    // @@protoc_insertion_point(field:GachaInfo.gacha_id)
+    pub gacha_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GachaInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -76,10 +76,20 @@ impl GachaInfo {
             |m: &GachaInfo| { &m.end_time },
             |m: &mut GachaInfo| { &mut m.end_time },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "prize_item_list",
+            |m: &GachaInfo| { &m.prize_item_list },
+            |m: &mut GachaInfo| { &mut m.prize_item_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "ONIHOMCELJK",
+            |m: &GachaInfo| { &m.ONIHOMCELJK },
+            |m: &mut GachaInfo| { &mut m.ONIHOMCELJK },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "gacha_id",
-            |m: &GachaInfo| { &m.gacha_id },
-            |m: &mut GachaInfo| { &mut m.gacha_id },
+            "history_url",
+            |m: &GachaInfo| { &m.history_url },
+            |m: &mut GachaInfo| { &mut m.history_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GachaCeiling::GachaCeiling>(
             "gacha_ceiling",
@@ -87,9 +97,9 @@ impl GachaInfo {
             |m: &mut GachaInfo| { &mut m.gacha_ceiling },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MMELNCHIDNC",
-            |m: &GachaInfo| { &m.MMELNCHIDNC },
-            |m: &mut GachaInfo| { &mut m.MMELNCHIDNC },
+            "GLLJFPENLHD",
+            |m: &GachaInfo| { &m.GLLJFPENLHD },
+            |m: &mut GachaInfo| { &mut m.GLLJFPENLHD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "begin_time",
@@ -106,30 +116,20 @@ impl GachaInfo {
             |m: &GachaInfo| { &m.detail_url },
             |m: &mut GachaInfo| { &mut m.detail_url },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "prize_item_list",
-            |m: &GachaInfo| { &m.prize_item_list },
-            |m: &mut GachaInfo| { &mut m.prize_item_list },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MMELNCHIDNC",
+            |m: &GachaInfo| { &m.MMELNCHIDNC },
+            |m: &mut GachaInfo| { &mut m.MMELNCHIDNC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "item_detail_list",
             |m: &GachaInfo| { &m.item_detail_list },
             |m: &mut GachaInfo| { &mut m.item_detail_list },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "ONIHOMCELJK",
-            |m: &GachaInfo| { &m.ONIHOMCELJK },
-            |m: &mut GachaInfo| { &mut m.ONIHOMCELJK },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "history_url",
-            |m: &GachaInfo| { &m.history_url },
-            |m: &mut GachaInfo| { &mut m.history_url },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GLLJFPENLHD",
-            |m: &GachaInfo| { &m.GLLJFPENLHD },
-            |m: &mut GachaInfo| { &mut m.GLLJFPENLHD },
+            "gacha_id",
+            |m: &GachaInfo| { &m.gacha_id },
+            |m: &mut GachaInfo| { &mut m.gacha_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GachaInfo>(
             "GachaInfo",
@@ -152,47 +152,47 @@ impl ::protobuf::Message for GachaInfo {
                 8 => {
                     self.end_time = is.read_int64()?;
                 },
-                16 => {
-                    self.gacha_id = is.read_uint32()?;
-                },
-                26 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.gacha_ceiling)?;
-                },
-                32 => {
-                    self.MMELNCHIDNC = is.read_uint32()?;
-                },
-                40 => {
-                    self.begin_time = is.read_int64()?;
-                },
-                48 => {
-                    self.NHBBHEMPJJM = is.read_uint32()?;
-                },
-                74 => {
-                    self.detail_url = is.read_string()?;
-                },
-                82 => {
+                18 => {
                     is.read_repeated_packed_uint32_into(&mut self.prize_item_list)?;
                 },
-                80 => {
+                16 => {
                     self.prize_item_list.push(is.read_uint32()?);
                 },
-                90 => {
-                    is.read_repeated_packed_uint32_into(&mut self.item_detail_list)?;
-                },
-                88 => {
-                    self.item_detail_list.push(is.read_uint32()?);
-                },
-                106 => {
+                26 => {
                     is.read_repeated_packed_uint32_into(&mut self.ONIHOMCELJK)?;
                 },
-                104 => {
+                24 => {
                     self.ONIHOMCELJK.push(is.read_uint32()?);
                 },
-                114 => {
+                34 => {
                     self.history_url = is.read_string()?;
                 },
-                120 => {
+                42 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.gacha_ceiling)?;
+                },
+                48 => {
                     self.GLLJFPENLHD = is.read_uint32()?;
+                },
+                56 => {
+                    self.begin_time = is.read_int64()?;
+                },
+                64 => {
+                    self.NHBBHEMPJJM = is.read_uint32()?;
+                },
+                90 => {
+                    self.detail_url = is.read_string()?;
+                },
+                96 => {
+                    self.MMELNCHIDNC = is.read_uint32()?;
+                },
+                106 => {
+                    is.read_repeated_packed_uint32_into(&mut self.item_detail_list)?;
+                },
+                104 => {
+                    self.item_detail_list.push(is.read_uint32()?);
+                },
+                112 => {
+                    self.gacha_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -209,33 +209,33 @@ impl ::protobuf::Message for GachaInfo {
         if self.end_time != 0 {
             my_size += ::protobuf::rt::int64_size(1, self.end_time);
         }
-        if self.gacha_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.gacha_id);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.prize_item_list);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.ONIHOMCELJK);
+        if !self.history_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(4, &self.history_url);
         }
         if let Some(v) = self.gacha_ceiling.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.MMELNCHIDNC != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.MMELNCHIDNC);
+        if self.GLLJFPENLHD != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.GLLJFPENLHD);
         }
         if self.begin_time != 0 {
-            my_size += ::protobuf::rt::int64_size(5, self.begin_time);
+            my_size += ::protobuf::rt::int64_size(7, self.begin_time);
         }
         if self.NHBBHEMPJJM != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.NHBBHEMPJJM);
+            my_size += ::protobuf::rt::uint32_size(8, self.NHBBHEMPJJM);
         }
         if !self.detail_url.is_empty() {
-            my_size += ::protobuf::rt::string_size(9, &self.detail_url);
+            my_size += ::protobuf::rt::string_size(11, &self.detail_url);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.prize_item_list);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.item_detail_list);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.ONIHOMCELJK);
-        if !self.history_url.is_empty() {
-            my_size += ::protobuf::rt::string_size(14, &self.history_url);
+        if self.MMELNCHIDNC != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.MMELNCHIDNC);
         }
-        if self.GLLJFPENLHD != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.GLLJFPENLHD);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.item_detail_list);
+        if self.gacha_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.gacha_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -246,32 +246,32 @@ impl ::protobuf::Message for GachaInfo {
         if self.end_time != 0 {
             os.write_int64(1, self.end_time)?;
         }
-        if self.gacha_id != 0 {
-            os.write_uint32(2, self.gacha_id)?;
+        os.write_repeated_packed_uint32(2, &self.prize_item_list)?;
+        os.write_repeated_packed_uint32(3, &self.ONIHOMCELJK)?;
+        if !self.history_url.is_empty() {
+            os.write_string(4, &self.history_url)?;
         }
         if let Some(v) = self.gacha_ceiling.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-        }
-        if self.MMELNCHIDNC != 0 {
-            os.write_uint32(4, self.MMELNCHIDNC)?;
-        }
-        if self.begin_time != 0 {
-            os.write_int64(5, self.begin_time)?;
-        }
-        if self.NHBBHEMPJJM != 0 {
-            os.write_uint32(6, self.NHBBHEMPJJM)?;
-        }
-        if !self.detail_url.is_empty() {
-            os.write_string(9, &self.detail_url)?;
-        }
-        os.write_repeated_packed_uint32(10, &self.prize_item_list)?;
-        os.write_repeated_packed_uint32(11, &self.item_detail_list)?;
-        os.write_repeated_packed_uint32(13, &self.ONIHOMCELJK)?;
-        if !self.history_url.is_empty() {
-            os.write_string(14, &self.history_url)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         }
         if self.GLLJFPENLHD != 0 {
-            os.write_uint32(15, self.GLLJFPENLHD)?;
+            os.write_uint32(6, self.GLLJFPENLHD)?;
+        }
+        if self.begin_time != 0 {
+            os.write_int64(7, self.begin_time)?;
+        }
+        if self.NHBBHEMPJJM != 0 {
+            os.write_uint32(8, self.NHBBHEMPJJM)?;
+        }
+        if !self.detail_url.is_empty() {
+            os.write_string(11, &self.detail_url)?;
+        }
+        if self.MMELNCHIDNC != 0 {
+            os.write_uint32(12, self.MMELNCHIDNC)?;
+        }
+        os.write_repeated_packed_uint32(13, &self.item_detail_list)?;
+        if self.gacha_id != 0 {
+            os.write_uint32(14, self.gacha_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -291,34 +291,34 @@ impl ::protobuf::Message for GachaInfo {
 
     fn clear(&mut self) {
         self.end_time = 0;
-        self.gacha_id = 0;
+        self.prize_item_list.clear();
+        self.ONIHOMCELJK.clear();
+        self.history_url.clear();
         self.gacha_ceiling.clear();
-        self.MMELNCHIDNC = 0;
+        self.GLLJFPENLHD = 0;
         self.begin_time = 0;
         self.NHBBHEMPJJM = 0;
         self.detail_url.clear();
-        self.prize_item_list.clear();
+        self.MMELNCHIDNC = 0;
         self.item_detail_list.clear();
-        self.ONIHOMCELJK.clear();
-        self.history_url.clear();
-        self.GLLJFPENLHD = 0;
+        self.gacha_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GachaInfo {
         static instance: GachaInfo = GachaInfo {
             end_time: 0,
-            gacha_id: 0,
+            prize_item_list: ::std::vec::Vec::new(),
+            ONIHOMCELJK: ::std::vec::Vec::new(),
+            history_url: ::std::string::String::new(),
             gacha_ceiling: ::protobuf::MessageField::none(),
-            MMELNCHIDNC: 0,
+            GLLJFPENLHD: 0,
             begin_time: 0,
             NHBBHEMPJJM: 0,
             detail_url: ::std::string::String::new(),
-            prize_item_list: ::std::vec::Vec::new(),
+            MMELNCHIDNC: 0,
             item_detail_list: ::std::vec::Vec::new(),
-            ONIHOMCELJK: ::std::vec::Vec::new(),
-            history_url: ::std::string::String::new(),
-            GLLJFPENLHD: 0,
+            gacha_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -344,17 +344,17 @@ impl ::protobuf::reflect::ProtobufValue for GachaInfo {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x0fGachaInfo.proto\x1a\x12GachaCeiling.proto\"\xae\x03\n\tGachaInfo\
-    \x12\x19\n\x08end_time\x18\x01\x20\x01(\x03R\x07endTime\x12\x19\n\x08gac\
-    ha_id\x18\x02\x20\x01(\rR\x07gachaId\x122\n\rgacha_ceiling\x18\x03\x20\
-    \x01(\x0b2\r.GachaCeilingR\x0cgachaCeiling\x12\x20\n\x0bMMELNCHIDNC\x18\
-    \x04\x20\x01(\rR\x0bMMELNCHIDNC\x12\x1d\n\nbegin_time\x18\x05\x20\x01(\
-    \x03R\tbeginTime\x12\x20\n\x0bNHBBHEMPJJM\x18\x06\x20\x01(\rR\x0bNHBBHEM\
-    PJJM\x12\x1d\n\ndetail_url\x18\t\x20\x01(\tR\tdetailUrl\x12&\n\x0fprize_\
-    item_list\x18\n\x20\x03(\rR\rprizeItemList\x12(\n\x10item_detail_list\
-    \x18\x0b\x20\x03(\rR\x0eitemDetailList\x12\x20\n\x0bONIHOMCELJK\x18\r\
-    \x20\x03(\rR\x0bONIHOMCELJK\x12\x1f\n\x0bhistory_url\x18\x0e\x20\x01(\tR\
-    \nhistoryUrl\x12\x20\n\x0bGLLJFPENLHD\x18\x0f\x20\x01(\rR\x0bGLLJFPENLHD\
-    b\x06proto3\
+    \x12\x19\n\x08end_time\x18\x01\x20\x01(\x03R\x07endTime\x12&\n\x0fprize_\
+    item_list\x18\x02\x20\x03(\rR\rprizeItemList\x12\x20\n\x0bONIHOMCELJK\
+    \x18\x03\x20\x03(\rR\x0bONIHOMCELJK\x12\x1f\n\x0bhistory_url\x18\x04\x20\
+    \x01(\tR\nhistoryUrl\x122\n\rgacha_ceiling\x18\x05\x20\x01(\x0b2\r.Gacha\
+    CeilingR\x0cgachaCeiling\x12\x20\n\x0bGLLJFPENLHD\x18\x06\x20\x01(\rR\
+    \x0bGLLJFPENLHD\x12\x1d\n\nbegin_time\x18\x07\x20\x01(\x03R\tbeginTime\
+    \x12\x20\n\x0bNHBBHEMPJJM\x18\x08\x20\x01(\rR\x0bNHBBHEMPJJM\x12\x1d\n\n\
+    detail_url\x18\x0b\x20\x01(\tR\tdetailUrl\x12\x20\n\x0bMMELNCHIDNC\x18\
+    \x0c\x20\x01(\rR\x0bMMELNCHIDNC\x12(\n\x10item_detail_list\x18\r\x20\x03\
+    (\rR\x0eitemDetailList\x12\x19\n\x08gacha_id\x18\x0e\x20\x01(\rR\x07gach\
+    aIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

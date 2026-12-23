@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct IDEDIHLMEHL {
     // message fields
-    // @@protoc_insertion_point(field:IDEDIHLMEHL.H_0b0e9102)
-    pub H_0b0e9102: ::std::vec::Vec<super::GHKEBIOFDHI::GHKEBIOFDHI>,
+    // @@protoc_insertion_point(field:IDEDIHLMEHL.grid_fight_trait_info)
+    pub grid_fight_trait_info: ::std::vec::Vec<super::GHKEBIOFDHI::GHKEBIOFDHI>,
     // special fields
     // @@protoc_insertion_point(special_field:IDEDIHLMEHL.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl IDEDIHLMEHL {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "H_0b0e9102",
-            |m: &IDEDIHLMEHL| { &m.H_0b0e9102 },
-            |m: &mut IDEDIHLMEHL| { &mut m.H_0b0e9102 },
+            "grid_fight_trait_info",
+            |m: &IDEDIHLMEHL| { &m.grid_fight_trait_info },
+            |m: &mut IDEDIHLMEHL| { &mut m.grid_fight_trait_info },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<IDEDIHLMEHL>(
             "IDEDIHLMEHL",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for IDEDIHLMEHL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                122 => {
-                    self.H_0b0e9102.push(is.read_message()?);
+                34 => {
+                    self.grid_fight_trait_info.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,7 +87,7 @@ impl ::protobuf::Message for IDEDIHLMEHL {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.H_0b0e9102 {
+        for value in &self.grid_fight_trait_info {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -97,8 +97,8 @@ impl ::protobuf::Message for IDEDIHLMEHL {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.H_0b0e9102 {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        for v in &self.grid_fight_trait_info {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -117,13 +117,13 @@ impl ::protobuf::Message for IDEDIHLMEHL {
     }
 
     fn clear(&mut self) {
-        self.H_0b0e9102.clear();
+        self.grid_fight_trait_info.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static IDEDIHLMEHL {
         static instance: IDEDIHLMEHL = IDEDIHLMEHL {
-            H_0b0e9102: ::std::vec::Vec::new(),
+            grid_fight_trait_info: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -148,9 +148,9 @@ impl ::protobuf::reflect::ProtobufValue for IDEDIHLMEHL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11IDEDIHLMEHL.proto\x1a\x11GHKEBIOFDHI.proto\":\n\x0bIDEDIHLMEHL\x12\
-    +\n\nH_0b0e9102\x18\x0f\x20\x03(\x0b2\x0c.GHKEBIOFDHIR\tH0b0e9102b\x06pr\
-    oto3\
+    \n\x11IDEDIHLMEHL.proto\x1a\x11GHKEBIOFDHI.proto\"N\n\x0bIDEDIHLMEHL\x12\
+    ?\n\x15grid_fight_trait_info\x18\x04\x20\x03(\x0b2\x0c.GHKEBIOFDHIR\x12g\
+    ridFightTraitInfob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

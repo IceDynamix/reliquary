@@ -82,7 +82,7 @@ impl ::protobuf::Message for ApplyFriendCsReq {
                 32 => {
                     self.source = is.read_enum_or_unknown()?;
                 },
-                72 => {
+                120 => {
                     self.uid = is.read_uint32()?;
                 },
                 tag => {
@@ -101,7 +101,7 @@ impl ::protobuf::Message for ApplyFriendCsReq {
             my_size += ::protobuf::rt::int32_size(4, self.source.value());
         }
         if self.uid != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.uid);
+            my_size += ::protobuf::rt::uint32_size(15, self.uid);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -113,7 +113,7 @@ impl ::protobuf::Message for ApplyFriendCsReq {
             os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.source))?;
         }
         if self.uid != 0 {
-            os.write_uint32(9, self.uid)?;
+            os.write_uint32(15, self.uid)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for ApplyFriendCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16ApplyFriendCsReq.proto\x1a\x17FriendApplySource.proto\"P\n\x10Appl\
     yFriendCsReq\x12*\n\x06source\x18\x04\x20\x01(\x0e2\x12.FriendApplySourc\
-    eR\x06source\x12\x10\n\x03uid\x18\t\x20\x01(\rR\x03uidb\x06proto3\
+    eR\x06source\x12\x10\n\x03uid\x18\x0f\x20\x01(\rR\x03uidb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

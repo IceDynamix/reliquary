@@ -79,10 +79,10 @@ impl ::protobuf::Message for ChallengeBossBuffInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                8 => {
                     self.buff_two = is.read_uint32()?;
                 },
-                120 => {
+                88 => {
                     self.buff_one = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for ChallengeBossBuffInfo {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.buff_two != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.buff_two);
+            my_size += ::protobuf::rt::uint32_size(1, self.buff_two);
         }
         if self.buff_one != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.buff_one);
+            my_size += ::protobuf::rt::uint32_size(11, self.buff_one);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for ChallengeBossBuffInfo {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.buff_two != 0 {
-            os.write_uint32(4, self.buff_two)?;
+            os.write_uint32(1, self.buff_two)?;
         }
         if self.buff_one != 0 {
-            os.write_uint32(15, self.buff_one)?;
+            os.write_uint32(11, self.buff_one)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for ChallengeBossBuffInfo {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bChallengeBossBuffInfo.proto\"M\n\x15ChallengeBossBuffInfo\x12\x19\
-    \n\x08buff_two\x18\x04\x20\x01(\rR\x07buffTwo\x12\x19\n\x08buff_one\x18\
-    \x0f\x20\x01(\rR\x07buffOneb\x06proto3\
+    \n\x08buff_two\x18\x01\x20\x01(\rR\x07buffTwo\x12\x19\n\x08buff_one\x18\
+    \x0b\x20\x01(\rR\x07buffOneb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

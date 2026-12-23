@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PixAirStartStageScRsp {
     // message fields
-    // @@protoc_insertion_point(field:PixAirStartStageScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:PixAirStartStageScRsp.EMMGHDLIPOH)
     pub EMMGHDLIPOH: bool,
-    // @@protoc_insertion_point(field:PixAirStartStageScRsp.MFGMNKMKOON)
-    pub MFGMNKMKOON: ::protobuf::MessageField<super::HGNAHHFBMMN::HGNAHHFBMMN>,
+    // @@protoc_insertion_point(field:PixAirStartStageScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:PixAirStartStageScRsp.stage_info)
+    pub stage_info: ::protobuf::MessageField<super::HGNAHHFBMMN::HGNAHHFBMMN>,
     // special fields
     // @@protoc_insertion_point(special_field:PixAirStartStageScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,19 +54,19 @@ impl PixAirStartStageScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &PixAirStartStageScRsp| { &m.retcode },
-            |m: &mut PixAirStartStageScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "EMMGHDLIPOH",
             |m: &PixAirStartStageScRsp| { &m.EMMGHDLIPOH },
             |m: &mut PixAirStartStageScRsp| { &mut m.EMMGHDLIPOH },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &PixAirStartStageScRsp| { &m.retcode },
+            |m: &mut PixAirStartStageScRsp| { &mut m.retcode },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HGNAHHFBMMN::HGNAHHFBMMN>(
-            "MFGMNKMKOON",
-            |m: &PixAirStartStageScRsp| { &m.MFGMNKMKOON },
-            |m: &mut PixAirStartStageScRsp| { &mut m.MFGMNKMKOON },
+            "stage_info",
+            |m: &PixAirStartStageScRsp| { &m.stage_info },
+            |m: &mut PixAirStartStageScRsp| { &mut m.stage_info },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PixAirStartStageScRsp>(
             "PixAirStartStageScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for PixAirStartStageScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.retcode = is.read_uint32()?;
-                },
                 72 => {
                     self.EMMGHDLIPOH = is.read_bool()?;
                 },
-                98 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MFGMNKMKOON)?;
+                80 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                90 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stage_info)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,13 +107,13 @@ impl ::protobuf::Message for PixAirStartStageScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
-        }
         if self.EMMGHDLIPOH != false {
             my_size += 1 + 1;
         }
-        if let Some(v) = self.MFGMNKMKOON.as_ref() {
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+        }
+        if let Some(v) = self.stage_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -123,14 +123,14 @@ impl ::protobuf::Message for PixAirStartStageScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
-        }
         if self.EMMGHDLIPOH != false {
             os.write_bool(9, self.EMMGHDLIPOH)?;
         }
-        if let Some(v) = self.MFGMNKMKOON.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        if self.retcode != 0 {
+            os.write_uint32(10, self.retcode)?;
+        }
+        if let Some(v) = self.stage_info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,17 +149,17 @@ impl ::protobuf::Message for PixAirStartStageScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
         self.EMMGHDLIPOH = false;
-        self.MFGMNKMKOON.clear();
+        self.retcode = 0;
+        self.stage_info.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PixAirStartStageScRsp {
         static instance: PixAirStartStageScRsp = PixAirStartStageScRsp {
-            retcode: 0,
             EMMGHDLIPOH: false,
-            MFGMNKMKOON: ::protobuf::MessageField::none(),
+            retcode: 0,
+            stage_info: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,11 +184,11 @@ impl ::protobuf::reflect::ProtobufValue for PixAirStartStageScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1bPixAirStartStageScRsp.proto\x1a\x11HGNAHHFBMMN.proto\"\x83\x01\n\
-    \x15PixAirStartStageScRsp\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07re\
-    tcode\x12\x20\n\x0bEMMGHDLIPOH\x18\t\x20\x01(\x08R\x0bEMMGHDLIPOH\x12.\n\
-    \x0bMFGMNKMKOON\x18\x0c\x20\x01(\x0b2\x0c.HGNAHHFBMMNR\x0bMFGMNKMKOONb\
-    \x06proto3\
+    \n\x1bPixAirStartStageScRsp.proto\x1a\x11HGNAHHFBMMN.proto\"\x80\x01\n\
+    \x15PixAirStartStageScRsp\x12\x20\n\x0bEMMGHDLIPOH\x18\t\x20\x01(\x08R\
+    \x0bEMMGHDLIPOH\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\x12+\n\
+    \nstage_info\x18\x0b\x20\x01(\x0b2\x0c.HGNAHHFBMMNR\tstageInfob\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

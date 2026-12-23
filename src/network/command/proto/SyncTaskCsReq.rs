@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SyncTaskCsReq {
     // message fields
-    // @@protoc_insertion_point(field:SyncTaskCsReq.key)
-    pub key: ::std::string::String,
+    // @@protoc_insertion_point(field:SyncTaskCsReq.AFBDHEMJEPP)
+    pub AFBDHEMJEPP: ::std::string::String,
     // special fields
     // @@protoc_insertion_point(special_field:SyncTaskCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl SyncTaskCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "key",
-            |m: &SyncTaskCsReq| { &m.key },
-            |m: &mut SyncTaskCsReq| { &mut m.key },
+            "AFBDHEMJEPP",
+            |m: &SyncTaskCsReq| { &m.AFBDHEMJEPP },
+            |m: &mut SyncTaskCsReq| { &mut m.AFBDHEMJEPP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SyncTaskCsReq>(
             "SyncTaskCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for SyncTaskCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                66 => {
-                    self.key = is.read_string()?;
+                82 => {
+                    self.AFBDHEMJEPP = is.read_string()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for SyncTaskCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if !self.key.is_empty() {
-            my_size += ::protobuf::rt::string_size(8, &self.key);
+        if !self.AFBDHEMJEPP.is_empty() {
+            my_size += ::protobuf::rt::string_size(10, &self.AFBDHEMJEPP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for SyncTaskCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if !self.key.is_empty() {
-            os.write_string(8, &self.key)?;
+        if !self.AFBDHEMJEPP.is_empty() {
+            os.write_string(10, &self.AFBDHEMJEPP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for SyncTaskCsReq {
     }
 
     fn clear(&mut self) {
-        self.key.clear();
+        self.AFBDHEMJEPP.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SyncTaskCsReq {
         static instance: SyncTaskCsReq = SyncTaskCsReq {
-            key: ::std::string::String::new(),
+            AFBDHEMJEPP: ::std::string::String::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for SyncTaskCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x13SyncTaskCsReq.proto\"!\n\rSyncTaskCsReq\x12\x10\n\x03key\x18\x08\
-    \x20\x01(\tR\x03keyb\x06proto3\
+    \n\x13SyncTaskCsReq.proto\"1\n\rSyncTaskCsReq\x12\x20\n\x0bAFBDHEMJEPP\
+    \x18\n\x20\x01(\tR\x0bAFBDHEMJEPPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

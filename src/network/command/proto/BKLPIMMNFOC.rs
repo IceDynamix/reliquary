@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BKLPIMMNFOC {
     // message fields
-    // @@protoc_insertion_point(field:BKLPIMMNFOC.summoned_pet_id)
-    pub summoned_pet_id: u32,
+    // @@protoc_insertion_point(field:BKLPIMMNFOC.pet_id)
+    pub pet_id: u32,
     // @@protoc_insertion_point(field:BKLPIMMNFOC.MFJEMHJEBAN)
     pub MFJEMHJEBAN: ::std::vec::Vec<u32>,
     // special fields
@@ -52,9 +52,9 @@ impl BKLPIMMNFOC {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "summoned_pet_id",
-            |m: &BKLPIMMNFOC| { &m.summoned_pet_id },
-            |m: &mut BKLPIMMNFOC| { &mut m.summoned_pet_id },
+            "pet_id",
+            |m: &BKLPIMMNFOC| { &m.pet_id },
+            |m: &mut BKLPIMMNFOC| { &mut m.pet_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "MFJEMHJEBAN",
@@ -80,7 +80,7 @@ impl ::protobuf::Message for BKLPIMMNFOC {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.summoned_pet_id = is.read_uint32()?;
+                    self.pet_id = is.read_uint32()?;
                 },
                 18 => {
                     is.read_repeated_packed_uint32_into(&mut self.MFJEMHJEBAN)?;
@@ -100,8 +100,8 @@ impl ::protobuf::Message for BKLPIMMNFOC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.summoned_pet_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.summoned_pet_id);
+        if self.pet_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.pet_id);
         }
         my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.MFJEMHJEBAN);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -110,8 +110,8 @@ impl ::protobuf::Message for BKLPIMMNFOC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.summoned_pet_id != 0 {
-            os.write_uint32(1, self.summoned_pet_id)?;
+        if self.pet_id != 0 {
+            os.write_uint32(1, self.pet_id)?;
         }
         os.write_repeated_packed_uint32(2, &self.MFJEMHJEBAN)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
@@ -131,14 +131,14 @@ impl ::protobuf::Message for BKLPIMMNFOC {
     }
 
     fn clear(&mut self) {
-        self.summoned_pet_id = 0;
+        self.pet_id = 0;
         self.MFJEMHJEBAN.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BKLPIMMNFOC {
         static instance: BKLPIMMNFOC = BKLPIMMNFOC {
-            summoned_pet_id: 0,
+            pet_id: 0,
             MFJEMHJEBAN: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -164,9 +164,9 @@ impl ::protobuf::reflect::ProtobufValue for BKLPIMMNFOC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BKLPIMMNFOC.proto\"W\n\x0bBKLPIMMNFOC\x12&\n\x0fsummoned_pet_id\
-    \x18\x01\x20\x01(\rR\rsummonedPetId\x12\x20\n\x0bMFJEMHJEBAN\x18\x02\x20\
-    \x03(\rR\x0bMFJEMHJEBANb\x06proto3\
+    \n\x11BKLPIMMNFOC.proto\"F\n\x0bBKLPIMMNFOC\x12\x15\n\x06pet_id\x18\x01\
+    \x20\x01(\rR\x05petId\x12\x20\n\x0bMFJEMHJEBAN\x18\x02\x20\x03(\rR\x0bMF\
+    JEMHJEBANb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

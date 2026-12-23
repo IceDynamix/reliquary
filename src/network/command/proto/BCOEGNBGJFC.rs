@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BCOEGNBGJFC {
     // message fields
-    // @@protoc_insertion_point(field:BCOEGNBGJFC.DHFBDMHFNIK)
-    pub DHFBDMHFNIK: bool,
+    // @@protoc_insertion_point(field:BCOEGNBGJFC.KGOCMGGMAIC)
+    pub KGOCMGGMAIC: bool,
     // message oneof groups
     pub PKMEJECPMCH: ::std::option::Option<bcoegnbgjfc::PKMEJECPMCH>,
     // special fields
@@ -48,154 +48,56 @@ impl BCOEGNBGJFC {
         ::std::default::Default::default()
     }
 
-    // .BAJDLLEFGHB NLJPONKBMFI = 1;
+    // .PGINHECHMPM HEDNHMLDAHF = 1;
 
-    pub fn NLJPONKBMFI(&self) -> &super::BAJDLLEFGHB::BAJDLLEFGHB {
+    pub fn HEDNHMLDAHF(&self) -> &super::PGINHECHMPM::PGINHECHMPM {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref v)) => v,
-            _ => <super::BAJDLLEFGHB::BAJDLLEFGHB as ::protobuf::Message>::default_instance(),
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref v)) => v,
+            _ => <super::PGINHECHMPM::PGINHECHMPM as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_NLJPONKBMFI(&mut self) {
+    pub fn clear_HEDNHMLDAHF(&mut self) {
         self.PKMEJECPMCH = ::std::option::Option::None;
     }
 
-    pub fn has_NLJPONKBMFI(&self) -> bool {
+    pub fn has_HEDNHMLDAHF(&self) -> bool {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(..)) => true,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_NLJPONKBMFI(&mut self, v: super::BAJDLLEFGHB::BAJDLLEFGHB) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(v))
+    pub fn set_HEDNHMLDAHF(&mut self, v: super::PGINHECHMPM::PGINHECHMPM) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_NLJPONKBMFI(&mut self) -> &mut super::BAJDLLEFGHB::BAJDLLEFGHB {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(_)) = self.PKMEJECPMCH {
+    pub fn mut_HEDNHMLDAHF(&mut self) -> &mut super::PGINHECHMPM::PGINHECHMPM {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(_)) = self.PKMEJECPMCH {
         } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(super::BAJDLLEFGHB::BAJDLLEFGHB::new()));
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(super::PGINHECHMPM::PGINHECHMPM::new()));
         }
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref mut v)) => v,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_NLJPONKBMFI(&mut self) -> super::BAJDLLEFGHB::BAJDLLEFGHB {
-        if self.has_NLJPONKBMFI() {
+    pub fn take_HEDNHMLDAHF(&mut self) -> super::PGINHECHMPM::PGINHECHMPM {
+        if self.has_HEDNHMLDAHF() {
             match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(v)) => v,
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(v)) => v,
                 _ => panic!(),
             }
         } else {
-            super::BAJDLLEFGHB::BAJDLLEFGHB::new()
+            super::PGINHECHMPM::PGINHECHMPM::new()
         }
     }
 
-    // .EHELNMGMENO LBBCJHOPEPH = 2;
-
-    pub fn LBBCJHOPEPH(&self) -> &super::EHELNMGMENO::EHELNMGMENO {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref v)) => v,
-            _ => <super::EHELNMGMENO::EHELNMGMENO as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_LBBCJHOPEPH(&mut self) {
-        self.PKMEJECPMCH = ::std::option::Option::None;
-    }
-
-    pub fn has_LBBCJHOPEPH(&self) -> bool {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_LBBCJHOPEPH(&mut self, v: super::EHELNMGMENO::EHELNMGMENO) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_LBBCJHOPEPH(&mut self) -> &mut super::EHELNMGMENO::EHELNMGMENO {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(_)) = self.PKMEJECPMCH {
-        } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(super::EHELNMGMENO::EHELNMGMENO::new()));
-        }
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_LBBCJHOPEPH(&mut self) -> super::EHELNMGMENO::EHELNMGMENO {
-        if self.has_LBBCJHOPEPH() {
-            match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::EHELNMGMENO::EHELNMGMENO::new()
-        }
-    }
-
-    // .FBOFEOCHDMN DDLADFJMEEC = 3;
-
-    pub fn DDLADFJMEEC(&self) -> &super::FBOFEOCHDMN::FBOFEOCHDMN {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref v)) => v,
-            _ => <super::FBOFEOCHDMN::FBOFEOCHDMN as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_DDLADFJMEEC(&mut self) {
-        self.PKMEJECPMCH = ::std::option::Option::None;
-    }
-
-    pub fn has_DDLADFJMEEC(&self) -> bool {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_DDLADFJMEEC(&mut self, v: super::FBOFEOCHDMN::FBOFEOCHDMN) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_DDLADFJMEEC(&mut self) -> &mut super::FBOFEOCHDMN::FBOFEOCHDMN {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(_)) = self.PKMEJECPMCH {
-        } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(super::FBOFEOCHDMN::FBOFEOCHDMN::new()));
-        }
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_DDLADFJMEEC(&mut self) -> super::FBOFEOCHDMN::FBOFEOCHDMN {
-        if self.has_DDLADFJMEEC() {
-            match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::FBOFEOCHDMN::FBOFEOCHDMN::new()
-        }
-    }
-
-    // .PGINHECHMPM PMOBKAPNAOE = 4;
+    // .PGINHECHMPM PMOBKAPNAOE = 2;
 
     pub fn PMOBKAPNAOE(&self) -> &super::PGINHECHMPM::PGINHECHMPM {
         match self.PKMEJECPMCH {
@@ -241,6 +143,104 @@ impl BCOEGNBGJFC {
             }
         } else {
             super::PGINHECHMPM::PGINHECHMPM::new()
+        }
+    }
+
+    // .OJPMMKIJIFH DNHKNALBAMG = 3;
+
+    pub fn DNHKNALBAMG(&self) -> &super::OJPMMKIJIFH::OJPMMKIJIFH {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(ref v)) => v,
+            _ => <super::OJPMMKIJIFH::OJPMMKIJIFH as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_DNHKNALBAMG(&mut self) {
+        self.PKMEJECPMCH = ::std::option::Option::None;
+    }
+
+    pub fn has_DNHKNALBAMG(&self) -> bool {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_DNHKNALBAMG(&mut self, v: super::OJPMMKIJIFH::OJPMMKIJIFH) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_DNHKNALBAMG(&mut self) -> &mut super::OJPMMKIJIFH::OJPMMKIJIFH {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(_)) = self.PKMEJECPMCH {
+        } else {
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(super::OJPMMKIJIFH::OJPMMKIJIFH::new()));
+        }
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_DNHKNALBAMG(&mut self) -> super::OJPMMKIJIFH::OJPMMKIJIFH {
+        if self.has_DNHKNALBAMG() {
+            match self.PKMEJECPMCH.take() {
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::OJPMMKIJIFH::OJPMMKIJIFH::new()
+        }
+    }
+
+    // .OMNMBANDCBA FKMADCAFJMC = 4;
+
+    pub fn FKMADCAFJMC(&self) -> &super::OMNMBANDCBA::OMNMBANDCBA {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(ref v)) => v,
+            _ => <super::OMNMBANDCBA::OMNMBANDCBA as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_FKMADCAFJMC(&mut self) {
+        self.PKMEJECPMCH = ::std::option::Option::None;
+    }
+
+    pub fn has_FKMADCAFJMC(&self) -> bool {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_FKMADCAFJMC(&mut self, v: super::OMNMBANDCBA::OMNMBANDCBA) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_FKMADCAFJMC(&mut self) -> &mut super::OMNMBANDCBA::OMNMBANDCBA {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(_)) = self.PKMEJECPMCH {
+        } else {
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(super::OMNMBANDCBA::OMNMBANDCBA::new()));
+        }
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_FKMADCAFJMC(&mut self) -> super::OMNMBANDCBA::OMNMBANDCBA {
+        if self.has_FKMADCAFJMC() {
+            match self.PKMEJECPMCH.take() {
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::OMNMBANDCBA::OMNMBANDCBA::new()
         }
     }
 
@@ -293,203 +293,7 @@ impl BCOEGNBGJFC {
         }
     }
 
-    // .GNFDPONFLJD CLLEJEPNBDH = 6;
-
-    pub fn CLLEJEPNBDH(&self) -> &super::GNFDPONFLJD::GNFDPONFLJD {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref v)) => v,
-            _ => <super::GNFDPONFLJD::GNFDPONFLJD as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_CLLEJEPNBDH(&mut self) {
-        self.PKMEJECPMCH = ::std::option::Option::None;
-    }
-
-    pub fn has_CLLEJEPNBDH(&self) -> bool {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_CLLEJEPNBDH(&mut self, v: super::GNFDPONFLJD::GNFDPONFLJD) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_CLLEJEPNBDH(&mut self) -> &mut super::GNFDPONFLJD::GNFDPONFLJD {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(_)) = self.PKMEJECPMCH {
-        } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(super::GNFDPONFLJD::GNFDPONFLJD::new()));
-        }
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_CLLEJEPNBDH(&mut self) -> super::GNFDPONFLJD::GNFDPONFLJD {
-        if self.has_CLLEJEPNBDH() {
-            match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::GNFDPONFLJD::GNFDPONFLJD::new()
-        }
-    }
-
-    // .PGINHECHMPM HEDNHMLDAHF = 7;
-
-    pub fn HEDNHMLDAHF(&self) -> &super::PGINHECHMPM::PGINHECHMPM {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref v)) => v,
-            _ => <super::PGINHECHMPM::PGINHECHMPM as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_HEDNHMLDAHF(&mut self) {
-        self.PKMEJECPMCH = ::std::option::Option::None;
-    }
-
-    pub fn has_HEDNHMLDAHF(&self) -> bool {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_HEDNHMLDAHF(&mut self, v: super::PGINHECHMPM::PGINHECHMPM) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_HEDNHMLDAHF(&mut self) -> &mut super::PGINHECHMPM::PGINHECHMPM {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(_)) = self.PKMEJECPMCH {
-        } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(super::PGINHECHMPM::PGINHECHMPM::new()));
-        }
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_HEDNHMLDAHF(&mut self) -> super::PGINHECHMPM::PGINHECHMPM {
-        if self.has_HEDNHMLDAHF() {
-            match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::PGINHECHMPM::PGINHECHMPM::new()
-        }
-    }
-
-    // .OJPMMKIJIFH DNHKNALBAMG = 8;
-
-    pub fn DNHKNALBAMG(&self) -> &super::OJPMMKIJIFH::OJPMMKIJIFH {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(ref v)) => v,
-            _ => <super::OJPMMKIJIFH::OJPMMKIJIFH as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_DNHKNALBAMG(&mut self) {
-        self.PKMEJECPMCH = ::std::option::Option::None;
-    }
-
-    pub fn has_DNHKNALBAMG(&self) -> bool {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_DNHKNALBAMG(&mut self, v: super::OJPMMKIJIFH::OJPMMKIJIFH) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_DNHKNALBAMG(&mut self) -> &mut super::OJPMMKIJIFH::OJPMMKIJIFH {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(_)) = self.PKMEJECPMCH {
-        } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(super::OJPMMKIJIFH::OJPMMKIJIFH::new()));
-        }
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_DNHKNALBAMG(&mut self) -> super::OJPMMKIJIFH::OJPMMKIJIFH {
-        if self.has_DNHKNALBAMG() {
-            match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::OJPMMKIJIFH::OJPMMKIJIFH::new()
-        }
-    }
-
-    // .BJBIFIMJDOL BBNEGKCNMBA = 9;
-
-    pub fn BBNEGKCNMBA(&self) -> &super::BJBIFIMJDOL::BJBIFIMJDOL {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref v)) => v,
-            _ => <super::BJBIFIMJDOL::BJBIFIMJDOL as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_BBNEGKCNMBA(&mut self) {
-        self.PKMEJECPMCH = ::std::option::Option::None;
-    }
-
-    pub fn has_BBNEGKCNMBA(&self) -> bool {
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_BBNEGKCNMBA(&mut self, v: super::BJBIFIMJDOL::BJBIFIMJDOL) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_BBNEGKCNMBA(&mut self) -> &mut super::BJBIFIMJDOL::BJBIFIMJDOL {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(_)) = self.PKMEJECPMCH {
-        } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(super::BJBIFIMJDOL::BJBIFIMJDOL::new()));
-        }
-        match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_BBNEGKCNMBA(&mut self) -> super::BJBIFIMJDOL::BJBIFIMJDOL {
-        if self.has_BBNEGKCNMBA() {
-            match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::BJBIFIMJDOL::BJBIFIMJDOL::new()
-        }
-    }
-
-    // .LPODFEEGDOB KDFGAKDCMIK = 10;
+    // .LPODFEEGDOB KDFGAKDCMIK = 6;
 
     pub fn KDFGAKDCMIK(&self) -> &super::LPODFEEGDOB::LPODFEEGDOB {
         match self.PKMEJECPMCH {
@@ -538,101 +342,248 @@ impl BCOEGNBGJFC {
         }
     }
 
-    // .BLICCEHIOLH PKPIEFOBHKH = 11;
+    // .GNFDPONFLJD CLLEJEPNBDH = 7;
 
-    pub fn PKPIEFOBHKH(&self) -> &super::BLICCEHIOLH::BLICCEHIOLH {
+    pub fn CLLEJEPNBDH(&self) -> &super::GNFDPONFLJD::GNFDPONFLJD {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref v)) => v,
-            _ => <super::BLICCEHIOLH::BLICCEHIOLH as ::protobuf::Message>::default_instance(),
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref v)) => v,
+            _ => <super::GNFDPONFLJD::GNFDPONFLJD as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_PKPIEFOBHKH(&mut self) {
+    pub fn clear_CLLEJEPNBDH(&mut self) {
         self.PKMEJECPMCH = ::std::option::Option::None;
     }
 
-    pub fn has_PKPIEFOBHKH(&self) -> bool {
+    pub fn has_CLLEJEPNBDH(&self) -> bool {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(..)) => true,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_PKPIEFOBHKH(&mut self, v: super::BLICCEHIOLH::BLICCEHIOLH) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(v))
+    pub fn set_CLLEJEPNBDH(&mut self, v: super::GNFDPONFLJD::GNFDPONFLJD) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_PKPIEFOBHKH(&mut self) -> &mut super::BLICCEHIOLH::BLICCEHIOLH {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(_)) = self.PKMEJECPMCH {
+    pub fn mut_CLLEJEPNBDH(&mut self) -> &mut super::GNFDPONFLJD::GNFDPONFLJD {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(_)) = self.PKMEJECPMCH {
         } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(super::BLICCEHIOLH::BLICCEHIOLH::new()));
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(super::GNFDPONFLJD::GNFDPONFLJD::new()));
         }
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref mut v)) => v,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_PKPIEFOBHKH(&mut self) -> super::BLICCEHIOLH::BLICCEHIOLH {
-        if self.has_PKPIEFOBHKH() {
+    pub fn take_CLLEJEPNBDH(&mut self) -> super::GNFDPONFLJD::GNFDPONFLJD {
+        if self.has_CLLEJEPNBDH() {
             match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(v)) => v,
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(v)) => v,
                 _ => panic!(),
             }
         } else {
-            super::BLICCEHIOLH::BLICCEHIOLH::new()
+            super::GNFDPONFLJD::GNFDPONFLJD::new()
         }
     }
 
-    // .OMNMBANDCBA FKMADCAFJMC = 12;
+    // .BJBIFIMJDOL BBNEGKCNMBA = 8;
 
-    pub fn FKMADCAFJMC(&self) -> &super::OMNMBANDCBA::OMNMBANDCBA {
+    pub fn BBNEGKCNMBA(&self) -> &super::BJBIFIMJDOL::BJBIFIMJDOL {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(ref v)) => v,
-            _ => <super::OMNMBANDCBA::OMNMBANDCBA as ::protobuf::Message>::default_instance(),
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref v)) => v,
+            _ => <super::BJBIFIMJDOL::BJBIFIMJDOL as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_FKMADCAFJMC(&mut self) {
+    pub fn clear_BBNEGKCNMBA(&mut self) {
         self.PKMEJECPMCH = ::std::option::Option::None;
     }
 
-    pub fn has_FKMADCAFJMC(&self) -> bool {
+    pub fn has_BBNEGKCNMBA(&self) -> bool {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(..)) => true,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_FKMADCAFJMC(&mut self, v: super::OMNMBANDCBA::OMNMBANDCBA) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(v))
+    pub fn set_BBNEGKCNMBA(&mut self, v: super::BJBIFIMJDOL::BJBIFIMJDOL) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_FKMADCAFJMC(&mut self) -> &mut super::OMNMBANDCBA::OMNMBANDCBA {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(_)) = self.PKMEJECPMCH {
+    pub fn mut_BBNEGKCNMBA(&mut self) -> &mut super::BJBIFIMJDOL::BJBIFIMJDOL {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(_)) = self.PKMEJECPMCH {
         } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(super::OMNMBANDCBA::OMNMBANDCBA::new()));
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(super::BJBIFIMJDOL::BJBIFIMJDOL::new()));
         }
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(ref mut v)) => v,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_FKMADCAFJMC(&mut self) -> super::OMNMBANDCBA::OMNMBANDCBA {
-        if self.has_FKMADCAFJMC() {
+    pub fn take_BBNEGKCNMBA(&mut self) -> super::BJBIFIMJDOL::BJBIFIMJDOL {
+        if self.has_BBNEGKCNMBA() {
             match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(v)) => v,
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(v)) => v,
                 _ => panic!(),
             }
         } else {
-            super::OMNMBANDCBA::OMNMBANDCBA::new()
+            super::BJBIFIMJDOL::BJBIFIMJDOL::new()
+        }
+    }
+
+    // .FBOFEOCHDMN DDLADFJMEEC = 9;
+
+    pub fn DDLADFJMEEC(&self) -> &super::FBOFEOCHDMN::FBOFEOCHDMN {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref v)) => v,
+            _ => <super::FBOFEOCHDMN::FBOFEOCHDMN as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_DDLADFJMEEC(&mut self) {
+        self.PKMEJECPMCH = ::std::option::Option::None;
+    }
+
+    pub fn has_DDLADFJMEEC(&self) -> bool {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_DDLADFJMEEC(&mut self, v: super::FBOFEOCHDMN::FBOFEOCHDMN) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_DDLADFJMEEC(&mut self) -> &mut super::FBOFEOCHDMN::FBOFEOCHDMN {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(_)) = self.PKMEJECPMCH {
+        } else {
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(super::FBOFEOCHDMN::FBOFEOCHDMN::new()));
+        }
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_DDLADFJMEEC(&mut self) -> super::FBOFEOCHDMN::FBOFEOCHDMN {
+        if self.has_DDLADFJMEEC() {
+            match self.PKMEJECPMCH.take() {
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::FBOFEOCHDMN::FBOFEOCHDMN::new()
+        }
+    }
+
+    // .BAHBCFDAIKG OJEANDPABHC = 10;
+
+    pub fn OJEANDPABHC(&self) -> &super::BAHBCFDAIKG::BAHBCFDAIKG {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(ref v)) => v,
+            _ => <super::BAHBCFDAIKG::BAHBCFDAIKG as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_OJEANDPABHC(&mut self) {
+        self.PKMEJECPMCH = ::std::option::Option::None;
+    }
+
+    pub fn has_OJEANDPABHC(&self) -> bool {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_OJEANDPABHC(&mut self, v: super::BAHBCFDAIKG::BAHBCFDAIKG) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_OJEANDPABHC(&mut self) -> &mut super::BAHBCFDAIKG::BAHBCFDAIKG {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(_)) = self.PKMEJECPMCH {
+        } else {
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(super::BAHBCFDAIKG::BAHBCFDAIKG::new()));
+        }
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_OJEANDPABHC(&mut self) -> super::BAHBCFDAIKG::BAHBCFDAIKG {
+        if self.has_OJEANDPABHC() {
+            match self.PKMEJECPMCH.take() {
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::BAHBCFDAIKG::BAHBCFDAIKG::new()
+        }
+    }
+
+    // .EHELNMGMENO LBBCJHOPEPH = 12;
+
+    pub fn LBBCJHOPEPH(&self) -> &super::EHELNMGMENO::EHELNMGMENO {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref v)) => v,
+            _ => <super::EHELNMGMENO::EHELNMGMENO as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_LBBCJHOPEPH(&mut self) {
+        self.PKMEJECPMCH = ::std::option::Option::None;
+    }
+
+    pub fn has_LBBCJHOPEPH(&self) -> bool {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_LBBCJHOPEPH(&mut self, v: super::EHELNMGMENO::EHELNMGMENO) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_LBBCJHOPEPH(&mut self) -> &mut super::EHELNMGMENO::EHELNMGMENO {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(_)) = self.PKMEJECPMCH {
+        } else {
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(super::EHELNMGMENO::EHELNMGMENO::new()));
+        }
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_LBBCJHOPEPH(&mut self) -> super::EHELNMGMENO::EHELNMGMENO {
+        if self.has_LBBCJHOPEPH() {
+            match self.PKMEJECPMCH.take() {
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::EHELNMGMENO::EHELNMGMENO::new()
         }
     }
 
@@ -685,56 +636,105 @@ impl BCOEGNBGJFC {
         }
     }
 
-    // .BAHBCFDAIKG OJEANDPABHC = 14;
+    // .BAJDLLEFGHB NLJPONKBMFI = 14;
 
-    pub fn OJEANDPABHC(&self) -> &super::BAHBCFDAIKG::BAHBCFDAIKG {
+    pub fn NLJPONKBMFI(&self) -> &super::BAJDLLEFGHB::BAJDLLEFGHB {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(ref v)) => v,
-            _ => <super::BAHBCFDAIKG::BAHBCFDAIKG as ::protobuf::Message>::default_instance(),
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref v)) => v,
+            _ => <super::BAJDLLEFGHB::BAJDLLEFGHB as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_OJEANDPABHC(&mut self) {
+    pub fn clear_NLJPONKBMFI(&mut self) {
         self.PKMEJECPMCH = ::std::option::Option::None;
     }
 
-    pub fn has_OJEANDPABHC(&self) -> bool {
+    pub fn has_NLJPONKBMFI(&self) -> bool {
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(..)) => true,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_OJEANDPABHC(&mut self, v: super::BAHBCFDAIKG::BAHBCFDAIKG) {
-        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(v))
+    pub fn set_NLJPONKBMFI(&mut self, v: super::BAJDLLEFGHB::BAJDLLEFGHB) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_OJEANDPABHC(&mut self) -> &mut super::BAHBCFDAIKG::BAHBCFDAIKG {
-        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(_)) = self.PKMEJECPMCH {
+    pub fn mut_NLJPONKBMFI(&mut self) -> &mut super::BAJDLLEFGHB::BAJDLLEFGHB {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(_)) = self.PKMEJECPMCH {
         } else {
-            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(super::BAHBCFDAIKG::BAHBCFDAIKG::new()));
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(super::BAJDLLEFGHB::BAJDLLEFGHB::new()));
         }
         match self.PKMEJECPMCH {
-            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(ref mut v)) => v,
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_OJEANDPABHC(&mut self) -> super::BAHBCFDAIKG::BAHBCFDAIKG {
-        if self.has_OJEANDPABHC() {
+    pub fn take_NLJPONKBMFI(&mut self) -> super::BAJDLLEFGHB::BAJDLLEFGHB {
+        if self.has_NLJPONKBMFI() {
             match self.PKMEJECPMCH.take() {
-                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(v)) => v,
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(v)) => v,
                 _ => panic!(),
             }
         } else {
-            super::BAHBCFDAIKG::BAHBCFDAIKG::new()
+            super::BAJDLLEFGHB::BAJDLLEFGHB::new()
         }
     }
 
-    // .PGINHECHMPM JGHCKHAPAGG = 1820;
+    // .BLICCEHIOLH PKPIEFOBHKH = 15;
+
+    pub fn PKPIEFOBHKH(&self) -> &super::BLICCEHIOLH::BLICCEHIOLH {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref v)) => v,
+            _ => <super::BLICCEHIOLH::BLICCEHIOLH as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_PKPIEFOBHKH(&mut self) {
+        self.PKMEJECPMCH = ::std::option::Option::None;
+    }
+
+    pub fn has_PKPIEFOBHKH(&self) -> bool {
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_PKPIEFOBHKH(&mut self, v: super::BLICCEHIOLH::BLICCEHIOLH) {
+        self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_PKPIEFOBHKH(&mut self) -> &mut super::BLICCEHIOLH::BLICCEHIOLH {
+        if let ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(_)) = self.PKMEJECPMCH {
+        } else {
+            self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(super::BLICCEHIOLH::BLICCEHIOLH::new()));
+        }
+        match self.PKMEJECPMCH {
+            ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_PKPIEFOBHKH(&mut self) -> super::BLICCEHIOLH::BLICCEHIOLH {
+        if self.has_PKPIEFOBHKH() {
+            match self.PKMEJECPMCH.take() {
+                ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::BLICCEHIOLH::BLICCEHIOLH::new()
+        }
+    }
+
+    // .PGINHECHMPM JGHCKHAPAGG = 85;
 
     pub fn JGHCKHAPAGG(&self) -> &super::PGINHECHMPM::PGINHECHMPM {
         match self.PKMEJECPMCH {
@@ -786,31 +786,12 @@ impl BCOEGNBGJFC {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(16);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DHFBDMHFNIK",
-            |m: &BCOEGNBGJFC| { &m.DHFBDMHFNIK },
-            |m: &mut BCOEGNBGJFC| { &mut m.DHFBDMHFNIK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BAJDLLEFGHB::BAJDLLEFGHB>(
-            "NLJPONKBMFI",
-            BCOEGNBGJFC::has_NLJPONKBMFI,
-            BCOEGNBGJFC::NLJPONKBMFI,
-            BCOEGNBGJFC::mut_NLJPONKBMFI,
-            BCOEGNBGJFC::set_NLJPONKBMFI,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::EHELNMGMENO::EHELNMGMENO>(
-            "LBBCJHOPEPH",
-            BCOEGNBGJFC::has_LBBCJHOPEPH,
-            BCOEGNBGJFC::LBBCJHOPEPH,
-            BCOEGNBGJFC::mut_LBBCJHOPEPH,
-            BCOEGNBGJFC::set_LBBCJHOPEPH,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::FBOFEOCHDMN::FBOFEOCHDMN>(
-            "DDLADFJMEEC",
-            BCOEGNBGJFC::has_DDLADFJMEEC,
-            BCOEGNBGJFC::DDLADFJMEEC,
-            BCOEGNBGJFC::mut_DDLADFJMEEC,
-            BCOEGNBGJFC::set_DDLADFJMEEC,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PGINHECHMPM::PGINHECHMPM>(
+            "HEDNHMLDAHF",
+            BCOEGNBGJFC::has_HEDNHMLDAHF,
+            BCOEGNBGJFC::HEDNHMLDAHF,
+            BCOEGNBGJFC::mut_HEDNHMLDAHF,
+            BCOEGNBGJFC::set_HEDNHMLDAHF,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PGINHECHMPM::PGINHECHMPM>(
             "PMOBKAPNAOE",
@@ -819,54 +800,12 @@ impl BCOEGNBGJFC {
             BCOEGNBGJFC::mut_PMOBKAPNAOE,
             BCOEGNBGJFC::set_PMOBKAPNAOE,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::DCEPBLJKNNE::DCEPBLJKNNE>(
-            "PHLEDABHDML",
-            BCOEGNBGJFC::has_PHLEDABHDML,
-            BCOEGNBGJFC::PHLEDABHDML,
-            BCOEGNBGJFC::mut_PHLEDABHDML,
-            BCOEGNBGJFC::set_PHLEDABHDML,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GNFDPONFLJD::GNFDPONFLJD>(
-            "CLLEJEPNBDH",
-            BCOEGNBGJFC::has_CLLEJEPNBDH,
-            BCOEGNBGJFC::CLLEJEPNBDH,
-            BCOEGNBGJFC::mut_CLLEJEPNBDH,
-            BCOEGNBGJFC::set_CLLEJEPNBDH,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PGINHECHMPM::PGINHECHMPM>(
-            "HEDNHMLDAHF",
-            BCOEGNBGJFC::has_HEDNHMLDAHF,
-            BCOEGNBGJFC::HEDNHMLDAHF,
-            BCOEGNBGJFC::mut_HEDNHMLDAHF,
-            BCOEGNBGJFC::set_HEDNHMLDAHF,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::OJPMMKIJIFH::OJPMMKIJIFH>(
             "DNHKNALBAMG",
             BCOEGNBGJFC::has_DNHKNALBAMG,
             BCOEGNBGJFC::DNHKNALBAMG,
             BCOEGNBGJFC::mut_DNHKNALBAMG,
             BCOEGNBGJFC::set_DNHKNALBAMG,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BJBIFIMJDOL::BJBIFIMJDOL>(
-            "BBNEGKCNMBA",
-            BCOEGNBGJFC::has_BBNEGKCNMBA,
-            BCOEGNBGJFC::BBNEGKCNMBA,
-            BCOEGNBGJFC::mut_BBNEGKCNMBA,
-            BCOEGNBGJFC::set_BBNEGKCNMBA,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LPODFEEGDOB::LPODFEEGDOB>(
-            "KDFGAKDCMIK",
-            BCOEGNBGJFC::has_KDFGAKDCMIK,
-            BCOEGNBGJFC::KDFGAKDCMIK,
-            BCOEGNBGJFC::mut_KDFGAKDCMIK,
-            BCOEGNBGJFC::set_KDFGAKDCMIK,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BLICCEHIOLH::BLICCEHIOLH>(
-            "PKPIEFOBHKH",
-            BCOEGNBGJFC::has_PKPIEFOBHKH,
-            BCOEGNBGJFC::PKPIEFOBHKH,
-            BCOEGNBGJFC::mut_PKPIEFOBHKH,
-            BCOEGNBGJFC::set_PKPIEFOBHKH,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::OMNMBANDCBA::OMNMBANDCBA>(
             "FKMADCAFJMC",
@@ -875,12 +814,40 @@ impl BCOEGNBGJFC {
             BCOEGNBGJFC::mut_FKMADCAFJMC,
             BCOEGNBGJFC::set_FKMADCAFJMC,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PGINHECHMPM::PGINHECHMPM>(
-            "OBMGLCHBFOM",
-            BCOEGNBGJFC::has_OBMGLCHBFOM,
-            BCOEGNBGJFC::OBMGLCHBFOM,
-            BCOEGNBGJFC::mut_OBMGLCHBFOM,
-            BCOEGNBGJFC::set_OBMGLCHBFOM,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::DCEPBLJKNNE::DCEPBLJKNNE>(
+            "PHLEDABHDML",
+            BCOEGNBGJFC::has_PHLEDABHDML,
+            BCOEGNBGJFC::PHLEDABHDML,
+            BCOEGNBGJFC::mut_PHLEDABHDML,
+            BCOEGNBGJFC::set_PHLEDABHDML,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LPODFEEGDOB::LPODFEEGDOB>(
+            "KDFGAKDCMIK",
+            BCOEGNBGJFC::has_KDFGAKDCMIK,
+            BCOEGNBGJFC::KDFGAKDCMIK,
+            BCOEGNBGJFC::mut_KDFGAKDCMIK,
+            BCOEGNBGJFC::set_KDFGAKDCMIK,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GNFDPONFLJD::GNFDPONFLJD>(
+            "CLLEJEPNBDH",
+            BCOEGNBGJFC::has_CLLEJEPNBDH,
+            BCOEGNBGJFC::CLLEJEPNBDH,
+            BCOEGNBGJFC::mut_CLLEJEPNBDH,
+            BCOEGNBGJFC::set_CLLEJEPNBDH,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BJBIFIMJDOL::BJBIFIMJDOL>(
+            "BBNEGKCNMBA",
+            BCOEGNBGJFC::has_BBNEGKCNMBA,
+            BCOEGNBGJFC::BBNEGKCNMBA,
+            BCOEGNBGJFC::mut_BBNEGKCNMBA,
+            BCOEGNBGJFC::set_BBNEGKCNMBA,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::FBOFEOCHDMN::FBOFEOCHDMN>(
+            "DDLADFJMEEC",
+            BCOEGNBGJFC::has_DDLADFJMEEC,
+            BCOEGNBGJFC::DDLADFJMEEC,
+            BCOEGNBGJFC::mut_DDLADFJMEEC,
+            BCOEGNBGJFC::set_DDLADFJMEEC,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BAHBCFDAIKG::BAHBCFDAIKG>(
             "OJEANDPABHC",
@@ -889,12 +856,45 @@ impl BCOEGNBGJFC {
             BCOEGNBGJFC::mut_OJEANDPABHC,
             BCOEGNBGJFC::set_OJEANDPABHC,
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::EHELNMGMENO::EHELNMGMENO>(
+            "LBBCJHOPEPH",
+            BCOEGNBGJFC::has_LBBCJHOPEPH,
+            BCOEGNBGJFC::LBBCJHOPEPH,
+            BCOEGNBGJFC::mut_LBBCJHOPEPH,
+            BCOEGNBGJFC::set_LBBCJHOPEPH,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PGINHECHMPM::PGINHECHMPM>(
+            "OBMGLCHBFOM",
+            BCOEGNBGJFC::has_OBMGLCHBFOM,
+            BCOEGNBGJFC::OBMGLCHBFOM,
+            BCOEGNBGJFC::mut_OBMGLCHBFOM,
+            BCOEGNBGJFC::set_OBMGLCHBFOM,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BAJDLLEFGHB::BAJDLLEFGHB>(
+            "NLJPONKBMFI",
+            BCOEGNBGJFC::has_NLJPONKBMFI,
+            BCOEGNBGJFC::NLJPONKBMFI,
+            BCOEGNBGJFC::mut_NLJPONKBMFI,
+            BCOEGNBGJFC::set_NLJPONKBMFI,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BLICCEHIOLH::BLICCEHIOLH>(
+            "PKPIEFOBHKH",
+            BCOEGNBGJFC::has_PKPIEFOBHKH,
+            BCOEGNBGJFC::PKPIEFOBHKH,
+            BCOEGNBGJFC::mut_PKPIEFOBHKH,
+            BCOEGNBGJFC::set_PKPIEFOBHKH,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PGINHECHMPM::PGINHECHMPM>(
             "JGHCKHAPAGG",
             BCOEGNBGJFC::has_JGHCKHAPAGG,
             BCOEGNBGJFC::JGHCKHAPAGG,
             BCOEGNBGJFC::mut_JGHCKHAPAGG,
             BCOEGNBGJFC::set_JGHCKHAPAGG,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "KGOCMGGMAIC",
+            |m: &BCOEGNBGJFC| { &m.KGOCMGGMAIC },
+            |m: &mut BCOEGNBGJFC| { &mut m.KGOCMGGMAIC },
         ));
         oneofs.push(bcoegnbgjfc::PKMEJECPMCH::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BCOEGNBGJFC>(
@@ -915,53 +915,53 @@ impl ::protobuf::Message for BCOEGNBGJFC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                120 => {
-                    self.DHFBDMHFNIK = is.read_bool()?;
-                },
                 10 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(is.read_message()?));
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(is.read_message()?));
                 },
                 18 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(is.read_message()?));
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PMOBKAPNAOE(is.read_message()?));
                 },
                 26 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(is.read_message()?));
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(is.read_message()?));
                 },
                 34 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PMOBKAPNAOE(is.read_message()?));
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(is.read_message()?));
                 },
                 42 => {
                     self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PHLEDABHDML(is.read_message()?));
                 },
                 50 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(is.read_message()?));
-                },
-                58 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(is.read_message()?));
-                },
-                66 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(is.read_message()?));
-                },
-                74 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(is.read_message()?));
-                },
-                82 => {
                     self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::KDFGAKDCMIK(is.read_message()?));
                 },
-                90 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(is.read_message()?));
+                58 => {
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(is.read_message()?));
+                },
+                66 => {
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(is.read_message()?));
+                },
+                74 => {
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(is.read_message()?));
+                },
+                82 => {
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(is.read_message()?));
                 },
                 98 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(is.read_message()?));
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(is.read_message()?));
                 },
                 106 => {
                     self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OBMGLCHBFOM(is.read_message()?));
                 },
                 114 => {
-                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(is.read_message()?));
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(is.read_message()?));
                 },
-                14562 => {
+                122 => {
+                    self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(is.read_message()?));
+                },
+                682 => {
                     self.PKMEJECPMCH = ::std::option::Option::Some(bcoegnbgjfc::PKMEJECPMCH::JGHCKHAPAGG(is.read_message()?));
+                },
+                88 => {
+                    self.KGOCMGGMAIC = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -975,20 +975,12 @@ impl ::protobuf::Message for BCOEGNBGJFC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.DHFBDMHFNIK != false {
+        if self.KGOCMGGMAIC != false {
             my_size += 1 + 1;
         }
         if let ::std::option::Option::Some(ref v) = self.PKMEJECPMCH {
             match v {
-                &bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -996,31 +988,7 @@ impl ::protobuf::Message for BCOEGNBGJFC {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::PHLEDABHDML(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::KDFGAKDCMIK(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -1028,11 +996,43 @@ impl ::protobuf::Message for BCOEGNBGJFC {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::OBMGLCHBFOM(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::PHLEDABHDML(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::KDFGAKDCMIK(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::OBMGLCHBFOM(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -1048,55 +1048,55 @@ impl ::protobuf::Message for BCOEGNBGJFC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.DHFBDMHFNIK != false {
-            os.write_bool(15, self.DHFBDMHFNIK)?;
+        if self.KGOCMGGMAIC != false {
+            os.write_bool(11, self.KGOCMGGMAIC)?;
         }
         if let ::std::option::Option::Some(ref v) = self.PKMEJECPMCH {
             match v {
-                &bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::PMOBKAPNAOE(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::PMOBKAPNAOE(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
                 },
                 &bcoegnbgjfc::PKMEJECPMCH::PHLEDABHDML(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::KDFGAKDCMIK(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::HEDNHMLDAHF(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::CLLEJEPNBDH(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::DNHKNALBAMG(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::BBNEGKCNMBA(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::DDLADFJMEEC(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::KDFGAKDCMIK(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
-                },
-                &bcoegnbgjfc::PKMEJECPMCH::FKMADCAFJMC(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::LBBCJHOPEPH(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
                 },
                 &bcoegnbgjfc::PKMEJECPMCH::OBMGLCHBFOM(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
-                &bcoegnbgjfc::PKMEJECPMCH::OJEANDPABHC(ref v) => {
+                &bcoegnbgjfc::PKMEJECPMCH::NLJPONKBMFI(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
                 },
+                &bcoegnbgjfc::PKMEJECPMCH::PKPIEFOBHKH(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+                },
                 &bcoegnbgjfc::PKMEJECPMCH::JGHCKHAPAGG(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1820, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(85, v, os)?;
                 },
             };
         }
@@ -1117,7 +1117,6 @@ impl ::protobuf::Message for BCOEGNBGJFC {
     }
 
     fn clear(&mut self) {
-        self.DHFBDMHFNIK = false;
         self.PKMEJECPMCH = ::std::option::Option::None;
         self.PKMEJECPMCH = ::std::option::Option::None;
         self.PKMEJECPMCH = ::std::option::Option::None;
@@ -1133,12 +1132,13 @@ impl ::protobuf::Message for BCOEGNBGJFC {
         self.PKMEJECPMCH = ::std::option::Option::None;
         self.PKMEJECPMCH = ::std::option::Option::None;
         self.PKMEJECPMCH = ::std::option::Option::None;
+        self.KGOCMGGMAIC = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BCOEGNBGJFC {
         static instance: BCOEGNBGJFC = BCOEGNBGJFC {
-            DHFBDMHFNIK: false,
+            KGOCMGGMAIC: false,
             PKMEJECPMCH: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -1170,34 +1170,34 @@ pub mod bcoegnbgjfc {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:BCOEGNBGJFC.PKMEJECPMCH)
     pub enum PKMEJECPMCH {
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.NLJPONKBMFI)
-        NLJPONKBMFI(super::super::BAJDLLEFGHB::BAJDLLEFGHB),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.LBBCJHOPEPH)
-        LBBCJHOPEPH(super::super::EHELNMGMENO::EHELNMGMENO),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.DDLADFJMEEC)
-        DDLADFJMEEC(super::super::FBOFEOCHDMN::FBOFEOCHDMN),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.PMOBKAPNAOE)
-        PMOBKAPNAOE(super::super::PGINHECHMPM::PGINHECHMPM),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.PHLEDABHDML)
-        PHLEDABHDML(super::super::DCEPBLJKNNE::DCEPBLJKNNE),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.CLLEJEPNBDH)
-        CLLEJEPNBDH(super::super::GNFDPONFLJD::GNFDPONFLJD),
         // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.HEDNHMLDAHF)
         HEDNHMLDAHF(super::super::PGINHECHMPM::PGINHECHMPM),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.PMOBKAPNAOE)
+        PMOBKAPNAOE(super::super::PGINHECHMPM::PGINHECHMPM),
         // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.DNHKNALBAMG)
         DNHKNALBAMG(super::super::OJPMMKIJIFH::OJPMMKIJIFH),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.BBNEGKCNMBA)
-        BBNEGKCNMBA(super::super::BJBIFIMJDOL::BJBIFIMJDOL),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.KDFGAKDCMIK)
-        KDFGAKDCMIK(super::super::LPODFEEGDOB::LPODFEEGDOB),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.PKPIEFOBHKH)
-        PKPIEFOBHKH(super::super::BLICCEHIOLH::BLICCEHIOLH),
         // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.FKMADCAFJMC)
         FKMADCAFJMC(super::super::OMNMBANDCBA::OMNMBANDCBA),
-        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.OBMGLCHBFOM)
-        OBMGLCHBFOM(super::super::PGINHECHMPM::PGINHECHMPM),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.PHLEDABHDML)
+        PHLEDABHDML(super::super::DCEPBLJKNNE::DCEPBLJKNNE),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.KDFGAKDCMIK)
+        KDFGAKDCMIK(super::super::LPODFEEGDOB::LPODFEEGDOB),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.CLLEJEPNBDH)
+        CLLEJEPNBDH(super::super::GNFDPONFLJD::GNFDPONFLJD),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.BBNEGKCNMBA)
+        BBNEGKCNMBA(super::super::BJBIFIMJDOL::BJBIFIMJDOL),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.DDLADFJMEEC)
+        DDLADFJMEEC(super::super::FBOFEOCHDMN::FBOFEOCHDMN),
         // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.OJEANDPABHC)
         OJEANDPABHC(super::super::BAHBCFDAIKG::BAHBCFDAIKG),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.LBBCJHOPEPH)
+        LBBCJHOPEPH(super::super::EHELNMGMENO::EHELNMGMENO),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.OBMGLCHBFOM)
+        OBMGLCHBFOM(super::super::PGINHECHMPM::PGINHECHMPM),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.NLJPONKBMFI)
+        NLJPONKBMFI(super::super::BAJDLLEFGHB::BAJDLLEFGHB),
+        // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.PKPIEFOBHKH)
+        PKPIEFOBHKH(super::super::BLICCEHIOLH::BLICCEHIOLH),
         // @@protoc_insertion_point(oneof_field:BCOEGNBGJFC.JGHCKHAPAGG)
         JGHCKHAPAGG(super::super::PGINHECHMPM::PGINHECHMPM),
     }
@@ -1224,25 +1224,25 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     o\x1a\x11BJBIFIMJDOL.proto\x1a\x11BLICCEHIOLH.proto\x1a\x11DCEPBLJKNNE.p\
     roto\x1a\x11EHELNMGMENO.proto\x1a\x11FBOFEOCHDMN.proto\x1a\x11GNFDPONFLJ\
     D.proto\x1a\x11LPODFEEGDOB.proto\x1a\x11OJPMMKIJIFH.proto\x1a\x11OMNMBAN\
-    DCBA.proto\x1a\x11PGINHECHMPM.proto\"\xad\x06\n\x0bBCOEGNBGJFC\x12\x20\n\
-    \x0bDHFBDMHFNIK\x18\x0f\x20\x01(\x08R\x0bDHFBDMHFNIK\x120\n\x0bNLJPONKBM\
-    FI\x18\x01\x20\x01(\x0b2\x0c.BAJDLLEFGHBH\0R\x0bNLJPONKBMFI\x120\n\x0bLB\
-    BCJHOPEPH\x18\x02\x20\x01(\x0b2\x0c.EHELNMGMENOH\0R\x0bLBBCJHOPEPH\x120\
-    \n\x0bDDLADFJMEEC\x18\x03\x20\x01(\x0b2\x0c.FBOFEOCHDMNH\0R\x0bDDLADFJME\
-    EC\x120\n\x0bPMOBKAPNAOE\x18\x04\x20\x01(\x0b2\x0c.PGINHECHMPMH\0R\x0bPM\
-    OBKAPNAOE\x120\n\x0bPHLEDABHDML\x18\x05\x20\x01(\x0b2\x0c.DCEPBLJKNNEH\0\
-    R\x0bPHLEDABHDML\x120\n\x0bCLLEJEPNBDH\x18\x06\x20\x01(\x0b2\x0c.GNFDPON\
-    FLJDH\0R\x0bCLLEJEPNBDH\x120\n\x0bHEDNHMLDAHF\x18\x07\x20\x01(\x0b2\x0c.\
-    PGINHECHMPMH\0R\x0bHEDNHMLDAHF\x120\n\x0bDNHKNALBAMG\x18\x08\x20\x01(\
-    \x0b2\x0c.OJPMMKIJIFHH\0R\x0bDNHKNALBAMG\x120\n\x0bBBNEGKCNMBA\x18\t\x20\
-    \x01(\x0b2\x0c.BJBIFIMJDOLH\0R\x0bBBNEGKCNMBA\x120\n\x0bKDFGAKDCMIK\x18\
-    \n\x20\x01(\x0b2\x0c.LPODFEEGDOBH\0R\x0bKDFGAKDCMIK\x120\n\x0bPKPIEFOBHK\
-    H\x18\x0b\x20\x01(\x0b2\x0c.BLICCEHIOLHH\0R\x0bPKPIEFOBHKH\x120\n\x0bFKM\
-    ADCAFJMC\x18\x0c\x20\x01(\x0b2\x0c.OMNMBANDCBAH\0R\x0bFKMADCAFJMC\x120\n\
-    \x0bOBMGLCHBFOM\x18\r\x20\x01(\x0b2\x0c.PGINHECHMPMH\0R\x0bOBMGLCHBFOM\
-    \x120\n\x0bOJEANDPABHC\x18\x0e\x20\x01(\x0b2\x0c.BAHBCFDAIKGH\0R\x0bOJEA\
-    NDPABHC\x121\n\x0bJGHCKHAPAGG\x18\x9c\x0e\x20\x01(\x0b2\x0c.PGINHECHMPMH\
-    \0R\x0bJGHCKHAPAGGB\r\n\x0bPKMEJECPMCHb\x06proto3\
+    DCBA.proto\x1a\x11PGINHECHMPM.proto\"\xac\x06\n\x0bBCOEGNBGJFC\x120\n\
+    \x0bHEDNHMLDAHF\x18\x01\x20\x01(\x0b2\x0c.PGINHECHMPMH\0R\x0bHEDNHMLDAHF\
+    \x120\n\x0bPMOBKAPNAOE\x18\x02\x20\x01(\x0b2\x0c.PGINHECHMPMH\0R\x0bPMOB\
+    KAPNAOE\x120\n\x0bDNHKNALBAMG\x18\x03\x20\x01(\x0b2\x0c.OJPMMKIJIFHH\0R\
+    \x0bDNHKNALBAMG\x120\n\x0bFKMADCAFJMC\x18\x04\x20\x01(\x0b2\x0c.OMNMBAND\
+    CBAH\0R\x0bFKMADCAFJMC\x120\n\x0bPHLEDABHDML\x18\x05\x20\x01(\x0b2\x0c.D\
+    CEPBLJKNNEH\0R\x0bPHLEDABHDML\x120\n\x0bKDFGAKDCMIK\x18\x06\x20\x01(\x0b\
+    2\x0c.LPODFEEGDOBH\0R\x0bKDFGAKDCMIK\x120\n\x0bCLLEJEPNBDH\x18\x07\x20\
+    \x01(\x0b2\x0c.GNFDPONFLJDH\0R\x0bCLLEJEPNBDH\x120\n\x0bBBNEGKCNMBA\x18\
+    \x08\x20\x01(\x0b2\x0c.BJBIFIMJDOLH\0R\x0bBBNEGKCNMBA\x120\n\x0bDDLADFJM\
+    EEC\x18\t\x20\x01(\x0b2\x0c.FBOFEOCHDMNH\0R\x0bDDLADFJMEEC\x120\n\x0bOJE\
+    ANDPABHC\x18\n\x20\x01(\x0b2\x0c.BAHBCFDAIKGH\0R\x0bOJEANDPABHC\x120\n\
+    \x0bLBBCJHOPEPH\x18\x0c\x20\x01(\x0b2\x0c.EHELNMGMENOH\0R\x0bLBBCJHOPEPH\
+    \x120\n\x0bOBMGLCHBFOM\x18\r\x20\x01(\x0b2\x0c.PGINHECHMPMH\0R\x0bOBMGLC\
+    HBFOM\x120\n\x0bNLJPONKBMFI\x18\x0e\x20\x01(\x0b2\x0c.BAJDLLEFGHBH\0R\
+    \x0bNLJPONKBMFI\x120\n\x0bPKPIEFOBHKH\x18\x0f\x20\x01(\x0b2\x0c.BLICCEHI\
+    OLHH\0R\x0bPKPIEFOBHKH\x120\n\x0bJGHCKHAPAGG\x18U\x20\x01(\x0b2\x0c.PGIN\
+    HECHMPMH\0R\x0bJGHCKHAPAGG\x12\x20\n\x0bKGOCMGGMAIC\x18\x0b\x20\x01(\x08\
+    R\x0bKGOCMGGMAICB\r\n\x0bPKMEJECPMCHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

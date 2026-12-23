@@ -79,10 +79,10 @@ impl ::protobuf::Message for KLMNGOJKEIN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
+                16 => {
                     self.MELNKMALHJO = is.read_uint32()?;
                 },
-                96 => {
+                72 => {
                     self.unique_id = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for KLMNGOJKEIN {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.MELNKMALHJO != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.MELNKMALHJO);
+            my_size += ::protobuf::rt::uint32_size(2, self.MELNKMALHJO);
         }
         if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.unique_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.unique_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for KLMNGOJKEIN {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.MELNKMALHJO != 0 {
-            os.write_uint32(10, self.MELNKMALHJO)?;
+            os.write_uint32(2, self.MELNKMALHJO)?;
         }
         if self.unique_id != 0 {
-            os.write_uint32(12, self.unique_id)?;
+            os.write_uint32(9, self.unique_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for KLMNGOJKEIN {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KLMNGOJKEIN.proto\"L\n\x0bKLMNGOJKEIN\x12\x20\n\x0bMELNKMALHJO\x18\
-    \n\x20\x01(\rR\x0bMELNKMALHJO\x12\x1b\n\tunique_id\x18\x0c\x20\x01(\rR\
+    \x02\x20\x01(\rR\x0bMELNKMALHJO\x12\x1b\n\tunique_id\x18\t\x20\x01(\rR\
     \x08uniqueIdb\x06proto3\
 ";
 

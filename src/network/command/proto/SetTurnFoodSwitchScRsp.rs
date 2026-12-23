@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SetTurnFoodSwitchScRsp {
     // message fields
+    // @@protoc_insertion_point(field:SetTurnFoodSwitchScRsp.is_open)
+    pub is_open: bool,
     // @@protoc_insertion_point(field:SetTurnFoodSwitchScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:SetTurnFoodSwitchScRsp.toggle_on)
-    pub toggle_on: bool,
     // @@protoc_insertion_point(field:SetTurnFoodSwitchScRsp.KLAJGAKAFCP)
     pub KLAJGAKAFCP: ::protobuf::EnumOrUnknown<super::TurnFoodSwitch::TurnFoodSwitch>,
     // special fields
@@ -54,14 +54,14 @@ impl SetTurnFoodSwitchScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_open",
+            |m: &SetTurnFoodSwitchScRsp| { &m.is_open },
+            |m: &mut SetTurnFoodSwitchScRsp| { &mut m.is_open },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &SetTurnFoodSwitchScRsp| { &m.retcode },
             |m: &mut SetTurnFoodSwitchScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "toggle_on",
-            |m: &SetTurnFoodSwitchScRsp| { &m.toggle_on },
-            |m: &mut SetTurnFoodSwitchScRsp| { &mut m.toggle_on },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "KLAJGAKAFCP",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for SetTurnFoodSwitchScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.retcode = is.read_uint32()?;
+                16 => {
+                    self.is_open = is.read_bool()?;
                 },
                 32 => {
-                    self.toggle_on = is.read_bool()?;
+                    self.retcode = is.read_uint32()?;
                 },
-                96 => {
+                112 => {
                     self.KLAJGAKAFCP = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for SetTurnFoodSwitchScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
-        }
-        if self.toggle_on != false {
+        if self.is_open != false {
             my_size += 1 + 1;
         }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
+        }
         if self.KLAJGAKAFCP != ::protobuf::EnumOrUnknown::new(super::TurnFoodSwitch::TurnFoodSwitch::TurnFoodSwitch_None) {
-            my_size += ::protobuf::rt::int32_size(12, self.KLAJGAKAFCP.value());
+            my_size += ::protobuf::rt::int32_size(14, self.KLAJGAKAFCP.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for SetTurnFoodSwitchScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(1, self.retcode)?;
+        if self.is_open != false {
+            os.write_bool(2, self.is_open)?;
         }
-        if self.toggle_on != false {
-            os.write_bool(4, self.toggle_on)?;
+        if self.retcode != 0 {
+            os.write_uint32(4, self.retcode)?;
         }
         if self.KLAJGAKAFCP != ::protobuf::EnumOrUnknown::new(super::TurnFoodSwitch::TurnFoodSwitch::TurnFoodSwitch_None) {
-            os.write_enum(12, ::protobuf::EnumOrUnknown::value(&self.KLAJGAKAFCP))?;
+            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.KLAJGAKAFCP))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for SetTurnFoodSwitchScRsp {
     }
 
     fn clear(&mut self) {
+        self.is_open = false;
         self.retcode = 0;
-        self.toggle_on = false;
         self.KLAJGAKAFCP = ::protobuf::EnumOrUnknown::new(super::TurnFoodSwitch::TurnFoodSwitch::TurnFoodSwitch_None);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SetTurnFoodSwitchScRsp {
         static instance: SetTurnFoodSwitchScRsp = SetTurnFoodSwitchScRsp {
+            is_open: false,
             retcode: 0,
-            toggle_on: false,
             KLAJGAKAFCP: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,11 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for SetTurnFoodSwitchScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1cSetTurnFoodSwitchScRsp.proto\x1a\x14TurnFoodSwitch.proto\"\x82\x01\
-    \n\x16SetTurnFoodSwitchScRsp\x12\x18\n\x07retcode\x18\x01\x20\x01(\rR\
-    \x07retcode\x12\x1b\n\ttoggle_on\x18\x04\x20\x01(\x08R\x08toggleOn\x121\
-    \n\x0bKLAJGAKAFCP\x18\x0c\x20\x01(\x0e2\x0f.TurnFoodSwitchR\x0bKLAJGAKAF\
-    CPb\x06proto3\
+    \n\x1cSetTurnFoodSwitchScRsp.proto\x1a\x14TurnFoodSwitch.proto\"~\n\x16S\
+    etTurnFoodSwitchScRsp\x12\x17\n\x07is_open\x18\x02\x20\x01(\x08R\x06isOp\
+    en\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\x07retcode\x121\n\x0bKLAJGAK\
+    AFCP\x18\x0e\x20\x01(\x0e2\x0f.TurnFoodSwitchR\x0bKLAJGAKAFCPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

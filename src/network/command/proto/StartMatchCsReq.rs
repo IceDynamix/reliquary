@@ -79,10 +79,10 @@ impl ::protobuf::Message for StartMatchCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                8 => {
                     self.GJNMHILINHC = is.read_enum_or_unknown()?;
                 },
-                122 => {
+                90 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.JIDKDPPPDPF)?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for StartMatchCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.GJNMHILINHC != ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None) {
-            my_size += ::protobuf::rt::int32_size(4, self.GJNMHILINHC.value());
+            my_size += ::protobuf::rt::int32_size(1, self.GJNMHILINHC.value());
         }
         if let Some(v) = self.JIDKDPPPDPF.as_ref() {
             let len = v.compute_size();
@@ -111,10 +111,10 @@ impl ::protobuf::Message for StartMatchCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.GJNMHILINHC != ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None) {
-            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.GJNMHILINHC))?;
+            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.GJNMHILINHC))?;
         }
         if let Some(v) = self.JIDKDPPPDPF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for StartMatchCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x15StartMatchCsReq.proto\x1a\x13FightGameMode.proto\x1a\x16LobbyGameE\
-    xtInfo.proto\"x\n\x0fStartMatchCsReq\x120\n\x0bGJNMHILINHC\x18\x04\x20\
+    xtInfo.proto\"x\n\x0fStartMatchCsReq\x120\n\x0bGJNMHILINHC\x18\x01\x20\
     \x01(\x0e2\x0e.FightGameModeR\x0bGJNMHILINHC\x123\n\x0bJIDKDPPPDPF\x18\
-    \x0f\x20\x01(\x0b2\x11.LobbyGameExtInfoR\x0bJIDKDPPPDPFb\x06proto3\
+    \x0b\x20\x01(\x0b2\x11.LobbyGameExtInfoR\x0bJIDKDPPPDPFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

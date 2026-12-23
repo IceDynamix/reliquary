@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LPJOINCGBBP {
     // message fields
-    // @@protoc_insertion_point(field:LPJOINCGBBP.challenge_id)
-    pub challenge_id: u32,
     // @@protoc_insertion_point(field:LPJOINCGBBP.DJFGDMIDEHJ)
     pub DJFGDMIDEHJ: u32,
+    // @@protoc_insertion_point(field:LPJOINCGBBP.challenge_id)
+    pub challenge_id: u32,
     // @@protoc_insertion_point(field:LPJOINCGBBP.OINGNAJMFNL)
     pub OINGNAJMFNL: ::protobuf::EnumOrUnknown<super::BGLIMCBGLAJ::BGLIMCBGLAJ>,
     // special fields
@@ -54,14 +54,14 @@ impl LPJOINCGBBP {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "challenge_id",
-            |m: &LPJOINCGBBP| { &m.challenge_id },
-            |m: &mut LPJOINCGBBP| { &mut m.challenge_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DJFGDMIDEHJ",
             |m: &LPJOINCGBBP| { &m.DJFGDMIDEHJ },
             |m: &mut LPJOINCGBBP| { &mut m.DJFGDMIDEHJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "challenge_id",
+            |m: &LPJOINCGBBP| { &m.challenge_id },
+            |m: &mut LPJOINCGBBP| { &mut m.challenge_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OINGNAJMFNL",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for LPJOINCGBBP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.challenge_id = is.read_uint32()?;
-                },
                 40 => {
                     self.DJFGDMIDEHJ = is.read_uint32()?;
                 },
-                72 => {
+                48 => {
+                    self.challenge_id = is.read_uint32()?;
+                },
+                56 => {
                     self.OINGNAJMFNL = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for LPJOINCGBBP {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.challenge_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.challenge_id);
-        }
         if self.DJFGDMIDEHJ != 0 {
             my_size += ::protobuf::rt::uint32_size(5, self.DJFGDMIDEHJ);
         }
+        if self.challenge_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.challenge_id);
+        }
         if self.OINGNAJMFNL != ::protobuf::EnumOrUnknown::new(super::BGLIMCBGLAJ::BGLIMCBGLAJ::BGLIMCBGLAJ_PICLIGEAJFN) {
-            my_size += ::protobuf::rt::int32_size(9, self.OINGNAJMFNL.value());
+            my_size += ::protobuf::rt::int32_size(7, self.OINGNAJMFNL.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for LPJOINCGBBP {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.challenge_id != 0 {
-            os.write_uint32(1, self.challenge_id)?;
-        }
         if self.DJFGDMIDEHJ != 0 {
             os.write_uint32(5, self.DJFGDMIDEHJ)?;
         }
+        if self.challenge_id != 0 {
+            os.write_uint32(6, self.challenge_id)?;
+        }
         if self.OINGNAJMFNL != ::protobuf::EnumOrUnknown::new(super::BGLIMCBGLAJ::BGLIMCBGLAJ::BGLIMCBGLAJ_PICLIGEAJFN) {
-            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.OINGNAJMFNL))?;
+            os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.OINGNAJMFNL))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for LPJOINCGBBP {
     }
 
     fn clear(&mut self) {
-        self.challenge_id = 0;
         self.DJFGDMIDEHJ = 0;
+        self.challenge_id = 0;
         self.OINGNAJMFNL = ::protobuf::EnumOrUnknown::new(super::BGLIMCBGLAJ::BGLIMCBGLAJ::BGLIMCBGLAJ_PICLIGEAJFN);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LPJOINCGBBP {
         static instance: LPJOINCGBBP = LPJOINCGBBP {
-            challenge_id: 0,
             DJFGDMIDEHJ: 0,
+            challenge_id: 0,
             OINGNAJMFNL: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for LPJOINCGBBP {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LPJOINCGBBP.proto\x1a\x11BGLIMCBGLAJ.proto\"\x82\x01\n\x0bLPJOINCG\
-    BBP\x12!\n\x0cchallenge_id\x18\x01\x20\x01(\rR\x0bchallengeId\x12\x20\n\
-    \x0bDJFGDMIDEHJ\x18\x05\x20\x01(\rR\x0bDJFGDMIDEHJ\x12.\n\x0bOINGNAJMFNL\
-    \x18\t\x20\x01(\x0e2\x0c.BGLIMCBGLAJR\x0bOINGNAJMFNLb\x06proto3\
+    BBP\x12\x20\n\x0bDJFGDMIDEHJ\x18\x05\x20\x01(\rR\x0bDJFGDMIDEHJ\x12!\n\
+    \x0cchallenge_id\x18\x06\x20\x01(\rR\x0bchallengeId\x12.\n\x0bOINGNAJMFN\
+    L\x18\x07\x20\x01(\x0e2\x0c.BGLIMCBGLAJR\x0bOINGNAJMFNLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

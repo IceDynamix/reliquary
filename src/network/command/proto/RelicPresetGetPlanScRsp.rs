@@ -89,10 +89,10 @@ impl ::protobuf::Message for RelicPresetGetPlanScRsp {
                 24 => {
                     self.avatar_id = is.read_uint32()?;
                 },
-                34 => {
+                42 => {
                     self.relic_plan_list.push(is.read_message()?);
                 },
-                40 => {
+                72 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -115,7 +115,7 @@ impl ::protobuf::Message for RelicPresetGetPlanScRsp {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -127,10 +127,10 @@ impl ::protobuf::Message for RelicPresetGetPlanScRsp {
             os.write_uint32(3, self.avatar_id)?;
         }
         for v in &self.relic_plan_list {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         };
         if self.retcode != 0 {
-            os.write_uint32(5, self.retcode)?;
+            os.write_uint32(9, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -186,9 +186,9 @@ impl ::protobuf::reflect::ProtobufValue for RelicPresetGetPlanScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dRelicPresetGetPlanScRsp.proto\x1a\x11PFCKBFLDHNI.proto\"\x86\x01\n\
     \x17RelicPresetGetPlanScRsp\x12\x1b\n\tavatar_id\x18\x03\x20\x01(\rR\x08\
-    avatarId\x124\n\x0frelic_plan_list\x18\x04\x20\x03(\x0b2\x0c.PFCKBFLDHNI\
-    R\rrelicPlanList\x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcodeb\
-    \x06proto3\
+    avatarId\x124\n\x0frelic_plan_list\x18\x05\x20\x03(\x0b2\x0c.PFCKBFLDHNI\
+    R\rrelicPlanList\x12\x18\n\x07retcode\x18\t\x20\x01(\rR\x07retcodeb\x06p\
+    roto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

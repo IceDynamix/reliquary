@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct StartTrackPhotoStageScRsp {
     // message fields
-    // @@protoc_insertion_point(field:StartTrackPhotoStageScRsp.FPPECOIAHEP)
-    pub FPPECOIAHEP: u32,
     // @@protoc_insertion_point(field:StartTrackPhotoStageScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:StartTrackPhotoStageScRsp.trans_no)
+    pub trans_no: u32,
     // special fields
     // @@protoc_insertion_point(special_field:StartTrackPhotoStageScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl StartTrackPhotoStageScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FPPECOIAHEP",
-            |m: &StartTrackPhotoStageScRsp| { &m.FPPECOIAHEP },
-            |m: &mut StartTrackPhotoStageScRsp| { &mut m.FPPECOIAHEP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &StartTrackPhotoStageScRsp| { &m.retcode },
             |m: &mut StartTrackPhotoStageScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "trans_no",
+            |m: &StartTrackPhotoStageScRsp| { &m.trans_no },
+            |m: &mut StartTrackPhotoStageScRsp| { &mut m.trans_no },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<StartTrackPhotoStageScRsp>(
             "StartTrackPhotoStageScRsp",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for StartTrackPhotoStageScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.FPPECOIAHEP = is.read_uint32()?;
-                },
-                80 => {
+                56 => {
                     self.retcode = is.read_uint32()?;
+                },
+                120 => {
+                    self.trans_no = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for StartTrackPhotoStageScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.FPPECOIAHEP != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.FPPECOIAHEP);
-        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
+        }
+        if self.trans_no != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.trans_no);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for StartTrackPhotoStageScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.FPPECOIAHEP != 0 {
-            os.write_uint32(2, self.FPPECOIAHEP)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(7, self.retcode)?;
+        }
+        if self.trans_no != 0 {
+            os.write_uint32(15, self.trans_no)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for StartTrackPhotoStageScRsp {
     }
 
     fn clear(&mut self) {
-        self.FPPECOIAHEP = 0;
         self.retcode = 0;
+        self.trans_no = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static StartTrackPhotoStageScRsp {
         static instance: StartTrackPhotoStageScRsp = StartTrackPhotoStageScRsp {
-            FPPECOIAHEP: 0,
             retcode: 0,
+            trans_no: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for StartTrackPhotoStageScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1fStartTrackPhotoStageScRsp.proto\"W\n\x19StartTrackPhotoStageScRsp\
-    \x12\x20\n\x0bFPPECOIAHEP\x18\x02\x20\x01(\rR\x0bFPPECOIAHEP\x12\x18\n\
-    \x07retcode\x18\n\x20\x01(\rR\x07retcodeb\x06proto3\
+    \n\x1fStartTrackPhotoStageScRsp.proto\"P\n\x19StartTrackPhotoStageScRsp\
+    \x12\x18\n\x07retcode\x18\x07\x20\x01(\rR\x07retcode\x12\x19\n\x08trans_\
+    no\x18\x0f\x20\x01(\rR\x07transNob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

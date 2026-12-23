@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HeliobusSelectSkillCsReq {
     // message fields
-    // @@protoc_insertion_point(field:HeliobusSelectSkillCsReq.skill_id)
-    pub skill_id: u32,
+    // @@protoc_insertion_point(field:HeliobusSelectSkillCsReq.HACFLGOPALO)
+    pub HACFLGOPALO: u32,
     // special fields
     // @@protoc_insertion_point(special_field:HeliobusSelectSkillCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl HeliobusSelectSkillCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "skill_id",
-            |m: &HeliobusSelectSkillCsReq| { &m.skill_id },
-            |m: &mut HeliobusSelectSkillCsReq| { &mut m.skill_id },
+            "HACFLGOPALO",
+            |m: &HeliobusSelectSkillCsReq| { &m.HACFLGOPALO },
+            |m: &mut HeliobusSelectSkillCsReq| { &mut m.HACFLGOPALO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HeliobusSelectSkillCsReq>(
             "HeliobusSelectSkillCsReq",
@@ -73,7 +73,7 @@ impl ::protobuf::Message for HeliobusSelectSkillCsReq {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 88 => {
-                    self.skill_id = is.read_uint32()?;
+                    self.HACFLGOPALO = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for HeliobusSelectSkillCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.skill_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.skill_id);
+        if self.HACFLGOPALO != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.HACFLGOPALO);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for HeliobusSelectSkillCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.skill_id != 0 {
-            os.write_uint32(11, self.skill_id)?;
+        if self.HACFLGOPALO != 0 {
+            os.write_uint32(11, self.HACFLGOPALO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for HeliobusSelectSkillCsReq {
     }
 
     fn clear(&mut self) {
-        self.skill_id = 0;
+        self.HACFLGOPALO = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HeliobusSelectSkillCsReq {
         static instance: HeliobusSelectSkillCsReq = HeliobusSelectSkillCsReq {
-            skill_id: 0,
+            HACFLGOPALO: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for HeliobusSelectSkillCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1eHeliobusSelectSkillCsReq.proto\"5\n\x18HeliobusSelectSkillCsReq\
-    \x12\x19\n\x08skill_id\x18\x0b\x20\x01(\rR\x07skillIdb\x06proto3\
+    \n\x1eHeliobusSelectSkillCsReq.proto\"<\n\x18HeliobusSelectSkillCsReq\
+    \x12\x20\n\x0bHACFLGOPALO\x18\x0b\x20\x01(\rR\x0bHACFLGOPALOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

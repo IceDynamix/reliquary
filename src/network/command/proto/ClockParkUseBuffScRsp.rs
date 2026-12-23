@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ClockParkUseBuffScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ClockParkUseBuffScRsp.HABJHGPFGEB)
-    pub HABJHGPFGEB: ::protobuf::MessageField<super::OBINJKCBALC::OBINJKCBALC>,
-    // @@protoc_insertion_point(field:ClockParkUseBuffScRsp.script_id)
-    pub script_id: u32,
+    // @@protoc_insertion_point(field:ClockParkUseBuffScRsp.CNHLAAHDPGA)
+    pub CNHLAAHDPGA: u32,
     // @@protoc_insertion_point(field:ClockParkUseBuffScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:ClockParkUseBuffScRsp.HABJHGPFGEB)
+    pub HABJHGPFGEB: ::protobuf::MessageField<super::ClockParkBuffList::ClockParkBuffList>,
     // @@protoc_insertion_point(field:ClockParkUseBuffScRsp.JGPHDBDHKKO)
     pub JGPHDBDHKKO: u32,
     // message oneof groups
@@ -54,56 +54,7 @@ impl ClockParkUseBuffScRsp {
         ::std::default::Default::default()
     }
 
-    // .LOBFOKCKPKB JOFJEIFLGBP = 1126;
-
-    pub fn JOFJEIFLGBP(&self) -> &super::LOBFOKCKPKB::LOBFOKCKPKB {
-        match self.BAHFDOOAGPP {
-            ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref v)) => v,
-            _ => <super::LOBFOKCKPKB::LOBFOKCKPKB as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_JOFJEIFLGBP(&mut self) {
-        self.BAHFDOOAGPP = ::std::option::Option::None;
-    }
-
-    pub fn has_JOFJEIFLGBP(&self) -> bool {
-        match self.BAHFDOOAGPP {
-            ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_JOFJEIFLGBP(&mut self, v: super::LOBFOKCKPKB::LOBFOKCKPKB) {
-        self.BAHFDOOAGPP = ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_JOFJEIFLGBP(&mut self) -> &mut super::LOBFOKCKPKB::LOBFOKCKPKB {
-        if let ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(_)) = self.BAHFDOOAGPP {
-        } else {
-            self.BAHFDOOAGPP = ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(super::LOBFOKCKPKB::LOBFOKCKPKB::new()));
-        }
-        match self.BAHFDOOAGPP {
-            ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_JOFJEIFLGBP(&mut self) -> super::LOBFOKCKPKB::LOBFOKCKPKB {
-        if self.has_JOFJEIFLGBP() {
-            match self.BAHFDOOAGPP.take() {
-                ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::LOBFOKCKPKB::LOBFOKCKPKB::new()
-        }
-    }
-
-    // .IIMHLPBEDDH CENIOBBIJMF = 1231;
+    // .IIMHLPBEDDH CENIOBBIJMF = 1360;
 
     pub fn CENIOBBIJMF(&self) -> &super::IIMHLPBEDDH::IIMHLPBEDDH {
         match self.BAHFDOOAGPP {
@@ -152,35 +103,77 @@ impl ClockParkUseBuffScRsp {
         }
     }
 
+    // .LOBFOKCKPKB JOFJEIFLGBP = 1565;
+
+    pub fn JOFJEIFLGBP(&self) -> &super::LOBFOKCKPKB::LOBFOKCKPKB {
+        match self.BAHFDOOAGPP {
+            ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref v)) => v,
+            _ => <super::LOBFOKCKPKB::LOBFOKCKPKB as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_JOFJEIFLGBP(&mut self) {
+        self.BAHFDOOAGPP = ::std::option::Option::None;
+    }
+
+    pub fn has_JOFJEIFLGBP(&self) -> bool {
+        match self.BAHFDOOAGPP {
+            ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_JOFJEIFLGBP(&mut self, v: super::LOBFOKCKPKB::LOBFOKCKPKB) {
+        self.BAHFDOOAGPP = ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_JOFJEIFLGBP(&mut self) -> &mut super::LOBFOKCKPKB::LOBFOKCKPKB {
+        if let ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(_)) = self.BAHFDOOAGPP {
+        } else {
+            self.BAHFDOOAGPP = ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(super::LOBFOKCKPKB::LOBFOKCKPKB::new()));
+        }
+        match self.BAHFDOOAGPP {
+            ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_JOFJEIFLGBP(&mut self) -> super::LOBFOKCKPKB::LOBFOKCKPKB {
+        if self.has_JOFJEIFLGBP() {
+            match self.BAHFDOOAGPP.take() {
+                ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::LOBFOKCKPKB::LOBFOKCKPKB::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OBINJKCBALC::OBINJKCBALC>(
-            "HABJHGPFGEB",
-            |m: &ClockParkUseBuffScRsp| { &m.HABJHGPFGEB },
-            |m: &mut ClockParkUseBuffScRsp| { &mut m.HABJHGPFGEB },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "script_id",
-            |m: &ClockParkUseBuffScRsp| { &m.script_id },
-            |m: &mut ClockParkUseBuffScRsp| { &mut m.script_id },
+            "CNHLAAHDPGA",
+            |m: &ClockParkUseBuffScRsp| { &m.CNHLAAHDPGA },
+            |m: &mut ClockParkUseBuffScRsp| { &mut m.CNHLAAHDPGA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &ClockParkUseBuffScRsp| { &m.retcode },
             |m: &mut ClockParkUseBuffScRsp| { &mut m.retcode },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ClockParkBuffList::ClockParkBuffList>(
+            "HABJHGPFGEB",
+            |m: &ClockParkUseBuffScRsp| { &m.HABJHGPFGEB },
+            |m: &mut ClockParkUseBuffScRsp| { &mut m.HABJHGPFGEB },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JGPHDBDHKKO",
             |m: &ClockParkUseBuffScRsp| { &m.JGPHDBDHKKO },
             |m: &mut ClockParkUseBuffScRsp| { &mut m.JGPHDBDHKKO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LOBFOKCKPKB::LOBFOKCKPKB>(
-            "JOFJEIFLGBP",
-            ClockParkUseBuffScRsp::has_JOFJEIFLGBP,
-            ClockParkUseBuffScRsp::JOFJEIFLGBP,
-            ClockParkUseBuffScRsp::mut_JOFJEIFLGBP,
-            ClockParkUseBuffScRsp::set_JOFJEIFLGBP,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::IIMHLPBEDDH::IIMHLPBEDDH>(
             "CENIOBBIJMF",
@@ -188,6 +181,13 @@ impl ClockParkUseBuffScRsp {
             ClockParkUseBuffScRsp::CENIOBBIJMF,
             ClockParkUseBuffScRsp::mut_CENIOBBIJMF,
             ClockParkUseBuffScRsp::set_CENIOBBIJMF,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LOBFOKCKPKB::LOBFOKCKPKB>(
+            "JOFJEIFLGBP",
+            ClockParkUseBuffScRsp::has_JOFJEIFLGBP,
+            ClockParkUseBuffScRsp::JOFJEIFLGBP,
+            ClockParkUseBuffScRsp::mut_JOFJEIFLGBP,
+            ClockParkUseBuffScRsp::set_JOFJEIFLGBP,
         ));
         oneofs.push(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ClockParkUseBuffScRsp>(
@@ -208,23 +208,23 @@ impl ::protobuf::Message for ClockParkUseBuffScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                50 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HABJHGPFGEB)?;
+                48 => {
+                    self.CNHLAAHDPGA = is.read_uint32()?;
                 },
                 56 => {
-                    self.script_id = is.read_uint32()?;
-                },
-                80 => {
                     self.retcode = is.read_uint32()?;
                 },
-                112 => {
+                82 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HABJHGPFGEB)?;
+                },
+                96 => {
                     self.JGPHDBDHKKO = is.read_uint32()?;
                 },
-                9010 => {
-                    self.BAHFDOOAGPP = ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(is.read_message()?));
-                },
-                9850 => {
+                10882 => {
                     self.BAHFDOOAGPP = ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::CENIOBBIJMF(is.read_message()?));
+                },
+                12522 => {
+                    self.BAHFDOOAGPP = ::std::option::Option::Some(clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -238,26 +238,26 @@ impl ::protobuf::Message for ClockParkUseBuffScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.CNHLAAHDPGA != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.CNHLAAHDPGA);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
+        }
         if let Some(v) = self.HABJHGPFGEB.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.script_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.script_id);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
-        }
         if self.JGPHDBDHKKO != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.JGPHDBDHKKO);
+            my_size += ::protobuf::rt::uint32_size(12, self.JGPHDBDHKKO);
         }
         if let ::std::option::Option::Some(ref v) = self.BAHFDOOAGPP {
             match v {
-                &clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref v) => {
+                &clock_park_use_buff_sc_rsp::BAHFDOOAGPP::CENIOBBIJMF(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &clock_park_use_buff_sc_rsp::BAHFDOOAGPP::CENIOBBIJMF(ref v) => {
+                &clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -269,25 +269,25 @@ impl ::protobuf::Message for ClockParkUseBuffScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.HABJHGPFGEB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
-        }
-        if self.script_id != 0 {
-            os.write_uint32(7, self.script_id)?;
+        if self.CNHLAAHDPGA != 0 {
+            os.write_uint32(6, self.CNHLAAHDPGA)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(7, self.retcode)?;
+        }
+        if let Some(v) = self.HABJHGPFGEB.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         if self.JGPHDBDHKKO != 0 {
-            os.write_uint32(14, self.JGPHDBDHKKO)?;
+            os.write_uint32(12, self.JGPHDBDHKKO)?;
         }
         if let ::std::option::Option::Some(ref v) = self.BAHFDOOAGPP {
             match v {
-                &clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1126, v, os)?;
-                },
                 &clock_park_use_buff_sc_rsp::BAHFDOOAGPP::CENIOBBIJMF(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1231, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1360, v, os)?;
+                },
+                &clock_park_use_buff_sc_rsp::BAHFDOOAGPP::JOFJEIFLGBP(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(1565, v, os)?;
                 },
             };
         }
@@ -308,9 +308,9 @@ impl ::protobuf::Message for ClockParkUseBuffScRsp {
     }
 
     fn clear(&mut self) {
-        self.HABJHGPFGEB.clear();
-        self.script_id = 0;
+        self.CNHLAAHDPGA = 0;
         self.retcode = 0;
+        self.HABJHGPFGEB.clear();
         self.JGPHDBDHKKO = 0;
         self.BAHFDOOAGPP = ::std::option::Option::None;
         self.BAHFDOOAGPP = ::std::option::Option::None;
@@ -319,9 +319,9 @@ impl ::protobuf::Message for ClockParkUseBuffScRsp {
 
     fn default_instance() -> &'static ClockParkUseBuffScRsp {
         static instance: ClockParkUseBuffScRsp = ClockParkUseBuffScRsp {
-            HABJHGPFGEB: ::protobuf::MessageField::none(),
-            script_id: 0,
+            CNHLAAHDPGA: 0,
             retcode: 0,
+            HABJHGPFGEB: ::protobuf::MessageField::none(),
             JGPHDBDHKKO: 0,
             BAHFDOOAGPP: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -354,10 +354,10 @@ pub mod clock_park_use_buff_sc_rsp {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:ClockParkUseBuffScRsp.BAHFDOOAGPP)
     pub enum BAHFDOOAGPP {
-        // @@protoc_insertion_point(oneof_field:ClockParkUseBuffScRsp.JOFJEIFLGBP)
-        JOFJEIFLGBP(super::super::LOBFOKCKPKB::LOBFOKCKPKB),
         // @@protoc_insertion_point(oneof_field:ClockParkUseBuffScRsp.CENIOBBIJMF)
         CENIOBBIJMF(super::super::IIMHLPBEDDH::IIMHLPBEDDH),
+        // @@protoc_insertion_point(oneof_field:ClockParkUseBuffScRsp.JOFJEIFLGBP)
+        JOFJEIFLGBP(super::super::LOBFOKCKPKB::LOBFOKCKPKB),
     }
 
     impl ::protobuf::Oneof for BAHFDOOAGPP {
@@ -378,15 +378,15 @@ pub mod clock_park_use_buff_sc_rsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1bClockParkUseBuffScRsp.proto\x1a\x11IIMHLPBEDDH.proto\x1a\x11LOBFOK\
-    CKPKB.proto\x1a\x11OBINJKCBALC.proto\"\x95\x02\n\x15ClockParkUseBuffScRs\
-    p\x12.\n\x0bHABJHGPFGEB\x18\x06\x20\x01(\x0b2\x0c.OBINJKCBALCR\x0bHABJHG\
-    PFGEB\x12\x1b\n\tscript_id\x18\x07\x20\x01(\rR\x08scriptId\x12\x18\n\x07\
-    retcode\x18\n\x20\x01(\rR\x07retcode\x12\x20\n\x0bJGPHDBDHKKO\x18\x0e\
-    \x20\x01(\rR\x0bJGPHDBDHKKO\x121\n\x0bJOFJEIFLGBP\x18\xe6\x08\x20\x01(\
-    \x0b2\x0c.LOBFOKCKPKBH\0R\x0bJOFJEIFLGBP\x121\n\x0bCENIOBBIJMF\x18\xcf\t\
-    \x20\x01(\x0b2\x0c.IIMHLPBEDDHH\0R\x0bCENIOBBIJMFB\r\n\x0bBAHFDOOAGPPb\
-    \x06proto3\
+    \n\x1bClockParkUseBuffScRsp.proto\x1a\x17ClockParkBuffList.proto\x1a\x11\
+    IIMHLPBEDDH.proto\x1a\x11LOBFOKCKPKB.proto\"\xa0\x02\n\x15ClockParkUseBu\
+    ffScRsp\x12\x20\n\x0bCNHLAAHDPGA\x18\x06\x20\x01(\rR\x0bCNHLAAHDPGA\x12\
+    \x18\n\x07retcode\x18\x07\x20\x01(\rR\x07retcode\x124\n\x0bHABJHGPFGEB\
+    \x18\n\x20\x01(\x0b2\x12.ClockParkBuffListR\x0bHABJHGPFGEB\x12\x20\n\x0b\
+    JGPHDBDHKKO\x18\x0c\x20\x01(\rR\x0bJGPHDBDHKKO\x121\n\x0bCENIOBBIJMF\x18\
+    \xd0\n\x20\x01(\x0b2\x0c.IIMHLPBEDDHH\0R\x0bCENIOBBIJMF\x121\n\x0bJOFJEI\
+    FLGBP\x18\x9d\x0c\x20\x01(\x0b2\x0c.LOBFOKCKPKBH\0R\x0bJOFJEIFLGBPB\r\n\
+    \x0bBAHFDOOAGPPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -404,9 +404,9 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(3);
+            deps.push(super::ClockParkBuffList::file_descriptor().clone());
             deps.push(super::IIMHLPBEDDH::file_descriptor().clone());
             deps.push(super::LOBFOKCKPKB::file_descriptor().clone());
-            deps.push(super::OBINJKCBALC::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(ClockParkUseBuffScRsp::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

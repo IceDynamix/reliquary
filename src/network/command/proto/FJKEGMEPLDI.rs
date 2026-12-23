@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FJKEGMEPLDI {
     // message fields
-    // @@protoc_insertion_point(field:FJKEGMEPLDI.MDNBOBFGKFN)
-    pub MDNBOBFGKFN: ::std::vec::Vec<super::HKHKEMHCHEB::HKHKEMHCHEB>,
+    // @@protoc_insertion_point(field:FJKEGMEPLDI.CPPBNJLABGE)
+    pub CPPBNJLABGE: ::std::vec::Vec<super::HKHKEMHCHEB::HKHKEMHCHEB>,
     // special fields
     // @@protoc_insertion_point(special_field:FJKEGMEPLDI.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl FJKEGMEPLDI {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "MDNBOBFGKFN",
-            |m: &FJKEGMEPLDI| { &m.MDNBOBFGKFN },
-            |m: &mut FJKEGMEPLDI| { &mut m.MDNBOBFGKFN },
+            "CPPBNJLABGE",
+            |m: &FJKEGMEPLDI| { &m.CPPBNJLABGE },
+            |m: &mut FJKEGMEPLDI| { &mut m.CPPBNJLABGE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FJKEGMEPLDI>(
             "FJKEGMEPLDI",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for FJKEGMEPLDI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                98 => {
-                    self.MDNBOBFGKFN.push(is.read_message()?);
+                114 => {
+                    self.CPPBNJLABGE.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,7 +87,7 @@ impl ::protobuf::Message for FJKEGMEPLDI {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.MDNBOBFGKFN {
+        for value in &self.CPPBNJLABGE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -97,8 +97,8 @@ impl ::protobuf::Message for FJKEGMEPLDI {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.MDNBOBFGKFN {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        for v in &self.CPPBNJLABGE {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -117,13 +117,13 @@ impl ::protobuf::Message for FJKEGMEPLDI {
     }
 
     fn clear(&mut self) {
-        self.MDNBOBFGKFN.clear();
+        self.CPPBNJLABGE.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FJKEGMEPLDI {
         static instance: FJKEGMEPLDI = FJKEGMEPLDI {
-            MDNBOBFGKFN: ::std::vec::Vec::new(),
+            CPPBNJLABGE: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -149,7 +149,7 @@ impl ::protobuf::reflect::ProtobufValue for FJKEGMEPLDI {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FJKEGMEPLDI.proto\x1a\x11HKHKEMHCHEB.proto\"=\n\x0bFJKEGMEPLDI\x12\
-    .\n\x0bMDNBOBFGKFN\x18\x0c\x20\x03(\x0b2\x0c.HKHKEMHCHEBR\x0bMDNBOBFGKFN\
+    .\n\x0bCPPBNJLABGE\x18\x0e\x20\x03(\x0b2\x0c.HKHKEMHCHEBR\x0bCPPBNJLABGE\
     b\x06proto3\
 ";
 

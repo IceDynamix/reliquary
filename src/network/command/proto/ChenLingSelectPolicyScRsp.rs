@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingSelectPolicyScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingSelectPolicyScRsp.retcode)
-    pub retcode: u32,
+    // @@protoc_insertion_point(field:ChenLingSelectPolicyScRsp.PLDKENJLKME)
+    pub PLDKENJLKME: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ChenLingSelectPolicyScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl ChenLingSelectPolicyScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ChenLingSelectPolicyScRsp| { &m.retcode },
-            |m: &mut ChenLingSelectPolicyScRsp| { &mut m.retcode },
+            "PLDKENJLKME",
+            |m: &ChenLingSelectPolicyScRsp| { &m.PLDKENJLKME },
+            |m: &mut ChenLingSelectPolicyScRsp| { &mut m.PLDKENJLKME },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingSelectPolicyScRsp>(
             "ChenLingSelectPolicyScRsp",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for ChenLingSelectPolicyScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                96 => {
-                    self.retcode = is.read_uint32()?;
+                120 => {
+                    self.PLDKENJLKME = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for ChenLingSelectPolicyScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+        if self.PLDKENJLKME != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.PLDKENJLKME);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for ChenLingSelectPolicyScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(12, self.retcode)?;
+        if self.PLDKENJLKME != 0 {
+            os.write_uint32(15, self.PLDKENJLKME)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for ChenLingSelectPolicyScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
+        self.PLDKENJLKME = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingSelectPolicyScRsp {
         static instance: ChenLingSelectPolicyScRsp = ChenLingSelectPolicyScRsp {
-            retcode: 0,
+            PLDKENJLKME: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for ChenLingSelectPolicyScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1fChenLingSelectPolicyScRsp.proto\"5\n\x19ChenLingSelectPolicyScRsp\
-    \x12\x18\n\x07retcode\x18\x0c\x20\x01(\rR\x07retcodeb\x06proto3\
+    \n\x1fChenLingSelectPolicyScRsp.proto\"=\n\x19ChenLingSelectPolicyScRsp\
+    \x12\x20\n\x0bPLDKENJLKME\x18\x0f\x20\x01(\rR\x0bPLDKENJLKMEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

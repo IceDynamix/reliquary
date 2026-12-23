@@ -73,6 +73,12 @@ pub enum VirtualItemType {
     VirtualItemType_VirtualTrainpartyAreaUnlockCoin = 55,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualTrainpartyMobility)
     VirtualItemType_VirtualTrainpartyMobility = 56,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.JEOPNAHLJHA_BJDFDGMJNLH)
+    JEOPNAHLJHA_BJDFDGMJNLH = 61,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.JEOPNAHLJHA_MHGLEGIFEOB)
+    JEOPNAHLJHA_MHGLEGIFEOB = 62,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.DBOGIDJCDOA)
+    DBOGIDJCDOA = 71,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemWarriorExp)
     VirtualItemType_VirtualItemWarriorExp = 190,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueExp)
@@ -95,28 +101,18 @@ pub enum VirtualItemType {
     VirtualItemType_VirtualItemGameplayCounterWolfBroBullet = 280002,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemAlleyFunds)
     VirtualItemType_VirtualItemAlleyFunds = 281001,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRoguePumanCoupon)
-    VirtualItemType_VirtualItemRoguePumanCoupon = 281012,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemMonthCard)
-    VirtualItemType_VirtualItemMonthCard = 300101,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemBpNormal)
-    VirtualItemType_VirtualItemBpNormal = 300102,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemBpDeluxe)
-    VirtualItemType_VirtualItemBpDeluxe = 300103,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemBpUpgrade)
-    VirtualItemType_VirtualItemBpUpgrade = 300104,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemHeliobusFans)
     VirtualItemType_VirtualItemHeliobusFans = 281002,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemSpaceZooHybridItem)
     VirtualItemType_VirtualItemSpaceZooHybridItem = 281003,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemSpaceZooExpPoint)
     VirtualItemType_VirtualItemSpaceZooExpPoint = 281004,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueNousTalentCoin)
-    VirtualItemType_VirtualItemRogueNousTalentCoin = 281013,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemEvolveBuildCoin)
-    VirtualItemType_VirtualItemEvolveBuildCoin = 281019,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemDrinkMakerTip)
     VirtualItemType_VirtualItemDrinkMakerTip = 281005,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRoguePumanCoupon)
+    VirtualItemType_VirtualItemRoguePumanCoupon = 281012,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueNousTalentCoin)
+    VirtualItemType_VirtualItemRogueNousTalentCoin = 281013,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemMonopolyDice)
     VirtualItemType_VirtualItemMonopolyDice = 281014,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemMonopolyCoin)
@@ -127,14 +123,16 @@ pub enum VirtualItemType {
     VirtualItemType_VirtualItemMonopolyReroll = 281017,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueTournPermanentTalentCoin)
     VirtualItemType_VirtualItemRogueTournPermanentTalentCoin = 281018,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemEvolveBuildCoin)
+    VirtualItemType_VirtualItemEvolveBuildCoin = 281019,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueTournSeasonTalentCoin)
     VirtualItemType_VirtualItemRogueTournSeasonTalentCoin = 281020,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueTournExp)
     VirtualItemType_VirtualItemRogueTournExp = 281022,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemMatchthreeCoin)
-    VirtualItemType_VirtualItemMatchthreeCoin = 281024,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemSwordTrainingSkillPoint)
     VirtualItemType_VirtualItemSwordTrainingSkillPoint = 281023,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemMatchthreeCoin)
+    VirtualItemType_VirtualItemMatchthreeCoin = 281024,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemFightFestCoin)
     VirtualItemType_VirtualItemFightFestCoin = 281025,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueMagicTalentCoin)
@@ -147,16 +145,16 @@ pub enum VirtualItemType {
     VirtualItemType_VirtualItemMatchthreeV2Coin = 281029,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3)
     VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3 = 281030,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.H_d0826558)
-    H_d0826558 = 281031,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.H_b693c8c9)
-    H_b693c8c9 = 281032,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.H_6c2418ba)
-    H_6c2418ba = 281033,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.H_f74780a7)
-    H_f74780a7 = 281034,
-    // @@protoc_insertion_point(enum_value:VirtualItemType.H_8a02c794)
-    H_8a02c794 = 281035,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemGridFightCoin)
+    VirtualItemType_VirtualItemGridFightCoin = 281031,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemGridFightTalentCoin)
+    VirtualItemType_VirtualItemGridFightTalentCoin = 281032,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemGridFightSeasonExp)
+    VirtualItemType_VirtualItemGridFightSeasonExp = 281033,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemGridFightGameplayExp)
+    VirtualItemType_VirtualItemGridFightGameplayExp = 281034,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemGridFightFreeRefreshTimes)
+    VirtualItemType_VirtualItemGridFightFreeRefreshTimes = 281035,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemFiveDimMoney)
     VirtualItemType_VirtualItemFiveDimMoney = 281036,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemChimeraDuelMasterMoney)
@@ -165,6 +163,20 @@ pub enum VirtualItemType {
     VirtualItemType_VirtualItemCakeRaceCoin = 281038,
     // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemCakeRaceScore)
     VirtualItemType_VirtualItemCakeRaceScore = 281039,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.JEOPNAHLJHA_JCFALCCMGCB)
+    JEOPNAHLJHA_JCFALCCMGCB = 281040,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.LPJJPDCHCHO)
+    LPJJPDCHCHO = 281041,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.IIACNGBCOLB)
+    IIACNGBCOLB = 281042,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemMonthCard)
+    VirtualItemType_VirtualItemMonthCard = 300101,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemBpNormal)
+    VirtualItemType_VirtualItemBpNormal = 300102,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemBpDeluxe)
+    VirtualItemType_VirtualItemBpDeluxe = 300103,
+    // @@protoc_insertion_point(enum_value:VirtualItemType.VirtualItemType_VirtualItemBpUpgrade)
+    VirtualItemType_VirtualItemBpUpgrade = 300104,
 }
 
 impl ::protobuf::Enum for VirtualItemType {
@@ -199,6 +211,9 @@ impl ::protobuf::Enum for VirtualItemType {
             54 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualTrainpartyBuildingFunds),
             55 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualTrainpartyAreaUnlockCoin),
             56 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualTrainpartyMobility),
+            61 => ::std::option::Option::Some(VirtualItemType::JEOPNAHLJHA_BJDFDGMJNLH),
+            62 => ::std::option::Option::Some(VirtualItemType::JEOPNAHLJHA_MHGLEGIFEOB),
+            71 => ::std::option::Option::Some(VirtualItemType::DBOGIDJCDOA),
             190 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemWarriorExp),
             191 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueExp),
             192 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMageExp),
@@ -210,41 +225,44 @@ impl ::protobuf::Enum for VirtualItemType {
             280001 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGameplayCounterMonsterSneakVision),
             280002 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGameplayCounterWolfBroBullet),
             281001 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemAlleyFunds),
-            281012 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon),
-            300101 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonthCard),
-            300102 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpNormal),
-            300103 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpDeluxe),
-            300104 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpUpgrade),
             281002 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemHeliobusFans),
             281003 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemSpaceZooHybridItem),
             281004 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemSpaceZooExpPoint),
-            281013 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueNousTalentCoin),
-            281019 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin),
             281005 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemDrinkMakerTip),
+            281012 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon),
+            281013 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueNousTalentCoin),
             281014 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyDice),
             281015 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyCoin),
             281016 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyCheatdice),
             281017 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyReroll),
             281018 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournPermanentTalentCoin),
+            281019 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin),
             281020 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoin),
             281022 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournExp),
-            281024 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMatchthreeCoin),
             281023 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemSwordTrainingSkillPoint),
+            281024 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMatchthreeCoin),
             281025 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemFightFestCoin),
             281026 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueMagicTalentCoin),
             281027 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildScCoin),
             281028 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildRewardExp),
             281029 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMatchthreeV2Coin),
             281030 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3),
-            281031 => ::std::option::Option::Some(VirtualItemType::H_d0826558),
-            281032 => ::std::option::Option::Some(VirtualItemType::H_b693c8c9),
-            281033 => ::std::option::Option::Some(VirtualItemType::H_6c2418ba),
-            281034 => ::std::option::Option::Some(VirtualItemType::H_f74780a7),
-            281035 => ::std::option::Option::Some(VirtualItemType::H_8a02c794),
+            281031 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightCoin),
+            281032 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightTalentCoin),
+            281033 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightSeasonExp),
+            281034 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightGameplayExp),
+            281035 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightFreeRefreshTimes),
             281036 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemFiveDimMoney),
             281037 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemChimeraDuelMasterMoney),
             281038 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemCakeRaceCoin),
             281039 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemCakeRaceScore),
+            281040 => ::std::option::Option::Some(VirtualItemType::JEOPNAHLJHA_JCFALCCMGCB),
+            281041 => ::std::option::Option::Some(VirtualItemType::LPJJPDCHCHO),
+            281042 => ::std::option::Option::Some(VirtualItemType::IIACNGBCOLB),
+            300101 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonthCard),
+            300102 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpNormal),
+            300103 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpDeluxe),
+            300104 => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpUpgrade),
             _ => ::std::option::Option::None
         }
     }
@@ -274,6 +292,9 @@ impl ::protobuf::Enum for VirtualItemType {
             "VirtualItemType_VirtualTrainpartyBuildingFunds" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualTrainpartyBuildingFunds),
             "VirtualItemType_VirtualTrainpartyAreaUnlockCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualTrainpartyAreaUnlockCoin),
             "VirtualItemType_VirtualTrainpartyMobility" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualTrainpartyMobility),
+            "JEOPNAHLJHA_BJDFDGMJNLH" => ::std::option::Option::Some(VirtualItemType::JEOPNAHLJHA_BJDFDGMJNLH),
+            "JEOPNAHLJHA_MHGLEGIFEOB" => ::std::option::Option::Some(VirtualItemType::JEOPNAHLJHA_MHGLEGIFEOB),
+            "DBOGIDJCDOA" => ::std::option::Option::Some(VirtualItemType::DBOGIDJCDOA),
             "VirtualItemType_VirtualItemWarriorExp" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemWarriorExp),
             "VirtualItemType_VirtualItemRogueExp" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueExp),
             "VirtualItemType_VirtualItemMageExp" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMageExp),
@@ -285,41 +306,44 @@ impl ::protobuf::Enum for VirtualItemType {
             "VirtualItemType_VirtualItemGameplayCounterMonsterSneakVision" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGameplayCounterMonsterSneakVision),
             "VirtualItemType_VirtualItemGameplayCounterWolfBroBullet" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGameplayCounterWolfBroBullet),
             "VirtualItemType_VirtualItemAlleyFunds" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemAlleyFunds),
-            "VirtualItemType_VirtualItemRoguePumanCoupon" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon),
-            "VirtualItemType_VirtualItemMonthCard" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonthCard),
-            "VirtualItemType_VirtualItemBpNormal" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpNormal),
-            "VirtualItemType_VirtualItemBpDeluxe" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpDeluxe),
-            "VirtualItemType_VirtualItemBpUpgrade" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpUpgrade),
             "VirtualItemType_VirtualItemHeliobusFans" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemHeliobusFans),
             "VirtualItemType_VirtualItemSpaceZooHybridItem" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemSpaceZooHybridItem),
             "VirtualItemType_VirtualItemSpaceZooExpPoint" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemSpaceZooExpPoint),
-            "VirtualItemType_VirtualItemRogueNousTalentCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueNousTalentCoin),
-            "VirtualItemType_VirtualItemEvolveBuildCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin),
             "VirtualItemType_VirtualItemDrinkMakerTip" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemDrinkMakerTip),
+            "VirtualItemType_VirtualItemRoguePumanCoupon" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon),
+            "VirtualItemType_VirtualItemRogueNousTalentCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueNousTalentCoin),
             "VirtualItemType_VirtualItemMonopolyDice" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyDice),
             "VirtualItemType_VirtualItemMonopolyCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyCoin),
             "VirtualItemType_VirtualItemMonopolyCheatdice" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyCheatdice),
             "VirtualItemType_VirtualItemMonopolyReroll" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonopolyReroll),
             "VirtualItemType_VirtualItemRogueTournPermanentTalentCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournPermanentTalentCoin),
+            "VirtualItemType_VirtualItemEvolveBuildCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin),
             "VirtualItemType_VirtualItemRogueTournSeasonTalentCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoin),
             "VirtualItemType_VirtualItemRogueTournExp" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournExp),
-            "VirtualItemType_VirtualItemMatchthreeCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMatchthreeCoin),
             "VirtualItemType_VirtualItemSwordTrainingSkillPoint" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemSwordTrainingSkillPoint),
+            "VirtualItemType_VirtualItemMatchthreeCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMatchthreeCoin),
             "VirtualItemType_VirtualItemFightFestCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemFightFestCoin),
             "VirtualItemType_VirtualItemRogueMagicTalentCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueMagicTalentCoin),
             "VirtualItemType_VirtualItemEvolveBuildScCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildScCoin),
             "VirtualItemType_VirtualItemEvolveBuildRewardExp" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemEvolveBuildRewardExp),
             "VirtualItemType_VirtualItemMatchthreeV2Coin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMatchthreeV2Coin),
             "VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3),
-            "H_d0826558" => ::std::option::Option::Some(VirtualItemType::H_d0826558),
-            "H_b693c8c9" => ::std::option::Option::Some(VirtualItemType::H_b693c8c9),
-            "H_6c2418ba" => ::std::option::Option::Some(VirtualItemType::H_6c2418ba),
-            "H_f74780a7" => ::std::option::Option::Some(VirtualItemType::H_f74780a7),
-            "H_8a02c794" => ::std::option::Option::Some(VirtualItemType::H_8a02c794),
+            "VirtualItemType_VirtualItemGridFightCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightCoin),
+            "VirtualItemType_VirtualItemGridFightTalentCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightTalentCoin),
+            "VirtualItemType_VirtualItemGridFightSeasonExp" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightSeasonExp),
+            "VirtualItemType_VirtualItemGridFightGameplayExp" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightGameplayExp),
+            "VirtualItemType_VirtualItemGridFightFreeRefreshTimes" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemGridFightFreeRefreshTimes),
             "VirtualItemType_VirtualItemFiveDimMoney" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemFiveDimMoney),
             "VirtualItemType_VirtualItemChimeraDuelMasterMoney" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemChimeraDuelMasterMoney),
             "VirtualItemType_VirtualItemCakeRaceCoin" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemCakeRaceCoin),
             "VirtualItemType_VirtualItemCakeRaceScore" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemCakeRaceScore),
+            "JEOPNAHLJHA_JCFALCCMGCB" => ::std::option::Option::Some(VirtualItemType::JEOPNAHLJHA_JCFALCCMGCB),
+            "LPJJPDCHCHO" => ::std::option::Option::Some(VirtualItemType::LPJJPDCHCHO),
+            "IIACNGBCOLB" => ::std::option::Option::Some(VirtualItemType::IIACNGBCOLB),
+            "VirtualItemType_VirtualItemMonthCard" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemMonthCard),
+            "VirtualItemType_VirtualItemBpNormal" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpNormal),
+            "VirtualItemType_VirtualItemBpDeluxe" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpDeluxe),
+            "VirtualItemType_VirtualItemBpUpgrade" => ::std::option::Option::Some(VirtualItemType::VirtualItemType_VirtualItemBpUpgrade),
             _ => ::std::option::Option::None
         }
     }
@@ -348,6 +372,9 @@ impl ::protobuf::Enum for VirtualItemType {
         VirtualItemType::VirtualItemType_VirtualTrainpartyBuildingFunds,
         VirtualItemType::VirtualItemType_VirtualTrainpartyAreaUnlockCoin,
         VirtualItemType::VirtualItemType_VirtualTrainpartyMobility,
+        VirtualItemType::JEOPNAHLJHA_BJDFDGMJNLH,
+        VirtualItemType::JEOPNAHLJHA_MHGLEGIFEOB,
+        VirtualItemType::DBOGIDJCDOA,
         VirtualItemType::VirtualItemType_VirtualItemWarriorExp,
         VirtualItemType::VirtualItemType_VirtualItemRogueExp,
         VirtualItemType::VirtualItemType_VirtualItemMageExp,
@@ -359,41 +386,44 @@ impl ::protobuf::Enum for VirtualItemType {
         VirtualItemType::VirtualItemType_VirtualItemGameplayCounterMonsterSneakVision,
         VirtualItemType::VirtualItemType_VirtualItemGameplayCounterWolfBroBullet,
         VirtualItemType::VirtualItemType_VirtualItemAlleyFunds,
-        VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon,
-        VirtualItemType::VirtualItemType_VirtualItemMonthCard,
-        VirtualItemType::VirtualItemType_VirtualItemBpNormal,
-        VirtualItemType::VirtualItemType_VirtualItemBpDeluxe,
-        VirtualItemType::VirtualItemType_VirtualItemBpUpgrade,
         VirtualItemType::VirtualItemType_VirtualItemHeliobusFans,
         VirtualItemType::VirtualItemType_VirtualItemSpaceZooHybridItem,
         VirtualItemType::VirtualItemType_VirtualItemSpaceZooExpPoint,
-        VirtualItemType::VirtualItemType_VirtualItemRogueNousTalentCoin,
-        VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin,
         VirtualItemType::VirtualItemType_VirtualItemDrinkMakerTip,
+        VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon,
+        VirtualItemType::VirtualItemType_VirtualItemRogueNousTalentCoin,
         VirtualItemType::VirtualItemType_VirtualItemMonopolyDice,
         VirtualItemType::VirtualItemType_VirtualItemMonopolyCoin,
         VirtualItemType::VirtualItemType_VirtualItemMonopolyCheatdice,
         VirtualItemType::VirtualItemType_VirtualItemMonopolyReroll,
         VirtualItemType::VirtualItemType_VirtualItemRogueTournPermanentTalentCoin,
+        VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin,
         VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoin,
         VirtualItemType::VirtualItemType_VirtualItemRogueTournExp,
-        VirtualItemType::VirtualItemType_VirtualItemMatchthreeCoin,
         VirtualItemType::VirtualItemType_VirtualItemSwordTrainingSkillPoint,
+        VirtualItemType::VirtualItemType_VirtualItemMatchthreeCoin,
         VirtualItemType::VirtualItemType_VirtualItemFightFestCoin,
         VirtualItemType::VirtualItemType_VirtualItemRogueMagicTalentCoin,
         VirtualItemType::VirtualItemType_VirtualItemEvolveBuildScCoin,
         VirtualItemType::VirtualItemType_VirtualItemEvolveBuildRewardExp,
         VirtualItemType::VirtualItemType_VirtualItemMatchthreeV2Coin,
         VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3,
-        VirtualItemType::H_d0826558,
-        VirtualItemType::H_b693c8c9,
-        VirtualItemType::H_6c2418ba,
-        VirtualItemType::H_f74780a7,
-        VirtualItemType::H_8a02c794,
+        VirtualItemType::VirtualItemType_VirtualItemGridFightCoin,
+        VirtualItemType::VirtualItemType_VirtualItemGridFightTalentCoin,
+        VirtualItemType::VirtualItemType_VirtualItemGridFightSeasonExp,
+        VirtualItemType::VirtualItemType_VirtualItemGridFightGameplayExp,
+        VirtualItemType::VirtualItemType_VirtualItemGridFightFreeRefreshTimes,
         VirtualItemType::VirtualItemType_VirtualItemFiveDimMoney,
         VirtualItemType::VirtualItemType_VirtualItemChimeraDuelMasterMoney,
         VirtualItemType::VirtualItemType_VirtualItemCakeRaceCoin,
         VirtualItemType::VirtualItemType_VirtualItemCakeRaceScore,
+        VirtualItemType::JEOPNAHLJHA_JCFALCCMGCB,
+        VirtualItemType::LPJJPDCHCHO,
+        VirtualItemType::IIACNGBCOLB,
+        VirtualItemType::VirtualItemType_VirtualItemMonthCard,
+        VirtualItemType::VirtualItemType_VirtualItemBpNormal,
+        VirtualItemType::VirtualItemType_VirtualItemBpDeluxe,
+        VirtualItemType::VirtualItemType_VirtualItemBpUpgrade,
     ];
 }
 
@@ -428,52 +458,58 @@ impl ::protobuf::EnumFull for VirtualItemType {
             VirtualItemType::VirtualItemType_VirtualTrainpartyBuildingFunds => 20,
             VirtualItemType::VirtualItemType_VirtualTrainpartyAreaUnlockCoin => 21,
             VirtualItemType::VirtualItemType_VirtualTrainpartyMobility => 22,
-            VirtualItemType::VirtualItemType_VirtualItemWarriorExp => 23,
-            VirtualItemType::VirtualItemType_VirtualItemRogueExp => 24,
-            VirtualItemType::VirtualItemType_VirtualItemMageExp => 25,
-            VirtualItemType::VirtualItemType_VirtualItemShamanExp => 26,
-            VirtualItemType::VirtualItemType_VirtualItemWarlockExp => 27,
-            VirtualItemType::VirtualItemType_VirtualItemKnightExp => 28,
-            VirtualItemType::VirtualItemType_VirtualItemPriestExp => 29,
-            VirtualItemType::VirtualItemType_VirtualItemPunkLordPoint => 30,
-            VirtualItemType::VirtualItemType_VirtualItemGameplayCounterMonsterSneakVision => 31,
-            VirtualItemType::VirtualItemType_VirtualItemGameplayCounterWolfBroBullet => 32,
-            VirtualItemType::VirtualItemType_VirtualItemAlleyFunds => 33,
-            VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon => 34,
-            VirtualItemType::VirtualItemType_VirtualItemMonthCard => 35,
-            VirtualItemType::VirtualItemType_VirtualItemBpNormal => 36,
-            VirtualItemType::VirtualItemType_VirtualItemBpDeluxe => 37,
-            VirtualItemType::VirtualItemType_VirtualItemBpUpgrade => 38,
-            VirtualItemType::VirtualItemType_VirtualItemHeliobusFans => 39,
-            VirtualItemType::VirtualItemType_VirtualItemSpaceZooHybridItem => 40,
-            VirtualItemType::VirtualItemType_VirtualItemSpaceZooExpPoint => 41,
+            VirtualItemType::JEOPNAHLJHA_BJDFDGMJNLH => 23,
+            VirtualItemType::JEOPNAHLJHA_MHGLEGIFEOB => 24,
+            VirtualItemType::DBOGIDJCDOA => 25,
+            VirtualItemType::VirtualItemType_VirtualItemWarriorExp => 26,
+            VirtualItemType::VirtualItemType_VirtualItemRogueExp => 27,
+            VirtualItemType::VirtualItemType_VirtualItemMageExp => 28,
+            VirtualItemType::VirtualItemType_VirtualItemShamanExp => 29,
+            VirtualItemType::VirtualItemType_VirtualItemWarlockExp => 30,
+            VirtualItemType::VirtualItemType_VirtualItemKnightExp => 31,
+            VirtualItemType::VirtualItemType_VirtualItemPriestExp => 32,
+            VirtualItemType::VirtualItemType_VirtualItemPunkLordPoint => 33,
+            VirtualItemType::VirtualItemType_VirtualItemGameplayCounterMonsterSneakVision => 34,
+            VirtualItemType::VirtualItemType_VirtualItemGameplayCounterWolfBroBullet => 35,
+            VirtualItemType::VirtualItemType_VirtualItemAlleyFunds => 36,
+            VirtualItemType::VirtualItemType_VirtualItemHeliobusFans => 37,
+            VirtualItemType::VirtualItemType_VirtualItemSpaceZooHybridItem => 38,
+            VirtualItemType::VirtualItemType_VirtualItemSpaceZooExpPoint => 39,
+            VirtualItemType::VirtualItemType_VirtualItemDrinkMakerTip => 40,
+            VirtualItemType::VirtualItemType_VirtualItemRoguePumanCoupon => 41,
             VirtualItemType::VirtualItemType_VirtualItemRogueNousTalentCoin => 42,
-            VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin => 43,
-            VirtualItemType::VirtualItemType_VirtualItemDrinkMakerTip => 44,
-            VirtualItemType::VirtualItemType_VirtualItemMonopolyDice => 45,
-            VirtualItemType::VirtualItemType_VirtualItemMonopolyCoin => 46,
-            VirtualItemType::VirtualItemType_VirtualItemMonopolyCheatdice => 47,
-            VirtualItemType::VirtualItemType_VirtualItemMonopolyReroll => 48,
-            VirtualItemType::VirtualItemType_VirtualItemRogueTournPermanentTalentCoin => 49,
-            VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoin => 50,
-            VirtualItemType::VirtualItemType_VirtualItemRogueTournExp => 51,
+            VirtualItemType::VirtualItemType_VirtualItemMonopolyDice => 43,
+            VirtualItemType::VirtualItemType_VirtualItemMonopolyCoin => 44,
+            VirtualItemType::VirtualItemType_VirtualItemMonopolyCheatdice => 45,
+            VirtualItemType::VirtualItemType_VirtualItemMonopolyReroll => 46,
+            VirtualItemType::VirtualItemType_VirtualItemRogueTournPermanentTalentCoin => 47,
+            VirtualItemType::VirtualItemType_VirtualItemEvolveBuildCoin => 48,
+            VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoin => 49,
+            VirtualItemType::VirtualItemType_VirtualItemRogueTournExp => 50,
+            VirtualItemType::VirtualItemType_VirtualItemSwordTrainingSkillPoint => 51,
             VirtualItemType::VirtualItemType_VirtualItemMatchthreeCoin => 52,
-            VirtualItemType::VirtualItemType_VirtualItemSwordTrainingSkillPoint => 53,
-            VirtualItemType::VirtualItemType_VirtualItemFightFestCoin => 54,
-            VirtualItemType::VirtualItemType_VirtualItemRogueMagicTalentCoin => 55,
-            VirtualItemType::VirtualItemType_VirtualItemEvolveBuildScCoin => 56,
-            VirtualItemType::VirtualItemType_VirtualItemEvolveBuildRewardExp => 57,
-            VirtualItemType::VirtualItemType_VirtualItemMatchthreeV2Coin => 58,
-            VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3 => 59,
-            VirtualItemType::H_d0826558 => 60,
-            VirtualItemType::H_b693c8c9 => 61,
-            VirtualItemType::H_6c2418ba => 62,
-            VirtualItemType::H_f74780a7 => 63,
-            VirtualItemType::H_8a02c794 => 64,
-            VirtualItemType::VirtualItemType_VirtualItemFiveDimMoney => 65,
-            VirtualItemType::VirtualItemType_VirtualItemChimeraDuelMasterMoney => 66,
-            VirtualItemType::VirtualItemType_VirtualItemCakeRaceCoin => 67,
-            VirtualItemType::VirtualItemType_VirtualItemCakeRaceScore => 68,
+            VirtualItemType::VirtualItemType_VirtualItemFightFestCoin => 53,
+            VirtualItemType::VirtualItemType_VirtualItemRogueMagicTalentCoin => 54,
+            VirtualItemType::VirtualItemType_VirtualItemEvolveBuildScCoin => 55,
+            VirtualItemType::VirtualItemType_VirtualItemEvolveBuildRewardExp => 56,
+            VirtualItemType::VirtualItemType_VirtualItemMatchthreeV2Coin => 57,
+            VirtualItemType::VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3 => 58,
+            VirtualItemType::VirtualItemType_VirtualItemGridFightCoin => 59,
+            VirtualItemType::VirtualItemType_VirtualItemGridFightTalentCoin => 60,
+            VirtualItemType::VirtualItemType_VirtualItemGridFightSeasonExp => 61,
+            VirtualItemType::VirtualItemType_VirtualItemGridFightGameplayExp => 62,
+            VirtualItemType::VirtualItemType_VirtualItemGridFightFreeRefreshTimes => 63,
+            VirtualItemType::VirtualItemType_VirtualItemFiveDimMoney => 64,
+            VirtualItemType::VirtualItemType_VirtualItemChimeraDuelMasterMoney => 65,
+            VirtualItemType::VirtualItemType_VirtualItemCakeRaceCoin => 66,
+            VirtualItemType::VirtualItemType_VirtualItemCakeRaceScore => 67,
+            VirtualItemType::JEOPNAHLJHA_JCFALCCMGCB => 68,
+            VirtualItemType::LPJJPDCHCHO => 69,
+            VirtualItemType::IIACNGBCOLB => 70,
+            VirtualItemType::VirtualItemType_VirtualItemMonthCard => 71,
+            VirtualItemType::VirtualItemType_VirtualItemBpNormal => 72,
+            VirtualItemType::VirtualItemType_VirtualItemBpDeluxe => 73,
+            VirtualItemType::VirtualItemType_VirtualItemBpUpgrade => 74,
         };
         Self::enum_descriptor().value_by_index(index)
     }
@@ -492,7 +528,7 @@ impl VirtualItemType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x15VirtualItemType.proto*\xe5\x18\n\x0fVirtualItemType\x12#\n\x1fVirt\
+    \n\x15VirtualItemType.proto*\xa9\x1b\n\x0fVirtualItemType\x12#\n\x1fVirt\
     ualItemType_VirtualItemNone\x10\0\x12$\n\x20VirtualItemType_VirtualItemH\
     coin\x10\x01\x12$\n\x20VirtualItemType_VirtualItemScoin\x10\x02\x12$\n\
     \x20VirtualItemType_VirtualItemMcoin\x10\x03\x12&\n\"VirtualItemType_Vir\
@@ -510,47 +546,53 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     *\n&VirtualItemType_VirtualItemMuseumFunds\x105\x122\n.VirtualItemType_V\
     irtualTrainpartyBuildingFunds\x106\x123\n/VirtualItemType_VirtualTrainpa\
     rtyAreaUnlockCoin\x107\x12-\n)VirtualItemType_VirtualTrainpartyMobility\
-    \x108\x12*\n%VirtualItemType_VirtualItemWarriorExp\x10\xbe\x01\x12(\n#Vi\
-    rtualItemType_VirtualItemRogueExp\x10\xbf\x01\x12'\n\"VirtualItemType_Vi\
-    rtualItemMageExp\x10\xc0\x01\x12)\n$VirtualItemType_VirtualItemShamanExp\
-    \x10\xc1\x01\x12*\n%VirtualItemType_VirtualItemWarlockExp\x10\xc2\x01\
-    \x12)\n$VirtualItemType_VirtualItemKnightExp\x10\xc3\x01\x12)\n$VirtualI\
-    temType_VirtualItemPriestExp\x10\xc4\x01\x12.\n(VirtualItemType_VirtualI\
-    temPunkLordPoint\x10\xa0\x8d\x06\x12B\n<VirtualItemType_VirtualItemGamep\
-    layCounterMonsterSneakVision\x10\xc1\x8b\x11\x12=\n7VirtualItemType_Virt\
-    ualItemGameplayCounterWolfBroBullet\x10\xc2\x8b\x11\x12+\n%VirtualItemTy\
-    pe_VirtualItemAlleyFunds\x10\xa9\x93\x11\x121\n+VirtualItemType_VirtualI\
-    temRoguePumanCoupon\x10\xb4\x93\x11\x12*\n$VirtualItemType_VirtualItemMo\
-    nthCard\x10\xc5\xa8\x12\x12)\n#VirtualItemType_VirtualItemBpNormal\x10\
-    \xc6\xa8\x12\x12)\n#VirtualItemType_VirtualItemBpDeluxe\x10\xc7\xa8\x12\
-    \x12*\n$VirtualItemType_VirtualItemBpUpgrade\x10\xc8\xa8\x12\x12-\n'Virt\
-    ualItemType_VirtualItemHeliobusFans\x10\xaa\x93\x11\x123\n-VirtualItemTy\
-    pe_VirtualItemSpaceZooHybridItem\x10\xab\x93\x11\x121\n+VirtualItemType_\
-    VirtualItemSpaceZooExpPoint\x10\xac\x93\x11\x124\n.VirtualItemType_Virtu\
-    alItemRogueNousTalentCoin\x10\xb5\x93\x11\x120\n*VirtualItemType_Virtual\
-    ItemEvolveBuildCoin\x10\xbb\x93\x11\x12.\n(VirtualItemType_VirtualItemDr\
-    inkMakerTip\x10\xad\x93\x11\x12-\n'VirtualItemType_VirtualItemMonopolyDi\
-    ce\x10\xb6\x93\x11\x12-\n'VirtualItemType_VirtualItemMonopolyCoin\x10\
-    \xb7\x93\x11\x122\n,VirtualItemType_VirtualItemMonopolyCheatdice\x10\xb8\
-    \x93\x11\x12/\n)VirtualItemType_VirtualItemMonopolyReroll\x10\xb9\x93\
-    \x11\x12>\n8VirtualItemType_VirtualItemRogueTournPermanentTalentCoin\x10\
-    \xba\x93\x11\x12;\n5VirtualItemType_VirtualItemRogueTournSeasonTalentCoi\
-    n\x10\xbc\x93\x11\x12.\n(VirtualItemType_VirtualItemRogueTournExp\x10\
-    \xbe\x93\x11\x12/\n)VirtualItemType_VirtualItemMatchthreeCoin\x10\xc0\
-    \x93\x11\x128\n2VirtualItemType_VirtualItemSwordTrainingSkillPoint\x10\
-    \xbf\x93\x11\x12.\n(VirtualItemType_VirtualItemFightFestCoin\x10\xc1\x93\
-    \x11\x125\n/VirtualItemType_VirtualItemRogueMagicTalentCoin\x10\xc2\x93\
-    \x11\x122\n,VirtualItemType_VirtualItemEvolveBuildScCoin\x10\xc3\x93\x11\
-    \x125\n/VirtualItemType_VirtualItemEvolveBuildRewardExp\x10\xc4\x93\x11\
-    \x121\n+VirtualItemType_VirtualItemMatchthreeV2Coin\x10\xc5\x93\x11\x12=\
-    \n7VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3\x10\xc6\x93\
-    \x11\x12\x10\n\nH_d0826558\x10\xc7\x93\x11\x12\x10\n\nH_b693c8c9\x10\xc8\
-    \x93\x11\x12\x10\n\nH_6c2418ba\x10\xc9\x93\x11\x12\x10\n\nH_f74780a7\x10\
-    \xca\x93\x11\x12\x10\n\nH_8a02c794\x10\xcb\x93\x11\x12-\n'VirtualItemTyp\
-    e_VirtualItemFiveDimMoney\x10\xcc\x93\x11\x127\n1VirtualItemType_Virtual\
-    ItemChimeraDuelMasterMoney\x10\xcd\x93\x11\x12-\n'VirtualItemType_Virtua\
-    lItemCakeRaceCoin\x10\xce\x93\x11\x12.\n(VirtualItemType_VirtualItemCake\
-    RaceScore\x10\xcf\x93\x11b\x06proto3\
+    \x108\x12\x1b\n\x17JEOPNAHLJHA_BJDFDGMJNLH\x10=\x12\x1b\n\x17JEOPNAHLJHA\
+    _MHGLEGIFEOB\x10>\x12\x0f\n\x0bDBOGIDJCDOA\x10G\x12*\n%VirtualItemType_V\
+    irtualItemWarriorExp\x10\xbe\x01\x12(\n#VirtualItemType_VirtualItemRogue\
+    Exp\x10\xbf\x01\x12'\n\"VirtualItemType_VirtualItemMageExp\x10\xc0\x01\
+    \x12)\n$VirtualItemType_VirtualItemShamanExp\x10\xc1\x01\x12*\n%VirtualI\
+    temType_VirtualItemWarlockExp\x10\xc2\x01\x12)\n$VirtualItemType_Virtual\
+    ItemKnightExp\x10\xc3\x01\x12)\n$VirtualItemType_VirtualItemPriestExp\
+    \x10\xc4\x01\x12.\n(VirtualItemType_VirtualItemPunkLordPoint\x10\xa0\x8d\
+    \x06\x12B\n<VirtualItemType_VirtualItemGameplayCounterMonsterSneakVision\
+    \x10\xc1\x8b\x11\x12=\n7VirtualItemType_VirtualItemGameplayCounterWolfBr\
+    oBullet\x10\xc2\x8b\x11\x12+\n%VirtualItemType_VirtualItemAlleyFunds\x10\
+    \xa9\x93\x11\x12-\n'VirtualItemType_VirtualItemHeliobusFans\x10\xaa\x93\
+    \x11\x123\n-VirtualItemType_VirtualItemSpaceZooHybridItem\x10\xab\x93\
+    \x11\x121\n+VirtualItemType_VirtualItemSpaceZooExpPoint\x10\xac\x93\x11\
+    \x12.\n(VirtualItemType_VirtualItemDrinkMakerTip\x10\xad\x93\x11\x121\n+\
+    VirtualItemType_VirtualItemRoguePumanCoupon\x10\xb4\x93\x11\x124\n.Virtu\
+    alItemType_VirtualItemRogueNousTalentCoin\x10\xb5\x93\x11\x12-\n'Virtual\
+    ItemType_VirtualItemMonopolyDice\x10\xb6\x93\x11\x12-\n'VirtualItemType_\
+    VirtualItemMonopolyCoin\x10\xb7\x93\x11\x122\n,VirtualItemType_VirtualIt\
+    emMonopolyCheatdice\x10\xb8\x93\x11\x12/\n)VirtualItemType_VirtualItemMo\
+    nopolyReroll\x10\xb9\x93\x11\x12>\n8VirtualItemType_VirtualItemRogueTour\
+    nPermanentTalentCoin\x10\xba\x93\x11\x120\n*VirtualItemType_VirtualItemE\
+    volveBuildCoin\x10\xbb\x93\x11\x12;\n5VirtualItemType_VirtualItemRogueTo\
+    urnSeasonTalentCoin\x10\xbc\x93\x11\x12.\n(VirtualItemType_VirtualItemRo\
+    gueTournExp\x10\xbe\x93\x11\x128\n2VirtualItemType_VirtualItemSwordTrain\
+    ingSkillPoint\x10\xbf\x93\x11\x12/\n)VirtualItemType_VirtualItemMatchthr\
+    eeCoin\x10\xc0\x93\x11\x12.\n(VirtualItemType_VirtualItemFightFestCoin\
+    \x10\xc1\x93\x11\x125\n/VirtualItemType_VirtualItemRogueMagicTalentCoin\
+    \x10\xc2\x93\x11\x122\n,VirtualItemType_VirtualItemEvolveBuildScCoin\x10\
+    \xc3\x93\x11\x125\n/VirtualItemType_VirtualItemEvolveBuildRewardExp\x10\
+    \xc4\x93\x11\x121\n+VirtualItemType_VirtualItemMatchthreeV2Coin\x10\xc5\
+    \x93\x11\x12=\n7VirtualItemType_VirtualItemRogueTournSeasonTalentCoinS3\
+    \x10\xc6\x93\x11\x12.\n(VirtualItemType_VirtualItemGridFightCoin\x10\xc7\
+    \x93\x11\x124\n.VirtualItemType_VirtualItemGridFightTalentCoin\x10\xc8\
+    \x93\x11\x123\n-VirtualItemType_VirtualItemGridFightSeasonExp\x10\xc9\
+    \x93\x11\x125\n/VirtualItemType_VirtualItemGridFightGameplayExp\x10\xca\
+    \x93\x11\x12:\n4VirtualItemType_VirtualItemGridFightFreeRefreshTimes\x10\
+    \xcb\x93\x11\x12-\n'VirtualItemType_VirtualItemFiveDimMoney\x10\xcc\x93\
+    \x11\x127\n1VirtualItemType_VirtualItemChimeraDuelMasterMoney\x10\xcd\
+    \x93\x11\x12-\n'VirtualItemType_VirtualItemCakeRaceCoin\x10\xce\x93\x11\
+    \x12.\n(VirtualItemType_VirtualItemCakeRaceScore\x10\xcf\x93\x11\x12\x1d\
+    \n\x17JEOPNAHLJHA_JCFALCCMGCB\x10\xd0\x93\x11\x12\x11\n\x0bLPJJPDCHCHO\
+    \x10\xd1\x93\x11\x12\x11\n\x0bIIACNGBCOLB\x10\xd2\x93\x11\x12*\n$Virtual\
+    ItemType_VirtualItemMonthCard\x10\xc5\xa8\x12\x12)\n#VirtualItemType_Vir\
+    tualItemBpNormal\x10\xc6\xa8\x12\x12)\n#VirtualItemType_VirtualItemBpDel\
+    uxe\x10\xc7\xa8\x12\x12*\n$VirtualItemType_VirtualItemBpUpgrade\x10\xc8\
+    \xa8\x12b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

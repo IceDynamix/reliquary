@@ -30,8 +30,8 @@ pub struct KNOLJDOPBDG {
     // message fields
     // @@protoc_insertion_point(field:KNOLJDOPBDG.GFKAFIFMHNF)
     pub GFKAFIFMHNF: ::std::vec::Vec<super::AKMCODLAEKI::AKMCODLAEKI>,
-    // @@protoc_insertion_point(field:KNOLJDOPBDG.GHNJCLNKGHH)
-    pub GHNJCLNKGHH: ::protobuf::EnumOrUnknown<super::MMFOGJPOHGJ::MMFOGJPOHGJ>,
+    // @@protoc_insertion_point(field:KNOLJDOPBDG.owner_type)
+    pub owner_type: ::protobuf::EnumOrUnknown<super::MMFOGJPOHGJ::MMFOGJPOHGJ>,
     // @@protoc_insertion_point(field:KNOLJDOPBDG.GAHFPGCPAJA)
     pub GAHFPGCPAJA: u64,
     // special fields
@@ -59,9 +59,9 @@ impl KNOLJDOPBDG {
             |m: &mut KNOLJDOPBDG| { &mut m.GFKAFIFMHNF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GHNJCLNKGHH",
-            |m: &KNOLJDOPBDG| { &m.GHNJCLNKGHH },
-            |m: &mut KNOLJDOPBDG| { &mut m.GHNJCLNKGHH },
+            "owner_type",
+            |m: &KNOLJDOPBDG| { &m.owner_type },
+            |m: &mut KNOLJDOPBDG| { &mut m.owner_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GAHFPGCPAJA",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for KNOLJDOPBDG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                10 => {
                     self.GFKAFIFMHNF.push(is.read_message()?);
                 },
-                40 => {
-                    self.GHNJCLNKGHH = is.read_enum_or_unknown()?;
+                32 => {
+                    self.owner_type = is.read_enum_or_unknown()?;
                 },
-                72 => {
+                64 => {
                     self.GAHFPGCPAJA = is.read_uint64()?;
                 },
                 tag => {
@@ -111,11 +111,11 @@ impl ::protobuf::Message for KNOLJDOPBDG {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.GHNJCLNKGHH != ::protobuf::EnumOrUnknown::new(super::MMFOGJPOHGJ::MMFOGJPOHGJ::MMFOGJPOHGJ_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(5, self.GHNJCLNKGHH.value());
+        if self.owner_type != ::protobuf::EnumOrUnknown::new(super::MMFOGJPOHGJ::MMFOGJPOHGJ::MMFOGJPOHGJ_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(4, self.owner_type.value());
         }
         if self.GAHFPGCPAJA != 0 {
-            my_size += ::protobuf::rt::uint64_size(9, self.GAHFPGCPAJA);
+            my_size += ::protobuf::rt::uint64_size(8, self.GAHFPGCPAJA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for KNOLJDOPBDG {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.GFKAFIFMHNF {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
-        if self.GHNJCLNKGHH != ::protobuf::EnumOrUnknown::new(super::MMFOGJPOHGJ::MMFOGJPOHGJ::MMFOGJPOHGJ_NLCDGIPGFDJ) {
-            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.GHNJCLNKGHH))?;
+        if self.owner_type != ::protobuf::EnumOrUnknown::new(super::MMFOGJPOHGJ::MMFOGJPOHGJ::MMFOGJPOHGJ_NLCDGIPGFDJ) {
+            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.owner_type))?;
         }
         if self.GAHFPGCPAJA != 0 {
-            os.write_uint64(9, self.GAHFPGCPAJA)?;
+            os.write_uint64(8, self.GAHFPGCPAJA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,7 +150,7 @@ impl ::protobuf::Message for KNOLJDOPBDG {
 
     fn clear(&mut self) {
         self.GFKAFIFMHNF.clear();
-        self.GHNJCLNKGHH = ::protobuf::EnumOrUnknown::new(super::MMFOGJPOHGJ::MMFOGJPOHGJ::MMFOGJPOHGJ_NLCDGIPGFDJ);
+        self.owner_type = ::protobuf::EnumOrUnknown::new(super::MMFOGJPOHGJ::MMFOGJPOHGJ::MMFOGJPOHGJ_NLCDGIPGFDJ);
         self.GAHFPGCPAJA = 0;
         self.special_fields.clear();
     }
@@ -158,7 +158,7 @@ impl ::protobuf::Message for KNOLJDOPBDG {
     fn default_instance() -> &'static KNOLJDOPBDG {
         static instance: KNOLJDOPBDG = KNOLJDOPBDG {
             GFKAFIFMHNF: ::std::vec::Vec::new(),
-            GHNJCLNKGHH: ::protobuf::EnumOrUnknown::from_i32(0),
+            owner_type: ::protobuf::EnumOrUnknown::from_i32(0),
             GAHFPGCPAJA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -185,10 +185,10 @@ impl ::protobuf::reflect::ProtobufValue for KNOLJDOPBDG {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KNOLJDOPBDG.proto\x1a\x11AKMCODLAEKI.proto\x1a\x11MMFOGJPOHGJ.prot\
-    o\"\x8f\x01\n\x0bKNOLJDOPBDG\x12.\n\x0bGFKAFIFMHNF\x18\x03\x20\x03(\x0b2\
-    \x0c.AKMCODLAEKIR\x0bGFKAFIFMHNF\x12.\n\x0bGHNJCLNKGHH\x18\x05\x20\x01(\
-    \x0e2\x0c.MMFOGJPOHGJR\x0bGHNJCLNKGHH\x12\x20\n\x0bGAHFPGCPAJA\x18\t\x20\
-    \x01(\x04R\x0bGAHFPGCPAJAb\x06proto3\
+    o\"\x8c\x01\n\x0bKNOLJDOPBDG\x12.\n\x0bGFKAFIFMHNF\x18\x01\x20\x03(\x0b2\
+    \x0c.AKMCODLAEKIR\x0bGFKAFIFMHNF\x12+\n\nowner_type\x18\x04\x20\x01(\x0e\
+    2\x0c.MMFOGJPOHGJR\townerType\x12\x20\n\x0bGAHFPGCPAJA\x18\x08\x20\x01(\
+    \x04R\x0bGAHFPGCPAJAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

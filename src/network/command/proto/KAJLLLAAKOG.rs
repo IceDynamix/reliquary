@@ -85,7 +85,7 @@ impl ::protobuf::Message for KAJLLLAAKOG {
                 48 => {
                     self.CJBINCOKFPO.push(is.read_uint32()?);
                 },
-                58 => {
+                106 => {
                     self.BFNINELCBCN.push(is.read_message()?);
                 },
                 tag => {
@@ -113,7 +113,7 @@ impl ::protobuf::Message for KAJLLLAAKOG {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         os.write_repeated_packed_uint32(6, &self.CJBINCOKFPO)?;
         for v in &self.BFNINELCBCN {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for KAJLLLAAKOG {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KAJLLLAAKOG.proto\x1a\x11AGPKFBLGDIH.proto\"_\n\x0bKAJLLLAAKOG\x12\
     \x20\n\x0bCJBINCOKFPO\x18\x06\x20\x03(\rR\x0bCJBINCOKFPO\x12.\n\x0bBFNIN\
-    ELCBCN\x18\x07\x20\x03(\x0b2\x0c.AGPKFBLGDIHR\x0bBFNINELCBCNb\x06proto3\
+    ELCBCN\x18\r\x20\x03(\x0b2\x0c.AGPKFBLGDIHR\x0bBFNINELCBCNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

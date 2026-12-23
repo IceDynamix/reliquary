@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LogisticsGameScRsp {
     // message fields
+    // @@protoc_insertion_point(field:LogisticsGameScRsp.event_id)
+    pub event_id: u32,
     // @@protoc_insertion_point(field:LogisticsGameScRsp.ALOOPKCJFEA)
     pub ALOOPKCJFEA: ::std::vec::Vec<super::BOLCGIOGIBP::BOLCGIOGIBP>,
     // @@protoc_insertion_point(field:LogisticsGameScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:LogisticsGameScRsp.event_id)
-    pub event_id: u32,
     // @@protoc_insertion_point(field:LogisticsGameScRsp.CNCJKGEDEII)
     pub CNCJKGEDEII: bool,
     // special fields
@@ -55,6 +55,11 @@ impl LogisticsGameScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "event_id",
+            |m: &LogisticsGameScRsp| { &m.event_id },
+            |m: &mut LogisticsGameScRsp| { &mut m.event_id },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "ALOOPKCJFEA",
             |m: &LogisticsGameScRsp| { &m.ALOOPKCJFEA },
@@ -64,11 +69,6 @@ impl LogisticsGameScRsp {
             "retcode",
             |m: &LogisticsGameScRsp| { &m.retcode },
             |m: &mut LogisticsGameScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "event_id",
-            |m: &LogisticsGameScRsp| { &m.event_id },
-            |m: &mut LogisticsGameScRsp| { &mut m.event_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CNCJKGEDEII",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for LogisticsGameScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    self.ALOOPKCJFEA.push(is.read_message()?);
-                },
-                40 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                64 => {
+                48 => {
                     self.event_id = is.read_uint32()?;
                 },
-                104 => {
+                90 => {
+                    self.ALOOPKCJFEA.push(is.read_message()?);
+                },
+                96 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                120 => {
                     self.CNCJKGEDEII = is.read_bool()?;
                 },
                 tag => {
@@ -117,15 +117,15 @@ impl ::protobuf::Message for LogisticsGameScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.event_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.event_id);
+        }
         for value in &self.ALOOPKCJFEA {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
-        }
-        if self.event_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.event_id);
+            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
         }
         if self.CNCJKGEDEII != false {
             my_size += 1 + 1;
@@ -136,17 +136,17 @@ impl ::protobuf::Message for LogisticsGameScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.event_id != 0 {
+            os.write_uint32(6, self.event_id)?;
+        }
         for v in &self.ALOOPKCJFEA {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         };
         if self.retcode != 0 {
-            os.write_uint32(5, self.retcode)?;
-        }
-        if self.event_id != 0 {
-            os.write_uint32(8, self.event_id)?;
+            os.write_uint32(12, self.retcode)?;
         }
         if self.CNCJKGEDEII != false {
-            os.write_bool(13, self.CNCJKGEDEII)?;
+            os.write_bool(15, self.CNCJKGEDEII)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for LogisticsGameScRsp {
     }
 
     fn clear(&mut self) {
+        self.event_id = 0;
         self.ALOOPKCJFEA.clear();
         self.retcode = 0;
-        self.event_id = 0;
         self.CNCJKGEDEII = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LogisticsGameScRsp {
         static instance: LogisticsGameScRsp = LogisticsGameScRsp {
+            event_id: 0,
             ALOOPKCJFEA: ::std::vec::Vec::new(),
             retcode: 0,
-            event_id: 0,
             CNCJKGEDEII: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for LogisticsGameScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x18LogisticsGameScRsp.proto\x1a\x11BOLCGIOGIBP.proto\"\x9b\x01\n\x12L\
-    ogisticsGameScRsp\x12.\n\x0bALOOPKCJFEA\x18\x03\x20\x03(\x0b2\x0c.BOLCGI\
-    OGIBPR\x0bALOOPKCJFEA\x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcod\
-    e\x12\x19\n\x08event_id\x18\x08\x20\x01(\rR\x07eventId\x12\x20\n\x0bCNCJ\
-    KGEDEII\x18\r\x20\x01(\x08R\x0bCNCJKGEDEIIb\x06proto3\
+    ogisticsGameScRsp\x12\x19\n\x08event_id\x18\x06\x20\x01(\rR\x07eventId\
+    \x12.\n\x0bALOOPKCJFEA\x18\x0b\x20\x03(\x0b2\x0c.BOLCGIOGIBPR\x0bALOOPKC\
+    JFEA\x12\x18\n\x07retcode\x18\x0c\x20\x01(\rR\x07retcode\x12\x20\n\x0bCN\
+    CJKGEDEII\x18\x0f\x20\x01(\x08R\x0bCNCJKGEDEIIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

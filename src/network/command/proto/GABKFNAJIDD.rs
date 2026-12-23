@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GABKFNAJIDD {
     // message fields
+    // @@protoc_insertion_point(field:GABKFNAJIDD.BNCALAMGIOC)
+    pub BNCALAMGIOC: i64,
     // @@protoc_insertion_point(field:GABKFNAJIDD.name)
     pub name: ::std::string::String,
     // @@protoc_insertion_point(field:GABKFNAJIDD.NPHAJEKCBKF)
     pub NPHAJEKCBKF: u32,
-    // @@protoc_insertion_point(field:GABKFNAJIDD.MJPKBIGCFOM)
-    pub MJPKBIGCFOM: ::protobuf::MessageField<super::KJDLIPEIAAK::KJDLIPEIAAK>,
     // @@protoc_insertion_point(field:GABKFNAJIDD.is_marked)
     pub is_marked: bool,
-    // @@protoc_insertion_point(field:GABKFNAJIDD.LJKNDCIOOCG)
-    pub LJKNDCIOOCG: ::protobuf::MessageField<super::BNAILMNNGIF::BNAILMNNGIF>,
     // @@protoc_insertion_point(field:GABKFNAJIDD.GFEENEDNJGF)
     pub GFEENEDNJGF: u32,
-    // @@protoc_insertion_point(field:GABKFNAJIDD.BNCALAMGIOC)
-    pub BNCALAMGIOC: i64,
+    // @@protoc_insertion_point(field:GABKFNAJIDD.icon)
+    pub icon: ::protobuf::MessageField<super::KJDLIPEIAAK::KJDLIPEIAAK>,
+    // @@protoc_insertion_point(field:GABKFNAJIDD.settings)
+    pub settings: ::protobuf::MessageField<super::BNAILMNNGIF::BNAILMNNGIF>,
     // special fields
     // @@protoc_insertion_point(special_field:GABKFNAJIDD.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -62,6 +62,11 @@ impl GABKFNAJIDD {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BNCALAMGIOC",
+            |m: &GABKFNAJIDD| { &m.BNCALAMGIOC },
+            |m: &mut GABKFNAJIDD| { &mut m.BNCALAMGIOC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "name",
             |m: &GABKFNAJIDD| { &m.name },
             |m: &mut GABKFNAJIDD| { &mut m.name },
@@ -71,30 +76,25 @@ impl GABKFNAJIDD {
             |m: &GABKFNAJIDD| { &m.NPHAJEKCBKF },
             |m: &mut GABKFNAJIDD| { &mut m.NPHAJEKCBKF },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KJDLIPEIAAK::KJDLIPEIAAK>(
-            "MJPKBIGCFOM",
-            |m: &GABKFNAJIDD| { &m.MJPKBIGCFOM },
-            |m: &mut GABKFNAJIDD| { &mut m.MJPKBIGCFOM },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "is_marked",
             |m: &GABKFNAJIDD| { &m.is_marked },
             |m: &mut GABKFNAJIDD| { &mut m.is_marked },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BNAILMNNGIF::BNAILMNNGIF>(
-            "LJKNDCIOOCG",
-            |m: &GABKFNAJIDD| { &m.LJKNDCIOOCG },
-            |m: &mut GABKFNAJIDD| { &mut m.LJKNDCIOOCG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GFEENEDNJGF",
             |m: &GABKFNAJIDD| { &m.GFEENEDNJGF },
             |m: &mut GABKFNAJIDD| { &mut m.GFEENEDNJGF },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BNCALAMGIOC",
-            |m: &GABKFNAJIDD| { &m.BNCALAMGIOC },
-            |m: &mut GABKFNAJIDD| { &mut m.BNCALAMGIOC },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KJDLIPEIAAK::KJDLIPEIAAK>(
+            "icon",
+            |m: &GABKFNAJIDD| { &m.icon },
+            |m: &mut GABKFNAJIDD| { &mut m.icon },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BNAILMNNGIF::BNAILMNNGIF>(
+            "settings",
+            |m: &GABKFNAJIDD| { &m.settings },
+            |m: &mut GABKFNAJIDD| { &mut m.settings },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GABKFNAJIDD>(
             "GABKFNAJIDD",
@@ -114,26 +114,26 @@ impl ::protobuf::Message for GABKFNAJIDD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                8 => {
+                    self.BNCALAMGIOC = is.read_int64()?;
+                },
+                18 => {
                     self.name = is.read_string()?;
                 },
-                16 => {
+                48 => {
                     self.NPHAJEKCBKF = is.read_uint32()?;
                 },
-                50 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MJPKBIGCFOM)?;
-                },
-                80 => {
+                56 => {
                     self.is_marked = is.read_bool()?;
                 },
-                90 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LJKNDCIOOCG)?;
-                },
-                96 => {
+                80 => {
                     self.GFEENEDNJGF = is.read_uint32()?;
                 },
-                120 => {
-                    self.BNCALAMGIOC = is.read_int64()?;
+                90 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.icon)?;
+                },
+                122 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.settings)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -147,28 +147,28 @@ impl ::protobuf::Message for GABKFNAJIDD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.BNCALAMGIOC != 0 {
+            my_size += ::protobuf::rt::int64_size(1, self.BNCALAMGIOC);
+        }
         if !self.name.is_empty() {
-            my_size += ::protobuf::rt::string_size(1, &self.name);
+            my_size += ::protobuf::rt::string_size(2, &self.name);
         }
         if self.NPHAJEKCBKF != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.NPHAJEKCBKF);
-        }
-        if let Some(v) = self.MJPKBIGCFOM.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+            my_size += ::protobuf::rt::uint32_size(6, self.NPHAJEKCBKF);
         }
         if self.is_marked != false {
             my_size += 1 + 1;
         }
-        if let Some(v) = self.LJKNDCIOOCG.as_ref() {
+        if self.GFEENEDNJGF != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.GFEENEDNJGF);
+        }
+        if let Some(v) = self.icon.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.GFEENEDNJGF != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.GFEENEDNJGF);
-        }
-        if self.BNCALAMGIOC != 0 {
-            my_size += ::protobuf::rt::int64_size(15, self.BNCALAMGIOC);
+        if let Some(v) = self.settings.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -176,26 +176,26 @@ impl ::protobuf::Message for GABKFNAJIDD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.BNCALAMGIOC != 0 {
+            os.write_int64(1, self.BNCALAMGIOC)?;
+        }
         if !self.name.is_empty() {
-            os.write_string(1, &self.name)?;
+            os.write_string(2, &self.name)?;
         }
         if self.NPHAJEKCBKF != 0 {
-            os.write_uint32(2, self.NPHAJEKCBKF)?;
-        }
-        if let Some(v) = self.MJPKBIGCFOM.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            os.write_uint32(6, self.NPHAJEKCBKF)?;
         }
         if self.is_marked != false {
-            os.write_bool(10, self.is_marked)?;
-        }
-        if let Some(v) = self.LJKNDCIOOCG.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            os.write_bool(7, self.is_marked)?;
         }
         if self.GFEENEDNJGF != 0 {
-            os.write_uint32(12, self.GFEENEDNJGF)?;
+            os.write_uint32(10, self.GFEENEDNJGF)?;
         }
-        if self.BNCALAMGIOC != 0 {
-            os.write_int64(15, self.BNCALAMGIOC)?;
+        if let Some(v) = self.icon.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+        }
+        if let Some(v) = self.settings.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -214,25 +214,25 @@ impl ::protobuf::Message for GABKFNAJIDD {
     }
 
     fn clear(&mut self) {
+        self.BNCALAMGIOC = 0;
         self.name.clear();
         self.NPHAJEKCBKF = 0;
-        self.MJPKBIGCFOM.clear();
         self.is_marked = false;
-        self.LJKNDCIOOCG.clear();
         self.GFEENEDNJGF = 0;
-        self.BNCALAMGIOC = 0;
+        self.icon.clear();
+        self.settings.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GABKFNAJIDD {
         static instance: GABKFNAJIDD = GABKFNAJIDD {
+            BNCALAMGIOC: 0,
             name: ::std::string::String::new(),
             NPHAJEKCBKF: 0,
-            MJPKBIGCFOM: ::protobuf::MessageField::none(),
             is_marked: false,
-            LJKNDCIOOCG: ::protobuf::MessageField::none(),
             GFEENEDNJGF: 0,
-            BNCALAMGIOC: 0,
+            icon: ::protobuf::MessageField::none(),
+            settings: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -258,13 +258,13 @@ impl ::protobuf::reflect::ProtobufValue for GABKFNAJIDD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GABKFNAJIDD.proto\x1a\x11BNAILMNNGIF.proto\x1a\x11KJDLIPEIAAK.prot\
-    o\"\x84\x02\n\x0bGABKFNAJIDD\x12\x12\n\x04name\x18\x01\x20\x01(\tR\x04na\
-    me\x12\x20\n\x0bNPHAJEKCBKF\x18\x02\x20\x01(\rR\x0bNPHAJEKCBKF\x12.\n\
-    \x0bMJPKBIGCFOM\x18\x06\x20\x01(\x0b2\x0c.KJDLIPEIAAKR\x0bMJPKBIGCFOM\
-    \x12\x1b\n\tis_marked\x18\n\x20\x01(\x08R\x08isMarked\x12.\n\x0bLJKNDCIO\
-    OCG\x18\x0b\x20\x01(\x0b2\x0c.BNAILMNNGIFR\x0bLJKNDCIOOCG\x12\x20\n\x0bG\
-    FEENEDNJGF\x18\x0c\x20\x01(\rR\x0bGFEENEDNJGF\x12\x20\n\x0bBNCALAMGIOC\
-    \x18\x0f\x20\x01(\x03R\x0bBNCALAMGIOCb\x06proto3\
+    o\"\xf0\x01\n\x0bGABKFNAJIDD\x12\x20\n\x0bBNCALAMGIOC\x18\x01\x20\x01(\
+    \x03R\x0bBNCALAMGIOC\x12\x12\n\x04name\x18\x02\x20\x01(\tR\x04name\x12\
+    \x20\n\x0bNPHAJEKCBKF\x18\x06\x20\x01(\rR\x0bNPHAJEKCBKF\x12\x1b\n\tis_m\
+    arked\x18\x07\x20\x01(\x08R\x08isMarked\x12\x20\n\x0bGFEENEDNJGF\x18\n\
+    \x20\x01(\rR\x0bGFEENEDNJGF\x12\x20\n\x04icon\x18\x0b\x20\x01(\x0b2\x0c.\
+    KJDLIPEIAAKR\x04icon\x12(\n\x08settings\x18\x0f\x20\x01(\x0b2\x0c.BNAILM\
+    NNGIFR\x08settingsb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

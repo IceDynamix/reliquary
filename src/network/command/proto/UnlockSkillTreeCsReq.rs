@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct UnlockSkillTreeCsReq {
     // message fields
-    // @@protoc_insertion_point(field:UnlockSkillTreeCsReq.level)
-    pub level: u32,
     // @@protoc_insertion_point(field:UnlockSkillTreeCsReq.point_id)
     pub point_id: u32,
+    // @@protoc_insertion_point(field:UnlockSkillTreeCsReq.level)
+    pub level: u32,
     // @@protoc_insertion_point(field:UnlockSkillTreeCsReq.item_list)
     pub item_list: ::std::vec::Vec<super::ItemCost::ItemCost>,
     // special fields
@@ -54,14 +54,14 @@ impl UnlockSkillTreeCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &UnlockSkillTreeCsReq| { &m.level },
-            |m: &mut UnlockSkillTreeCsReq| { &mut m.level },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "point_id",
             |m: &UnlockSkillTreeCsReq| { &m.point_id },
             |m: &mut UnlockSkillTreeCsReq| { &mut m.point_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "level",
+            |m: &UnlockSkillTreeCsReq| { &m.level },
+            |m: &mut UnlockSkillTreeCsReq| { &mut m.level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "item_list",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for UnlockSkillTreeCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.level = is.read_uint32()?;
-                },
-                72 => {
+                88 => {
                     self.point_id = is.read_uint32()?;
                 },
-                82 => {
+                104 => {
+                    self.level = is.read_uint32()?;
+                },
+                122 => {
                     self.item_list.push(is.read_message()?);
                 },
                 tag => {
@@ -107,11 +107,11 @@ impl ::protobuf::Message for UnlockSkillTreeCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.level);
-        }
         if self.point_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.point_id);
+            my_size += ::protobuf::rt::uint32_size(11, self.point_id);
+        }
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.level);
         }
         for value in &self.item_list {
             let len = value.compute_size();
@@ -123,14 +123,14 @@ impl ::protobuf::Message for UnlockSkillTreeCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.level != 0 {
-            os.write_uint32(2, self.level)?;
-        }
         if self.point_id != 0 {
-            os.write_uint32(9, self.point_id)?;
+            os.write_uint32(11, self.point_id)?;
+        }
+        if self.level != 0 {
+            os.write_uint32(13, self.level)?;
         }
         for v in &self.item_list {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for UnlockSkillTreeCsReq {
     }
 
     fn clear(&mut self) {
-        self.level = 0;
         self.point_id = 0;
+        self.level = 0;
         self.item_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static UnlockSkillTreeCsReq {
         static instance: UnlockSkillTreeCsReq = UnlockSkillTreeCsReq {
-            level: 0,
             point_id: 0,
+            level: 0,
             item_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for UnlockSkillTreeCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aUnlockSkillTreeCsReq.proto\x1a\x0eItemCost.proto\"o\n\x14UnlockSki\
-    llTreeCsReq\x12\x14\n\x05level\x18\x02\x20\x01(\rR\x05level\x12\x19\n\
-    \x08point_id\x18\t\x20\x01(\rR\x07pointId\x12&\n\titem_list\x18\n\x20\
-    \x03(\x0b2\t.ItemCostR\x08itemListb\x06proto3\
+    llTreeCsReq\x12\x19\n\x08point_id\x18\x0b\x20\x01(\rR\x07pointId\x12\x14\
+    \n\x05level\x18\r\x20\x01(\rR\x05level\x12&\n\titem_list\x18\x0f\x20\x03\
+    (\x0b2\t.ItemCostR\x08itemListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SceneIdentifier {
     // message fields
-    // @@protoc_insertion_point(field:SceneIdentifier.content_id)
-    pub content_id: u32,
-    // @@protoc_insertion_point(field:SceneIdentifier.game_story_line_id)
-    pub game_story_line_id: u32,
     // @@protoc_insertion_point(field:SceneIdentifier.floor_id)
     pub floor_id: u32,
+    // @@protoc_insertion_point(field:SceneIdentifier.game_story_line_id)
+    pub game_story_line_id: u32,
+    // @@protoc_insertion_point(field:SceneIdentifier.content_id)
+    pub content_id: u32,
     // message oneof groups
-    pub teleport_nigger: ::std::option::Option<scene_identifier::Teleport_nigger>,
+    pub AOKGBOOKMFP: ::std::option::Option<scene_identifier::AOKGBOOKMFP>,
     // special fields
     // @@protoc_insertion_point(special_field:SceneIdentifier.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,52 +52,52 @@ impl SceneIdentifier {
         ::std::default::Default::default()
     }
 
-    // .OENPFHDKPNJ MDAIDPPKOPO = 888;
+    // .TeleportInfo teleport_info = 1029;
 
-    pub fn MDAIDPPKOPO(&self) -> &super::OENPFHDKPNJ::OENPFHDKPNJ {
-        match self.teleport_nigger {
-            ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(ref v)) => v,
-            _ => <super::OENPFHDKPNJ::OENPFHDKPNJ as ::protobuf::Message>::default_instance(),
+    pub fn teleport_info(&self) -> &super::TeleportInfo::TeleportInfo {
+        match self.AOKGBOOKMFP {
+            ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(ref v)) => v,
+            _ => <super::TeleportInfo::TeleportInfo as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_MDAIDPPKOPO(&mut self) {
-        self.teleport_nigger = ::std::option::Option::None;
+    pub fn clear_teleport_info(&mut self) {
+        self.AOKGBOOKMFP = ::std::option::Option::None;
     }
 
-    pub fn has_MDAIDPPKOPO(&self) -> bool {
-        match self.teleport_nigger {
-            ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(..)) => true,
+    pub fn has_teleport_info(&self) -> bool {
+        match self.AOKGBOOKMFP {
+            ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_MDAIDPPKOPO(&mut self, v: super::OENPFHDKPNJ::OENPFHDKPNJ) {
-        self.teleport_nigger = ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(v))
+    pub fn set_teleport_info(&mut self, v: super::TeleportInfo::TeleportInfo) {
+        self.AOKGBOOKMFP = ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_MDAIDPPKOPO(&mut self) -> &mut super::OENPFHDKPNJ::OENPFHDKPNJ {
-        if let ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(_)) = self.teleport_nigger {
+    pub fn mut_teleport_info(&mut self) -> &mut super::TeleportInfo::TeleportInfo {
+        if let ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(_)) = self.AOKGBOOKMFP {
         } else {
-            self.teleport_nigger = ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(super::OENPFHDKPNJ::OENPFHDKPNJ::new()));
+            self.AOKGBOOKMFP = ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(super::TeleportInfo::TeleportInfo::new()));
         }
-        match self.teleport_nigger {
-            ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(ref mut v)) => v,
+        match self.AOKGBOOKMFP {
+            ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_MDAIDPPKOPO(&mut self) -> super::OENPFHDKPNJ::OENPFHDKPNJ {
-        if self.has_MDAIDPPKOPO() {
-            match self.teleport_nigger.take() {
-                ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(v)) => v,
+    pub fn take_teleport_info(&mut self) -> super::TeleportInfo::TeleportInfo {
+        if self.has_teleport_info() {
+            match self.AOKGBOOKMFP.take() {
+                ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(v)) => v,
                 _ => panic!(),
             }
         } else {
-            super::OENPFHDKPNJ::OENPFHDKPNJ::new()
+            super::TeleportInfo::TeleportInfo::new()
         }
     }
 
@@ -105,9 +105,9 @@ impl SceneIdentifier {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "content_id",
-            |m: &SceneIdentifier| { &m.content_id },
-            |m: &mut SceneIdentifier| { &mut m.content_id },
+            "floor_id",
+            |m: &SceneIdentifier| { &m.floor_id },
+            |m: &mut SceneIdentifier| { &mut m.floor_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "game_story_line_id",
@@ -115,18 +115,18 @@ impl SceneIdentifier {
             |m: &mut SceneIdentifier| { &mut m.game_story_line_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "floor_id",
-            |m: &SceneIdentifier| { &m.floor_id },
-            |m: &mut SceneIdentifier| { &mut m.floor_id },
+            "content_id",
+            |m: &SceneIdentifier| { &m.content_id },
+            |m: &mut SceneIdentifier| { &mut m.content_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::OENPFHDKPNJ::OENPFHDKPNJ>(
-            "MDAIDPPKOPO",
-            SceneIdentifier::has_MDAIDPPKOPO,
-            SceneIdentifier::MDAIDPPKOPO,
-            SceneIdentifier::mut_MDAIDPPKOPO,
-            SceneIdentifier::set_MDAIDPPKOPO,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::TeleportInfo::TeleportInfo>(
+            "teleport_info",
+            SceneIdentifier::has_teleport_info,
+            SceneIdentifier::teleport_info,
+            SceneIdentifier::mut_teleport_info,
+            SceneIdentifier::set_teleport_info,
         ));
-        oneofs.push(scene_identifier::Teleport_nigger::generated_oneof_descriptor_data());
+        oneofs.push(scene_identifier::AOKGBOOKMFP::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SceneIdentifier>(
             "SceneIdentifier",
             fields,
@@ -145,17 +145,17 @@ impl ::protobuf::Message for SceneIdentifier {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.content_id = is.read_uint32()?;
-                },
-                88 => {
-                    self.game_story_line_id = is.read_uint32()?;
-                },
-                104 => {
+                48 => {
                     self.floor_id = is.read_uint32()?;
                 },
-                7106 => {
-                    self.teleport_nigger = ::std::option::Option::Some(scene_identifier::Teleport_nigger::MDAIDPPKOPO(is.read_message()?));
+                80 => {
+                    self.game_story_line_id = is.read_uint32()?;
+                },
+                88 => {
+                    self.content_id = is.read_uint32()?;
+                },
+                8234 => {
+                    self.AOKGBOOKMFP = ::std::option::Option::Some(scene_identifier::AOKGBOOKMFP::TeleportInfo(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -169,18 +169,18 @@ impl ::protobuf::Message for SceneIdentifier {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.content_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.content_id);
+        if self.floor_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.floor_id);
         }
         if self.game_story_line_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.game_story_line_id);
+            my_size += ::protobuf::rt::uint32_size(10, self.game_story_line_id);
         }
-        if self.floor_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.floor_id);
+        if self.content_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.content_id);
         }
-        if let ::std::option::Option::Some(ref v) = self.teleport_nigger {
+        if let ::std::option::Option::Some(ref v) = self.AOKGBOOKMFP {
             match v {
-                &scene_identifier::Teleport_nigger::MDAIDPPKOPO(ref v) => {
+                &scene_identifier::AOKGBOOKMFP::TeleportInfo(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -192,19 +192,19 @@ impl ::protobuf::Message for SceneIdentifier {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.content_id != 0 {
-            os.write_uint32(7, self.content_id)?;
+        if self.floor_id != 0 {
+            os.write_uint32(6, self.floor_id)?;
         }
         if self.game_story_line_id != 0 {
-            os.write_uint32(11, self.game_story_line_id)?;
+            os.write_uint32(10, self.game_story_line_id)?;
         }
-        if self.floor_id != 0 {
-            os.write_uint32(13, self.floor_id)?;
+        if self.content_id != 0 {
+            os.write_uint32(11, self.content_id)?;
         }
-        if let ::std::option::Option::Some(ref v) = self.teleport_nigger {
+        if let ::std::option::Option::Some(ref v) = self.AOKGBOOKMFP {
             match v {
-                &scene_identifier::Teleport_nigger::MDAIDPPKOPO(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(888, v, os)?;
+                &scene_identifier::AOKGBOOKMFP::TeleportInfo(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(1029, v, os)?;
                 },
             };
         }
@@ -225,19 +225,19 @@ impl ::protobuf::Message for SceneIdentifier {
     }
 
     fn clear(&mut self) {
-        self.content_id = 0;
-        self.game_story_line_id = 0;
         self.floor_id = 0;
-        self.teleport_nigger = ::std::option::Option::None;
+        self.game_story_line_id = 0;
+        self.content_id = 0;
+        self.AOKGBOOKMFP = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SceneIdentifier {
         static instance: SceneIdentifier = SceneIdentifier {
-            content_id: 0,
-            game_story_line_id: 0,
             floor_id: 0,
-            teleport_nigger: ::std::option::Option::None,
+            game_story_line_id: 0,
+            content_id: 0,
+            AOKGBOOKMFP: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -266,36 +266,36 @@ pub mod scene_identifier {
 
     #[derive(Clone,PartialEq,Debug)]
     #[non_exhaustive]
-    // @@protoc_insertion_point(oneof:SceneIdentifier.teleport_nigger)
-    pub enum Teleport_nigger {
-        // @@protoc_insertion_point(oneof_field:SceneIdentifier.MDAIDPPKOPO)
-        MDAIDPPKOPO(super::super::OENPFHDKPNJ::OENPFHDKPNJ),
+    // @@protoc_insertion_point(oneof:SceneIdentifier.AOKGBOOKMFP)
+    pub enum AOKGBOOKMFP {
+        // @@protoc_insertion_point(oneof_field:SceneIdentifier.teleport_info)
+        TeleportInfo(super::super::TeleportInfo::TeleportInfo),
     }
 
-    impl ::protobuf::Oneof for Teleport_nigger {
+    impl ::protobuf::Oneof for AOKGBOOKMFP {
     }
 
-    impl ::protobuf::OneofFull for Teleport_nigger {
+    impl ::protobuf::OneofFull for AOKGBOOKMFP {
         fn descriptor() -> ::protobuf::reflect::OneofDescriptor {
             static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::OneofDescriptor> = ::protobuf::rt::Lazy::new();
-            descriptor.get(|| <super::SceneIdentifier as ::protobuf::MessageFull>::descriptor().oneof_by_name("teleport_nigger").unwrap()).clone()
+            descriptor.get(|| <super::SceneIdentifier as ::protobuf::MessageFull>::descriptor().oneof_by_name("AOKGBOOKMFP").unwrap()).clone()
         }
     }
 
-    impl Teleport_nigger {
+    impl AOKGBOOKMFP {
         pub(in super) fn generated_oneof_descriptor_data() -> ::protobuf::reflect::GeneratedOneofDescriptorData {
-            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<Teleport_nigger>("teleport_nigger")
+            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<AOKGBOOKMFP>("AOKGBOOKMFP")
         }
     }
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x15SceneIdentifier.proto\x1a\x11OENPFHDKPNJ.proto\"\xbe\x01\n\x0fScen\
-    eIdentifier\x12\x1d\n\ncontent_id\x18\x07\x20\x01(\rR\tcontentId\x12+\n\
-    \x12game_story_line_id\x18\x0b\x20\x01(\rR\x0fgameStoryLineId\x12\x19\n\
-    \x08floor_id\x18\r\x20\x01(\rR\x07floorId\x121\n\x0bMDAIDPPKOPO\x18\xf8\
-    \x06\x20\x01(\x0b2\x0c.OENPFHDKPNJH\0R\x0bMDAIDPPKOPOB\x11\n\x0fteleport\
-    _niggerb\x06proto3\
+    \n\x15SceneIdentifier.proto\x1a\x12TeleportInfo.proto\"\xbe\x01\n\x0fSce\
+    neIdentifier\x12\x19\n\x08floor_id\x18\x06\x20\x01(\rR\x07floorId\x12+\n\
+    \x12game_story_line_id\x18\n\x20\x01(\rR\x0fgameStoryLineId\x12\x1d\n\nc\
+    ontent_id\x18\x0b\x20\x01(\rR\tcontentId\x125\n\rteleport_info\x18\x85\
+    \x08\x20\x01(\x0b2\r.TeleportInfoH\0R\x0cteleportInfoB\r\n\x0bAOKGBOOKMF\
+    Pb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -313,7 +313,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::OENPFHDKPNJ::file_descriptor().clone());
+            deps.push(super::TeleportInfo::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(SceneIdentifier::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

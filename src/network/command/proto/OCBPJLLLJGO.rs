@@ -79,10 +79,10 @@ impl ::protobuf::Message for OCBPJLLLJGO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                80 => {
                     self.level = is.read_uint32()?;
                 },
-                48 => {
+                88 => {
                     self.GCAHKLNGFCK = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for OCBPJLLLJGO {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.level);
+            my_size += ::protobuf::rt::uint32_size(10, self.level);
         }
         if self.GCAHKLNGFCK != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.GCAHKLNGFCK);
+            my_size += ::protobuf::rt::uint32_size(11, self.GCAHKLNGFCK);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for OCBPJLLLJGO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.level != 0 {
-            os.write_uint32(5, self.level)?;
+            os.write_uint32(10, self.level)?;
         }
         if self.GCAHKLNGFCK != 0 {
-            os.write_uint32(6, self.GCAHKLNGFCK)?;
+            os.write_uint32(11, self.GCAHKLNGFCK)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for OCBPJLLLJGO {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OCBPJLLLJGO.proto\"E\n\x0bOCBPJLLLJGO\x12\x14\n\x05level\x18\x05\
-    \x20\x01(\rR\x05level\x12\x20\n\x0bGCAHKLNGFCK\x18\x06\x20\x01(\rR\x0bGC\
-    AHKLNGFCKb\x06proto3\
+    \n\x11OCBPJLLLJGO.proto\"E\n\x0bOCBPJLLLJGO\x12\x14\n\x05level\x18\n\x20\
+    \x01(\rR\x05level\x12\x20\n\x0bGCAHKLNGFCK\x18\x0b\x20\x01(\rR\x0bGCAHKL\
+    NGFCKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DDGEFKPIJJJ {
     // message fields
+    // @@protoc_insertion_point(field:DDGEFKPIJJJ.DDIFKADGIBO)
+    pub DDIFKADGIBO: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:DDGEFKPIJJJ.DLFMGAGIFOH)
     pub DLFMGAGIFOH: u32,
     // @@protoc_insertion_point(field:DDGEFKPIJJJ.FEGDEOEHLFD)
     pub FEGDEOEHLFD: u32,
     // @@protoc_insertion_point(field:DDGEFKPIJJJ.KKIOBDHKPPK)
     pub KKIOBDHKPPK: u32,
-    // @@protoc_insertion_point(field:DDGEFKPIJJJ.DDIFKADGIBO)
-    pub DDIFKADGIBO: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:DDGEFKPIJJJ.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,6 +55,11 @@ impl DDGEFKPIJJJ {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "DDIFKADGIBO",
+            |m: &DDGEFKPIJJJ| { &m.DDIFKADGIBO },
+            |m: &mut DDGEFKPIJJJ| { &mut m.DDIFKADGIBO },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DLFMGAGIFOH",
             |m: &DDGEFKPIJJJ| { &m.DLFMGAGIFOH },
@@ -69,11 +74,6 @@ impl DDGEFKPIJJJ {
             "KKIOBDHKPPK",
             |m: &DDGEFKPIJJJ| { &m.KKIOBDHKPPK },
             |m: &mut DDGEFKPIJJJ| { &mut m.KKIOBDHKPPK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "DDIFKADGIBO",
-            |m: &DDGEFKPIJJJ| { &m.DDIFKADGIBO },
-            |m: &mut DDGEFKPIJJJ| { &mut m.DDIFKADGIBO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DDGEFKPIJJJ>(
             "DDGEFKPIJJJ",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for DDGEFKPIJJJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.DLFMGAGIFOH = is.read_uint32()?;
-                },
-                72 => {
-                    self.FEGDEOEHLFD = is.read_uint32()?;
-                },
-                96 => {
-                    self.KKIOBDHKPPK = is.read_uint32()?;
-                },
-                106 => {
+                74 => {
                     is.read_repeated_packed_uint32_into(&mut self.DDIFKADGIBO)?;
                 },
-                104 => {
+                72 => {
                     self.DDIFKADGIBO.push(is.read_uint32()?);
+                },
+                88 => {
+                    self.DLFMGAGIFOH = is.read_uint32()?;
+                },
+                96 => {
+                    self.FEGDEOEHLFD = is.read_uint32()?;
+                },
+                120 => {
+                    self.KKIOBDHKPPK = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,32 +120,32 @@ impl ::protobuf::Message for DDGEFKPIJJJ {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.DDIFKADGIBO);
         if self.DLFMGAGIFOH != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.DLFMGAGIFOH);
+            my_size += ::protobuf::rt::uint32_size(11, self.DLFMGAGIFOH);
         }
         if self.FEGDEOEHLFD != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.FEGDEOEHLFD);
+            my_size += ::protobuf::rt::uint32_size(12, self.FEGDEOEHLFD);
         }
         if self.KKIOBDHKPPK != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.KKIOBDHKPPK);
+            my_size += ::protobuf::rt::uint32_size(15, self.KKIOBDHKPPK);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.DDIFKADGIBO);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        os.write_repeated_packed_uint32(9, &self.DDIFKADGIBO)?;
         if self.DLFMGAGIFOH != 0 {
-            os.write_uint32(7, self.DLFMGAGIFOH)?;
+            os.write_uint32(11, self.DLFMGAGIFOH)?;
         }
         if self.FEGDEOEHLFD != 0 {
-            os.write_uint32(9, self.FEGDEOEHLFD)?;
+            os.write_uint32(12, self.FEGDEOEHLFD)?;
         }
         if self.KKIOBDHKPPK != 0 {
-            os.write_uint32(12, self.KKIOBDHKPPK)?;
+            os.write_uint32(15, self.KKIOBDHKPPK)?;
         }
-        os.write_repeated_packed_uint32(13, &self.DDIFKADGIBO)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -163,19 +163,19 @@ impl ::protobuf::Message for DDGEFKPIJJJ {
     }
 
     fn clear(&mut self) {
+        self.DDIFKADGIBO.clear();
         self.DLFMGAGIFOH = 0;
         self.FEGDEOEHLFD = 0;
         self.KKIOBDHKPPK = 0;
-        self.DDIFKADGIBO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DDGEFKPIJJJ {
         static instance: DDGEFKPIJJJ = DDGEFKPIJJJ {
+            DDIFKADGIBO: ::std::vec::Vec::new(),
             DLFMGAGIFOH: 0,
             FEGDEOEHLFD: 0,
             KKIOBDHKPPK: 0,
-            DDIFKADGIBO: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -200,11 +200,11 @@ impl ::protobuf::reflect::ProtobufValue for DDGEFKPIJJJ {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DDGEFKPIJJJ.proto\"\x95\x01\n\x0bDDGEFKPIJJJ\x12\x20\n\x0bDLFMGAGI\
-    FOH\x18\x07\x20\x01(\rR\x0bDLFMGAGIFOH\x12\x20\n\x0bFEGDEOEHLFD\x18\t\
-    \x20\x01(\rR\x0bFEGDEOEHLFD\x12\x20\n\x0bKKIOBDHKPPK\x18\x0c\x20\x01(\rR\
-    \x0bKKIOBDHKPPK\x12\x20\n\x0bDDIFKADGIBO\x18\r\x20\x03(\rR\x0bDDIFKADGIB\
-    Ob\x06proto3\
+    \n\x11DDGEFKPIJJJ.proto\"\x95\x01\n\x0bDDGEFKPIJJJ\x12\x20\n\x0bDDIFKADG\
+    IBO\x18\t\x20\x03(\rR\x0bDDIFKADGIBO\x12\x20\n\x0bDLFMGAGIFOH\x18\x0b\
+    \x20\x01(\rR\x0bDLFMGAGIFOH\x12\x20\n\x0bFEGDEOEHLFD\x18\x0c\x20\x01(\rR\
+    \x0bFEGDEOEHLFD\x12\x20\n\x0bKKIOBDHKPPK\x18\x0f\x20\x01(\rR\x0bKKIOBDHK\
+    PPKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

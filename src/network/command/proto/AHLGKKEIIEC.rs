@@ -79,10 +79,10 @@ impl ::protobuf::Message for AHLGKKEIIEC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                56 => {
                     self.AOJKKGKCEOE = is.read_uint32()?;
                 },
-                56 => {
+                80 => {
                     self.DJCOLFLFIGK = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for AHLGKKEIIEC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.AOJKKGKCEOE != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.AOJKKGKCEOE);
+            my_size += ::protobuf::rt::uint32_size(7, self.AOJKKGKCEOE);
         }
         if self.DJCOLFLFIGK != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.DJCOLFLFIGK);
+            my_size += ::protobuf::rt::uint32_size(10, self.DJCOLFLFIGK);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for AHLGKKEIIEC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.AOJKKGKCEOE != 0 {
-            os.write_uint32(3, self.AOJKKGKCEOE)?;
+            os.write_uint32(7, self.AOJKKGKCEOE)?;
         }
         if self.DJCOLFLFIGK != 0 {
-            os.write_uint32(7, self.DJCOLFLFIGK)?;
+            os.write_uint32(10, self.DJCOLFLFIGK)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for AHLGKKEIIEC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11AHLGKKEIIEC.proto\"Q\n\x0bAHLGKKEIIEC\x12\x20\n\x0bAOJKKGKCEOE\x18\
-    \x03\x20\x01(\rR\x0bAOJKKGKCEOE\x12\x20\n\x0bDJCOLFLFIGK\x18\x07\x20\x01\
-    (\rR\x0bDJCOLFLFIGKb\x06proto3\
+    \x07\x20\x01(\rR\x0bAOJKKGKCEOE\x12\x20\n\x0bDJCOLFLFIGK\x18\n\x20\x01(\
+    \rR\x0bDJCOLFLFIGKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

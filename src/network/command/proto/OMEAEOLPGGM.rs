@@ -79,10 +79,10 @@ impl ::protobuf::Message for OMEAEOLPGGM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                66 => {
+                10 => {
                     self.HNFFFDEGOEB.push(is.read_message()?);
                 },
-                112 => {
+                120 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -102,7 +102,7 @@ impl ::protobuf::Message for OMEAEOLPGGM {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -111,10 +111,10 @@ impl ::protobuf::Message for OMEAEOLPGGM {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.HNFFFDEGOEB {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
         if self.retcode != 0 {
-            os.write_uint32(14, self.retcode)?;
+            os.write_uint32(15, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for OMEAEOLPGGM {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OMEAEOLPGGM.proto\x1a\x11FOEPMKFEJMK.proto\"W\n\x0bOMEAEOLPGGM\x12\
-    .\n\x0bHNFFFDEGOEB\x18\x08\x20\x03(\x0b2\x0c.FOEPMKFEJMKR\x0bHNFFFDEGOEB\
-    \x12\x18\n\x07retcode\x18\x0e\x20\x01(\rR\x07retcodeb\x06proto3\
+    .\n\x0bHNFFFDEGOEB\x18\x01\x20\x03(\x0b2\x0c.FOEPMKFEJMKR\x0bHNFFFDEGOEB\
+    \x12\x18\n\x07retcode\x18\x0f\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FavourArchiveScRsp {
     // message fields
-    // @@protoc_insertion_point(field:FavourArchiveScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:FavourArchiveScRsp.IECKKCHJMLP)
     pub IECKKCHJMLP: bool,
+    // @@protoc_insertion_point(field:FavourArchiveScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:FavourArchiveScRsp.BAAGDILLLME)
     pub BAAGDILLLME: u32,
     // special fields
@@ -54,14 +54,14 @@ impl FavourArchiveScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &FavourArchiveScRsp| { &m.retcode },
-            |m: &mut FavourArchiveScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IECKKCHJMLP",
             |m: &FavourArchiveScRsp| { &m.IECKKCHJMLP },
             |m: &mut FavourArchiveScRsp| { &mut m.IECKKCHJMLP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &FavourArchiveScRsp| { &m.retcode },
+            |m: &mut FavourArchiveScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BAAGDILLLME",
@@ -86,11 +86,11 @@ impl ::protobuf::Message for FavourArchiveScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.retcode = is.read_uint32()?;
+                56 => {
+                    self.IECKKCHJMLP = is.read_bool()?;
                 },
                 80 => {
-                    self.IECKKCHJMLP = is.read_bool()?;
+                    self.retcode = is.read_uint32()?;
                 },
                 120 => {
                     self.BAAGDILLLME = is.read_uint32()?;
@@ -107,11 +107,11 @@ impl ::protobuf::Message for FavourArchiveScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
-        }
         if self.IECKKCHJMLP != false {
             my_size += 1 + 1;
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
         }
         if self.BAAGDILLLME != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.BAAGDILLLME);
@@ -122,11 +122,11 @@ impl ::protobuf::Message for FavourArchiveScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(4, self.retcode)?;
-        }
         if self.IECKKCHJMLP != false {
-            os.write_bool(10, self.IECKKCHJMLP)?;
+            os.write_bool(7, self.IECKKCHJMLP)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(10, self.retcode)?;
         }
         if self.BAAGDILLLME != 0 {
             os.write_uint32(15, self.BAAGDILLLME)?;
@@ -148,16 +148,16 @@ impl ::protobuf::Message for FavourArchiveScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
         self.IECKKCHJMLP = false;
+        self.retcode = 0;
         self.BAAGDILLLME = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FavourArchiveScRsp {
         static instance: FavourArchiveScRsp = FavourArchiveScRsp {
-            retcode: 0,
             IECKKCHJMLP: false,
+            retcode: 0,
             BAAGDILLLME: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for FavourArchiveScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x18FavourArchiveScRsp.proto\"r\n\x12FavourArchiveScRsp\x12\x18\n\x07r\
-    etcode\x18\x04\x20\x01(\rR\x07retcode\x12\x20\n\x0bIECKKCHJMLP\x18\n\x20\
-    \x01(\x08R\x0bIECKKCHJMLP\x12\x20\n\x0bBAAGDILLLME\x18\x0f\x20\x01(\rR\
+    \n\x18FavourArchiveScRsp.proto\"r\n\x12FavourArchiveScRsp\x12\x20\n\x0bI\
+    ECKKCHJMLP\x18\x07\x20\x01(\x08R\x0bIECKKCHJMLP\x12\x18\n\x07retcode\x18\
+    \n\x20\x01(\rR\x07retcode\x12\x20\n\x0bBAAGDILLLME\x18\x0f\x20\x01(\rR\
     \x0bBAAGDILLLMEb\x06proto3\
 ";
 

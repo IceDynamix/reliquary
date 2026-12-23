@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PIGILFCALBA {
     // message fields
-    // @@protoc_insertion_point(field:PIGILFCALBA.HOGEMAHFFEF)
-    pub HOGEMAHFFEF: u32,
     // @@protoc_insertion_point(field:PIGILFCALBA.NLMEEEKBPKO)
     pub NLMEEEKBPKO: ::std::string::String,
+    // @@protoc_insertion_point(field:PIGILFCALBA.HOGEMAHFFEF)
+    pub HOGEMAHFFEF: u32,
     // @@protoc_insertion_point(field:PIGILFCALBA.retcode)
     pub retcode: u32,
     // special fields
@@ -54,14 +54,14 @@ impl PIGILFCALBA {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HOGEMAHFFEF",
-            |m: &PIGILFCALBA| { &m.HOGEMAHFFEF },
-            |m: &mut PIGILFCALBA| { &mut m.HOGEMAHFFEF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NLMEEEKBPKO",
             |m: &PIGILFCALBA| { &m.NLMEEEKBPKO },
             |m: &mut PIGILFCALBA| { &mut m.NLMEEEKBPKO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HOGEMAHFFEF",
+            |m: &PIGILFCALBA| { &m.HOGEMAHFFEF },
+            |m: &mut PIGILFCALBA| { &mut m.HOGEMAHFFEF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for PIGILFCALBA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.HOGEMAHFFEF = is.read_uint32()?;
-                },
-                58 => {
+                10 => {
                     self.NLMEEEKBPKO = is.read_string()?;
                 },
-                88 => {
+                56 => {
+                    self.HOGEMAHFFEF = is.read_uint32()?;
+                },
+                64 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for PIGILFCALBA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.HOGEMAHFFEF != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.HOGEMAHFFEF);
-        }
         if !self.NLMEEEKBPKO.is_empty() {
-            my_size += ::protobuf::rt::string_size(7, &self.NLMEEEKBPKO);
+            my_size += ::protobuf::rt::string_size(1, &self.NLMEEEKBPKO);
+        }
+        if self.HOGEMAHFFEF != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.HOGEMAHFFEF);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for PIGILFCALBA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.HOGEMAHFFEF != 0 {
-            os.write_uint32(4, self.HOGEMAHFFEF)?;
-        }
         if !self.NLMEEEKBPKO.is_empty() {
-            os.write_string(7, &self.NLMEEEKBPKO)?;
+            os.write_string(1, &self.NLMEEEKBPKO)?;
+        }
+        if self.HOGEMAHFFEF != 0 {
+            os.write_uint32(7, self.HOGEMAHFFEF)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(11, self.retcode)?;
+            os.write_uint32(8, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for PIGILFCALBA {
     }
 
     fn clear(&mut self) {
-        self.HOGEMAHFFEF = 0;
         self.NLMEEEKBPKO.clear();
+        self.HOGEMAHFFEF = 0;
         self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PIGILFCALBA {
         static instance: PIGILFCALBA = PIGILFCALBA {
-            HOGEMAHFFEF: 0,
             NLMEEEKBPKO: ::std::string::String::new(),
+            HOGEMAHFFEF: 0,
             retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for PIGILFCALBA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PIGILFCALBA.proto\"k\n\x0bPIGILFCALBA\x12\x20\n\x0bHOGEMAHFFEF\x18\
-    \x04\x20\x01(\rR\x0bHOGEMAHFFEF\x12\x20\n\x0bNLMEEEKBPKO\x18\x07\x20\x01\
-    (\tR\x0bNLMEEEKBPKO\x12\x18\n\x07retcode\x18\x0b\x20\x01(\rR\x07retcodeb\
+    \n\x11PIGILFCALBA.proto\"k\n\x0bPIGILFCALBA\x12\x20\n\x0bNLMEEEKBPKO\x18\
+    \x01\x20\x01(\tR\x0bNLMEEEKBPKO\x12\x20\n\x0bHOGEMAHFFEF\x18\x07\x20\x01\
+    (\rR\x0bHOGEMAHFFEF\x12\x18\n\x07retcode\x18\x08\x20\x01(\rR\x07retcodeb\
     \x06proto3\
 ";
 

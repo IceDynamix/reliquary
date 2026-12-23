@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RogueTournStartCsReq {
     // message fields
-    // @@protoc_insertion_point(field:RogueTournStartCsReq.area_id)
-    pub area_id: u32,
     // @@protoc_insertion_point(field:RogueTournStartCsReq.EJDMOENBHDP)
     pub EJDMOENBHDP: bool,
     // @@protoc_insertion_point(field:RogueTournStartCsReq.KENPENNAGLG)
     pub KENPENNAGLG: bool,
+    // @@protoc_insertion_point(field:RogueTournStartCsReq.area_id)
+    pub area_id: u32,
     // @@protoc_insertion_point(field:RogueTournStartCsReq.avatar_list)
     pub avatar_list: ::std::vec::Vec<super::DKFJLHHDFKO::DKFJLHHDFKO>,
     // special fields
@@ -56,11 +56,6 @@ impl RogueTournStartCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "area_id",
-            |m: &RogueTournStartCsReq| { &m.area_id },
-            |m: &mut RogueTournStartCsReq| { &mut m.area_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "EJDMOENBHDP",
             |m: &RogueTournStartCsReq| { &m.EJDMOENBHDP },
             |m: &mut RogueTournStartCsReq| { &mut m.EJDMOENBHDP },
@@ -69,6 +64,11 @@ impl RogueTournStartCsReq {
             "KENPENNAGLG",
             |m: &RogueTournStartCsReq| { &m.KENPENNAGLG },
             |m: &mut RogueTournStartCsReq| { &mut m.KENPENNAGLG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "area_id",
+            |m: &RogueTournStartCsReq| { &m.area_id },
+            |m: &mut RogueTournStartCsReq| { &mut m.area_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "avatar_list",
@@ -94,15 +94,15 @@ impl ::protobuf::Message for RogueTournStartCsReq {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 24 => {
-                    self.area_id = is.read_uint32()?;
-                },
-                48 => {
                     self.EJDMOENBHDP = is.read_bool()?;
                 },
-                64 => {
+                32 => {
                     self.KENPENNAGLG = is.read_bool()?;
                 },
-                98 => {
+                64 => {
+                    self.area_id = is.read_uint32()?;
+                },
+                114 => {
                     self.avatar_list.push(is.read_message()?);
                 },
                 tag => {
@@ -117,14 +117,14 @@ impl ::protobuf::Message for RogueTournStartCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.area_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.area_id);
-        }
         if self.EJDMOENBHDP != false {
             my_size += 1 + 1;
         }
         if self.KENPENNAGLG != false {
             my_size += 1 + 1;
+        }
+        if self.area_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.area_id);
         }
         for value in &self.avatar_list {
             let len = value.compute_size();
@@ -136,17 +136,17 @@ impl ::protobuf::Message for RogueTournStartCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.area_id != 0 {
-            os.write_uint32(3, self.area_id)?;
-        }
         if self.EJDMOENBHDP != false {
-            os.write_bool(6, self.EJDMOENBHDP)?;
+            os.write_bool(3, self.EJDMOENBHDP)?;
         }
         if self.KENPENNAGLG != false {
-            os.write_bool(8, self.KENPENNAGLG)?;
+            os.write_bool(4, self.KENPENNAGLG)?;
+        }
+        if self.area_id != 0 {
+            os.write_uint32(8, self.area_id)?;
         }
         for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for RogueTournStartCsReq {
     }
 
     fn clear(&mut self) {
-        self.area_id = 0;
         self.EJDMOENBHDP = false;
         self.KENPENNAGLG = false;
+        self.area_id = 0;
         self.avatar_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RogueTournStartCsReq {
         static instance: RogueTournStartCsReq = RogueTournStartCsReq {
-            area_id: 0,
             EJDMOENBHDP: false,
             KENPENNAGLG: false,
+            area_id: 0,
             avatar_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for RogueTournStartCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aRogueTournStartCsReq.proto\x1a\x11DKFJLHHDFKO.proto\"\xa2\x01\n\
-    \x14RogueTournStartCsReq\x12\x17\n\x07area_id\x18\x03\x20\x01(\rR\x06are\
-    aId\x12\x20\n\x0bEJDMOENBHDP\x18\x06\x20\x01(\x08R\x0bEJDMOENBHDP\x12\
-    \x20\n\x0bKENPENNAGLG\x18\x08\x20\x01(\x08R\x0bKENPENNAGLG\x12-\n\x0bava\
-    tar_list\x18\x0c\x20\x03(\x0b2\x0c.DKFJLHHDFKOR\navatarListb\x06proto3\
+    \x14RogueTournStartCsReq\x12\x20\n\x0bEJDMOENBHDP\x18\x03\x20\x01(\x08R\
+    \x0bEJDMOENBHDP\x12\x20\n\x0bKENPENNAGLG\x18\x04\x20\x01(\x08R\x0bKENPEN\
+    NAGLG\x12\x17\n\x07area_id\x18\x08\x20\x01(\rR\x06areaId\x12-\n\x0bavata\
+    r_list\x18\x0e\x20\x03(\x0b2\x0c.DKFJLHHDFKOR\navatarListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

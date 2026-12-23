@@ -45,7 +45,7 @@ impl AKDJIOPKBGE {
         ::std::default::Default::default()
     }
 
-    // .NIEDLOCCGCG PEPHGKLILJA = 15;
+    // .NIEDLOCCGCG PEPHGKLILJA = 14;
 
     pub fn PEPHGKLILJA(&self) -> &super::NIEDLOCCGCG::NIEDLOCCGCG {
         match self.MMCGBGDJIPN {
@@ -123,7 +123,7 @@ impl ::protobuf::Message for AKDJIOPKBGE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                122 => {
+                114 => {
                     self.MMCGBGDJIPN = ::std::option::Option::Some(akdjiopkbge::MMCGBGDJIPN::PEPHGKLILJA(is.read_message()?));
                 },
                 tag => {
@@ -155,7 +155,7 @@ impl ::protobuf::Message for AKDJIOPKBGE {
         if let ::std::option::Option::Some(ref v) = self.MMCGBGDJIPN {
             match v {
                 &akdjiopkbge::MMCGBGDJIPN::PEPHGKLILJA(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
                 },
             };
         }
@@ -236,7 +236,7 @@ pub mod akdjiopkbge {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11AKDJIOPKBGE.proto\x1a\x11NIEDLOCCGCG.proto\"N\n\x0bAKDJIOPKBGE\x12\
-    0\n\x0bPEPHGKLILJA\x18\x0f\x20\x01(\x0b2\x0c.NIEDLOCCGCGH\0R\x0bPEPHGKLI\
+    0\n\x0bPEPHGKLILJA\x18\x0e\x20\x01(\x0b2\x0c.NIEDLOCCGCGH\0R\x0bPEPHGKLI\
     LJAB\r\n\x0bMMCGBGDJIPNb\x06proto3\
 ";
 

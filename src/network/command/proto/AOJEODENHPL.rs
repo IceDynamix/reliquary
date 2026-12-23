@@ -30,14 +30,14 @@ pub struct AOJEODENHPL {
     // message fields
     // @@protoc_insertion_point(field:AOJEODENHPL.IKKEJKOGBNO)
     pub IKKEJKOGBNO: u32,
-    // @@protoc_insertion_point(field:AOJEODENHPL.CGDNMDDIHKA)
-    pub CGDNMDDIHKA: u32,
-    // @@protoc_insertion_point(field:AOJEODENHPL.has_passed)
-    pub has_passed: bool,
     // @@protoc_insertion_point(field:AOJEODENHPL.KJJJPMAPFOH)
     pub KJJJPMAPFOH: u32,
     // @@protoc_insertion_point(field:AOJEODENHPL.event_id)
     pub event_id: u32,
+    // @@protoc_insertion_point(field:AOJEODENHPL.has_passed)
+    pub has_passed: bool,
+    // @@protoc_insertion_point(field:AOJEODENHPL.chapter_index)
+    pub chapter_index: u32,
     // special fields
     // @@protoc_insertion_point(special_field:AOJEODENHPL.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,16 +63,6 @@ impl AOJEODENHPL {
             |m: &mut AOJEODENHPL| { &mut m.IKKEJKOGBNO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CGDNMDDIHKA",
-            |m: &AOJEODENHPL| { &m.CGDNMDDIHKA },
-            |m: &mut AOJEODENHPL| { &mut m.CGDNMDDIHKA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "has_passed",
-            |m: &AOJEODENHPL| { &m.has_passed },
-            |m: &mut AOJEODENHPL| { &mut m.has_passed },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "KJJJPMAPFOH",
             |m: &AOJEODENHPL| { &m.KJJJPMAPFOH },
             |m: &mut AOJEODENHPL| { &mut m.KJJJPMAPFOH },
@@ -81,6 +71,16 @@ impl AOJEODENHPL {
             "event_id",
             |m: &AOJEODENHPL| { &m.event_id },
             |m: &mut AOJEODENHPL| { &mut m.event_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "has_passed",
+            |m: &AOJEODENHPL| { &m.has_passed },
+            |m: &mut AOJEODENHPL| { &mut m.has_passed },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "chapter_index",
+            |m: &AOJEODENHPL| { &m.chapter_index },
+            |m: &mut AOJEODENHPL| { &mut m.chapter_index },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<AOJEODENHPL>(
             "AOJEODENHPL",
@@ -100,20 +100,20 @@ impl ::protobuf::Message for AOJEODENHPL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                8 => {
                     self.IKKEJKOGBNO = is.read_uint32()?;
                 },
-                64 => {
-                    self.CGDNMDDIHKA = is.read_uint32()?;
-                },
-                96 => {
-                    self.has_passed = is.read_bool()?;
-                },
-                104 => {
+                24 => {
                     self.KJJJPMAPFOH = is.read_uint32()?;
                 },
-                120 => {
+                32 => {
                     self.event_id = is.read_uint32()?;
+                },
+                48 => {
+                    self.has_passed = is.read_bool()?;
+                },
+                120 => {
+                    self.chapter_index = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -128,19 +128,19 @@ impl ::protobuf::Message for AOJEODENHPL {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.IKKEJKOGBNO != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.IKKEJKOGBNO);
+            my_size += ::protobuf::rt::uint32_size(1, self.IKKEJKOGBNO);
         }
-        if self.CGDNMDDIHKA != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.CGDNMDDIHKA);
+        if self.KJJJPMAPFOH != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.KJJJPMAPFOH);
+        }
+        if self.event_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.event_id);
         }
         if self.has_passed != false {
             my_size += 1 + 1;
         }
-        if self.KJJJPMAPFOH != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.KJJJPMAPFOH);
-        }
-        if self.event_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.event_id);
+        if self.chapter_index != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.chapter_index);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,19 +149,19 @@ impl ::protobuf::Message for AOJEODENHPL {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.IKKEJKOGBNO != 0 {
-            os.write_uint32(5, self.IKKEJKOGBNO)?;
-        }
-        if self.CGDNMDDIHKA != 0 {
-            os.write_uint32(8, self.CGDNMDDIHKA)?;
-        }
-        if self.has_passed != false {
-            os.write_bool(12, self.has_passed)?;
+            os.write_uint32(1, self.IKKEJKOGBNO)?;
         }
         if self.KJJJPMAPFOH != 0 {
-            os.write_uint32(13, self.KJJJPMAPFOH)?;
+            os.write_uint32(3, self.KJJJPMAPFOH)?;
         }
         if self.event_id != 0 {
-            os.write_uint32(15, self.event_id)?;
+            os.write_uint32(4, self.event_id)?;
+        }
+        if self.has_passed != false {
+            os.write_bool(6, self.has_passed)?;
+        }
+        if self.chapter_index != 0 {
+            os.write_uint32(15, self.chapter_index)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,20 +181,20 @@ impl ::protobuf::Message for AOJEODENHPL {
 
     fn clear(&mut self) {
         self.IKKEJKOGBNO = 0;
-        self.CGDNMDDIHKA = 0;
-        self.has_passed = false;
         self.KJJJPMAPFOH = 0;
         self.event_id = 0;
+        self.has_passed = false;
+        self.chapter_index = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static AOJEODENHPL {
         static instance: AOJEODENHPL = AOJEODENHPL {
             IKKEJKOGBNO: 0,
-            CGDNMDDIHKA: 0,
-            has_passed: false,
             KJJJPMAPFOH: 0,
             event_id: 0,
+            has_passed: false,
+            chapter_index: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -219,11 +219,11 @@ impl ::protobuf::reflect::ProtobufValue for AOJEODENHPL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11AOJEODENHPL.proto\"\xad\x01\n\x0bAOJEODENHPL\x12\x20\n\x0bIKKEJKOG\
-    BNO\x18\x05\x20\x01(\rR\x0bIKKEJKOGBNO\x12\x20\n\x0bCGDNMDDIHKA\x18\x08\
-    \x20\x01(\rR\x0bCGDNMDDIHKA\x12\x1d\n\nhas_passed\x18\x0c\x20\x01(\x08R\
-    \thasPassed\x12\x20\n\x0bKJJJPMAPFOH\x18\r\x20\x01(\rR\x0bKJJJPMAPFOH\
-    \x12\x19\n\x08event_id\x18\x0f\x20\x01(\rR\x07eventIdb\x06proto3\
+    \n\x11AOJEODENHPL.proto\"\xb0\x01\n\x0bAOJEODENHPL\x12\x20\n\x0bIKKEJKOG\
+    BNO\x18\x01\x20\x01(\rR\x0bIKKEJKOGBNO\x12\x20\n\x0bKJJJPMAPFOH\x18\x03\
+    \x20\x01(\rR\x0bKJJJPMAPFOH\x12\x19\n\x08event_id\x18\x04\x20\x01(\rR\
+    \x07eventId\x12\x1d\n\nhas_passed\x18\x06\x20\x01(\x08R\thasPassed\x12#\
+    \n\rchapter_index\x18\x0f\x20\x01(\rR\x0cchapterIndexb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

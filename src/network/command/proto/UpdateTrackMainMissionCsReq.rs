@@ -30,10 +30,10 @@ pub struct UpdateTrackMainMissionCsReq {
     // message fields
     // @@protoc_insertion_point(field:UpdateTrackMainMissionCsReq.track_mission_id)
     pub track_mission_id: u32,
-    // @@protoc_insertion_point(field:UpdateTrackMainMissionCsReq.POPNCNIBNMJ)
-    pub POPNCNIBNMJ: ::protobuf::EnumOrUnknown<super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId>,
     // @@protoc_insertion_point(field:UpdateTrackMainMissionCsReq.JFONDEBDIOO)
     pub JFONDEBDIOO: u32,
+    // @@protoc_insertion_point(field:UpdateTrackMainMissionCsReq.POPNCNIBNMJ)
+    pub POPNCNIBNMJ: ::protobuf::EnumOrUnknown<super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId>,
     // special fields
     // @@protoc_insertion_point(special_field:UpdateTrackMainMissionCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl UpdateTrackMainMissionCsReq {
             |m: &mut UpdateTrackMainMissionCsReq| { &mut m.track_mission_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "POPNCNIBNMJ",
-            |m: &UpdateTrackMainMissionCsReq| { &m.POPNCNIBNMJ },
-            |m: &mut UpdateTrackMainMissionCsReq| { &mut m.POPNCNIBNMJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JFONDEBDIOO",
             |m: &UpdateTrackMainMissionCsReq| { &m.JFONDEBDIOO },
             |m: &mut UpdateTrackMainMissionCsReq| { &mut m.JFONDEBDIOO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "POPNCNIBNMJ",
+            |m: &UpdateTrackMainMissionCsReq| { &m.POPNCNIBNMJ },
+            |m: &mut UpdateTrackMainMissionCsReq| { &mut m.POPNCNIBNMJ },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<UpdateTrackMainMissionCsReq>(
             "UpdateTrackMainMissionCsReq",
@@ -89,11 +89,11 @@ impl ::protobuf::Message for UpdateTrackMainMissionCsReq {
                 8 => {
                     self.track_mission_id = is.read_uint32()?;
                 },
-                96 => {
-                    self.POPNCNIBNMJ = is.read_enum_or_unknown()?;
-                },
-                104 => {
+                24 => {
                     self.JFONDEBDIOO = is.read_uint32()?;
+                },
+                120 => {
+                    self.POPNCNIBNMJ = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,11 +110,11 @@ impl ::protobuf::Message for UpdateTrackMainMissionCsReq {
         if self.track_mission_id != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.track_mission_id);
         }
-        if self.POPNCNIBNMJ != ::protobuf::EnumOrUnknown::new(super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone) {
-            my_size += ::protobuf::rt::int32_size(12, self.POPNCNIBNMJ.value());
-        }
         if self.JFONDEBDIOO != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.JFONDEBDIOO);
+            my_size += ::protobuf::rt::uint32_size(3, self.JFONDEBDIOO);
+        }
+        if self.POPNCNIBNMJ != ::protobuf::EnumOrUnknown::new(super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_DJAOKMDALMI) {
+            my_size += ::protobuf::rt::int32_size(15, self.POPNCNIBNMJ.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -125,11 +125,11 @@ impl ::protobuf::Message for UpdateTrackMainMissionCsReq {
         if self.track_mission_id != 0 {
             os.write_uint32(1, self.track_mission_id)?;
         }
-        if self.POPNCNIBNMJ != ::protobuf::EnumOrUnknown::new(super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone) {
-            os.write_enum(12, ::protobuf::EnumOrUnknown::value(&self.POPNCNIBNMJ))?;
-        }
         if self.JFONDEBDIOO != 0 {
-            os.write_uint32(13, self.JFONDEBDIOO)?;
+            os.write_uint32(3, self.JFONDEBDIOO)?;
+        }
+        if self.POPNCNIBNMJ != ::protobuf::EnumOrUnknown::new(super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_DJAOKMDALMI) {
+            os.write_enum(15, ::protobuf::EnumOrUnknown::value(&self.POPNCNIBNMJ))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for UpdateTrackMainMissionCsReq {
 
     fn clear(&mut self) {
         self.track_mission_id = 0;
-        self.POPNCNIBNMJ = ::protobuf::EnumOrUnknown::new(super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone);
         self.JFONDEBDIOO = 0;
+        self.POPNCNIBNMJ = ::protobuf::EnumOrUnknown::new(super::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_DJAOKMDALMI);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static UpdateTrackMainMissionCsReq {
         static instance: UpdateTrackMainMissionCsReq = UpdateTrackMainMissionCsReq {
             track_mission_id: 0,
-            POPNCNIBNMJ: ::protobuf::EnumOrUnknown::from_i32(0),
             JFONDEBDIOO: 0,
+            POPNCNIBNMJ: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for UpdateTrackMainMissionCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!UpdateTrackMainMissionCsReq.proto\x1a$TrackMainMissionUpdateReasonId.\
     proto\"\xac\x01\n\x1bUpdateTrackMainMissionCsReq\x12(\n\x10track_mission\
-    _id\x18\x01\x20\x01(\rR\x0etrackMissionId\x12A\n\x0bPOPNCNIBNMJ\x18\x0c\
-    \x20\x01(\x0e2\x1f.TrackMainMissionUpdateReasonIdR\x0bPOPNCNIBNMJ\x12\
-    \x20\n\x0bJFONDEBDIOO\x18\r\x20\x01(\rR\x0bJFONDEBDIOOb\x06proto3\
+    _id\x18\x01\x20\x01(\rR\x0etrackMissionId\x12\x20\n\x0bJFONDEBDIOO\x18\
+    \x03\x20\x01(\rR\x0bJFONDEBDIOO\x12A\n\x0bPOPNCNIBNMJ\x18\x0f\x20\x01(\
+    \x0e2\x1f.TrackMainMissionUpdateReasonIdR\x0bPOPNCNIBNMJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

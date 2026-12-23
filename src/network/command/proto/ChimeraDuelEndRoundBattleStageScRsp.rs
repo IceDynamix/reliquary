@@ -50,7 +50,7 @@ impl ChimeraDuelEndRoundBattleStageScRsp {
         ::std::default::Default::default()
     }
 
-    // .EBPBMFBFEJA CECFDNCDBEI = 997;
+    // .EBPBMFBFEJA CECFDNCDBEI = 660;
 
     pub fn CECFDNCDBEI(&self) -> &super::EBPBMFBFEJA::EBPBMFBFEJA {
         match self.KKNBOACNCON {
@@ -99,7 +99,7 @@ impl ChimeraDuelEndRoundBattleStageScRsp {
         }
     }
 
-    // .LCEDDGELBMJ CFDIKLBINHK = 1200;
+    // .LCEDDGELBMJ CFDIKLBINHK = 2041;
 
     pub fn CFDIKLBINHK(&self) -> &super::LCEDDGELBMJ::LCEDDGELBMJ {
         match self.KKNBOACNCON {
@@ -194,16 +194,16 @@ impl ::protobuf::Message for ChimeraDuelEndRoundBattleStageScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                24 => {
                     self.retcode = is.read_uint32()?;
                 },
-                48 => {
+                104 => {
                     self.NONPIMDDJNN = is.read_enum_or_unknown()?;
                 },
-                7978 => {
+                5282 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_end_round_battle_stage_sc_rsp::KKNBOACNCON::CECFDNCDBEI(is.read_message()?));
                 },
-                9602 => {
+                16330 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_end_round_battle_stage_sc_rsp::KKNBOACNCON::CFDIKLBINHK(is.read_message()?));
                 },
                 tag => {
@@ -219,10 +219,10 @@ impl ::protobuf::Message for ChimeraDuelEndRoundBattleStageScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
         }
         if self.NONPIMDDJNN != ::protobuf::EnumOrUnknown::new(super::DIIKFKNEHHG::DIIKFKNEHHG::DIIKFKNEHHG_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(6, self.NONPIMDDJNN.value());
+            my_size += ::protobuf::rt::int32_size(13, self.NONPIMDDJNN.value());
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
@@ -243,18 +243,18 @@ impl ::protobuf::Message for ChimeraDuelEndRoundBattleStageScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
+            os.write_uint32(3, self.retcode)?;
         }
         if self.NONPIMDDJNN != ::protobuf::EnumOrUnknown::new(super::DIIKFKNEHHG::DIIKFKNEHHG::DIIKFKNEHHG_NLCDGIPGFDJ) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.NONPIMDDJNN))?;
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.NONPIMDDJNN))?;
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
                 &chimera_duel_end_round_battle_stage_sc_rsp::KKNBOACNCON::CECFDNCDBEI(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(997, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(660, v, os)?;
                 },
                 &chimera_duel_end_round_battle_stage_sc_rsp::KKNBOACNCON::CFDIKLBINHK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1200, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(2041, v, os)?;
                 },
             };
         }
@@ -343,10 +343,10 @@ pub mod chimera_duel_end_round_battle_stage_sc_rsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n)ChimeraDuelEndRoundBattleStageScRsp.proto\x1a\x11DIIKFKNEHHG.proto\
     \x1a\x11EBPBMFBFEJA.proto\x1a\x11LCEDDGELBMJ.proto\"\xe4\x01\n#ChimeraDu\
-    elEndRoundBattleStageScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07r\
-    etcode\x12.\n\x0bNONPIMDDJNN\x18\x06\x20\x01(\x0e2\x0c.DIIKFKNEHHGR\x0bN\
-    ONPIMDDJNN\x121\n\x0bCECFDNCDBEI\x18\xe5\x07\x20\x01(\x0b2\x0c.EBPBMFBFE\
-    JAH\0R\x0bCECFDNCDBEI\x121\n\x0bCFDIKLBINHK\x18\xb0\t\x20\x01(\x0b2\x0c.\
+    elEndRoundBattleStageScRsp\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07r\
+    etcode\x12.\n\x0bNONPIMDDJNN\x18\r\x20\x01(\x0e2\x0c.DIIKFKNEHHGR\x0bNON\
+    PIMDDJNN\x121\n\x0bCECFDNCDBEI\x18\x94\x05\x20\x01(\x0b2\x0c.EBPBMFBFEJA\
+    H\0R\x0bCECFDNCDBEI\x121\n\x0bCFDIKLBINHK\x18\xf9\x0f\x20\x01(\x0b2\x0c.\
     LCEDDGELBMJH\0R\x0bCFDIKLBINHKB\r\n\x0bKKNBOACNCONb\x06proto3\
 ";
 

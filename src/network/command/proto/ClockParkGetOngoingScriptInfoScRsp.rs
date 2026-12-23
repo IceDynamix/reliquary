@@ -28,30 +28,30 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ClockParkGetOngoingScriptInfoScRsp {
     // message fields
+    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.GIGAEFCKIAK)
+    pub GIGAEFCKIAK: u32,
+    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.FKNBOIIMFLD)
+    pub FKNBOIIMFLD: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.HGDLJDAFHLI)
+    pub HGDLJDAFHLI: ::protobuf::MessageField<super::MDDIKNGBPPL::MDDIKNGBPPL>,
     // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.INDJEOAJJEN)
     pub INDJEOAJJEN: u32,
     // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.HABJHGPFGEB)
-    pub HABJHGPFGEB: ::protobuf::MessageField<super::OBINJKCBALC::OBINJKCBALC>,
-    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.DCAHJELNJNP)
-    pub DCAHJELNJNP: u32,
-    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.FKNBOIIMFLD)
-    pub FKNBOIIMFLD: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.script_id)
-    pub script_id: u32,
-    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.JOFJEIFLGBP)
-    pub JOFJEIFLGBP: ::protobuf::MessageField<super::LOBFOKCKPKB::LOBFOKCKPKB>,
+    pub HABJHGPFGEB: ::protobuf::MessageField<super::ClockParkBuffList::ClockParkBuffList>,
     // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.NGBJMEHDKHN)
     pub NGBJMEHDKHN: u32,
     // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.IMJFLCKFJGF)
     pub IMJFLCKFJGF: ::std::string::String,
+    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.script_id)
+    pub script_id: u32,
+    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.JOFJEIFLGBP)
+    pub JOFJEIFLGBP: ::protobuf::MessageField<super::LOBFOKCKPKB::LOBFOKCKPKB>,
     // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.JIPPMKBDJJC)
     pub JIPPMKBDJJC: u32,
-    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.GIGAEFCKIAK)
-    pub GIGAEFCKIAK: u32,
-    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.HGDLJDAFHLI)
-    pub HGDLJDAFHLI: ::protobuf::MessageField<super::MDDIKNGBPPL::MDDIKNGBPPL>,
+    // @@protoc_insertion_point(field:ClockParkGetOngoingScriptInfoScRsp.DCAHJELNJNP)
+    pub DCAHJELNJNP: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ClockParkGetOngoingScriptInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -72,39 +72,34 @@ impl ClockParkGetOngoingScriptInfoScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(12);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "INDJEOAJJEN",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.INDJEOAJJEN },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.INDJEOAJJEN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OBINJKCBALC::OBINJKCBALC>(
-            "HABJHGPFGEB",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.HABJHGPFGEB },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.HABJHGPFGEB },
+            "retcode",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.retcode },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DCAHJELNJNP",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.DCAHJELNJNP },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.DCAHJELNJNP },
+            "GIGAEFCKIAK",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.GIGAEFCKIAK },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.GIGAEFCKIAK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "FKNBOIIMFLD",
             |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.FKNBOIIMFLD },
             |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.FKNBOIIMFLD },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "script_id",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.script_id },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.script_id },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MDDIKNGBPPL::MDDIKNGBPPL>(
+            "HGDLJDAFHLI",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.HGDLJDAFHLI },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.HGDLJDAFHLI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.retcode },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.retcode },
+            "INDJEOAJJEN",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.INDJEOAJJEN },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.INDJEOAJJEN },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LOBFOKCKPKB::LOBFOKCKPKB>(
-            "JOFJEIFLGBP",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.JOFJEIFLGBP },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.JOFJEIFLGBP },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ClockParkBuffList::ClockParkBuffList>(
+            "HABJHGPFGEB",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.HABJHGPFGEB },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.HABJHGPFGEB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NGBJMEHDKHN",
@@ -117,19 +112,24 @@ impl ClockParkGetOngoingScriptInfoScRsp {
             |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.IMJFLCKFJGF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "script_id",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.script_id },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.script_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LOBFOKCKPKB::LOBFOKCKPKB>(
+            "JOFJEIFLGBP",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.JOFJEIFLGBP },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.JOFJEIFLGBP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JIPPMKBDJJC",
             |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.JIPPMKBDJJC },
             |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.JIPPMKBDJJC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GIGAEFCKIAK",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.GIGAEFCKIAK },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.GIGAEFCKIAK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MDDIKNGBPPL::MDDIKNGBPPL>(
-            "HGDLJDAFHLI",
-            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.HGDLJDAFHLI },
-            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.HGDLJDAFHLI },
+            "DCAHJELNJNP",
+            |m: &ClockParkGetOngoingScriptInfoScRsp| { &m.DCAHJELNJNP },
+            |m: &mut ClockParkGetOngoingScriptInfoScRsp| { &mut m.DCAHJELNJNP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ClockParkGetOngoingScriptInfoScRsp>(
             "ClockParkGetOngoingScriptInfoScRsp",
@@ -149,44 +149,44 @@ impl ::protobuf::Message for ClockParkGetOngoingScriptInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.INDJEOAJJEN = is.read_uint32()?;
-                },
-                26 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HABJHGPFGEB)?;
-                },
-                32 => {
-                    self.DCAHJELNJNP = is.read_uint32()?;
-                },
-                50 => {
-                    is.read_repeated_packed_uint32_into(&mut self.FKNBOIIMFLD)?;
-                },
-                48 => {
-                    self.FKNBOIIMFLD.push(is.read_uint32()?);
-                },
-                56 => {
-                    self.script_id = is.read_uint32()?;
-                },
-                64 => {
+                16 => {
                     self.retcode = is.read_uint32()?;
                 },
-                74 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JOFJEIFLGBP)?;
+                24 => {
+                    self.GIGAEFCKIAK = is.read_uint32()?;
                 },
-                80 => {
+                34 => {
+                    is.read_repeated_packed_uint32_into(&mut self.FKNBOIIMFLD)?;
+                },
+                32 => {
+                    self.FKNBOIIMFLD.push(is.read_uint32()?);
+                },
+                42 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HGDLJDAFHLI)?;
+                },
+                48 => {
+                    self.INDJEOAJJEN = is.read_uint32()?;
+                },
+                58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HABJHGPFGEB)?;
+                },
+                64 => {
                     self.NGBJMEHDKHN = is.read_uint32()?;
                 },
-                90 => {
+                74 => {
                     self.IMJFLCKFJGF = is.read_string()?;
+                },
+                80 => {
+                    self.script_id = is.read_uint32()?;
+                },
+                98 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JOFJEIFLGBP)?;
                 },
                 104 => {
                     self.JIPPMKBDJJC = is.read_uint32()?;
                 },
                 112 => {
-                    self.GIGAEFCKIAK = is.read_uint32()?;
-                },
-                122 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HGDLJDAFHLI)?;
+                    self.DCAHJELNJNP = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -200,42 +200,42 @@ impl ::protobuf::Message for ClockParkGetOngoingScriptInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+        }
+        if self.GIGAEFCKIAK != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.GIGAEFCKIAK);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.FKNBOIIMFLD);
+        if let Some(v) = self.HGDLJDAFHLI.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
         if self.INDJEOAJJEN != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.INDJEOAJJEN);
+            my_size += ::protobuf::rt::uint32_size(6, self.INDJEOAJJEN);
         }
         if let Some(v) = self.HABJHGPFGEB.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.DCAHJELNJNP != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.DCAHJELNJNP);
+        if self.NGBJMEHDKHN != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.NGBJMEHDKHN);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.FKNBOIIMFLD);
+        if !self.IMJFLCKFJGF.is_empty() {
+            my_size += ::protobuf::rt::string_size(9, &self.IMJFLCKFJGF);
+        }
         if self.script_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.script_id);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(10, self.script_id);
         }
         if let Some(v) = self.JOFJEIFLGBP.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.NGBJMEHDKHN != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.NGBJMEHDKHN);
-        }
-        if !self.IMJFLCKFJGF.is_empty() {
-            my_size += ::protobuf::rt::string_size(11, &self.IMJFLCKFJGF);
-        }
         if self.JIPPMKBDJJC != 0 {
             my_size += ::protobuf::rt::uint32_size(13, self.JIPPMKBDJJC);
         }
-        if self.GIGAEFCKIAK != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.GIGAEFCKIAK);
-        }
-        if let Some(v) = self.HGDLJDAFHLI.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        if self.DCAHJELNJNP != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.DCAHJELNJNP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -243,39 +243,39 @@ impl ::protobuf::Message for ClockParkGetOngoingScriptInfoScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.retcode != 0 {
+            os.write_uint32(2, self.retcode)?;
+        }
+        if self.GIGAEFCKIAK != 0 {
+            os.write_uint32(3, self.GIGAEFCKIAK)?;
+        }
+        os.write_repeated_packed_uint32(4, &self.FKNBOIIMFLD)?;
+        if let Some(v) = self.HGDLJDAFHLI.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+        }
         if self.INDJEOAJJEN != 0 {
-            os.write_uint32(1, self.INDJEOAJJEN)?;
+            os.write_uint32(6, self.INDJEOAJJEN)?;
         }
         if let Some(v) = self.HABJHGPFGEB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-        }
-        if self.DCAHJELNJNP != 0 {
-            os.write_uint32(4, self.DCAHJELNJNP)?;
-        }
-        os.write_repeated_packed_uint32(6, &self.FKNBOIIMFLD)?;
-        if self.script_id != 0 {
-            os.write_uint32(7, self.script_id)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(8, self.retcode)?;
-        }
-        if let Some(v) = self.JOFJEIFLGBP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         if self.NGBJMEHDKHN != 0 {
-            os.write_uint32(10, self.NGBJMEHDKHN)?;
+            os.write_uint32(8, self.NGBJMEHDKHN)?;
         }
         if !self.IMJFLCKFJGF.is_empty() {
-            os.write_string(11, &self.IMJFLCKFJGF)?;
+            os.write_string(9, &self.IMJFLCKFJGF)?;
+        }
+        if self.script_id != 0 {
+            os.write_uint32(10, self.script_id)?;
+        }
+        if let Some(v) = self.JOFJEIFLGBP.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         if self.JIPPMKBDJJC != 0 {
             os.write_uint32(13, self.JIPPMKBDJJC)?;
         }
-        if self.GIGAEFCKIAK != 0 {
-            os.write_uint32(14, self.GIGAEFCKIAK)?;
-        }
-        if let Some(v) = self.HGDLJDAFHLI.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        if self.DCAHJELNJNP != 0 {
+            os.write_uint32(14, self.DCAHJELNJNP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -294,35 +294,35 @@ impl ::protobuf::Message for ClockParkGetOngoingScriptInfoScRsp {
     }
 
     fn clear(&mut self) {
+        self.retcode = 0;
+        self.GIGAEFCKIAK = 0;
+        self.FKNBOIIMFLD.clear();
+        self.HGDLJDAFHLI.clear();
         self.INDJEOAJJEN = 0;
         self.HABJHGPFGEB.clear();
-        self.DCAHJELNJNP = 0;
-        self.FKNBOIIMFLD.clear();
-        self.script_id = 0;
-        self.retcode = 0;
-        self.JOFJEIFLGBP.clear();
         self.NGBJMEHDKHN = 0;
         self.IMJFLCKFJGF.clear();
+        self.script_id = 0;
+        self.JOFJEIFLGBP.clear();
         self.JIPPMKBDJJC = 0;
-        self.GIGAEFCKIAK = 0;
-        self.HGDLJDAFHLI.clear();
+        self.DCAHJELNJNP = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ClockParkGetOngoingScriptInfoScRsp {
         static instance: ClockParkGetOngoingScriptInfoScRsp = ClockParkGetOngoingScriptInfoScRsp {
+            retcode: 0,
+            GIGAEFCKIAK: 0,
+            FKNBOIIMFLD: ::std::vec::Vec::new(),
+            HGDLJDAFHLI: ::protobuf::MessageField::none(),
             INDJEOAJJEN: 0,
             HABJHGPFGEB: ::protobuf::MessageField::none(),
-            DCAHJELNJNP: 0,
-            FKNBOIIMFLD: ::std::vec::Vec::new(),
-            script_id: 0,
-            retcode: 0,
-            JOFJEIFLGBP: ::protobuf::MessageField::none(),
             NGBJMEHDKHN: 0,
             IMJFLCKFJGF: ::std::string::String::new(),
+            script_id: 0,
+            JOFJEIFLGBP: ::protobuf::MessageField::none(),
             JIPPMKBDJJC: 0,
-            GIGAEFCKIAK: 0,
-            HGDLJDAFHLI: ::protobuf::MessageField::none(),
+            DCAHJELNJNP: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -347,19 +347,20 @@ impl ::protobuf::reflect::ProtobufValue for ClockParkGetOngoingScriptInfoScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n(ClockParkGetOngoingScriptInfoScRsp.proto\x1a\x11LOBFOKCKPKB.proto\x1a\
-    \x11MDDIKNGBPPL.proto\x1a\x11OBINJKCBALC.proto\"\xd9\x03\n\"ClockParkGet\
-    OngoingScriptInfoScRsp\x12\x20\n\x0bINDJEOAJJEN\x18\x01\x20\x01(\rR\x0bI\
-    NDJEOAJJEN\x12.\n\x0bHABJHGPFGEB\x18\x03\x20\x01(\x0b2\x0c.OBINJKCBALCR\
-    \x0bHABJHGPFGEB\x12\x20\n\x0bDCAHJELNJNP\x18\x04\x20\x01(\rR\x0bDCAHJELN\
-    JNP\x12\x20\n\x0bFKNBOIIMFLD\x18\x06\x20\x03(\rR\x0bFKNBOIIMFLD\x12\x1b\
-    \n\tscript_id\x18\x07\x20\x01(\rR\x08scriptId\x12\x18\n\x07retcode\x18\
-    \x08\x20\x01(\rR\x07retcode\x12.\n\x0bJOFJEIFLGBP\x18\t\x20\x01(\x0b2\
-    \x0c.LOBFOKCKPKBR\x0bJOFJEIFLGBP\x12\x20\n\x0bNGBJMEHDKHN\x18\n\x20\x01(\
-    \rR\x0bNGBJMEHDKHN\x12\x20\n\x0bIMJFLCKFJGF\x18\x0b\x20\x01(\tR\x0bIMJFL\
-    CKFJGF\x12\x20\n\x0bJIPPMKBDJJC\x18\r\x20\x01(\rR\x0bJIPPMKBDJJC\x12\x20\
-    \n\x0bGIGAEFCKIAK\x18\x0e\x20\x01(\rR\x0bGIGAEFCKIAK\x12.\n\x0bHGDLJDAFH\
-    LI\x18\x0f\x20\x01(\x0b2\x0c.MDDIKNGBPPLR\x0bHGDLJDAFHLIb\x06proto3\
+    \n(ClockParkGetOngoingScriptInfoScRsp.proto\x1a\x17ClockParkBuffList.pro\
+    to\x1a\x11LOBFOKCKPKB.proto\x1a\x11MDDIKNGBPPL.proto\"\xdf\x03\n\"ClockP\
+    arkGetOngoingScriptInfoScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\
+    \x07retcode\x12\x20\n\x0bGIGAEFCKIAK\x18\x03\x20\x01(\rR\x0bGIGAEFCKIAK\
+    \x12\x20\n\x0bFKNBOIIMFLD\x18\x04\x20\x03(\rR\x0bFKNBOIIMFLD\x12.\n\x0bH\
+    GDLJDAFHLI\x18\x05\x20\x01(\x0b2\x0c.MDDIKNGBPPLR\x0bHGDLJDAFHLI\x12\x20\
+    \n\x0bINDJEOAJJEN\x18\x06\x20\x01(\rR\x0bINDJEOAJJEN\x124\n\x0bHABJHGPFG\
+    EB\x18\x07\x20\x01(\x0b2\x12.ClockParkBuffListR\x0bHABJHGPFGEB\x12\x20\n\
+    \x0bNGBJMEHDKHN\x18\x08\x20\x01(\rR\x0bNGBJMEHDKHN\x12\x20\n\x0bIMJFLCKF\
+    JGF\x18\t\x20\x01(\tR\x0bIMJFLCKFJGF\x12\x1b\n\tscript_id\x18\n\x20\x01(\
+    \rR\x08scriptId\x12.\n\x0bJOFJEIFLGBP\x18\x0c\x20\x01(\x0b2\x0c.LOBFOKCK\
+    PKBR\x0bJOFJEIFLGBP\x12\x20\n\x0bJIPPMKBDJJC\x18\r\x20\x01(\rR\x0bJIPPMK\
+    BDJJC\x12\x20\n\x0bDCAHJELNJNP\x18\x0e\x20\x01(\rR\x0bDCAHJELNJNPb\x06pr\
+    oto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -377,9 +378,9 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(3);
+            deps.push(super::ClockParkBuffList::file_descriptor().clone());
             deps.push(super::LOBFOKCKPKB::file_descriptor().clone());
             deps.push(super::MDDIKNGBPPL::file_descriptor().clone());
-            deps.push(super::OBINJKCBALC::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(ClockParkGetOngoingScriptInfoScRsp::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

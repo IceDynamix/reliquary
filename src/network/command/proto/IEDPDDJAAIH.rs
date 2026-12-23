@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct IEDPDDJAAIH {
     // message fields
-    // @@protoc_insertion_point(field:IEDPDDJAAIH.FOGGEJIIJCM)
-    pub FOGGEJIIJCM: bool,
-    // @@protoc_insertion_point(field:IEDPDDJAAIH.time)
-    pub time: i64,
-    // @@protoc_insertion_point(field:IEDPDDJAAIH.CBMBOBNCKMO)
-    pub CBMBOBNCKMO: u64,
-    // @@protoc_insertion_point(field:IEDPDDJAAIH.OEEGPNOCFLP)
-    pub OEEGPNOCFLP: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:IEDPDDJAAIH.HCJCIAGKHHL)
     pub HCJCIAGKHHL: u32,
+    // @@protoc_insertion_point(field:IEDPDDJAAIH.time)
+    pub time: i64,
+    // @@protoc_insertion_point(field:IEDPDDJAAIH.OEEGPNOCFLP)
+    pub OEEGPNOCFLP: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:IEDPDDJAAIH.CBMBOBNCKMO)
+    pub CBMBOBNCKMO: u64,
+    // @@protoc_insertion_point(field:IEDPDDJAAIH.FOGGEJIIJCM)
+    pub FOGGEJIIJCM: bool,
     // special fields
     // @@protoc_insertion_point(special_field:IEDPDDJAAIH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,19 +58,14 @@ impl IEDPDDJAAIH {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FOGGEJIIJCM",
-            |m: &IEDPDDJAAIH| { &m.FOGGEJIIJCM },
-            |m: &mut IEDPDDJAAIH| { &mut m.FOGGEJIIJCM },
+            "HCJCIAGKHHL",
+            |m: &IEDPDDJAAIH| { &m.HCJCIAGKHHL },
+            |m: &mut IEDPDDJAAIH| { &mut m.HCJCIAGKHHL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "time",
             |m: &IEDPDDJAAIH| { &m.time },
             |m: &mut IEDPDDJAAIH| { &mut m.time },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CBMBOBNCKMO",
-            |m: &IEDPDDJAAIH| { &m.CBMBOBNCKMO },
-            |m: &mut IEDPDDJAAIH| { &mut m.CBMBOBNCKMO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "OEEGPNOCFLP",
@@ -78,9 +73,14 @@ impl IEDPDDJAAIH {
             |m: &mut IEDPDDJAAIH| { &mut m.OEEGPNOCFLP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HCJCIAGKHHL",
-            |m: &IEDPDDJAAIH| { &m.HCJCIAGKHHL },
-            |m: &mut IEDPDDJAAIH| { &mut m.HCJCIAGKHHL },
+            "CBMBOBNCKMO",
+            |m: &IEDPDDJAAIH| { &m.CBMBOBNCKMO },
+            |m: &mut IEDPDDJAAIH| { &mut m.CBMBOBNCKMO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FOGGEJIIJCM",
+            |m: &IEDPDDJAAIH| { &m.FOGGEJIIJCM },
+            |m: &mut IEDPDDJAAIH| { &mut m.FOGGEJIIJCM },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<IEDPDDJAAIH>(
             "IEDPDDJAAIH",
@@ -100,23 +100,23 @@ impl ::protobuf::Message for IEDPDDJAAIH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.FOGGEJIIJCM = is.read_bool()?;
+                8 => {
+                    self.HCJCIAGKHHL = is.read_uint32()?;
                 },
-                32 => {
+                16 => {
                     self.time = is.read_int64()?;
                 },
-                48 => {
-                    self.CBMBOBNCKMO = is.read_uint64()?;
-                },
-                90 => {
+                66 => {
                     is.read_repeated_packed_uint32_into(&mut self.OEEGPNOCFLP)?;
                 },
-                88 => {
+                64 => {
                     self.OEEGPNOCFLP.push(is.read_uint32()?);
                 },
-                104 => {
-                    self.HCJCIAGKHHL = is.read_uint32()?;
+                72 => {
+                    self.CBMBOBNCKMO = is.read_uint64()?;
+                },
+                120 => {
+                    self.FOGGEJIIJCM = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -130,18 +130,18 @@ impl ::protobuf::Message for IEDPDDJAAIH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.FOGGEJIIJCM != false {
-            my_size += 1 + 1;
+        if self.HCJCIAGKHHL != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.HCJCIAGKHHL);
         }
         if self.time != 0 {
-            my_size += ::protobuf::rt::int64_size(4, self.time);
+            my_size += ::protobuf::rt::int64_size(2, self.time);
         }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.OEEGPNOCFLP);
         if self.CBMBOBNCKMO != 0 {
-            my_size += ::protobuf::rt::uint64_size(6, self.CBMBOBNCKMO);
+            my_size += ::protobuf::rt::uint64_size(9, self.CBMBOBNCKMO);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.OEEGPNOCFLP);
-        if self.HCJCIAGKHHL != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.HCJCIAGKHHL);
+        if self.FOGGEJIIJCM != false {
+            my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,18 +149,18 @@ impl ::protobuf::Message for IEDPDDJAAIH {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.FOGGEJIIJCM != false {
-            os.write_bool(3, self.FOGGEJIIJCM)?;
+        if self.HCJCIAGKHHL != 0 {
+            os.write_uint32(1, self.HCJCIAGKHHL)?;
         }
         if self.time != 0 {
-            os.write_int64(4, self.time)?;
+            os.write_int64(2, self.time)?;
         }
+        os.write_repeated_packed_uint32(8, &self.OEEGPNOCFLP)?;
         if self.CBMBOBNCKMO != 0 {
-            os.write_uint64(6, self.CBMBOBNCKMO)?;
+            os.write_uint64(9, self.CBMBOBNCKMO)?;
         }
-        os.write_repeated_packed_uint32(11, &self.OEEGPNOCFLP)?;
-        if self.HCJCIAGKHHL != 0 {
-            os.write_uint32(13, self.HCJCIAGKHHL)?;
+        if self.FOGGEJIIJCM != false {
+            os.write_bool(15, self.FOGGEJIIJCM)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -179,21 +179,21 @@ impl ::protobuf::Message for IEDPDDJAAIH {
     }
 
     fn clear(&mut self) {
-        self.FOGGEJIIJCM = false;
-        self.time = 0;
-        self.CBMBOBNCKMO = 0;
-        self.OEEGPNOCFLP.clear();
         self.HCJCIAGKHHL = 0;
+        self.time = 0;
+        self.OEEGPNOCFLP.clear();
+        self.CBMBOBNCKMO = 0;
+        self.FOGGEJIIJCM = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static IEDPDDJAAIH {
         static instance: IEDPDDJAAIH = IEDPDDJAAIH {
-            FOGGEJIIJCM: false,
-            time: 0,
-            CBMBOBNCKMO: 0,
-            OEEGPNOCFLP: ::std::vec::Vec::new(),
             HCJCIAGKHHL: 0,
+            time: 0,
+            OEEGPNOCFLP: ::std::vec::Vec::new(),
+            CBMBOBNCKMO: 0,
+            FOGGEJIIJCM: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -218,11 +218,11 @@ impl ::protobuf::reflect::ProtobufValue for IEDPDDJAAIH {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11IEDPDDJAAIH.proto\"\xa9\x01\n\x0bIEDPDDJAAIH\x12\x20\n\x0bFOGGEJII\
-    JCM\x18\x03\x20\x01(\x08R\x0bFOGGEJIIJCM\x12\x12\n\x04time\x18\x04\x20\
-    \x01(\x03R\x04time\x12\x20\n\x0bCBMBOBNCKMO\x18\x06\x20\x01(\x04R\x0bCBM\
-    BOBNCKMO\x12\x20\n\x0bOEEGPNOCFLP\x18\x0b\x20\x03(\rR\x0bOEEGPNOCFLP\x12\
-    \x20\n\x0bHCJCIAGKHHL\x18\r\x20\x01(\rR\x0bHCJCIAGKHHLb\x06proto3\
+    \n\x11IEDPDDJAAIH.proto\"\xa9\x01\n\x0bIEDPDDJAAIH\x12\x20\n\x0bHCJCIAGK\
+    HHL\x18\x01\x20\x01(\rR\x0bHCJCIAGKHHL\x12\x12\n\x04time\x18\x02\x20\x01\
+    (\x03R\x04time\x12\x20\n\x0bOEEGPNOCFLP\x18\x08\x20\x03(\rR\x0bOEEGPNOCF\
+    LP\x12\x20\n\x0bCBMBOBNCKMO\x18\t\x20\x01(\x04R\x0bCBMBOBNCKMO\x12\x20\n\
+    \x0bFOGGEJIIJCM\x18\x0f\x20\x01(\x08R\x0bFOGGEJIIJCMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

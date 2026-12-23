@@ -79,7 +79,7 @@ impl ::protobuf::Message for FateRinStartHouguMapFightScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                82 => {
+                18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_info)?;
                 },
                 120 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for FateRinStartHouguMapFightScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.battle_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         if self.retcode != 0 {
             os.write_uint32(15, self.retcode)?;
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for FateRinStartHouguMapFightScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$FateRinStartHouguMapFightScRsp.proto\x1a\x15SceneBattleInfo.proto\"m\
-    \n\x1eFateRinStartHouguMapFightScRsp\x121\n\x0bbattle_info\x18\n\x20\x01\
-    (\x0b2\x10.SceneBattleInfoR\nbattleInfo\x12\x18\n\x07retcode\x18\x0f\x20\
-    \x01(\rR\x07retcodeb\x06proto3\
+    \n\x1eFateRinStartHouguMapFightScRsp\x121\n\x0bbattle_info\x18\x02\x20\
+    \x01(\x0b2\x10.SceneBattleInfoR\nbattleInfo\x12\x18\n\x07retcode\x18\x0f\
+    \x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

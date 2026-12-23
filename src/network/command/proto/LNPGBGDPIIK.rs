@@ -93,16 +93,16 @@ impl ::protobuf::Message for LNPGBGDPIIK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.cost_data)?;
                 },
-                64 => {
+                32 => {
                     self.IFIGFODOPBB = is.read_bool()?;
                 },
-                98 => {
+                74 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.IOJFGBDPPHI)?;
                 },
-                122 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.DDLADFJMEEC)?;
                 },
                 tag => {
@@ -139,16 +139,16 @@ impl ::protobuf::Message for LNPGBGDPIIK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.cost_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         if self.IFIGFODOPBB != false {
-            os.write_bool(8, self.IFIGFODOPBB)?;
+            os.write_bool(4, self.IFIGFODOPBB)?;
         }
         if let Some(v) = self.IOJFGBDPPHI.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         }
         if let Some(v) = self.DDLADFJMEEC.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -205,11 +205,11 @@ impl ::protobuf::reflect::ProtobufValue for LNPGBGDPIIK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LNPGBGDPIIK.proto\x1a\x12ItemCostData.proto\x1a\x11OCBPJLLLJGO.pro\
-    to\"\xbc\x01\n\x0bLNPGBGDPIIK\x12*\n\tcost_data\x18\x01\x20\x01(\x0b2\r.\
-    ItemCostDataR\x08costData\x12\x20\n\x0bIFIGFODOPBB\x18\x08\x20\x01(\x08R\
-    \x0bIFIGFODOPBB\x12/\n\x0bIOJFGBDPPHI\x18\x0c\x20\x01(\x0b2\r.ItemCostDa\
-    taR\x0bIOJFGBDPPHI\x12.\n\x0bDDLADFJMEEC\x18\x0f\x20\x01(\x0b2\x0c.OCBPJ\
-    LLLJGOR\x0bDDLADFJMEECb\x06proto3\
+    to\"\xbc\x01\n\x0bLNPGBGDPIIK\x12*\n\tcost_data\x18\x02\x20\x01(\x0b2\r.\
+    ItemCostDataR\x08costData\x12\x20\n\x0bIFIGFODOPBB\x18\x04\x20\x01(\x08R\
+    \x0bIFIGFODOPBB\x12/\n\x0bIOJFGBDPPHI\x18\t\x20\x01(\x0b2\r.ItemCostData\
+    R\x0bIOJFGBDPPHI\x12.\n\x0bDDLADFJMEEC\x18\n\x20\x01(\x0b2\x0c.OCBPJLLLJ\
+    GOR\x0bDDLADFJMEECb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

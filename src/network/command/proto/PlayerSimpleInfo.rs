@@ -42,28 +42,28 @@ pub struct PlayerSimpleInfo {
     pub is_banned: bool,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.online_status)
     pub online_status: ::protobuf::EnumOrUnknown<super::FriendOnlineStatus::FriendOnlineStatus>,
-    // @@protoc_insertion_point(field:PlayerSimpleInfo.update_time)
-    pub update_time: i64,
+    // @@protoc_insertion_point(field:PlayerSimpleInfo.last_active_time)
+    pub last_active_time: i64,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.platform)
     pub platform: ::protobuf::EnumOrUnknown<super::PlatformType::PlatformType>,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.platform_uuid)
     pub platform_uuid: ::std::string::String,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.platform_nick)
     pub platform_nick: ::std::string::String,
+    // @@protoc_insertion_point(field:PlayerSimpleInfo.chat_bubble_id)
+    pub chat_bubble_id: u32,
+    // @@protoc_insertion_point(field:PlayerSimpleInfo.assist_simple_info_list)
+    pub assist_simple_info_list: ::std::vec::Vec<super::AssistSimpleInfo::AssistSimpleInfo>,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.personal_card)
     pub personal_card: u32,
-    // @@protoc_insertion_point(field:PlayerSimpleInfo.assist_info_list)
-    pub assist_info_list: ::std::vec::Vec<super::AssistSimpleInfo::AssistSimpleInfo>,
-    // @@protoc_insertion_point(field:PlayerSimpleInfo.chat_bubble)
-    pub chat_bubble: u32,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.player_outfit_data)
     pub player_outfit_data: ::protobuf::MessageField<super::CJLCPMDGIBO::CJLCPMDGIBO>,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.head_frame_info)
     pub head_frame_info: ::protobuf::MessageField<super::HeadFrameInfo::HeadFrameInfo>,
     // @@protoc_insertion_point(field:PlayerSimpleInfo.gender)
     pub gender: u32,
-    // @@protoc_insertion_point(field:PlayerSimpleInfo.logout_time)
-    pub logout_time: i64,
+    // @@protoc_insertion_point(field:PlayerSimpleInfo.update_time)
+    pub update_time: i64,
     // special fields
     // @@protoc_insertion_point(special_field:PlayerSimpleInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -119,9 +119,9 @@ impl PlayerSimpleInfo {
             |m: &mut PlayerSimpleInfo| { &mut m.online_status },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "update_time",
-            |m: &PlayerSimpleInfo| { &m.update_time },
-            |m: &mut PlayerSimpleInfo| { &mut m.update_time },
+            "last_active_time",
+            |m: &PlayerSimpleInfo| { &m.last_active_time },
+            |m: &mut PlayerSimpleInfo| { &mut m.last_active_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "platform",
@@ -139,19 +139,19 @@ impl PlayerSimpleInfo {
             |m: &mut PlayerSimpleInfo| { &mut m.platform_nick },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "chat_bubble_id",
+            |m: &PlayerSimpleInfo| { &m.chat_bubble_id },
+            |m: &mut PlayerSimpleInfo| { &mut m.chat_bubble_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "assist_simple_info_list",
+            |m: &PlayerSimpleInfo| { &m.assist_simple_info_list },
+            |m: &mut PlayerSimpleInfo| { &mut m.assist_simple_info_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "personal_card",
             |m: &PlayerSimpleInfo| { &m.personal_card },
             |m: &mut PlayerSimpleInfo| { &mut m.personal_card },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "assist_info_list",
-            |m: &PlayerSimpleInfo| { &m.assist_info_list },
-            |m: &mut PlayerSimpleInfo| { &mut m.assist_info_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "chat_bubble",
-            |m: &PlayerSimpleInfo| { &m.chat_bubble },
-            |m: &mut PlayerSimpleInfo| { &mut m.chat_bubble },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CJLCPMDGIBO::CJLCPMDGIBO>(
             "player_outfit_data",
@@ -169,9 +169,9 @@ impl PlayerSimpleInfo {
             |m: &mut PlayerSimpleInfo| { &mut m.gender },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "logout_time",
-            |m: &PlayerSimpleInfo| { &m.logout_time },
-            |m: &mut PlayerSimpleInfo| { &mut m.logout_time },
+            "update_time",
+            |m: &PlayerSimpleInfo| { &m.update_time },
+            |m: &mut PlayerSimpleInfo| { &mut m.update_time },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlayerSimpleInfo>(
             "PlayerSimpleInfo",
@@ -213,7 +213,7 @@ impl ::protobuf::Message for PlayerSimpleInfo {
                     self.online_status = is.read_enum_or_unknown()?;
                 },
                 64 => {
-                    self.update_time = is.read_int64()?;
+                    self.last_active_time = is.read_int64()?;
                 },
                 72 => {
                     self.platform = is.read_enum_or_unknown()?;
@@ -225,13 +225,13 @@ impl ::protobuf::Message for PlayerSimpleInfo {
                     self.platform_nick = is.read_string()?;
                 },
                 96 => {
-                    self.personal_card = is.read_uint32()?;
+                    self.chat_bubble_id = is.read_uint32()?;
                 },
                 106 => {
-                    self.assist_info_list.push(is.read_message()?);
+                    self.assist_simple_info_list.push(is.read_message()?);
                 },
                 112 => {
-                    self.chat_bubble = is.read_uint32()?;
+                    self.personal_card = is.read_uint32()?;
                 },
                 122 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.player_outfit_data)?;
@@ -243,7 +243,7 @@ impl ::protobuf::Message for PlayerSimpleInfo {
                     self.gender = is.read_uint32()?;
                 },
                 144 => {
-                    self.logout_time = is.read_int64()?;
+                    self.update_time = is.read_int64()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -278,8 +278,8 @@ impl ::protobuf::Message for PlayerSimpleInfo {
         if self.online_status != ::protobuf::EnumOrUnknown::new(super::FriendOnlineStatus::FriendOnlineStatus::FRIEND_ONLINE_STATUS_OFFLINE) {
             my_size += ::protobuf::rt::int32_size(7, self.online_status.value());
         }
-        if self.update_time != 0 {
-            my_size += ::protobuf::rt::int64_size(8, self.update_time);
+        if self.last_active_time != 0 {
+            my_size += ::protobuf::rt::int64_size(8, self.last_active_time);
         }
         if self.platform != ::protobuf::EnumOrUnknown::new(super::PlatformType::PlatformType::EDITOR) {
             my_size += ::protobuf::rt::int32_size(9, self.platform.value());
@@ -290,15 +290,15 @@ impl ::protobuf::Message for PlayerSimpleInfo {
         if !self.platform_nick.is_empty() {
             my_size += ::protobuf::rt::string_size(11, &self.platform_nick);
         }
-        if self.personal_card != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.personal_card);
+        if self.chat_bubble_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.chat_bubble_id);
         }
-        for value in &self.assist_info_list {
+        for value in &self.assist_simple_info_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.chat_bubble != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.chat_bubble);
+        if self.personal_card != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.personal_card);
         }
         if let Some(v) = self.player_outfit_data.as_ref() {
             let len = v.compute_size();
@@ -311,8 +311,8 @@ impl ::protobuf::Message for PlayerSimpleInfo {
         if self.gender != 0 {
             my_size += ::protobuf::rt::uint32_size(17, self.gender);
         }
-        if self.logout_time != 0 {
-            my_size += ::protobuf::rt::int64_size(18, self.logout_time);
+        if self.update_time != 0 {
+            my_size += ::protobuf::rt::int64_size(18, self.update_time);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -341,8 +341,8 @@ impl ::protobuf::Message for PlayerSimpleInfo {
         if self.online_status != ::protobuf::EnumOrUnknown::new(super::FriendOnlineStatus::FriendOnlineStatus::FRIEND_ONLINE_STATUS_OFFLINE) {
             os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.online_status))?;
         }
-        if self.update_time != 0 {
-            os.write_int64(8, self.update_time)?;
+        if self.last_active_time != 0 {
+            os.write_int64(8, self.last_active_time)?;
         }
         if self.platform != ::protobuf::EnumOrUnknown::new(super::PlatformType::PlatformType::EDITOR) {
             os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.platform))?;
@@ -353,14 +353,14 @@ impl ::protobuf::Message for PlayerSimpleInfo {
         if !self.platform_nick.is_empty() {
             os.write_string(11, &self.platform_nick)?;
         }
-        if self.personal_card != 0 {
-            os.write_uint32(12, self.personal_card)?;
+        if self.chat_bubble_id != 0 {
+            os.write_uint32(12, self.chat_bubble_id)?;
         }
-        for v in &self.assist_info_list {
+        for v in &self.assist_simple_info_list {
             ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
-        if self.chat_bubble != 0 {
-            os.write_uint32(14, self.chat_bubble)?;
+        if self.personal_card != 0 {
+            os.write_uint32(14, self.personal_card)?;
         }
         if let Some(v) = self.player_outfit_data.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
@@ -371,8 +371,8 @@ impl ::protobuf::Message for PlayerSimpleInfo {
         if self.gender != 0 {
             os.write_uint32(17, self.gender)?;
         }
-        if self.logout_time != 0 {
-            os.write_int64(18, self.logout_time)?;
+        if self.update_time != 0 {
+            os.write_int64(18, self.update_time)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -398,17 +398,17 @@ impl ::protobuf::Message for PlayerSimpleInfo {
         self.signature.clear();
         self.is_banned = false;
         self.online_status = ::protobuf::EnumOrUnknown::new(super::FriendOnlineStatus::FriendOnlineStatus::FRIEND_ONLINE_STATUS_OFFLINE);
-        self.update_time = 0;
+        self.last_active_time = 0;
         self.platform = ::protobuf::EnumOrUnknown::new(super::PlatformType::PlatformType::EDITOR);
         self.platform_uuid.clear();
         self.platform_nick.clear();
+        self.chat_bubble_id = 0;
+        self.assist_simple_info_list.clear();
         self.personal_card = 0;
-        self.assist_info_list.clear();
-        self.chat_bubble = 0;
         self.player_outfit_data.clear();
         self.head_frame_info.clear();
         self.gender = 0;
-        self.logout_time = 0;
+        self.update_time = 0;
         self.special_fields.clear();
     }
 
@@ -421,17 +421,17 @@ impl ::protobuf::Message for PlayerSimpleInfo {
             signature: ::std::string::String::new(),
             is_banned: false,
             online_status: ::protobuf::EnumOrUnknown::from_i32(0),
-            update_time: 0,
+            last_active_time: 0,
             platform: ::protobuf::EnumOrUnknown::from_i32(0),
             platform_uuid: ::std::string::String::new(),
             platform_nick: ::std::string::String::new(),
+            chat_bubble_id: 0,
+            assist_simple_info_list: ::std::vec::Vec::new(),
             personal_card: 0,
-            assist_info_list: ::std::vec::Vec::new(),
-            chat_bubble: 0,
             player_outfit_data: ::protobuf::MessageField::none(),
             head_frame_info: ::protobuf::MessageField::none(),
             gender: 0,
-            logout_time: 0,
+            update_time: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -458,23 +458,23 @@ impl ::protobuf::reflect::ProtobufValue for PlayerSimpleInfo {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16PlayerSimpleInfo.proto\x1a\x16AssistSimpleInfo.proto\x1a\x11CJLCPM\
     DGIBO.proto\x1a\x18FriendOnlineStatus.proto\x1a\x13HeadFrameInfo.proto\
-    \x1a\x12PlatformType.proto\"\xae\x05\n\x10PlayerSimpleInfo\x12\x10\n\x03\
+    \x1a\x12PlatformType.proto\"\xc9\x05\n\x10PlayerSimpleInfo\x12\x10\n\x03\
     uid\x18\x01\x20\x01(\rR\x03uid\x12\x1a\n\x08nickname\x18\x02\x20\x01(\tR\
     \x08nickname\x12\x14\n\x05level\x18\x03\x20\x01(\rR\x05level\x12\x1b\n\t\
     head_icon\x18\x04\x20\x01(\rR\x08headIcon\x12\x1c\n\tsignature\x18\x05\
     \x20\x01(\tR\tsignature\x12\x1b\n\tis_banned\x18\x06\x20\x01(\x08R\x08is\
     Banned\x128\n\ronline_status\x18\x07\x20\x01(\x0e2\x13.FriendOnlineStatu\
-    sR\x0conlineStatus\x12\x1f\n\x0bupdate_time\x18\x08\x20\x01(\x03R\nupdat\
-    eTime\x12)\n\x08platform\x18\t\x20\x01(\x0e2\r.PlatformTypeR\x08platform\
-    \x12#\n\rplatform_uuid\x18\n\x20\x01(\tR\x0cplatformUuid\x12#\n\rplatfor\
-    m_nick\x18\x0b\x20\x01(\tR\x0cplatformNick\x12#\n\rpersonal_card\x18\x0c\
-    \x20\x01(\rR\x0cpersonalCard\x12;\n\x10assist_info_list\x18\r\x20\x03(\
-    \x0b2\x11.AssistSimpleInfoR\x0eassistInfoList\x12\x1f\n\x0bchat_bubble\
-    \x18\x0e\x20\x01(\rR\nchatBubble\x12:\n\x12player_outfit_data\x18\x0f\
-    \x20\x01(\x0b2\x0c.CJLCPMDGIBOR\x10playerOutfitData\x126\n\x0fhead_frame\
-    _info\x18\x10\x20\x01(\x0b2\x0e.HeadFrameInfoR\rheadFrameInfo\x12\x16\n\
-    \x06gender\x18\x11\x20\x01(\rR\x06gender\x12\x1f\n\x0blogout_time\x18\
-    \x12\x20\x01(\x03R\nlogoutTimeb\x06proto3\
+    sR\x0conlineStatus\x12(\n\x10last_active_time\x18\x08\x20\x01(\x03R\x0el\
+    astActiveTime\x12)\n\x08platform\x18\t\x20\x01(\x0e2\r.PlatformTypeR\x08\
+    platform\x12#\n\rplatform_uuid\x18\n\x20\x01(\tR\x0cplatformUuid\x12#\n\
+    \rplatform_nick\x18\x0b\x20\x01(\tR\x0cplatformNick\x12$\n\x0echat_bubbl\
+    e_id\x18\x0c\x20\x01(\rR\x0cchatBubbleId\x12H\n\x17assist_simple_info_li\
+    st\x18\r\x20\x03(\x0b2\x11.AssistSimpleInfoR\x14assistSimpleInfoList\x12\
+    #\n\rpersonal_card\x18\x0e\x20\x01(\rR\x0cpersonalCard\x12:\n\x12player_\
+    outfit_data\x18\x0f\x20\x01(\x0b2\x0c.CJLCPMDGIBOR\x10playerOutfitData\
+    \x126\n\x0fhead_frame_info\x18\x10\x20\x01(\x0b2\x0e.HeadFrameInfoR\rhea\
+    dFrameInfo\x12\x16\n\x06gender\x18\x11\x20\x01(\rR\x06gender\x12\x1f\n\
+    \x0bupdate_time\x18\x12\x20\x01(\x03R\nupdateTimeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,7 +28,7 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LJHDMKEBPDH {
     // message oneof groups
-    pub teleport_nigger: ::std::option::Option<ljhdmkebpdh::Teleport_nigger>,
+    pub AOKGBOOKMFP: ::std::option::Option<ljhdmkebpdh::AOKGBOOKMFP>,
     // special fields
     // @@protoc_insertion_point(special_field:LJHDMKEBPDH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -48,36 +48,36 @@ impl LJHDMKEBPDH {
     // .ALIMNHEENPP EIGMKOJOEEI = 101;
 
     pub fn EIGMKOJOEEI(&self) -> &super::ALIMNHEENPP::ALIMNHEENPP {
-        match self.teleport_nigger {
-            ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(ref v)) => v,
+        match self.AOKGBOOKMFP {
+            ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(ref v)) => v,
             _ => <super::ALIMNHEENPP::ALIMNHEENPP as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_EIGMKOJOEEI(&mut self) {
-        self.teleport_nigger = ::std::option::Option::None;
+        self.AOKGBOOKMFP = ::std::option::Option::None;
     }
 
     pub fn has_EIGMKOJOEEI(&self) -> bool {
-        match self.teleport_nigger {
-            ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(..)) => true,
+        match self.AOKGBOOKMFP {
+            ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_EIGMKOJOEEI(&mut self, v: super::ALIMNHEENPP::ALIMNHEENPP) {
-        self.teleport_nigger = ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(v))
+        self.AOKGBOOKMFP = ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_EIGMKOJOEEI(&mut self) -> &mut super::ALIMNHEENPP::ALIMNHEENPP {
-        if let ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(_)) = self.teleport_nigger {
+        if let ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(_)) = self.AOKGBOOKMFP {
         } else {
-            self.teleport_nigger = ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(super::ALIMNHEENPP::ALIMNHEENPP::new()));
+            self.AOKGBOOKMFP = ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(super::ALIMNHEENPP::ALIMNHEENPP::new()));
         }
-        match self.teleport_nigger {
-            ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(ref mut v)) => v,
+        match self.AOKGBOOKMFP {
+            ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -85,8 +85,8 @@ impl LJHDMKEBPDH {
     // Take field
     pub fn take_EIGMKOJOEEI(&mut self) -> super::ALIMNHEENPP::ALIMNHEENPP {
         if self.has_EIGMKOJOEEI() {
-            match self.teleport_nigger.take() {
-                ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(v)) => v,
+            match self.AOKGBOOKMFP.take() {
+                ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -104,7 +104,7 @@ impl LJHDMKEBPDH {
             LJHDMKEBPDH::mut_EIGMKOJOEEI,
             LJHDMKEBPDH::set_EIGMKOJOEEI,
         ));
-        oneofs.push(ljhdmkebpdh::Teleport_nigger::generated_oneof_descriptor_data());
+        oneofs.push(ljhdmkebpdh::AOKGBOOKMFP::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LJHDMKEBPDH>(
             "LJHDMKEBPDH",
             fields,
@@ -124,7 +124,7 @@ impl ::protobuf::Message for LJHDMKEBPDH {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 810 => {
-                    self.teleport_nigger = ::std::option::Option::Some(ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(is.read_message()?));
+                    self.AOKGBOOKMFP = ::std::option::Option::Some(ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -138,9 +138,9 @@ impl ::protobuf::Message for LJHDMKEBPDH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let ::std::option::Option::Some(ref v) = self.teleport_nigger {
+        if let ::std::option::Option::Some(ref v) = self.AOKGBOOKMFP {
             match v {
-                &ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(ref v) => {
+                &ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -152,9 +152,9 @@ impl ::protobuf::Message for LJHDMKEBPDH {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let ::std::option::Option::Some(ref v) = self.teleport_nigger {
+        if let ::std::option::Option::Some(ref v) = self.AOKGBOOKMFP {
             match v {
-                &ljhdmkebpdh::Teleport_nigger::EIGMKOJOEEI(ref v) => {
+                &ljhdmkebpdh::AOKGBOOKMFP::EIGMKOJOEEI(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(101, v, os)?;
                 },
             };
@@ -176,13 +176,13 @@ impl ::protobuf::Message for LJHDMKEBPDH {
     }
 
     fn clear(&mut self) {
-        self.teleport_nigger = ::std::option::Option::None;
+        self.AOKGBOOKMFP = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LJHDMKEBPDH {
         static instance: LJHDMKEBPDH = LJHDMKEBPDH {
-            teleport_nigger: ::std::option::Option::None,
+            AOKGBOOKMFP: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -211,33 +211,33 @@ pub mod ljhdmkebpdh {
 
     #[derive(Clone,PartialEq,Debug)]
     #[non_exhaustive]
-    // @@protoc_insertion_point(oneof:LJHDMKEBPDH.teleport_nigger)
-    pub enum Teleport_nigger {
+    // @@protoc_insertion_point(oneof:LJHDMKEBPDH.AOKGBOOKMFP)
+    pub enum AOKGBOOKMFP {
         // @@protoc_insertion_point(oneof_field:LJHDMKEBPDH.EIGMKOJOEEI)
         EIGMKOJOEEI(super::super::ALIMNHEENPP::ALIMNHEENPP),
     }
 
-    impl ::protobuf::Oneof for Teleport_nigger {
+    impl ::protobuf::Oneof for AOKGBOOKMFP {
     }
 
-    impl ::protobuf::OneofFull for Teleport_nigger {
+    impl ::protobuf::OneofFull for AOKGBOOKMFP {
         fn descriptor() -> ::protobuf::reflect::OneofDescriptor {
             static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::OneofDescriptor> = ::protobuf::rt::Lazy::new();
-            descriptor.get(|| <super::LJHDMKEBPDH as ::protobuf::MessageFull>::descriptor().oneof_by_name("teleport_nigger").unwrap()).clone()
+            descriptor.get(|| <super::LJHDMKEBPDH as ::protobuf::MessageFull>::descriptor().oneof_by_name("AOKGBOOKMFP").unwrap()).clone()
         }
     }
 
-    impl Teleport_nigger {
+    impl AOKGBOOKMFP {
         pub(in super) fn generated_oneof_descriptor_data() -> ::protobuf::reflect::GeneratedOneofDescriptorData {
-            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<Teleport_nigger>("teleport_nigger")
+            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<AOKGBOOKMFP>("AOKGBOOKMFP")
         }
     }
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11LJHDMKEBPDH.proto\x1a\x11ALIMNHEENPP.proto\"R\n\x0bLJHDMKEBPDH\x12\
+    \n\x11LJHDMKEBPDH.proto\x1a\x11ALIMNHEENPP.proto\"N\n\x0bLJHDMKEBPDH\x12\
     0\n\x0bEIGMKOJOEEI\x18e\x20\x01(\x0b2\x0c.ALIMNHEENPPH\0R\x0bEIGMKOJOEEI\
-    B\x11\n\x0fteleport_niggerb\x06proto3\
+    B\r\n\x0bAOKGBOOKMFPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

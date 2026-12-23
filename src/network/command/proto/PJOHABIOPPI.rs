@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PJOHABIOPPI {
     // message fields
+    // @@protoc_insertion_point(field:PJOHABIOPPI.LAJOGEKPHOP)
+    pub LAJOGEKPHOP: ::protobuf::MessageField<super::AFEDHCKDDFA::AFEDHCKDDFA>,
+    // @@protoc_insertion_point(field:PJOHABIOPPI.DOHNBOCBOGJ)
+    pub DOHNBOCBOGJ: u32,
     // @@protoc_insertion_point(field:PJOHABIOPPI.MBHJONMGDOO)
     pub MBHJONMGDOO: u32,
     // @@protoc_insertion_point(field:PJOHABIOPPI.OGDLPFOJMHI)
     pub OGDLPFOJMHI: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:PJOHABIOPPI.NEMFNENACNB)
     pub NEMFNENACNB: ::std::vec::Vec<super::AFEDHCKDDFA::AFEDHCKDDFA>,
-    // @@protoc_insertion_point(field:PJOHABIOPPI.DOHNBOCBOGJ)
-    pub DOHNBOCBOGJ: u32,
-    // @@protoc_insertion_point(field:PJOHABIOPPI.LAJOGEKPHOP)
-    pub LAJOGEKPHOP: ::protobuf::MessageField<super::AFEDHCKDDFA::AFEDHCKDDFA>,
     // @@protoc_insertion_point(field:PJOHABIOPPI.JEEELNEHDCD)
     pub JEEELNEHDCD: u32,
     // special fields
@@ -59,6 +59,16 @@ impl PJOHABIOPPI {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::AFEDHCKDDFA::AFEDHCKDDFA>(
+            "LAJOGEKPHOP",
+            |m: &PJOHABIOPPI| { &m.LAJOGEKPHOP },
+            |m: &mut PJOHABIOPPI| { &mut m.LAJOGEKPHOP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DOHNBOCBOGJ",
+            |m: &PJOHABIOPPI| { &m.DOHNBOCBOGJ },
+            |m: &mut PJOHABIOPPI| { &mut m.DOHNBOCBOGJ },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MBHJONMGDOO",
             |m: &PJOHABIOPPI| { &m.MBHJONMGDOO },
@@ -73,16 +83,6 @@ impl PJOHABIOPPI {
             "NEMFNENACNB",
             |m: &PJOHABIOPPI| { &m.NEMFNENACNB },
             |m: &mut PJOHABIOPPI| { &mut m.NEMFNENACNB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DOHNBOCBOGJ",
-            |m: &PJOHABIOPPI| { &m.DOHNBOCBOGJ },
-            |m: &mut PJOHABIOPPI| { &mut m.DOHNBOCBOGJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::AFEDHCKDDFA::AFEDHCKDDFA>(
-            "LAJOGEKPHOP",
-            |m: &PJOHABIOPPI| { &m.LAJOGEKPHOP },
-            |m: &mut PJOHABIOPPI| { &mut m.LAJOGEKPHOP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JEEELNEHDCD",
@@ -107,23 +107,23 @@ impl ::protobuf::Message for PJOHABIOPPI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.MBHJONMGDOO = is.read_uint32()?;
-                },
-                18 => {
-                    is.read_repeated_packed_uint32_into(&mut self.OGDLPFOJMHI)?;
-                },
-                16 => {
-                    self.OGDLPFOJMHI.push(is.read_uint32()?);
-                },
                 26 => {
-                    self.NEMFNENACNB.push(is.read_message()?);
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LAJOGEKPHOP)?;
                 },
-                96 => {
+                40 => {
                     self.DOHNBOCBOGJ = is.read_uint32()?;
                 },
+                56 => {
+                    self.MBHJONMGDOO = is.read_uint32()?;
+                },
+                90 => {
+                    is.read_repeated_packed_uint32_into(&mut self.OGDLPFOJMHI)?;
+                },
+                88 => {
+                    self.OGDLPFOJMHI.push(is.read_uint32()?);
+                },
                 114 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LAJOGEKPHOP)?;
+                    self.NEMFNENACNB.push(is.read_message()?);
                 },
                 120 => {
                     self.JEEELNEHDCD = is.read_uint32()?;
@@ -140,21 +140,21 @@ impl ::protobuf::Message for PJOHABIOPPI {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.MBHJONMGDOO != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.MBHJONMGDOO);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.OGDLPFOJMHI);
-        for value in &self.NEMFNENACNB {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        if self.DOHNBOCBOGJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.DOHNBOCBOGJ);
-        }
         if let Some(v) = self.LAJOGEKPHOP.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if self.DOHNBOCBOGJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.DOHNBOCBOGJ);
+        }
+        if self.MBHJONMGDOO != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.MBHJONMGDOO);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.OGDLPFOJMHI);
+        for value in &self.NEMFNENACNB {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         if self.JEEELNEHDCD != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.JEEELNEHDCD);
         }
@@ -164,19 +164,19 @@ impl ::protobuf::Message for PJOHABIOPPI {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.MBHJONMGDOO != 0 {
-            os.write_uint32(1, self.MBHJONMGDOO)?;
-        }
-        os.write_repeated_packed_uint32(2, &self.OGDLPFOJMHI)?;
-        for v in &self.NEMFNENACNB {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-        };
-        if self.DOHNBOCBOGJ != 0 {
-            os.write_uint32(12, self.DOHNBOCBOGJ)?;
-        }
         if let Some(v) = self.LAJOGEKPHOP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
+        if self.DOHNBOCBOGJ != 0 {
+            os.write_uint32(5, self.DOHNBOCBOGJ)?;
+        }
+        if self.MBHJONMGDOO != 0 {
+            os.write_uint32(7, self.MBHJONMGDOO)?;
+        }
+        os.write_repeated_packed_uint32(11, &self.OGDLPFOJMHI)?;
+        for v in &self.NEMFNENACNB {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+        };
         if self.JEEELNEHDCD != 0 {
             os.write_uint32(15, self.JEEELNEHDCD)?;
         }
@@ -197,22 +197,22 @@ impl ::protobuf::Message for PJOHABIOPPI {
     }
 
     fn clear(&mut self) {
+        self.LAJOGEKPHOP.clear();
+        self.DOHNBOCBOGJ = 0;
         self.MBHJONMGDOO = 0;
         self.OGDLPFOJMHI.clear();
         self.NEMFNENACNB.clear();
-        self.DOHNBOCBOGJ = 0;
-        self.LAJOGEKPHOP.clear();
         self.JEEELNEHDCD = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PJOHABIOPPI {
         static instance: PJOHABIOPPI = PJOHABIOPPI {
+            LAJOGEKPHOP: ::protobuf::MessageField::none(),
+            DOHNBOCBOGJ: 0,
             MBHJONMGDOO: 0,
             OGDLPFOJMHI: ::std::vec::Vec::new(),
             NEMFNENACNB: ::std::vec::Vec::new(),
-            DOHNBOCBOGJ: 0,
-            LAJOGEKPHOP: ::protobuf::MessageField::none(),
             JEEELNEHDCD: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -239,11 +239,11 @@ impl ::protobuf::reflect::ProtobufValue for PJOHABIOPPI {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PJOHABIOPPI.proto\x1a\x11AFEDHCKDDFA.proto\"\xf5\x01\n\x0bPJOHABIO\
-    PPI\x12\x20\n\x0bMBHJONMGDOO\x18\x01\x20\x01(\rR\x0bMBHJONMGDOO\x12\x20\
-    \n\x0bOGDLPFOJMHI\x18\x02\x20\x03(\rR\x0bOGDLPFOJMHI\x12.\n\x0bNEMFNENAC\
-    NB\x18\x03\x20\x03(\x0b2\x0c.AFEDHCKDDFAR\x0bNEMFNENACNB\x12\x20\n\x0bDO\
-    HNBOCBOGJ\x18\x0c\x20\x01(\rR\x0bDOHNBOCBOGJ\x12.\n\x0bLAJOGEKPHOP\x18\
-    \x0e\x20\x01(\x0b2\x0c.AFEDHCKDDFAR\x0bLAJOGEKPHOP\x12\x20\n\x0bJEEELNEH\
+    PPI\x12.\n\x0bLAJOGEKPHOP\x18\x03\x20\x01(\x0b2\x0c.AFEDHCKDDFAR\x0bLAJO\
+    GEKPHOP\x12\x20\n\x0bDOHNBOCBOGJ\x18\x05\x20\x01(\rR\x0bDOHNBOCBOGJ\x12\
+    \x20\n\x0bMBHJONMGDOO\x18\x07\x20\x01(\rR\x0bMBHJONMGDOO\x12\x20\n\x0bOG\
+    DLPFOJMHI\x18\x0b\x20\x03(\rR\x0bOGDLPFOJMHI\x12.\n\x0bNEMFNENACNB\x18\
+    \x0e\x20\x03(\x0b2\x0c.AFEDHCKDDFAR\x0bNEMFNENACNB\x12\x20\n\x0bJEEELNEH\
     DCD\x18\x0f\x20\x01(\rR\x0bJEEELNEHDCDb\x06proto3\
 ";
 

@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MatchThreeV2BattleItemLevelUpScRsp {
     // message fields
-    // @@protoc_insertion_point(field:MatchThreeV2BattleItemLevelUpScRsp.IGOOJKMPMDC)
-    pub IGOOJKMPMDC: u32,
     // @@protoc_insertion_point(field:MatchThreeV2BattleItemLevelUpScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:MatchThreeV2BattleItemLevelUpScRsp.IGOOJKMPMDC)
+    pub IGOOJKMPMDC: u32,
     // @@protoc_insertion_point(field:MatchThreeV2BattleItemLevelUpScRsp.FMEHKPKHGJA)
     pub FMEHKPKHGJA: u32,
     // special fields
@@ -54,14 +54,14 @@ impl MatchThreeV2BattleItemLevelUpScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IGOOJKMPMDC",
-            |m: &MatchThreeV2BattleItemLevelUpScRsp| { &m.IGOOJKMPMDC },
-            |m: &mut MatchThreeV2BattleItemLevelUpScRsp| { &mut m.IGOOJKMPMDC },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &MatchThreeV2BattleItemLevelUpScRsp| { &m.retcode },
             |m: &mut MatchThreeV2BattleItemLevelUpScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IGOOJKMPMDC",
+            |m: &MatchThreeV2BattleItemLevelUpScRsp| { &m.IGOOJKMPMDC },
+            |m: &mut MatchThreeV2BattleItemLevelUpScRsp| { &mut m.IGOOJKMPMDC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FMEHKPKHGJA",
@@ -86,11 +86,11 @@ impl ::protobuf::Message for MatchThreeV2BattleItemLevelUpScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
-                    self.IGOOJKMPMDC = is.read_uint32()?;
-                },
-                80 => {
+                48 => {
                     self.retcode = is.read_uint32()?;
+                },
+                96 => {
+                    self.IGOOJKMPMDC = is.read_uint32()?;
                 },
                 104 => {
                     self.FMEHKPKHGJA = is.read_uint32()?;
@@ -107,11 +107,11 @@ impl ::protobuf::Message for MatchThreeV2BattleItemLevelUpScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IGOOJKMPMDC != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.IGOOJKMPMDC);
-        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
+        }
+        if self.IGOOJKMPMDC != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.IGOOJKMPMDC);
         }
         if self.FMEHKPKHGJA != 0 {
             my_size += ::protobuf::rt::uint32_size(13, self.FMEHKPKHGJA);
@@ -122,11 +122,11 @@ impl ::protobuf::Message for MatchThreeV2BattleItemLevelUpScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IGOOJKMPMDC != 0 {
-            os.write_uint32(8, self.IGOOJKMPMDC)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(6, self.retcode)?;
+        }
+        if self.IGOOJKMPMDC != 0 {
+            os.write_uint32(12, self.IGOOJKMPMDC)?;
         }
         if self.FMEHKPKHGJA != 0 {
             os.write_uint32(13, self.FMEHKPKHGJA)?;
@@ -148,16 +148,16 @@ impl ::protobuf::Message for MatchThreeV2BattleItemLevelUpScRsp {
     }
 
     fn clear(&mut self) {
-        self.IGOOJKMPMDC = 0;
         self.retcode = 0;
+        self.IGOOJKMPMDC = 0;
         self.FMEHKPKHGJA = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MatchThreeV2BattleItemLevelUpScRsp {
         static instance: MatchThreeV2BattleItemLevelUpScRsp = MatchThreeV2BattleItemLevelUpScRsp {
-            IGOOJKMPMDC: 0,
             retcode: 0,
+            IGOOJKMPMDC: 0,
             FMEHKPKHGJA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for MatchThreeV2BattleItemLevelUpScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n(MatchThreeV2BattleItemLevelUpScRsp.proto\"\x82\x01\n\"MatchThreeV2Bat\
-    tleItemLevelUpScRsp\x12\x20\n\x0bIGOOJKMPMDC\x18\x08\x20\x01(\rR\x0bIGOO\
-    JKMPMDC\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\x12\x20\n\x0bF\
-    MEHKPKHGJA\x18\r\x20\x01(\rR\x0bFMEHKPKHGJAb\x06proto3\
+    tleItemLevelUpScRsp\x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\
+    \x12\x20\n\x0bIGOOJKMPMDC\x18\x0c\x20\x01(\rR\x0bIGOOJKMPMDC\x12\x20\n\
+    \x0bFMEHKPKHGJA\x18\r\x20\x01(\rR\x0bFMEHKPKHGJAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

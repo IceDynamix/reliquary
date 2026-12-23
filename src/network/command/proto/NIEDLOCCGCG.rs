@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct NIEDLOCCGCG {
     // message fields
-    // @@protoc_insertion_point(field:NIEDLOCCGCG.message_group_list)
-    pub message_group_list: ::std::vec::Vec<super::MessageGroup::MessageGroup>,
+    // @@protoc_insertion_point(field:NIEDLOCCGCG.CGHOPLINEMH)
+    pub CGHOPLINEMH: ::std::vec::Vec<super::MessageGroup::MessageGroup>,
     // @@protoc_insertion_point(field:NIEDLOCCGCG.LHEKPPJEHAH)
     pub LHEKPPJEHAH: u32,
     // special fields
@@ -52,9 +52,9 @@ impl NIEDLOCCGCG {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "message_group_list",
-            |m: &NIEDLOCCGCG| { &m.message_group_list },
-            |m: &mut NIEDLOCCGCG| { &mut m.message_group_list },
+            "CGHOPLINEMH",
+            |m: &NIEDLOCCGCG| { &m.CGHOPLINEMH },
+            |m: &mut NIEDLOCCGCG| { &mut m.CGHOPLINEMH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LHEKPPJEHAH",
@@ -79,10 +79,10 @@ impl ::protobuf::Message for NIEDLOCCGCG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                82 => {
-                    self.message_group_list.push(is.read_message()?);
+                10 => {
+                    self.CGHOPLINEMH.push(is.read_message()?);
                 },
-                104 => {
+                88 => {
                     self.LHEKPPJEHAH = is.read_uint32()?;
                 },
                 tag => {
@@ -97,12 +97,12 @@ impl ::protobuf::Message for NIEDLOCCGCG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.message_group_list {
+        for value in &self.CGHOPLINEMH {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.LHEKPPJEHAH != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.LHEKPPJEHAH);
+            my_size += ::protobuf::rt::uint32_size(11, self.LHEKPPJEHAH);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,11 +110,11 @@ impl ::protobuf::Message for NIEDLOCCGCG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.message_group_list {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        for v in &self.CGHOPLINEMH {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
         if self.LHEKPPJEHAH != 0 {
-            os.write_uint32(13, self.LHEKPPJEHAH)?;
+            os.write_uint32(11, self.LHEKPPJEHAH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for NIEDLOCCGCG {
     }
 
     fn clear(&mut self) {
-        self.message_group_list.clear();
+        self.CGHOPLINEMH.clear();
         self.LHEKPPJEHAH = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static NIEDLOCCGCG {
         static instance: NIEDLOCCGCG = NIEDLOCCGCG {
-            message_group_list: ::std::vec::Vec::new(),
+            CGHOPLINEMH: ::std::vec::Vec::new(),
             LHEKPPJEHAH: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -166,10 +166,10 @@ impl ::protobuf::reflect::ProtobufValue for NIEDLOCCGCG {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11NIEDLOCCGCG.proto\x1a\x12MessageGroup.proto\"l\n\x0bNIEDLOCCGCG\
-    \x12;\n\x12message_group_list\x18\n\x20\x03(\x0b2\r.MessageGroupR\x10mes\
-    sageGroupList\x12\x20\n\x0bLHEKPPJEHAH\x18\r\x20\x01(\rR\x0bLHEKPPJEHAHb\
-    \x06proto3\
+    \n\x11NIEDLOCCGCG.proto\x1a\x12MessageGroup.proto\"`\n\x0bNIEDLOCCGCG\
+    \x12/\n\x0bCGHOPLINEMH\x18\x01\x20\x03(\x0b2\r.MessageGroupR\x0bCGHOPLIN\
+    EMH\x12\x20\n\x0bLHEKPPJEHAH\x18\x0b\x20\x01(\rR\x0bLHEKPPJEHAHb\x06prot\
+    o3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

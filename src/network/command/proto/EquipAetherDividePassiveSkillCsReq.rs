@@ -89,10 +89,10 @@ impl ::protobuf::Message for EquipAetherDividePassiveSkillCsReq {
                 8 => {
                     self.APGDJGPGGMO = is.read_uint32()?;
                 },
-                32 => {
+                16 => {
                     self.item_id = is.read_uint32()?;
                 },
-                88 => {
+                112 => {
                     self.slot = is.read_uint32()?;
                 },
                 tag => {
@@ -111,10 +111,10 @@ impl ::protobuf::Message for EquipAetherDividePassiveSkillCsReq {
             my_size += ::protobuf::rt::uint32_size(1, self.APGDJGPGGMO);
         }
         if self.item_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.item_id);
+            my_size += ::protobuf::rt::uint32_size(2, self.item_id);
         }
         if self.slot != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.slot);
+            my_size += ::protobuf::rt::uint32_size(14, self.slot);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -126,10 +126,10 @@ impl ::protobuf::Message for EquipAetherDividePassiveSkillCsReq {
             os.write_uint32(1, self.APGDJGPGGMO)?;
         }
         if self.item_id != 0 {
-            os.write_uint32(4, self.item_id)?;
+            os.write_uint32(2, self.item_id)?;
         }
         if self.slot != 0 {
-            os.write_uint32(11, self.slot)?;
+            os.write_uint32(14, self.slot)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,8 +185,8 @@ impl ::protobuf::reflect::ProtobufValue for EquipAetherDividePassiveSkillCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n(EquipAetherDividePassiveSkillCsReq.proto\"s\n\"EquipAetherDividePassi\
     veSkillCsReq\x12\x20\n\x0bAPGDJGPGGMO\x18\x01\x20\x01(\rR\x0bAPGDJGPGGMO\
-    \x12\x17\n\x07item_id\x18\x04\x20\x01(\rR\x06itemId\x12\x12\n\x04slot\
-    \x18\x0b\x20\x01(\rR\x04slotb\x06proto3\
+    \x12\x17\n\x07item_id\x18\x02\x20\x01(\rR\x06itemId\x12\x12\n\x04slot\
+    \x18\x0e\x20\x01(\rR\x04slotb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

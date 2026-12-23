@@ -28,50 +28,178 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GateServer {
     // message fields
-    // @@protoc_insertion_point(field:GateServer.ip)
-    pub ip: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.ex_resource_url)
-    pub ex_resource_url: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.asset_bundle_url)
-    pub asset_bundle_url: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.lua_url)
-    pub lua_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:GateServer.asb_relogin_type)
+    pub asb_relogin_type: u32,
     // @@protoc_insertion_point(field:GateServer.port)
     pub port: u32,
-    // @@protoc_insertion_point(field:GateServer.unk2)
-    pub unk2: bool,
+    // @@protoc_insertion_point(field:GateServer.enable_video_bundle_version_update)
+    pub enable_video_bundle_version_update: bool,
+    // @@protoc_insertion_point(field:GateServer.asb_relogin_desc)
+    pub asb_relogin_desc: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.ex_resource_url)
+    pub ex_resource_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.lua_url)
+    pub lua_url: ::std::string::String,
     // @@protoc_insertion_point(field:GateServer.region_name)
     pub region_name: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.unk1)
-    pub unk1: bool,
-    // @@protoc_insertion_point(field:GateServer.unk4)
-    pub unk4: bool,
-    // @@protoc_insertion_point(field:GateServer.msg)
-    pub msg: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.stop_desc)
+    pub stop_desc: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.design_data_relogin_type)
+    pub design_data_relogin_type: u32,
+    // @@protoc_insertion_point(field:GateServer.asset_bundle_url)
+    pub asset_bundle_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.enable_design_data_bundle_version_update)
+    pub enable_design_data_bundle_version_update: bool,
+    // @@protoc_insertion_point(field:GateServer.ip)
+    pub ip: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.rogue_tourn_h_5_url)
+    pub rogue_tourn_h_5_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_2_nd_book)
+    pub anniv_2_nd_book: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.cloud_game_url)
+    pub cloud_game_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.user_agreement_url)
+    pub user_agreement_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.MAPKNOIKBLO)
+    pub MAPKNOIKBLO: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.community_activity_url)
+    pub community_activity_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.redeem_code_url)
+    pub redeem_code_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.grid_fight_game_ref_cdn_url)
+    pub grid_fight_game_ref_cdn_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.close_redeem_code)
+    pub close_redeem_code: bool,
+    // @@protoc_insertion_point(field:GateServer.cdn_ipv_6_enable)
+    pub cdn_ipv_6_enable: u32,
+    // @@protoc_insertion_point(field:GateServer.NNFLHCGDGJM)
+    pub NNFLHCGDGJM: bool,
+    // @@protoc_insertion_point(field:GateServer.anniv_3_rd_callback)
+    pub anniv_3_rd_callback: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.enable_save_replay_file)
+    pub enable_save_replay_file: bool,
+    // @@protoc_insertion_point(field:GateServer.watermark_enable)
+    pub watermark_enable: bool,
+    // @@protoc_insertion_point(field:GateServer.FMLPNNMJDIC)
+    pub FMLPNNMJDIC: bool,
+    // @@protoc_insertion_point(field:GateServer.player_return_invite_h_5_url)
+    pub player_return_invite_h_5_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.official_community_url)
+    pub official_community_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.enable_upload_battle_log)
+    pub enable_upload_battle_log: bool,
+    // @@protoc_insertion_point(field:GateServer.use_tcp)
+    pub use_tcp: bool,
+    // @@protoc_insertion_point(field:GateServer.player_return_invite_h_6_url)
+    pub player_return_invite_h_6_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_2_nd_os)
+    pub anniv_2_nd_os: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.ban_appeal_url)
+    pub ban_appeal_url: ::std::string::String,
     // @@protoc_insertion_point(field:GateServer.client_secret_key)
     pub client_secret_key: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.unk7)
-    pub unk7: bool,
-    // @@protoc_insertion_point(field:GateServer.ifix_url)
-    pub ifix_url: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.unk8)
-    pub unk8: bool,
-    // @@protoc_insertion_point(field:GateServer.unk5)
-    pub unk5: bool,
-    // @@protoc_insertion_point(field:GateServer.ifix_version)
-    pub ifix_version: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.ftc_switch)
+    pub ftc_switch: bool,
+    // @@protoc_insertion_point(field:GateServer.grid_fight_game_ref_h_5_url)
+    pub grid_fight_game_ref_h_5_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.temporary_maintenance_url)
+    pub temporary_maintenance_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.forbid_recharge)
+    pub forbid_recharge: bool,
+    // @@protoc_insertion_point(field:GateServer.login_white_msg)
+    pub login_white_msg: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.network_diagnostic)
+    pub network_diagnostic: bool,
+    // @@protoc_insertion_point(field:GateServer.rogue_tourn_build_ref_api_req_color_header_value)
+    pub rogue_tourn_build_ref_api_req_color_header_value: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.teenager_privacy_in_game_url)
+    pub teenager_privacy_in_game_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.rogue_magic_h_5_url)
+    pub rogue_magic_h_5_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.rogue_tourn_notice_id)
+    pub rogue_tourn_notice_id: u32,
+    // @@protoc_insertion_point(field:GateServer.predownload_update_url)
+    pub predownload_update_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.grid_fight_intro_h_5_url)
+    pub grid_fight_intro_h_5_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.web_tool_url)
+    pub web_tool_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_3_rd_fes)
+    pub anniv_3_rd_fes: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.OLGOHLGJFHI)
+    pub OLGOHLGJFHI: ::std::vec::Vec<::std::string::String>,
+    // @@protoc_insertion_point(field:GateServer.anniv_3_rd_book)
+    pub anniv_3_rd_book: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.event_tracking_open)
+    pub event_tracking_open: bool,
+    // @@protoc_insertion_point(field:GateServer.online_replay_download_url)
+    pub online_replay_download_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.operation_feedback_url)
+    pub operation_feedback_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.game_start_customer_service_url)
+    pub game_start_customer_service_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.mtp_switch)
+    pub mtp_switch: bool,
+    // @@protoc_insertion_point(field:GateServer.rogue_tourn_build_ref_h_5_url)
+    pub rogue_tourn_build_ref_h_5_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.grid_fight_game_ref_color_header_key)
+    pub grid_fight_game_ref_color_header_key: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.online_replay_upload_url)
+    pub online_replay_upload_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.android_middle_package_enable)
+    pub android_middle_package_enable: bool,
+    // @@protoc_insertion_point(field:GateServer.rogue_tourn_build_ref_static_data_url_prefix)
+    pub rogue_tourn_build_ref_static_data_url_prefix: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_3_rd_overseas)
+    pub anniv_3_rd_overseas: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.GDKPMIECPLM)
+    pub GDKPMIECPLM: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.personal_information_in_game_url)
+    pub personal_information_in_game_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.rogue_tourn_build_ref_api_req_color_header_key)
+    pub rogue_tourn_build_ref_api_req_color_header_key: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.hot_point_url)
+    pub hot_point_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.ios_exam)
+    pub ios_exam: bool,
+    // @@protoc_insertion_point(field:GateServer.JDMJIGDPDNB)
+    pub JDMJIGDPDNB: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.custom_service_url)
+    pub custom_service_url: ::std::string::String,
     // @@protoc_insertion_point(field:GateServer.asset_bundle_url_android)
     pub asset_bundle_url_android: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.mdk_res_version)
-    pub mdk_res_version: ::std::string::String,
-    // @@protoc_insertion_point(field:GateServer.unk10)
-    pub unk10: bool,
-    // @@protoc_insertion_point(field:GateServer.unk3)
-    pub unk3: bool,
-    // @@protoc_insertion_point(field:GateServer.unk9)
-    pub unk9: bool,
-    // @@protoc_insertion_point(field:GateServer.unk6)
-    pub unk6: bool,
+    // @@protoc_insertion_point(field:GateServer.rogue_tourn_notice_pic_type)
+    pub rogue_tourn_notice_pic_type: u32,
+    // @@protoc_insertion_point(field:GateServer.third_privacy_in_game_url)
+    pub third_privacy_in_game_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_3_rd_live_recorded)
+    pub anniv_3_rd_live_recorded: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.player_return_questionnaire_b_url)
+    pub player_return_questionnaire_b_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.privacy_in_game_url)
+    pub privacy_in_game_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.design_data_relogin_desc)
+    pub design_data_relogin_desc: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.player_return_questionnaire_a_url)
+    pub player_return_questionnaire_a_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_2_nd_concert)
+    pub anniv_2_nd_concert: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_3_rd_live_mainpage)
+    pub anniv_3_rd_live_mainpage: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.grid_fight_game_ref_color_header_value)
+    pub grid_fight_game_ref_color_header_value: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.ifix_url)
+    pub ifix_url: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_3_rd_live_inprogress)
+    pub anniv_3_rd_live_inprogress: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.anniv_2_nd_callback)
+    pub anniv_2_nd_callback: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.i_fix_patch_revision)
+    pub i_fix_patch_revision: ::std::string::String,
+    // @@protoc_insertion_point(field:GateServer.enable_predownload)
+    pub enable_predownload: ::std::string::String,
     // special fields
     // @@protoc_insertion_point(special_field:GateServer.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -89,27 +217,17 @@ impl GateServer {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(22);
+        let mut fields = ::std::vec::Vec::with_capacity(86);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ip",
-            |m: &GateServer| { &m.ip },
-            |m: &mut GateServer| { &mut m.ip },
+            "retcode",
+            |m: &GateServer| { &m.retcode },
+            |m: &mut GateServer| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ex_resource_url",
-            |m: &GateServer| { &m.ex_resource_url },
-            |m: &mut GateServer| { &mut m.ex_resource_url },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "asset_bundle_url",
-            |m: &GateServer| { &m.asset_bundle_url },
-            |m: &mut GateServer| { &mut m.asset_bundle_url },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "lua_url",
-            |m: &GateServer| { &m.lua_url },
-            |m: &mut GateServer| { &mut m.lua_url },
+            "asb_relogin_type",
+            |m: &GateServer| { &m.asb_relogin_type },
+            |m: &mut GateServer| { &mut m.asb_relogin_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "port",
@@ -117,9 +235,24 @@ impl GateServer {
             |m: &mut GateServer| { &mut m.port },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk2",
-            |m: &GateServer| { &m.unk2 },
-            |m: &mut GateServer| { &mut m.unk2 },
+            "enable_video_bundle_version_update",
+            |m: &GateServer| { &m.enable_video_bundle_version_update },
+            |m: &mut GateServer| { &mut m.enable_video_bundle_version_update },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "asb_relogin_desc",
+            |m: &GateServer| { &m.asb_relogin_desc },
+            |m: &mut GateServer| { &mut m.asb_relogin_desc },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ex_resource_url",
+            |m: &GateServer| { &m.ex_resource_url },
+            |m: &mut GateServer| { &mut m.ex_resource_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "lua_url",
+            |m: &GateServer| { &m.lua_url },
+            |m: &mut GateServer| { &mut m.lua_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "region_name",
@@ -127,19 +260,139 @@ impl GateServer {
             |m: &mut GateServer| { &mut m.region_name },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk1",
-            |m: &GateServer| { &m.unk1 },
-            |m: &mut GateServer| { &mut m.unk1 },
+            "stop_desc",
+            |m: &GateServer| { &m.stop_desc },
+            |m: &mut GateServer| { &mut m.stop_desc },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk4",
-            |m: &GateServer| { &m.unk4 },
-            |m: &mut GateServer| { &mut m.unk4 },
+            "design_data_relogin_type",
+            |m: &GateServer| { &m.design_data_relogin_type },
+            |m: &mut GateServer| { &mut m.design_data_relogin_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "msg",
-            |m: &GateServer| { &m.msg },
-            |m: &mut GateServer| { &mut m.msg },
+            "asset_bundle_url",
+            |m: &GateServer| { &m.asset_bundle_url },
+            |m: &mut GateServer| { &mut m.asset_bundle_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "enable_design_data_bundle_version_update",
+            |m: &GateServer| { &m.enable_design_data_bundle_version_update },
+            |m: &mut GateServer| { &mut m.enable_design_data_bundle_version_update },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ip",
+            |m: &GateServer| { &m.ip },
+            |m: &mut GateServer| { &mut m.ip },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rogue_tourn_h_5_url",
+            |m: &GateServer| { &m.rogue_tourn_h_5_url },
+            |m: &mut GateServer| { &mut m.rogue_tourn_h_5_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_2_nd_book",
+            |m: &GateServer| { &m.anniv_2_nd_book },
+            |m: &mut GateServer| { &mut m.anniv_2_nd_book },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "cloud_game_url",
+            |m: &GateServer| { &m.cloud_game_url },
+            |m: &mut GateServer| { &mut m.cloud_game_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "user_agreement_url",
+            |m: &GateServer| { &m.user_agreement_url },
+            |m: &mut GateServer| { &mut m.user_agreement_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MAPKNOIKBLO",
+            |m: &GateServer| { &m.MAPKNOIKBLO },
+            |m: &mut GateServer| { &mut m.MAPKNOIKBLO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "community_activity_url",
+            |m: &GateServer| { &m.community_activity_url },
+            |m: &mut GateServer| { &mut m.community_activity_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "redeem_code_url",
+            |m: &GateServer| { &m.redeem_code_url },
+            |m: &mut GateServer| { &mut m.redeem_code_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "grid_fight_game_ref_cdn_url",
+            |m: &GateServer| { &m.grid_fight_game_ref_cdn_url },
+            |m: &mut GateServer| { &mut m.grid_fight_game_ref_cdn_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "close_redeem_code",
+            |m: &GateServer| { &m.close_redeem_code },
+            |m: &mut GateServer| { &mut m.close_redeem_code },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "cdn_ipv_6_enable",
+            |m: &GateServer| { &m.cdn_ipv_6_enable },
+            |m: &mut GateServer| { &mut m.cdn_ipv_6_enable },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "NNFLHCGDGJM",
+            |m: &GateServer| { &m.NNFLHCGDGJM },
+            |m: &mut GateServer| { &mut m.NNFLHCGDGJM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_3_rd_callback",
+            |m: &GateServer| { &m.anniv_3_rd_callback },
+            |m: &mut GateServer| { &mut m.anniv_3_rd_callback },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "enable_save_replay_file",
+            |m: &GateServer| { &m.enable_save_replay_file },
+            |m: &mut GateServer| { &mut m.enable_save_replay_file },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "watermark_enable",
+            |m: &GateServer| { &m.watermark_enable },
+            |m: &mut GateServer| { &mut m.watermark_enable },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FMLPNNMJDIC",
+            |m: &GateServer| { &m.FMLPNNMJDIC },
+            |m: &mut GateServer| { &mut m.FMLPNNMJDIC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "player_return_invite_h_5_url",
+            |m: &GateServer| { &m.player_return_invite_h_5_url },
+            |m: &mut GateServer| { &mut m.player_return_invite_h_5_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "official_community_url",
+            |m: &GateServer| { &m.official_community_url },
+            |m: &mut GateServer| { &mut m.official_community_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "enable_upload_battle_log",
+            |m: &GateServer| { &m.enable_upload_battle_log },
+            |m: &mut GateServer| { &mut m.enable_upload_battle_log },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "use_tcp",
+            |m: &GateServer| { &m.use_tcp },
+            |m: &mut GateServer| { &mut m.use_tcp },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "player_return_invite_h_6_url",
+            |m: &GateServer| { &m.player_return_invite_h_6_url },
+            |m: &mut GateServer| { &mut m.player_return_invite_h_6_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_2_nd_os",
+            |m: &GateServer| { &m.anniv_2_nd_os },
+            |m: &mut GateServer| { &mut m.anniv_2_nd_os },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ban_appeal_url",
+            |m: &GateServer| { &m.ban_appeal_url },
+            |m: &mut GateServer| { &mut m.ban_appeal_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "client_secret_key",
@@ -147,29 +400,174 @@ impl GateServer {
             |m: &mut GateServer| { &mut m.client_secret_key },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk7",
-            |m: &GateServer| { &m.unk7 },
-            |m: &mut GateServer| { &mut m.unk7 },
+            "ftc_switch",
+            |m: &GateServer| { &m.ftc_switch },
+            |m: &mut GateServer| { &mut m.ftc_switch },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ifix_url",
-            |m: &GateServer| { &m.ifix_url },
-            |m: &mut GateServer| { &mut m.ifix_url },
+            "grid_fight_game_ref_h_5_url",
+            |m: &GateServer| { &m.grid_fight_game_ref_h_5_url },
+            |m: &mut GateServer| { &mut m.grid_fight_game_ref_h_5_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk8",
-            |m: &GateServer| { &m.unk8 },
-            |m: &mut GateServer| { &mut m.unk8 },
+            "temporary_maintenance_url",
+            |m: &GateServer| { &m.temporary_maintenance_url },
+            |m: &mut GateServer| { &mut m.temporary_maintenance_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk5",
-            |m: &GateServer| { &m.unk5 },
-            |m: &mut GateServer| { &mut m.unk5 },
+            "forbid_recharge",
+            |m: &GateServer| { &m.forbid_recharge },
+            |m: &mut GateServer| { &mut m.forbid_recharge },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ifix_version",
-            |m: &GateServer| { &m.ifix_version },
-            |m: &mut GateServer| { &mut m.ifix_version },
+            "login_white_msg",
+            |m: &GateServer| { &m.login_white_msg },
+            |m: &mut GateServer| { &mut m.login_white_msg },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "network_diagnostic",
+            |m: &GateServer| { &m.network_diagnostic },
+            |m: &mut GateServer| { &mut m.network_diagnostic },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rogue_tourn_build_ref_api_req_color_header_value",
+            |m: &GateServer| { &m.rogue_tourn_build_ref_api_req_color_header_value },
+            |m: &mut GateServer| { &mut m.rogue_tourn_build_ref_api_req_color_header_value },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "teenager_privacy_in_game_url",
+            |m: &GateServer| { &m.teenager_privacy_in_game_url },
+            |m: &mut GateServer| { &mut m.teenager_privacy_in_game_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rogue_magic_h_5_url",
+            |m: &GateServer| { &m.rogue_magic_h_5_url },
+            |m: &mut GateServer| { &mut m.rogue_magic_h_5_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rogue_tourn_notice_id",
+            |m: &GateServer| { &m.rogue_tourn_notice_id },
+            |m: &mut GateServer| { &mut m.rogue_tourn_notice_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "predownload_update_url",
+            |m: &GateServer| { &m.predownload_update_url },
+            |m: &mut GateServer| { &mut m.predownload_update_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "grid_fight_intro_h_5_url",
+            |m: &GateServer| { &m.grid_fight_intro_h_5_url },
+            |m: &mut GateServer| { &mut m.grid_fight_intro_h_5_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "web_tool_url",
+            |m: &GateServer| { &m.web_tool_url },
+            |m: &mut GateServer| { &mut m.web_tool_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_3_rd_fes",
+            |m: &GateServer| { &m.anniv_3_rd_fes },
+            |m: &mut GateServer| { &mut m.anniv_3_rd_fes },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "OLGOHLGJFHI",
+            |m: &GateServer| { &m.OLGOHLGJFHI },
+            |m: &mut GateServer| { &mut m.OLGOHLGJFHI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_3_rd_book",
+            |m: &GateServer| { &m.anniv_3_rd_book },
+            |m: &mut GateServer| { &mut m.anniv_3_rd_book },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "event_tracking_open",
+            |m: &GateServer| { &m.event_tracking_open },
+            |m: &mut GateServer| { &mut m.event_tracking_open },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "online_replay_download_url",
+            |m: &GateServer| { &m.online_replay_download_url },
+            |m: &mut GateServer| { &mut m.online_replay_download_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "operation_feedback_url",
+            |m: &GateServer| { &m.operation_feedback_url },
+            |m: &mut GateServer| { &mut m.operation_feedback_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "game_start_customer_service_url",
+            |m: &GateServer| { &m.game_start_customer_service_url },
+            |m: &mut GateServer| { &mut m.game_start_customer_service_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "mtp_switch",
+            |m: &GateServer| { &m.mtp_switch },
+            |m: &mut GateServer| { &mut m.mtp_switch },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rogue_tourn_build_ref_h_5_url",
+            |m: &GateServer| { &m.rogue_tourn_build_ref_h_5_url },
+            |m: &mut GateServer| { &mut m.rogue_tourn_build_ref_h_5_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "grid_fight_game_ref_color_header_key",
+            |m: &GateServer| { &m.grid_fight_game_ref_color_header_key },
+            |m: &mut GateServer| { &mut m.grid_fight_game_ref_color_header_key },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "online_replay_upload_url",
+            |m: &GateServer| { &m.online_replay_upload_url },
+            |m: &mut GateServer| { &mut m.online_replay_upload_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "android_middle_package_enable",
+            |m: &GateServer| { &m.android_middle_package_enable },
+            |m: &mut GateServer| { &mut m.android_middle_package_enable },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rogue_tourn_build_ref_static_data_url_prefix",
+            |m: &GateServer| { &m.rogue_tourn_build_ref_static_data_url_prefix },
+            |m: &mut GateServer| { &mut m.rogue_tourn_build_ref_static_data_url_prefix },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_3_rd_overseas",
+            |m: &GateServer| { &m.anniv_3_rd_overseas },
+            |m: &mut GateServer| { &mut m.anniv_3_rd_overseas },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GDKPMIECPLM",
+            |m: &GateServer| { &m.GDKPMIECPLM },
+            |m: &mut GateServer| { &mut m.GDKPMIECPLM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "personal_information_in_game_url",
+            |m: &GateServer| { &m.personal_information_in_game_url },
+            |m: &mut GateServer| { &mut m.personal_information_in_game_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rogue_tourn_build_ref_api_req_color_header_key",
+            |m: &GateServer| { &m.rogue_tourn_build_ref_api_req_color_header_key },
+            |m: &mut GateServer| { &mut m.rogue_tourn_build_ref_api_req_color_header_key },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "hot_point_url",
+            |m: &GateServer| { &m.hot_point_url },
+            |m: &mut GateServer| { &mut m.hot_point_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ios_exam",
+            |m: &GateServer| { &m.ios_exam },
+            |m: &mut GateServer| { &mut m.ios_exam },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "JDMJIGDPDNB",
+            |m: &GateServer| { &m.JDMJIGDPDNB },
+            |m: &mut GateServer| { &mut m.JDMJIGDPDNB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "custom_service_url",
+            |m: &GateServer| { &m.custom_service_url },
+            |m: &mut GateServer| { &mut m.custom_service_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "asset_bundle_url_android",
@@ -177,29 +575,79 @@ impl GateServer {
             |m: &mut GateServer| { &mut m.asset_bundle_url_android },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "mdk_res_version",
-            |m: &GateServer| { &m.mdk_res_version },
-            |m: &mut GateServer| { &mut m.mdk_res_version },
+            "rogue_tourn_notice_pic_type",
+            |m: &GateServer| { &m.rogue_tourn_notice_pic_type },
+            |m: &mut GateServer| { &mut m.rogue_tourn_notice_pic_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk10",
-            |m: &GateServer| { &m.unk10 },
-            |m: &mut GateServer| { &mut m.unk10 },
+            "third_privacy_in_game_url",
+            |m: &GateServer| { &m.third_privacy_in_game_url },
+            |m: &mut GateServer| { &mut m.third_privacy_in_game_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk3",
-            |m: &GateServer| { &m.unk3 },
-            |m: &mut GateServer| { &mut m.unk3 },
+            "anniv_3_rd_live_recorded",
+            |m: &GateServer| { &m.anniv_3_rd_live_recorded },
+            |m: &mut GateServer| { &mut m.anniv_3_rd_live_recorded },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk9",
-            |m: &GateServer| { &m.unk9 },
-            |m: &mut GateServer| { &mut m.unk9 },
+            "player_return_questionnaire_b_url",
+            |m: &GateServer| { &m.player_return_questionnaire_b_url },
+            |m: &mut GateServer| { &mut m.player_return_questionnaire_b_url },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unk6",
-            |m: &GateServer| { &m.unk6 },
-            |m: &mut GateServer| { &mut m.unk6 },
+            "privacy_in_game_url",
+            |m: &GateServer| { &m.privacy_in_game_url },
+            |m: &mut GateServer| { &mut m.privacy_in_game_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "design_data_relogin_desc",
+            |m: &GateServer| { &m.design_data_relogin_desc },
+            |m: &mut GateServer| { &mut m.design_data_relogin_desc },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "player_return_questionnaire_a_url",
+            |m: &GateServer| { &m.player_return_questionnaire_a_url },
+            |m: &mut GateServer| { &mut m.player_return_questionnaire_a_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_2_nd_concert",
+            |m: &GateServer| { &m.anniv_2_nd_concert },
+            |m: &mut GateServer| { &mut m.anniv_2_nd_concert },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_3_rd_live_mainpage",
+            |m: &GateServer| { &m.anniv_3_rd_live_mainpage },
+            |m: &mut GateServer| { &mut m.anniv_3_rd_live_mainpage },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "grid_fight_game_ref_color_header_value",
+            |m: &GateServer| { &m.grid_fight_game_ref_color_header_value },
+            |m: &mut GateServer| { &mut m.grid_fight_game_ref_color_header_value },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ifix_url",
+            |m: &GateServer| { &m.ifix_url },
+            |m: &mut GateServer| { &mut m.ifix_url },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_3_rd_live_inprogress",
+            |m: &GateServer| { &m.anniv_3_rd_live_inprogress },
+            |m: &mut GateServer| { &mut m.anniv_3_rd_live_inprogress },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "anniv_2_nd_callback",
+            |m: &GateServer| { &m.anniv_2_nd_callback },
+            |m: &mut GateServer| { &mut m.anniv_2_nd_callback },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "i_fix_patch_revision",
+            |m: &GateServer| { &m.i_fix_patch_revision },
+            |m: &mut GateServer| { &mut m.i_fix_patch_revision },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "enable_predownload",
+            |m: &GateServer| { &m.enable_predownload },
+            |m: &mut GateServer| { &mut m.enable_predownload },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GateServer>(
             "GateServer",
@@ -219,71 +667,263 @@ impl ::protobuf::Message for GateServer {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    self.ip = is.read_string()?;
+                8 => {
+                    self.retcode = is.read_uint32()?;
                 },
-                42 => {
-                    self.ex_resource_url = is.read_string()?;
+                24 => {
+                    self.asb_relogin_type = is.read_uint32()?;
                 },
-                50 => {
-                    self.asset_bundle_url = is.read_string()?;
-                },
-                58 => {
-                    self.lua_url = is.read_string()?;
-                },
-                72 => {
+                40 => {
                     self.port = is.read_uint32()?;
                 },
-                80 => {
-                    self.unk2 = is.read_bool()?;
+                48 => {
+                    self.enable_video_bundle_version_update = is.read_bool()?;
                 },
-                114 => {
+                58 => {
+                    self.asb_relogin_desc = is.read_string()?;
+                },
+                66 => {
+                    self.ex_resource_url = is.read_string()?;
+                },
+                74 => {
+                    self.lua_url = is.read_string()?;
+                },
+                82 => {
                     self.region_name = is.read_string()?;
                 },
-                120 => {
-                    self.unk1 = is.read_bool()?;
+                90 => {
+                    self.stop_desc = is.read_string()?;
                 },
-                616 => {
-                    self.unk4 = is.read_bool()?;
+                96 => {
+                    self.design_data_relogin_type = is.read_uint32()?;
                 },
-                2018 => {
-                    self.msg = is.read_string()?;
+                106 => {
+                    self.asset_bundle_url = is.read_string()?;
                 },
-                3226 => {
+                112 => {
+                    self.enable_design_data_bundle_version_update = is.read_bool()?;
+                },
+                122 => {
+                    self.ip = is.read_string()?;
+                },
+                418 => {
+                    self.rogue_tourn_h_5_url = is.read_string()?;
+                },
+                722 => {
+                    self.anniv_2_nd_book = is.read_string()?;
+                },
+                834 => {
+                    self.cloud_game_url = is.read_string()?;
+                },
+                882 => {
+                    self.user_agreement_url = is.read_string()?;
+                },
+                1178 => {
+                    self.MAPKNOIKBLO = is.read_string()?;
+                },
+                1290 => {
+                    self.community_activity_url = is.read_string()?;
+                },
+                1410 => {
+                    self.redeem_code_url = is.read_string()?;
+                },
+                1546 => {
+                    self.grid_fight_game_ref_cdn_url = is.read_string()?;
+                },
+                1976 => {
+                    self.close_redeem_code = is.read_bool()?;
+                },
+                2224 => {
+                    self.cdn_ipv_6_enable = is.read_uint32()?;
+                },
+                2368 => {
+                    self.NNFLHCGDGJM = is.read_bool()?;
+                },
+                2426 => {
+                    self.anniv_3_rd_callback = is.read_string()?;
+                },
+                3096 => {
+                    self.enable_save_replay_file = is.read_bool()?;
+                },
+                3280 => {
+                    self.watermark_enable = is.read_bool()?;
+                },
+                3368 => {
+                    self.FMLPNNMJDIC = is.read_bool()?;
+                },
+                3394 => {
+                    self.player_return_invite_h_5_url = is.read_string()?;
+                },
+                3410 => {
+                    self.official_community_url = is.read_string()?;
+                },
+                3600 => {
+                    self.enable_upload_battle_log = is.read_bool()?;
+                },
+                3640 => {
+                    self.use_tcp = is.read_bool()?;
+                },
+                3850 => {
+                    self.player_return_invite_h_6_url = is.read_string()?;
+                },
+                4082 => {
+                    self.anniv_2_nd_os = is.read_string()?;
+                },
+                4122 => {
+                    self.ban_appeal_url = is.read_string()?;
+                },
+                4442 => {
                     self.client_secret_key = is.read_string()?;
                 },
-                3632 => {
-                    self.unk7 = is.read_bool()?;
+                4896 => {
+                    self.ftc_switch = is.read_bool()?;
                 },
-                5554 => {
-                    self.ifix_url = is.read_string()?;
+                5274 => {
+                    self.grid_fight_game_ref_h_5_url = is.read_string()?;
                 },
-                6416 => {
-                    self.unk8 = is.read_bool()?;
+                5682 => {
+                    self.temporary_maintenance_url = is.read_string()?;
                 },
-                7344 => {
-                    self.unk5 = is.read_bool()?;
+                5904 => {
+                    self.forbid_recharge = is.read_bool()?;
                 },
-                10290 => {
-                    self.ifix_version = is.read_string()?;
+                5946 => {
+                    self.login_white_msg = is.read_string()?;
                 },
-                11034 => {
+                6472 => {
+                    self.network_diagnostic = is.read_bool()?;
+                },
+                6482 => {
+                    self.rogue_tourn_build_ref_api_req_color_header_value = is.read_string()?;
+                },
+                6570 => {
+                    self.teenager_privacy_in_game_url = is.read_string()?;
+                },
+                6714 => {
+                    self.rogue_magic_h_5_url = is.read_string()?;
+                },
+                6728 => {
+                    self.rogue_tourn_notice_id = is.read_uint32()?;
+                },
+                6778 => {
+                    self.predownload_update_url = is.read_string()?;
+                },
+                7010 => {
+                    self.grid_fight_intro_h_5_url = is.read_string()?;
+                },
+                7026 => {
+                    self.web_tool_url = is.read_string()?;
+                },
+                7154 => {
+                    self.anniv_3_rd_fes = is.read_string()?;
+                },
+                7538 => {
+                    self.OLGOHLGJFHI.push(is.read_string()?);
+                },
+                7834 => {
+                    self.anniv_3_rd_book = is.read_string()?;
+                },
+                7872 => {
+                    self.event_tracking_open = is.read_bool()?;
+                },
+                7930 => {
+                    self.online_replay_download_url = is.read_string()?;
+                },
+                8594 => {
+                    self.operation_feedback_url = is.read_string()?;
+                },
+                8978 => {
+                    self.game_start_customer_service_url = is.read_string()?;
+                },
+                9120 => {
+                    self.mtp_switch = is.read_bool()?;
+                },
+                9970 => {
+                    self.rogue_tourn_build_ref_h_5_url = is.read_string()?;
+                },
+                10218 => {
+                    self.grid_fight_game_ref_color_header_key = is.read_string()?;
+                },
+                10274 => {
+                    self.online_replay_upload_url = is.read_string()?;
+                },
+                10344 => {
+                    self.android_middle_package_enable = is.read_bool()?;
+                },
+                10370 => {
+                    self.rogue_tourn_build_ref_static_data_url_prefix = is.read_string()?;
+                },
+                10586 => {
+                    self.anniv_3_rd_overseas = is.read_string()?;
+                },
+                10706 => {
+                    self.GDKPMIECPLM = is.read_string()?;
+                },
+                10954 => {
+                    self.personal_information_in_game_url = is.read_string()?;
+                },
+                11226 => {
+                    self.rogue_tourn_build_ref_api_req_color_header_key = is.read_string()?;
+                },
+                11378 => {
+                    self.hot_point_url = is.read_string()?;
+                },
+                11856 => {
+                    self.ios_exam = is.read_bool()?;
+                },
+                11874 => {
+                    self.JDMJIGDPDNB = is.read_string()?;
+                },
+                11930 => {
+                    self.custom_service_url = is.read_string()?;
+                },
+                12058 => {
                     self.asset_bundle_url_android = is.read_string()?;
                 },
-                12130 => {
-                    self.mdk_res_version = is.read_string()?;
+                12328 => {
+                    self.rogue_tourn_notice_pic_type = is.read_uint32()?;
                 },
-                12352 => {
-                    self.unk10 = is.read_bool()?;
+                12794 => {
+                    self.third_privacy_in_game_url = is.read_string()?;
                 },
-                12472 => {
-                    self.unk3 = is.read_bool()?;
+                12802 => {
+                    self.anniv_3_rd_live_recorded = is.read_string()?;
                 },
-                14600 => {
-                    self.unk9 = is.read_bool()?;
+                13082 => {
+                    self.player_return_questionnaire_b_url = is.read_string()?;
                 },
-                15800 => {
-                    self.unk6 = is.read_bool()?;
+                13626 => {
+                    self.privacy_in_game_url = is.read_string()?;
+                },
+                14426 => {
+                    self.design_data_relogin_desc = is.read_string()?;
+                },
+                14490 => {
+                    self.player_return_questionnaire_a_url = is.read_string()?;
+                },
+                14514 => {
+                    self.anniv_2_nd_concert = is.read_string()?;
+                },
+                14810 => {
+                    self.anniv_3_rd_live_mainpage = is.read_string()?;
+                },
+                14994 => {
+                    self.grid_fight_game_ref_color_header_value = is.read_string()?;
+                },
+                15162 => {
+                    self.ifix_url = is.read_string()?;
+                },
+                15378 => {
+                    self.anniv_3_rd_live_inprogress = is.read_string()?;
+                },
+                15698 => {
+                    self.anniv_2_nd_callback = is.read_string()?;
+                },
+                15906 => {
+                    self.i_fix_patch_revision = is.read_string()?;
+                },
+                16090 => {
+                    self.enable_predownload = is.read_string()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -297,71 +937,263 @@ impl ::protobuf::Message for GateServer {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if !self.ip.is_empty() {
-            my_size += ::protobuf::rt::string_size(3, &self.ip);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
         }
-        if !self.ex_resource_url.is_empty() {
-            my_size += ::protobuf::rt::string_size(5, &self.ex_resource_url);
-        }
-        if !self.asset_bundle_url.is_empty() {
-            my_size += ::protobuf::rt::string_size(6, &self.asset_bundle_url);
-        }
-        if !self.lua_url.is_empty() {
-            my_size += ::protobuf::rt::string_size(7, &self.lua_url);
+        if self.asb_relogin_type != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.asb_relogin_type);
         }
         if self.port != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.port);
+            my_size += ::protobuf::rt::uint32_size(5, self.port);
         }
-        if self.unk2 != false {
+        if self.enable_video_bundle_version_update != false {
             my_size += 1 + 1;
+        }
+        if !self.asb_relogin_desc.is_empty() {
+            my_size += ::protobuf::rt::string_size(7, &self.asb_relogin_desc);
+        }
+        if !self.ex_resource_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(8, &self.ex_resource_url);
+        }
+        if !self.lua_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(9, &self.lua_url);
         }
         if !self.region_name.is_empty() {
-            my_size += ::protobuf::rt::string_size(14, &self.region_name);
+            my_size += ::protobuf::rt::string_size(10, &self.region_name);
         }
-        if self.unk1 != false {
+        if !self.stop_desc.is_empty() {
+            my_size += ::protobuf::rt::string_size(11, &self.stop_desc);
+        }
+        if self.design_data_relogin_type != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.design_data_relogin_type);
+        }
+        if !self.asset_bundle_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(13, &self.asset_bundle_url);
+        }
+        if self.enable_design_data_bundle_version_update != false {
             my_size += 1 + 1;
         }
-        if self.unk4 != false {
+        if !self.ip.is_empty() {
+            my_size += ::protobuf::rt::string_size(15, &self.ip);
+        }
+        if !self.rogue_tourn_h_5_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(52, &self.rogue_tourn_h_5_url);
+        }
+        if !self.anniv_2_nd_book.is_empty() {
+            my_size += ::protobuf::rt::string_size(90, &self.anniv_2_nd_book);
+        }
+        if !self.cloud_game_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(104, &self.cloud_game_url);
+        }
+        if !self.user_agreement_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(110, &self.user_agreement_url);
+        }
+        if !self.MAPKNOIKBLO.is_empty() {
+            my_size += ::protobuf::rt::string_size(147, &self.MAPKNOIKBLO);
+        }
+        if !self.community_activity_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(161, &self.community_activity_url);
+        }
+        if !self.redeem_code_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(176, &self.redeem_code_url);
+        }
+        if !self.grid_fight_game_ref_cdn_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(193, &self.grid_fight_game_ref_cdn_url);
+        }
+        if self.close_redeem_code != false {
             my_size += 2 + 1;
         }
-        if !self.msg.is_empty() {
-            my_size += ::protobuf::rt::string_size(252, &self.msg);
+        if self.cdn_ipv_6_enable != 0 {
+            my_size += ::protobuf::rt::uint32_size(278, self.cdn_ipv_6_enable);
+        }
+        if self.NNFLHCGDGJM != false {
+            my_size += 2 + 1;
+        }
+        if !self.anniv_3_rd_callback.is_empty() {
+            my_size += ::protobuf::rt::string_size(303, &self.anniv_3_rd_callback);
+        }
+        if self.enable_save_replay_file != false {
+            my_size += 2 + 1;
+        }
+        if self.watermark_enable != false {
+            my_size += 2 + 1;
+        }
+        if self.FMLPNNMJDIC != false {
+            my_size += 2 + 1;
+        }
+        if !self.player_return_invite_h_5_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(424, &self.player_return_invite_h_5_url);
+        }
+        if !self.official_community_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(426, &self.official_community_url);
+        }
+        if self.enable_upload_battle_log != false {
+            my_size += 2 + 1;
+        }
+        if self.use_tcp != false {
+            my_size += 2 + 1;
+        }
+        if !self.player_return_invite_h_6_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(481, &self.player_return_invite_h_6_url);
+        }
+        if !self.anniv_2_nd_os.is_empty() {
+            my_size += ::protobuf::rt::string_size(510, &self.anniv_2_nd_os);
+        }
+        if !self.ban_appeal_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(515, &self.ban_appeal_url);
         }
         if !self.client_secret_key.is_empty() {
-            my_size += ::protobuf::rt::string_size(403, &self.client_secret_key);
+            my_size += ::protobuf::rt::string_size(555, &self.client_secret_key);
         }
-        if self.unk7 != false {
+        if self.ftc_switch != false {
             my_size += 2 + 1;
         }
-        if !self.ifix_url.is_empty() {
-            my_size += ::protobuf::rt::string_size(694, &self.ifix_url);
+        if !self.grid_fight_game_ref_h_5_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(659, &self.grid_fight_game_ref_h_5_url);
         }
-        if self.unk8 != false {
+        if !self.temporary_maintenance_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(710, &self.temporary_maintenance_url);
+        }
+        if self.forbid_recharge != false {
             my_size += 2 + 1;
         }
-        if self.unk5 != false {
+        if !self.login_white_msg.is_empty() {
+            my_size += ::protobuf::rt::string_size(743, &self.login_white_msg);
+        }
+        if self.network_diagnostic != false {
             my_size += 2 + 1;
         }
-        if !self.ifix_version.is_empty() {
-            my_size += ::protobuf::rt::string_size(1286, &self.ifix_version);
+        if !self.rogue_tourn_build_ref_api_req_color_header_value.is_empty() {
+            my_size += ::protobuf::rt::string_size(810, &self.rogue_tourn_build_ref_api_req_color_header_value);
+        }
+        if !self.teenager_privacy_in_game_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(821, &self.teenager_privacy_in_game_url);
+        }
+        if !self.rogue_magic_h_5_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(839, &self.rogue_magic_h_5_url);
+        }
+        if self.rogue_tourn_notice_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(841, self.rogue_tourn_notice_id);
+        }
+        if !self.predownload_update_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(847, &self.predownload_update_url);
+        }
+        if !self.grid_fight_intro_h_5_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(876, &self.grid_fight_intro_h_5_url);
+        }
+        if !self.web_tool_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(878, &self.web_tool_url);
+        }
+        if !self.anniv_3_rd_fes.is_empty() {
+            my_size += ::protobuf::rt::string_size(894, &self.anniv_3_rd_fes);
+        }
+        for value in &self.OLGOHLGJFHI {
+            my_size += ::protobuf::rt::string_size(942, &value);
+        };
+        if !self.anniv_3_rd_book.is_empty() {
+            my_size += ::protobuf::rt::string_size(979, &self.anniv_3_rd_book);
+        }
+        if self.event_tracking_open != false {
+            my_size += 2 + 1;
+        }
+        if !self.online_replay_download_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(991, &self.online_replay_download_url);
+        }
+        if !self.operation_feedback_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1074, &self.operation_feedback_url);
+        }
+        if !self.game_start_customer_service_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1122, &self.game_start_customer_service_url);
+        }
+        if self.mtp_switch != false {
+            my_size += 2 + 1;
+        }
+        if !self.rogue_tourn_build_ref_h_5_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1246, &self.rogue_tourn_build_ref_h_5_url);
+        }
+        if !self.grid_fight_game_ref_color_header_key.is_empty() {
+            my_size += ::protobuf::rt::string_size(1277, &self.grid_fight_game_ref_color_header_key);
+        }
+        if !self.online_replay_upload_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1284, &self.online_replay_upload_url);
+        }
+        if self.android_middle_package_enable != false {
+            my_size += 2 + 1;
+        }
+        if !self.rogue_tourn_build_ref_static_data_url_prefix.is_empty() {
+            my_size += ::protobuf::rt::string_size(1296, &self.rogue_tourn_build_ref_static_data_url_prefix);
+        }
+        if !self.anniv_3_rd_overseas.is_empty() {
+            my_size += ::protobuf::rt::string_size(1323, &self.anniv_3_rd_overseas);
+        }
+        if !self.GDKPMIECPLM.is_empty() {
+            my_size += ::protobuf::rt::string_size(1338, &self.GDKPMIECPLM);
+        }
+        if !self.personal_information_in_game_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1369, &self.personal_information_in_game_url);
+        }
+        if !self.rogue_tourn_build_ref_api_req_color_header_key.is_empty() {
+            my_size += ::protobuf::rt::string_size(1403, &self.rogue_tourn_build_ref_api_req_color_header_key);
+        }
+        if !self.hot_point_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1422, &self.hot_point_url);
+        }
+        if self.ios_exam != false {
+            my_size += 2 + 1;
+        }
+        if !self.JDMJIGDPDNB.is_empty() {
+            my_size += ::protobuf::rt::string_size(1484, &self.JDMJIGDPDNB);
+        }
+        if !self.custom_service_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1491, &self.custom_service_url);
         }
         if !self.asset_bundle_url_android.is_empty() {
-            my_size += ::protobuf::rt::string_size(1379, &self.asset_bundle_url_android);
+            my_size += ::protobuf::rt::string_size(1507, &self.asset_bundle_url_android);
         }
-        if !self.mdk_res_version.is_empty() {
-            my_size += ::protobuf::rt::string_size(1516, &self.mdk_res_version);
+        if self.rogue_tourn_notice_pic_type != 0 {
+            my_size += ::protobuf::rt::uint32_size(1541, self.rogue_tourn_notice_pic_type);
         }
-        if self.unk10 != false {
-            my_size += 2 + 1;
+        if !self.third_privacy_in_game_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1599, &self.third_privacy_in_game_url);
         }
-        if self.unk3 != false {
-            my_size += 2 + 1;
+        if !self.anniv_3_rd_live_recorded.is_empty() {
+            my_size += ::protobuf::rt::string_size(1600, &self.anniv_3_rd_live_recorded);
         }
-        if self.unk9 != false {
-            my_size += 2 + 1;
+        if !self.player_return_questionnaire_b_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1635, &self.player_return_questionnaire_b_url);
         }
-        if self.unk6 != false {
-            my_size += 2 + 1;
+        if !self.privacy_in_game_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1703, &self.privacy_in_game_url);
+        }
+        if !self.design_data_relogin_desc.is_empty() {
+            my_size += ::protobuf::rt::string_size(1803, &self.design_data_relogin_desc);
+        }
+        if !self.player_return_questionnaire_a_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1811, &self.player_return_questionnaire_a_url);
+        }
+        if !self.anniv_2_nd_concert.is_empty() {
+            my_size += ::protobuf::rt::string_size(1814, &self.anniv_2_nd_concert);
+        }
+        if !self.anniv_3_rd_live_mainpage.is_empty() {
+            my_size += ::protobuf::rt::string_size(1851, &self.anniv_3_rd_live_mainpage);
+        }
+        if !self.grid_fight_game_ref_color_header_value.is_empty() {
+            my_size += ::protobuf::rt::string_size(1874, &self.grid_fight_game_ref_color_header_value);
+        }
+        if !self.ifix_url.is_empty() {
+            my_size += ::protobuf::rt::string_size(1895, &self.ifix_url);
+        }
+        if !self.anniv_3_rd_live_inprogress.is_empty() {
+            my_size += ::protobuf::rt::string_size(1922, &self.anniv_3_rd_live_inprogress);
+        }
+        if !self.anniv_2_nd_callback.is_empty() {
+            my_size += ::protobuf::rt::string_size(1962, &self.anniv_2_nd_callback);
+        }
+        if !self.i_fix_patch_revision.is_empty() {
+            my_size += ::protobuf::rt::string_size(1988, &self.i_fix_patch_revision);
+        }
+        if !self.enable_predownload.is_empty() {
+            my_size += ::protobuf::rt::string_size(2011, &self.enable_predownload);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -369,71 +1201,263 @@ impl ::protobuf::Message for GateServer {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if !self.ip.is_empty() {
-            os.write_string(3, &self.ip)?;
+        if self.retcode != 0 {
+            os.write_uint32(1, self.retcode)?;
         }
-        if !self.ex_resource_url.is_empty() {
-            os.write_string(5, &self.ex_resource_url)?;
-        }
-        if !self.asset_bundle_url.is_empty() {
-            os.write_string(6, &self.asset_bundle_url)?;
-        }
-        if !self.lua_url.is_empty() {
-            os.write_string(7, &self.lua_url)?;
+        if self.asb_relogin_type != 0 {
+            os.write_uint32(3, self.asb_relogin_type)?;
         }
         if self.port != 0 {
-            os.write_uint32(9, self.port)?;
+            os.write_uint32(5, self.port)?;
         }
-        if self.unk2 != false {
-            os.write_bool(10, self.unk2)?;
+        if self.enable_video_bundle_version_update != false {
+            os.write_bool(6, self.enable_video_bundle_version_update)?;
+        }
+        if !self.asb_relogin_desc.is_empty() {
+            os.write_string(7, &self.asb_relogin_desc)?;
+        }
+        if !self.ex_resource_url.is_empty() {
+            os.write_string(8, &self.ex_resource_url)?;
+        }
+        if !self.lua_url.is_empty() {
+            os.write_string(9, &self.lua_url)?;
         }
         if !self.region_name.is_empty() {
-            os.write_string(14, &self.region_name)?;
+            os.write_string(10, &self.region_name)?;
         }
-        if self.unk1 != false {
-            os.write_bool(15, self.unk1)?;
+        if !self.stop_desc.is_empty() {
+            os.write_string(11, &self.stop_desc)?;
         }
-        if self.unk4 != false {
-            os.write_bool(77, self.unk4)?;
+        if self.design_data_relogin_type != 0 {
+            os.write_uint32(12, self.design_data_relogin_type)?;
         }
-        if !self.msg.is_empty() {
-            os.write_string(252, &self.msg)?;
+        if !self.asset_bundle_url.is_empty() {
+            os.write_string(13, &self.asset_bundle_url)?;
+        }
+        if self.enable_design_data_bundle_version_update != false {
+            os.write_bool(14, self.enable_design_data_bundle_version_update)?;
+        }
+        if !self.ip.is_empty() {
+            os.write_string(15, &self.ip)?;
+        }
+        if !self.rogue_tourn_h_5_url.is_empty() {
+            os.write_string(52, &self.rogue_tourn_h_5_url)?;
+        }
+        if !self.anniv_2_nd_book.is_empty() {
+            os.write_string(90, &self.anniv_2_nd_book)?;
+        }
+        if !self.cloud_game_url.is_empty() {
+            os.write_string(104, &self.cloud_game_url)?;
+        }
+        if !self.user_agreement_url.is_empty() {
+            os.write_string(110, &self.user_agreement_url)?;
+        }
+        if !self.MAPKNOIKBLO.is_empty() {
+            os.write_string(147, &self.MAPKNOIKBLO)?;
+        }
+        if !self.community_activity_url.is_empty() {
+            os.write_string(161, &self.community_activity_url)?;
+        }
+        if !self.redeem_code_url.is_empty() {
+            os.write_string(176, &self.redeem_code_url)?;
+        }
+        if !self.grid_fight_game_ref_cdn_url.is_empty() {
+            os.write_string(193, &self.grid_fight_game_ref_cdn_url)?;
+        }
+        if self.close_redeem_code != false {
+            os.write_bool(247, self.close_redeem_code)?;
+        }
+        if self.cdn_ipv_6_enable != 0 {
+            os.write_uint32(278, self.cdn_ipv_6_enable)?;
+        }
+        if self.NNFLHCGDGJM != false {
+            os.write_bool(296, self.NNFLHCGDGJM)?;
+        }
+        if !self.anniv_3_rd_callback.is_empty() {
+            os.write_string(303, &self.anniv_3_rd_callback)?;
+        }
+        if self.enable_save_replay_file != false {
+            os.write_bool(387, self.enable_save_replay_file)?;
+        }
+        if self.watermark_enable != false {
+            os.write_bool(410, self.watermark_enable)?;
+        }
+        if self.FMLPNNMJDIC != false {
+            os.write_bool(421, self.FMLPNNMJDIC)?;
+        }
+        if !self.player_return_invite_h_5_url.is_empty() {
+            os.write_string(424, &self.player_return_invite_h_5_url)?;
+        }
+        if !self.official_community_url.is_empty() {
+            os.write_string(426, &self.official_community_url)?;
+        }
+        if self.enable_upload_battle_log != false {
+            os.write_bool(450, self.enable_upload_battle_log)?;
+        }
+        if self.use_tcp != false {
+            os.write_bool(455, self.use_tcp)?;
+        }
+        if !self.player_return_invite_h_6_url.is_empty() {
+            os.write_string(481, &self.player_return_invite_h_6_url)?;
+        }
+        if !self.anniv_2_nd_os.is_empty() {
+            os.write_string(510, &self.anniv_2_nd_os)?;
+        }
+        if !self.ban_appeal_url.is_empty() {
+            os.write_string(515, &self.ban_appeal_url)?;
         }
         if !self.client_secret_key.is_empty() {
-            os.write_string(403, &self.client_secret_key)?;
+            os.write_string(555, &self.client_secret_key)?;
         }
-        if self.unk7 != false {
-            os.write_bool(454, self.unk7)?;
+        if self.ftc_switch != false {
+            os.write_bool(612, self.ftc_switch)?;
         }
-        if !self.ifix_url.is_empty() {
-            os.write_string(694, &self.ifix_url)?;
+        if !self.grid_fight_game_ref_h_5_url.is_empty() {
+            os.write_string(659, &self.grid_fight_game_ref_h_5_url)?;
         }
-        if self.unk8 != false {
-            os.write_bool(802, self.unk8)?;
+        if !self.temporary_maintenance_url.is_empty() {
+            os.write_string(710, &self.temporary_maintenance_url)?;
         }
-        if self.unk5 != false {
-            os.write_bool(918, self.unk5)?;
+        if self.forbid_recharge != false {
+            os.write_bool(738, self.forbid_recharge)?;
         }
-        if !self.ifix_version.is_empty() {
-            os.write_string(1286, &self.ifix_version)?;
+        if !self.login_white_msg.is_empty() {
+            os.write_string(743, &self.login_white_msg)?;
+        }
+        if self.network_diagnostic != false {
+            os.write_bool(809, self.network_diagnostic)?;
+        }
+        if !self.rogue_tourn_build_ref_api_req_color_header_value.is_empty() {
+            os.write_string(810, &self.rogue_tourn_build_ref_api_req_color_header_value)?;
+        }
+        if !self.teenager_privacy_in_game_url.is_empty() {
+            os.write_string(821, &self.teenager_privacy_in_game_url)?;
+        }
+        if !self.rogue_magic_h_5_url.is_empty() {
+            os.write_string(839, &self.rogue_magic_h_5_url)?;
+        }
+        if self.rogue_tourn_notice_id != 0 {
+            os.write_uint32(841, self.rogue_tourn_notice_id)?;
+        }
+        if !self.predownload_update_url.is_empty() {
+            os.write_string(847, &self.predownload_update_url)?;
+        }
+        if !self.grid_fight_intro_h_5_url.is_empty() {
+            os.write_string(876, &self.grid_fight_intro_h_5_url)?;
+        }
+        if !self.web_tool_url.is_empty() {
+            os.write_string(878, &self.web_tool_url)?;
+        }
+        if !self.anniv_3_rd_fes.is_empty() {
+            os.write_string(894, &self.anniv_3_rd_fes)?;
+        }
+        for v in &self.OLGOHLGJFHI {
+            os.write_string(942, &v)?;
+        };
+        if !self.anniv_3_rd_book.is_empty() {
+            os.write_string(979, &self.anniv_3_rd_book)?;
+        }
+        if self.event_tracking_open != false {
+            os.write_bool(984, self.event_tracking_open)?;
+        }
+        if !self.online_replay_download_url.is_empty() {
+            os.write_string(991, &self.online_replay_download_url)?;
+        }
+        if !self.operation_feedback_url.is_empty() {
+            os.write_string(1074, &self.operation_feedback_url)?;
+        }
+        if !self.game_start_customer_service_url.is_empty() {
+            os.write_string(1122, &self.game_start_customer_service_url)?;
+        }
+        if self.mtp_switch != false {
+            os.write_bool(1140, self.mtp_switch)?;
+        }
+        if !self.rogue_tourn_build_ref_h_5_url.is_empty() {
+            os.write_string(1246, &self.rogue_tourn_build_ref_h_5_url)?;
+        }
+        if !self.grid_fight_game_ref_color_header_key.is_empty() {
+            os.write_string(1277, &self.grid_fight_game_ref_color_header_key)?;
+        }
+        if !self.online_replay_upload_url.is_empty() {
+            os.write_string(1284, &self.online_replay_upload_url)?;
+        }
+        if self.android_middle_package_enable != false {
+            os.write_bool(1293, self.android_middle_package_enable)?;
+        }
+        if !self.rogue_tourn_build_ref_static_data_url_prefix.is_empty() {
+            os.write_string(1296, &self.rogue_tourn_build_ref_static_data_url_prefix)?;
+        }
+        if !self.anniv_3_rd_overseas.is_empty() {
+            os.write_string(1323, &self.anniv_3_rd_overseas)?;
+        }
+        if !self.GDKPMIECPLM.is_empty() {
+            os.write_string(1338, &self.GDKPMIECPLM)?;
+        }
+        if !self.personal_information_in_game_url.is_empty() {
+            os.write_string(1369, &self.personal_information_in_game_url)?;
+        }
+        if !self.rogue_tourn_build_ref_api_req_color_header_key.is_empty() {
+            os.write_string(1403, &self.rogue_tourn_build_ref_api_req_color_header_key)?;
+        }
+        if !self.hot_point_url.is_empty() {
+            os.write_string(1422, &self.hot_point_url)?;
+        }
+        if self.ios_exam != false {
+            os.write_bool(1482, self.ios_exam)?;
+        }
+        if !self.JDMJIGDPDNB.is_empty() {
+            os.write_string(1484, &self.JDMJIGDPDNB)?;
+        }
+        if !self.custom_service_url.is_empty() {
+            os.write_string(1491, &self.custom_service_url)?;
         }
         if !self.asset_bundle_url_android.is_empty() {
-            os.write_string(1379, &self.asset_bundle_url_android)?;
+            os.write_string(1507, &self.asset_bundle_url_android)?;
         }
-        if !self.mdk_res_version.is_empty() {
-            os.write_string(1516, &self.mdk_res_version)?;
+        if self.rogue_tourn_notice_pic_type != 0 {
+            os.write_uint32(1541, self.rogue_tourn_notice_pic_type)?;
         }
-        if self.unk10 != false {
-            os.write_bool(1544, self.unk10)?;
+        if !self.third_privacy_in_game_url.is_empty() {
+            os.write_string(1599, &self.third_privacy_in_game_url)?;
         }
-        if self.unk3 != false {
-            os.write_bool(1559, self.unk3)?;
+        if !self.anniv_3_rd_live_recorded.is_empty() {
+            os.write_string(1600, &self.anniv_3_rd_live_recorded)?;
         }
-        if self.unk9 != false {
-            os.write_bool(1825, self.unk9)?;
+        if !self.player_return_questionnaire_b_url.is_empty() {
+            os.write_string(1635, &self.player_return_questionnaire_b_url)?;
         }
-        if self.unk6 != false {
-            os.write_bool(1975, self.unk6)?;
+        if !self.privacy_in_game_url.is_empty() {
+            os.write_string(1703, &self.privacy_in_game_url)?;
+        }
+        if !self.design_data_relogin_desc.is_empty() {
+            os.write_string(1803, &self.design_data_relogin_desc)?;
+        }
+        if !self.player_return_questionnaire_a_url.is_empty() {
+            os.write_string(1811, &self.player_return_questionnaire_a_url)?;
+        }
+        if !self.anniv_2_nd_concert.is_empty() {
+            os.write_string(1814, &self.anniv_2_nd_concert)?;
+        }
+        if !self.anniv_3_rd_live_mainpage.is_empty() {
+            os.write_string(1851, &self.anniv_3_rd_live_mainpage)?;
+        }
+        if !self.grid_fight_game_ref_color_header_value.is_empty() {
+            os.write_string(1874, &self.grid_fight_game_ref_color_header_value)?;
+        }
+        if !self.ifix_url.is_empty() {
+            os.write_string(1895, &self.ifix_url)?;
+        }
+        if !self.anniv_3_rd_live_inprogress.is_empty() {
+            os.write_string(1922, &self.anniv_3_rd_live_inprogress)?;
+        }
+        if !self.anniv_2_nd_callback.is_empty() {
+            os.write_string(1962, &self.anniv_2_nd_callback)?;
+        }
+        if !self.i_fix_patch_revision.is_empty() {
+            os.write_string(1988, &self.i_fix_patch_revision)?;
+        }
+        if !self.enable_predownload.is_empty() {
+            os.write_string(2011, &self.enable_predownload)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -452,55 +1476,183 @@ impl ::protobuf::Message for GateServer {
     }
 
     fn clear(&mut self) {
-        self.ip.clear();
-        self.ex_resource_url.clear();
-        self.asset_bundle_url.clear();
-        self.lua_url.clear();
+        self.retcode = 0;
+        self.asb_relogin_type = 0;
         self.port = 0;
-        self.unk2 = false;
+        self.enable_video_bundle_version_update = false;
+        self.asb_relogin_desc.clear();
+        self.ex_resource_url.clear();
+        self.lua_url.clear();
         self.region_name.clear();
-        self.unk1 = false;
-        self.unk4 = false;
-        self.msg.clear();
+        self.stop_desc.clear();
+        self.design_data_relogin_type = 0;
+        self.asset_bundle_url.clear();
+        self.enable_design_data_bundle_version_update = false;
+        self.ip.clear();
+        self.rogue_tourn_h_5_url.clear();
+        self.anniv_2_nd_book.clear();
+        self.cloud_game_url.clear();
+        self.user_agreement_url.clear();
+        self.MAPKNOIKBLO.clear();
+        self.community_activity_url.clear();
+        self.redeem_code_url.clear();
+        self.grid_fight_game_ref_cdn_url.clear();
+        self.close_redeem_code = false;
+        self.cdn_ipv_6_enable = 0;
+        self.NNFLHCGDGJM = false;
+        self.anniv_3_rd_callback.clear();
+        self.enable_save_replay_file = false;
+        self.watermark_enable = false;
+        self.FMLPNNMJDIC = false;
+        self.player_return_invite_h_5_url.clear();
+        self.official_community_url.clear();
+        self.enable_upload_battle_log = false;
+        self.use_tcp = false;
+        self.player_return_invite_h_6_url.clear();
+        self.anniv_2_nd_os.clear();
+        self.ban_appeal_url.clear();
         self.client_secret_key.clear();
-        self.unk7 = false;
-        self.ifix_url.clear();
-        self.unk8 = false;
-        self.unk5 = false;
-        self.ifix_version.clear();
+        self.ftc_switch = false;
+        self.grid_fight_game_ref_h_5_url.clear();
+        self.temporary_maintenance_url.clear();
+        self.forbid_recharge = false;
+        self.login_white_msg.clear();
+        self.network_diagnostic = false;
+        self.rogue_tourn_build_ref_api_req_color_header_value.clear();
+        self.teenager_privacy_in_game_url.clear();
+        self.rogue_magic_h_5_url.clear();
+        self.rogue_tourn_notice_id = 0;
+        self.predownload_update_url.clear();
+        self.grid_fight_intro_h_5_url.clear();
+        self.web_tool_url.clear();
+        self.anniv_3_rd_fes.clear();
+        self.OLGOHLGJFHI.clear();
+        self.anniv_3_rd_book.clear();
+        self.event_tracking_open = false;
+        self.online_replay_download_url.clear();
+        self.operation_feedback_url.clear();
+        self.game_start_customer_service_url.clear();
+        self.mtp_switch = false;
+        self.rogue_tourn_build_ref_h_5_url.clear();
+        self.grid_fight_game_ref_color_header_key.clear();
+        self.online_replay_upload_url.clear();
+        self.android_middle_package_enable = false;
+        self.rogue_tourn_build_ref_static_data_url_prefix.clear();
+        self.anniv_3_rd_overseas.clear();
+        self.GDKPMIECPLM.clear();
+        self.personal_information_in_game_url.clear();
+        self.rogue_tourn_build_ref_api_req_color_header_key.clear();
+        self.hot_point_url.clear();
+        self.ios_exam = false;
+        self.JDMJIGDPDNB.clear();
+        self.custom_service_url.clear();
         self.asset_bundle_url_android.clear();
-        self.mdk_res_version.clear();
-        self.unk10 = false;
-        self.unk3 = false;
-        self.unk9 = false;
-        self.unk6 = false;
+        self.rogue_tourn_notice_pic_type = 0;
+        self.third_privacy_in_game_url.clear();
+        self.anniv_3_rd_live_recorded.clear();
+        self.player_return_questionnaire_b_url.clear();
+        self.privacy_in_game_url.clear();
+        self.design_data_relogin_desc.clear();
+        self.player_return_questionnaire_a_url.clear();
+        self.anniv_2_nd_concert.clear();
+        self.anniv_3_rd_live_mainpage.clear();
+        self.grid_fight_game_ref_color_header_value.clear();
+        self.ifix_url.clear();
+        self.anniv_3_rd_live_inprogress.clear();
+        self.anniv_2_nd_callback.clear();
+        self.i_fix_patch_revision.clear();
+        self.enable_predownload.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GateServer {
         static instance: GateServer = GateServer {
-            ip: ::std::string::String::new(),
-            ex_resource_url: ::std::string::String::new(),
-            asset_bundle_url: ::std::string::String::new(),
-            lua_url: ::std::string::String::new(),
+            retcode: 0,
+            asb_relogin_type: 0,
             port: 0,
-            unk2: false,
+            enable_video_bundle_version_update: false,
+            asb_relogin_desc: ::std::string::String::new(),
+            ex_resource_url: ::std::string::String::new(),
+            lua_url: ::std::string::String::new(),
             region_name: ::std::string::String::new(),
-            unk1: false,
-            unk4: false,
-            msg: ::std::string::String::new(),
+            stop_desc: ::std::string::String::new(),
+            design_data_relogin_type: 0,
+            asset_bundle_url: ::std::string::String::new(),
+            enable_design_data_bundle_version_update: false,
+            ip: ::std::string::String::new(),
+            rogue_tourn_h_5_url: ::std::string::String::new(),
+            anniv_2_nd_book: ::std::string::String::new(),
+            cloud_game_url: ::std::string::String::new(),
+            user_agreement_url: ::std::string::String::new(),
+            MAPKNOIKBLO: ::std::string::String::new(),
+            community_activity_url: ::std::string::String::new(),
+            redeem_code_url: ::std::string::String::new(),
+            grid_fight_game_ref_cdn_url: ::std::string::String::new(),
+            close_redeem_code: false,
+            cdn_ipv_6_enable: 0,
+            NNFLHCGDGJM: false,
+            anniv_3_rd_callback: ::std::string::String::new(),
+            enable_save_replay_file: false,
+            watermark_enable: false,
+            FMLPNNMJDIC: false,
+            player_return_invite_h_5_url: ::std::string::String::new(),
+            official_community_url: ::std::string::String::new(),
+            enable_upload_battle_log: false,
+            use_tcp: false,
+            player_return_invite_h_6_url: ::std::string::String::new(),
+            anniv_2_nd_os: ::std::string::String::new(),
+            ban_appeal_url: ::std::string::String::new(),
             client_secret_key: ::std::string::String::new(),
-            unk7: false,
-            ifix_url: ::std::string::String::new(),
-            unk8: false,
-            unk5: false,
-            ifix_version: ::std::string::String::new(),
+            ftc_switch: false,
+            grid_fight_game_ref_h_5_url: ::std::string::String::new(),
+            temporary_maintenance_url: ::std::string::String::new(),
+            forbid_recharge: false,
+            login_white_msg: ::std::string::String::new(),
+            network_diagnostic: false,
+            rogue_tourn_build_ref_api_req_color_header_value: ::std::string::String::new(),
+            teenager_privacy_in_game_url: ::std::string::String::new(),
+            rogue_magic_h_5_url: ::std::string::String::new(),
+            rogue_tourn_notice_id: 0,
+            predownload_update_url: ::std::string::String::new(),
+            grid_fight_intro_h_5_url: ::std::string::String::new(),
+            web_tool_url: ::std::string::String::new(),
+            anniv_3_rd_fes: ::std::string::String::new(),
+            OLGOHLGJFHI: ::std::vec::Vec::new(),
+            anniv_3_rd_book: ::std::string::String::new(),
+            event_tracking_open: false,
+            online_replay_download_url: ::std::string::String::new(),
+            operation_feedback_url: ::std::string::String::new(),
+            game_start_customer_service_url: ::std::string::String::new(),
+            mtp_switch: false,
+            rogue_tourn_build_ref_h_5_url: ::std::string::String::new(),
+            grid_fight_game_ref_color_header_key: ::std::string::String::new(),
+            online_replay_upload_url: ::std::string::String::new(),
+            android_middle_package_enable: false,
+            rogue_tourn_build_ref_static_data_url_prefix: ::std::string::String::new(),
+            anniv_3_rd_overseas: ::std::string::String::new(),
+            GDKPMIECPLM: ::std::string::String::new(),
+            personal_information_in_game_url: ::std::string::String::new(),
+            rogue_tourn_build_ref_api_req_color_header_key: ::std::string::String::new(),
+            hot_point_url: ::std::string::String::new(),
+            ios_exam: false,
+            JDMJIGDPDNB: ::std::string::String::new(),
+            custom_service_url: ::std::string::String::new(),
             asset_bundle_url_android: ::std::string::String::new(),
-            mdk_res_version: ::std::string::String::new(),
-            unk10: false,
-            unk3: false,
-            unk9: false,
-            unk6: false,
+            rogue_tourn_notice_pic_type: 0,
+            third_privacy_in_game_url: ::std::string::String::new(),
+            anniv_3_rd_live_recorded: ::std::string::String::new(),
+            player_return_questionnaire_b_url: ::std::string::String::new(),
+            privacy_in_game_url: ::std::string::String::new(),
+            design_data_relogin_desc: ::std::string::String::new(),
+            player_return_questionnaire_a_url: ::std::string::String::new(),
+            anniv_2_nd_concert: ::std::string::String::new(),
+            anniv_3_rd_live_mainpage: ::std::string::String::new(),
+            grid_fight_game_ref_color_header_value: ::std::string::String::new(),
+            ifix_url: ::std::string::String::new(),
+            anniv_3_rd_live_inprogress: ::std::string::String::new(),
+            anniv_2_nd_callback: ::std::string::String::new(),
+            i_fix_patch_revision: ::std::string::String::new(),
+            enable_predownload: ::std::string::String::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -525,24 +1677,98 @@ impl ::protobuf::reflect::ProtobufValue for GateServer {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x10GateServer.proto\"\xf0\x04\n\nGateServer\x12\x0e\n\x02ip\x18\x03\
-    \x20\x01(\tR\x02ip\x12&\n\x0fex_resource_url\x18\x05\x20\x01(\tR\rexReso\
-    urceUrl\x12(\n\x10asset_bundle_url\x18\x06\x20\x01(\tR\x0eassetBundleUrl\
-    \x12\x17\n\x07lua_url\x18\x07\x20\x01(\tR\x06luaUrl\x12\x12\n\x04port\
-    \x18\t\x20\x01(\rR\x04port\x12\x12\n\x04unk2\x18\n\x20\x01(\x08R\x04unk2\
-    \x12\x1f\n\x0bregion_name\x18\x0e\x20\x01(\tR\nregionName\x12\x12\n\x04u\
-    nk1\x18\x0f\x20\x01(\x08R\x04unk1\x12\x12\n\x04unk4\x18M\x20\x01(\x08R\
-    \x04unk4\x12\x11\n\x03msg\x18\xfc\x01\x20\x01(\tR\x03msg\x12+\n\x11clien\
-    t_secret_key\x18\x93\x03\x20\x01(\tR\x0fclientSecretKey\x12\x13\n\x04unk\
-    7\x18\xc6\x03\x20\x01(\x08R\x04unk7\x12\x1a\n\x08ifix_url\x18\xb6\x05\
-    \x20\x01(\tR\x07ifixUrl\x12\x13\n\x04unk8\x18\xa2\x06\x20\x01(\x08R\x04u\
-    nk8\x12\x13\n\x04unk5\x18\x96\x07\x20\x01(\x08R\x04unk5\x12\"\n\x0cifix_\
-    version\x18\x86\n\x20\x01(\tR\x0bifixVersion\x128\n\x18asset_bundle_url_\
-    android\x18\xe3\n\x20\x01(\tR\x15assetBundleUrlAndroid\x12'\n\x0fmdk_res\
-    _version\x18\xec\x0b\x20\x01(\tR\rmdkResVersion\x12\x15\n\x05unk10\x18\
-    \x88\x0c\x20\x01(\x08R\x05unk10\x12\x13\n\x04unk3\x18\x97\x0c\x20\x01(\
-    \x08R\x04unk3\x12\x13\n\x04unk9\x18\xa1\x0e\x20\x01(\x08R\x04unk9\x12\
-    \x13\n\x04unk6\x18\xb7\x0f\x20\x01(\x08R\x04unk6b\x06proto3\
+    \n\x10GateServer.proto\"\x85\"\n\nGateServer\x12\x18\n\x07retcode\x18\
+    \x01\x20\x01(\rR\x07retcode\x12(\n\x10asb_relogin_type\x18\x03\x20\x01(\
+    \rR\x0easbReloginType\x12\x12\n\x04port\x18\x05\x20\x01(\rR\x04port\x12J\
+    \n\"enable_video_bundle_version_update\x18\x06\x20\x01(\x08R\x1eenableVi\
+    deoBundleVersionUpdate\x12(\n\x10asb_relogin_desc\x18\x07\x20\x01(\tR\
+    \x0easbReloginDesc\x12&\n\x0fex_resource_url\x18\x08\x20\x01(\tR\rexReso\
+    urceUrl\x12\x17\n\x07lua_url\x18\t\x20\x01(\tR\x06luaUrl\x12\x1f\n\x0bre\
+    gion_name\x18\n\x20\x01(\tR\nregionName\x12\x1b\n\tstop_desc\x18\x0b\x20\
+    \x01(\tR\x08stopDesc\x127\n\x18design_data_relogin_type\x18\x0c\x20\x01(\
+    \rR\x15designDataReloginType\x12(\n\x10asset_bundle_url\x18\r\x20\x01(\t\
+    R\x0eassetBundleUrl\x12U\n(enable_design_data_bundle_version_update\x18\
+    \x0e\x20\x01(\x08R#enableDesignDataBundleVersionUpdate\x12\x0e\n\x02ip\
+    \x18\x0f\x20\x01(\tR\x02ip\x12,\n\x13rogue_tourn_h_5_url\x184\x20\x01(\t\
+    R\x0frogueTournH5Url\x12%\n\x0fanniv_2_nd_book\x18Z\x20\x01(\tR\x0canniv\
+    2NdBook\x12$\n\x0ecloud_game_url\x18h\x20\x01(\tR\x0ccloudGameUrl\x12,\n\
+    \x12user_agreement_url\x18n\x20\x01(\tR\x10userAgreementUrl\x12!\n\x0bMA\
+    PKNOIKBLO\x18\x93\x01\x20\x01(\tR\x0bMAPKNOIKBLO\x125\n\x16community_act\
+    ivity_url\x18\xa1\x01\x20\x01(\tR\x14communityActivityUrl\x12'\n\x0frede\
+    em_code_url\x18\xb0\x01\x20\x01(\tR\rredeemCodeUrl\x12<\n\x1bgrid_fight_\
+    game_ref_cdn_url\x18\xc1\x01\x20\x01(\tR\x16gridFightGameRefCdnUrl\x12+\
+    \n\x11close_redeem_code\x18\xf7\x01\x20\x01(\x08R\x0fcloseRedeemCode\x12\
+    (\n\x10cdn_ipv_6_enable\x18\x96\x02\x20\x01(\rR\rcdnIpv6Enable\x12!\n\
+    \x0bNNFLHCGDGJM\x18\xa8\x02\x20\x01(\x08R\x0bNNFLHCGDGJM\x12.\n\x13anniv\
+    _3_rd_callback\x18\xaf\x02\x20\x01(\tR\x10anniv3RdCallback\x126\n\x17ena\
+    ble_save_replay_file\x18\x83\x03\x20\x01(\x08R\x14enableSaveReplayFile\
+    \x12*\n\x10watermark_enable\x18\x9a\x03\x20\x01(\x08R\x0fwatermarkEnable\
+    \x12!\n\x0bFMLPNNMJDIC\x18\xa5\x03\x20\x01(\x08R\x0bFMLPNNMJDIC\x12>\n\
+    \x1cplayer_return_invite_h_5_url\x18\xa8\x03\x20\x01(\tR\x17playerReturn\
+    InviteH5Url\x125\n\x16official_community_url\x18\xaa\x03\x20\x01(\tR\x14\
+    officialCommunityUrl\x128\n\x18enable_upload_battle_log\x18\xc2\x03\x20\
+    \x01(\x08R\x15enableUploadBattleLog\x12\x18\n\x07use_tcp\x18\xc7\x03\x20\
+    \x01(\x08R\x06useTcp\x12>\n\x1cplayer_return_invite_h_6_url\x18\xe1\x03\
+    \x20\x01(\tR\x17playerReturnInviteH6Url\x12\"\n\ranniv_2_nd_os\x18\xfe\
+    \x03\x20\x01(\tR\nanniv2NdOs\x12%\n\x0eban_appeal_url\x18\x83\x04\x20\
+    \x01(\tR\x0cbanAppealUrl\x12+\n\x11client_secret_key\x18\xab\x04\x20\x01\
+    (\tR\x0fclientSecretKey\x12\x1e\n\nftc_switch\x18\xe4\x04\x20\x01(\x08R\
+    \tftcSwitch\x12;\n\x1bgrid_fight_game_ref_h_5_url\x18\x93\x05\x20\x01(\t\
+    R\x15gridFightGameRefH5Url\x12;\n\x19temporary_maintenance_url\x18\xc6\
+    \x05\x20\x01(\tR\x17temporaryMaintenanceUrl\x12(\n\x0fforbid_recharge\
+    \x18\xe2\x05\x20\x01(\x08R\x0eforbidRecharge\x12'\n\x0flogin_white_msg\
+    \x18\xe7\x05\x20\x01(\tR\rloginWhiteMsg\x12.\n\x12network_diagnostic\x18\
+    \xa9\x06\x20\x01(\x08R\x11networkDiagnostic\x12c\n0rogue_tourn_build_ref\
+    _api_req_color_header_value\x18\xaa\x06\x20\x01(\tR(rogueTournBuildRefAp\
+    iReqColorHeaderValue\x12?\n\x1cteenager_privacy_in_game_url\x18\xb5\x06\
+    \x20\x01(\tR\x18teenagerPrivacyInGameUrl\x12-\n\x13rogue_magic_h_5_url\
+    \x18\xc7\x06\x20\x01(\tR\x0frogueMagicH5Url\x122\n\x15rogue_tourn_notice\
+    _id\x18\xc9\x06\x20\x01(\rR\x12rogueTournNoticeId\x125\n\x16predownload_\
+    update_url\x18\xcf\x06\x20\x01(\tR\x14predownloadUpdateUrl\x126\n\x18gri\
+    d_fight_intro_h_5_url\x18\xec\x06\x20\x01(\tR\x13gridFightIntroH5Url\x12\
+    !\n\x0cweb_tool_url\x18\xee\x06\x20\x01(\tR\nwebToolUrl\x12$\n\x0eanniv_\
+    3_rd_fes\x18\xfe\x06\x20\x01(\tR\x0banniv3RdFes\x12!\n\x0bOLGOHLGJFHI\
+    \x18\xae\x07\x20\x03(\tR\x0bOLGOHLGJFHI\x12&\n\x0fanniv_3_rd_book\x18\
+    \xd3\x07\x20\x01(\tR\x0canniv3RdBook\x12/\n\x13event_tracking_open\x18\
+    \xd8\x07\x20\x01(\x08R\x11eventTrackingOpen\x12<\n\x1aonline_replay_down\
+    load_url\x18\xdf\x07\x20\x01(\tR\x17onlineReplayDownloadUrl\x125\n\x16op\
+    eration_feedback_url\x18\xb2\x08\x20\x01(\tR\x14operationFeedbackUrl\x12\
+    E\n\x1fgame_start_customer_service_url\x18\xe2\x08\x20\x01(\tR\x1bgameSt\
+    artCustomerServiceUrl\x12\x1e\n\nmtp_switch\x18\xf4\x08\x20\x01(\x08R\tm\
+    tpSwitch\x12?\n\x1drogue_tourn_build_ref_h_5_url\x18\xde\t\x20\x01(\tR\
+    \x17rogueTournBuildRefH5Url\x12M\n$grid_fight_game_ref_color_header_key\
+    \x18\xfd\t\x20\x01(\tR\x1egridFightGameRefColorHeaderKey\x128\n\x18onlin\
+    e_replay_upload_url\x18\x84\n\x20\x01(\tR\x15onlineReplayUploadUrl\x12B\
+    \n\x1dandroid_middle_package_enable\x18\x8d\n\x20\x01(\x08R\x1aandroidMi\
+    ddlePackageEnable\x12\\\n,rogue_tourn_build_ref_static_data_url_prefix\
+    \x18\x90\n\x20\x01(\tR%rogueTournBuildRefStaticDataUrlPrefix\x12.\n\x13a\
+    nniv_3_rd_overseas\x18\xab\n\x20\x01(\tR\x10anniv3RdOverseas\x12!\n\x0bG\
+    DKPMIECPLM\x18\xba\n\x20\x01(\tR\x0bGDKPMIECPLM\x12G\n\x20personal_infor\
+    mation_in_game_url\x18\xd9\n\x20\x01(\tR\x1cpersonalInformationInGameUrl\
+    \x12_\n.rogue_tourn_build_ref_api_req_color_header_key\x18\xfb\n\x20\x01\
+    (\tR&rogueTournBuildRefApiReqColorHeaderKey\x12#\n\rhot_point_url\x18\
+    \x8e\x0b\x20\x01(\tR\x0bhotPointUrl\x12\x1a\n\x08ios_exam\x18\xca\x0b\
+    \x20\x01(\x08R\x07iosExam\x12!\n\x0bJDMJIGDPDNB\x18\xcc\x0b\x20\x01(\tR\
+    \x0bJDMJIGDPDNB\x12-\n\x12custom_service_url\x18\xd3\x0b\x20\x01(\tR\x10\
+    customServiceUrl\x128\n\x18asset_bundle_url_android\x18\xe3\x0b\x20\x01(\
+    \tR\x15assetBundleUrlAndroid\x12=\n\x1brogue_tourn_notice_pic_type\x18\
+    \x85\x0c\x20\x01(\rR\x17rogueTournNoticePicType\x129\n\x19third_privacy_\
+    in_game_url\x18\xbf\x0c\x20\x01(\tR\x15thirdPrivacyInGameUrl\x127\n\x18a\
+    nniv_3_rd_live_recorded\x18\xc0\x0c\x20\x01(\tR\x14anniv3RdLiveRecorded\
+    \x12I\n!player_return_questionnaire_b_url\x18\xe3\x0c\x20\x01(\tR\x1dpla\
+    yerReturnQuestionnaireBUrl\x12.\n\x13privacy_in_game_url\x18\xa7\r\x20\
+    \x01(\tR\x10privacyInGameUrl\x128\n\x18design_data_relogin_desc\x18\x8b\
+    \x0e\x20\x01(\tR\x15designDataReloginDesc\x12I\n!player_return_questionn\
+    aire_a_url\x18\x93\x0e\x20\x01(\tR\x1dplayerReturnQuestionnaireAUrl\x12,\
+    \n\x12anniv_2_nd_concert\x18\x96\x0e\x20\x01(\tR\x0fanniv2NdConcert\x127\
+    \n\x18anniv_3_rd_live_mainpage\x18\xbb\x0e\x20\x01(\tR\x14anniv3RdLiveMa\
+    inpage\x12Q\n&grid_fight_game_ref_color_header_value\x18\xd2\x0e\x20\x01\
+    (\tR\x20gridFightGameRefColorHeaderValue\x12\x1a\n\x08ifix_url\x18\xe7\
+    \x0e\x20\x01(\tR\x07ifixUrl\x12;\n\x1aanniv_3_rd_live_inprogress\x18\x82\
+    \x0f\x20\x01(\tR\x16anniv3RdLiveInprogress\x12.\n\x13anniv_2_nd_callback\
+    \x18\xaa\x0f\x20\x01(\tR\x10anniv2NdCallback\x120\n\x14i_fix_patch_revis\
+    ion\x18\xc4\x0f\x20\x01(\tR\x11iFixPatchRevision\x12.\n\x12enable_predow\
+    nload\x18\xdb\x0f\x20\x01(\tR\x11enablePredownloadb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

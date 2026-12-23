@@ -72,7 +72,7 @@ impl ::protobuf::Message for EFDODBOLHGK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                80 => {
                     self.ACNHOEDFDEM = is.read_uint32()?;
                 },
                 tag => {
@@ -88,7 +88,7 @@ impl ::protobuf::Message for EFDODBOLHGK {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.ACNHOEDFDEM != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.ACNHOEDFDEM);
+            my_size += ::protobuf::rt::uint32_size(10, self.ACNHOEDFDEM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -97,7 +97,7 @@ impl ::protobuf::Message for EFDODBOLHGK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.ACNHOEDFDEM != 0 {
-            os.write_uint32(9, self.ACNHOEDFDEM)?;
+            os.write_uint32(10, self.ACNHOEDFDEM)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for EFDODBOLHGK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EFDODBOLHGK.proto\"/\n\x0bEFDODBOLHGK\x12\x20\n\x0bACNHOEDFDEM\x18\
-    \t\x20\x01(\rR\x0bACNHOEDFDEMb\x06proto3\
+    \n\x20\x01(\rR\x0bACNHOEDFDEMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

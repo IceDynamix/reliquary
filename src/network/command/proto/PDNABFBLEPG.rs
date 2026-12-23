@@ -30,14 +30,14 @@ pub struct PDNABFBLEPG {
     // message fields
     // @@protoc_insertion_point(field:PDNABFBLEPG.BLBFMKKBELI)
     pub BLBFMKKBELI: bool,
-    // @@protoc_insertion_point(field:PDNABFBLEPG.ALMKIPNHAFM)
-    pub ALMKIPNHAFM: u32,
     // @@protoc_insertion_point(field:PDNABFBLEPG.item_value)
     pub item_value: u32,
-    // @@protoc_insertion_point(field:PDNABFBLEPG.MGJFFPIAOMI)
-    pub MGJFFPIAOMI: u32,
     // @@protoc_insertion_point(field:PDNABFBLEPG.GNIHCOPOLJB)
     pub GNIHCOPOLJB: bool,
+    // @@protoc_insertion_point(field:PDNABFBLEPG.MGJFFPIAOMI)
+    pub MGJFFPIAOMI: u32,
+    // @@protoc_insertion_point(field:PDNABFBLEPG.ALMKIPNHAFM)
+    pub ALMKIPNHAFM: u32,
     // @@protoc_insertion_point(field:PDNABFBLEPG.KEEOBECJNIP)
     pub KEEOBECJNIP: u32,
     // special fields
@@ -65,14 +65,14 @@ impl PDNABFBLEPG {
             |m: &mut PDNABFBLEPG| { &mut m.BLBFMKKBELI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ALMKIPNHAFM",
-            |m: &PDNABFBLEPG| { &m.ALMKIPNHAFM },
-            |m: &mut PDNABFBLEPG| { &mut m.ALMKIPNHAFM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "item_value",
             |m: &PDNABFBLEPG| { &m.item_value },
             |m: &mut PDNABFBLEPG| { &mut m.item_value },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GNIHCOPOLJB",
+            |m: &PDNABFBLEPG| { &m.GNIHCOPOLJB },
+            |m: &mut PDNABFBLEPG| { &mut m.GNIHCOPOLJB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MGJFFPIAOMI",
@@ -80,9 +80,9 @@ impl PDNABFBLEPG {
             |m: &mut PDNABFBLEPG| { &mut m.MGJFFPIAOMI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GNIHCOPOLJB",
-            |m: &PDNABFBLEPG| { &m.GNIHCOPOLJB },
-            |m: &mut PDNABFBLEPG| { &mut m.GNIHCOPOLJB },
+            "ALMKIPNHAFM",
+            |m: &PDNABFBLEPG| { &m.ALMKIPNHAFM },
+            |m: &mut PDNABFBLEPG| { &mut m.ALMKIPNHAFM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "KEEOBECJNIP",
@@ -107,22 +107,22 @@ impl ::protobuf::Message for PDNABFBLEPG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                8 => {
                     self.BLBFMKKBELI = is.read_bool()?;
                 },
-                40 => {
-                    self.ALMKIPNHAFM = is.read_uint32()?;
-                },
-                56 => {
+                24 => {
                     self.item_value = is.read_uint32()?;
                 },
-                72 => {
-                    self.MGJFFPIAOMI = is.read_uint32()?;
-                },
-                112 => {
+                48 => {
                     self.GNIHCOPOLJB = is.read_bool()?;
                 },
-                120 => {
+                56 => {
+                    self.MGJFFPIAOMI = is.read_uint32()?;
+                },
+                64 => {
+                    self.ALMKIPNHAFM = is.read_uint32()?;
+                },
+                112 => {
                     self.KEEOBECJNIP = is.read_uint32()?;
                 },
                 tag => {
@@ -140,20 +140,20 @@ impl ::protobuf::Message for PDNABFBLEPG {
         if self.BLBFMKKBELI != false {
             my_size += 1 + 1;
         }
-        if self.ALMKIPNHAFM != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.ALMKIPNHAFM);
-        }
         if self.item_value != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.item_value);
-        }
-        if self.MGJFFPIAOMI != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.MGJFFPIAOMI);
+            my_size += ::protobuf::rt::uint32_size(3, self.item_value);
         }
         if self.GNIHCOPOLJB != false {
             my_size += 1 + 1;
         }
+        if self.MGJFFPIAOMI != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.MGJFFPIAOMI);
+        }
+        if self.ALMKIPNHAFM != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.ALMKIPNHAFM);
+        }
         if self.KEEOBECJNIP != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.KEEOBECJNIP);
+            my_size += ::protobuf::rt::uint32_size(14, self.KEEOBECJNIP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -162,22 +162,22 @@ impl ::protobuf::Message for PDNABFBLEPG {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.BLBFMKKBELI != false {
-            os.write_bool(2, self.BLBFMKKBELI)?;
-        }
-        if self.ALMKIPNHAFM != 0 {
-            os.write_uint32(5, self.ALMKIPNHAFM)?;
+            os.write_bool(1, self.BLBFMKKBELI)?;
         }
         if self.item_value != 0 {
-            os.write_uint32(7, self.item_value)?;
-        }
-        if self.MGJFFPIAOMI != 0 {
-            os.write_uint32(9, self.MGJFFPIAOMI)?;
+            os.write_uint32(3, self.item_value)?;
         }
         if self.GNIHCOPOLJB != false {
-            os.write_bool(14, self.GNIHCOPOLJB)?;
+            os.write_bool(6, self.GNIHCOPOLJB)?;
+        }
+        if self.MGJFFPIAOMI != 0 {
+            os.write_uint32(7, self.MGJFFPIAOMI)?;
+        }
+        if self.ALMKIPNHAFM != 0 {
+            os.write_uint32(8, self.ALMKIPNHAFM)?;
         }
         if self.KEEOBECJNIP != 0 {
-            os.write_uint32(15, self.KEEOBECJNIP)?;
+            os.write_uint32(14, self.KEEOBECJNIP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -197,10 +197,10 @@ impl ::protobuf::Message for PDNABFBLEPG {
 
     fn clear(&mut self) {
         self.BLBFMKKBELI = false;
-        self.ALMKIPNHAFM = 0;
         self.item_value = 0;
-        self.MGJFFPIAOMI = 0;
         self.GNIHCOPOLJB = false;
+        self.MGJFFPIAOMI = 0;
+        self.ALMKIPNHAFM = 0;
         self.KEEOBECJNIP = 0;
         self.special_fields.clear();
     }
@@ -208,10 +208,10 @@ impl ::protobuf::Message for PDNABFBLEPG {
     fn default_instance() -> &'static PDNABFBLEPG {
         static instance: PDNABFBLEPG = PDNABFBLEPG {
             BLBFMKKBELI: false,
-            ALMKIPNHAFM: 0,
             item_value: 0,
-            MGJFFPIAOMI: 0,
             GNIHCOPOLJB: false,
+            MGJFFPIAOMI: 0,
+            ALMKIPNHAFM: 0,
             KEEOBECJNIP: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -238,11 +238,11 @@ impl ::protobuf::reflect::ProtobufValue for PDNABFBLEPG {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PDNABFBLEPG.proto\"\xd6\x01\n\x0bPDNABFBLEPG\x12\x20\n\x0bBLBFMKKB\
-    ELI\x18\x02\x20\x01(\x08R\x0bBLBFMKKBELI\x12\x20\n\x0bALMKIPNHAFM\x18\
-    \x05\x20\x01(\rR\x0bALMKIPNHAFM\x12\x1d\n\nitem_value\x18\x07\x20\x01(\r\
-    R\titemValue\x12\x20\n\x0bMGJFFPIAOMI\x18\t\x20\x01(\rR\x0bMGJFFPIAOMI\
-    \x12\x20\n\x0bGNIHCOPOLJB\x18\x0e\x20\x01(\x08R\x0bGNIHCOPOLJB\x12\x20\n\
-    \x0bKEEOBECJNIP\x18\x0f\x20\x01(\rR\x0bKEEOBECJNIPb\x06proto3\
+    ELI\x18\x01\x20\x01(\x08R\x0bBLBFMKKBELI\x12\x1d\n\nitem_value\x18\x03\
+    \x20\x01(\rR\titemValue\x12\x20\n\x0bGNIHCOPOLJB\x18\x06\x20\x01(\x08R\
+    \x0bGNIHCOPOLJB\x12\x20\n\x0bMGJFFPIAOMI\x18\x07\x20\x01(\rR\x0bMGJFFPIA\
+    OMI\x12\x20\n\x0bALMKIPNHAFM\x18\x08\x20\x01(\rR\x0bALMKIPNHAFM\x12\x20\
+    \n\x0bKEEOBECJNIP\x18\x0e\x20\x01(\rR\x0bKEEOBECJNIPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

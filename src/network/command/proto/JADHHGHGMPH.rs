@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct JADHHGHGMPH {
     // message fields
-    // @@protoc_insertion_point(field:JADHHGHGMPH.OGDKJPDFFAI)
-    pub OGDKJPDFFAI: ::std::vec::Vec<super::LNDHKMMGBGC::LNDHKMMGBGC>,
     // @@protoc_insertion_point(field:JADHHGHGMPH.BCDFCFMBCCG)
     pub BCDFCFMBCCG: bool,
     // @@protoc_insertion_point(field:JADHHGHGMPH.KPMKFGCFMHC)
     pub KPMKFGCFMHC: bool,
+    // @@protoc_insertion_point(field:JADHHGHGMPH.OGDKJPDFFAI)
+    pub OGDKJPDFFAI: ::std::vec::Vec<super::LNDHKMMGBGC::LNDHKMMGBGC>,
     // special fields
     // @@protoc_insertion_point(special_field:JADHHGHGMPH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,11 +53,6 @@ impl JADHHGHGMPH {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "OGDKJPDFFAI",
-            |m: &JADHHGHGMPH| { &m.OGDKJPDFFAI },
-            |m: &mut JADHHGHGMPH| { &mut m.OGDKJPDFFAI },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BCDFCFMBCCG",
             |m: &JADHHGHGMPH| { &m.BCDFCFMBCCG },
@@ -67,6 +62,11 @@ impl JADHHGHGMPH {
             "KPMKFGCFMHC",
             |m: &JADHHGHGMPH| { &m.KPMKFGCFMHC },
             |m: &mut JADHHGHGMPH| { &mut m.KPMKFGCFMHC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "OGDKJPDFFAI",
+            |m: &JADHHGHGMPH| { &m.OGDKJPDFFAI },
+            |m: &mut JADHHGHGMPH| { &mut m.OGDKJPDFFAI },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JADHHGHGMPH>(
             "JADHHGHGMPH",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for JADHHGHGMPH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
-                    self.OGDKJPDFFAI.push(is.read_message()?);
-                },
-                80 => {
+                32 => {
                     self.BCDFCFMBCCG = is.read_bool()?;
                 },
-                112 => {
+                72 => {
                     self.KPMKFGCFMHC = is.read_bool()?;
+                },
+                106 => {
+                    self.OGDKJPDFFAI.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,31 +107,31 @@ impl ::protobuf::Message for JADHHGHGMPH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.OGDKJPDFFAI {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
         if self.BCDFCFMBCCG != false {
             my_size += 1 + 1;
         }
         if self.KPMKFGCFMHC != false {
             my_size += 1 + 1;
         }
+        for value in &self.OGDKJPDFFAI {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.OGDKJPDFFAI {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        };
         if self.BCDFCFMBCCG != false {
-            os.write_bool(10, self.BCDFCFMBCCG)?;
+            os.write_bool(4, self.BCDFCFMBCCG)?;
         }
         if self.KPMKFGCFMHC != false {
-            os.write_bool(14, self.KPMKFGCFMHC)?;
+            os.write_bool(9, self.KPMKFGCFMHC)?;
         }
+        for v in &self.OGDKJPDFFAI {
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -149,17 +149,17 @@ impl ::protobuf::Message for JADHHGHGMPH {
     }
 
     fn clear(&mut self) {
-        self.OGDKJPDFFAI.clear();
         self.BCDFCFMBCCG = false;
         self.KPMKFGCFMHC = false;
+        self.OGDKJPDFFAI.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JADHHGHGMPH {
         static instance: JADHHGHGMPH = JADHHGHGMPH {
-            OGDKJPDFFAI: ::std::vec::Vec::new(),
             BCDFCFMBCCG: false,
             KPMKFGCFMHC: false,
+            OGDKJPDFFAI: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for JADHHGHGMPH {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JADHHGHGMPH.proto\x1a\x11LNDHKMMGBGC.proto\"\x81\x01\n\x0bJADHHGHG\
-    MPH\x12.\n\x0bOGDKJPDFFAI\x18\x05\x20\x03(\x0b2\x0c.LNDHKMMGBGCR\x0bOGDK\
-    JPDFFAI\x12\x20\n\x0bBCDFCFMBCCG\x18\n\x20\x01(\x08R\x0bBCDFCFMBCCG\x12\
-    \x20\n\x0bKPMKFGCFMHC\x18\x0e\x20\x01(\x08R\x0bKPMKFGCFMHCb\x06proto3\
+    MPH\x12\x20\n\x0bBCDFCFMBCCG\x18\x04\x20\x01(\x08R\x0bBCDFCFMBCCG\x12\
+    \x20\n\x0bKPMKFGCFMHC\x18\t\x20\x01(\x08R\x0bKPMKFGCFMHC\x12.\n\x0bOGDKJ\
+    PDFFAI\x18\r\x20\x03(\x0b2\x0c.LNDHKMMGBGCR\x0bOGDKJPDFFAIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

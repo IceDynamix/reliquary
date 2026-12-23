@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SelectChatBubbleScRsp {
     // message fields
-    // @@protoc_insertion_point(field:SelectChatBubbleScRsp.cur_chat_bubble)
-    pub cur_chat_bubble: u32,
     // @@protoc_insertion_point(field:SelectChatBubbleScRsp.NGJMMMBJFHD)
     pub NGJMMMBJFHD: u32,
+    // @@protoc_insertion_point(field:SelectChatBubbleScRsp.cur_chat_bubble)
+    pub cur_chat_bubble: u32,
     // @@protoc_insertion_point(field:SelectChatBubbleScRsp.retcode)
     pub retcode: u32,
     // special fields
@@ -54,14 +54,14 @@ impl SelectChatBubbleScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "cur_chat_bubble",
-            |m: &SelectChatBubbleScRsp| { &m.cur_chat_bubble },
-            |m: &mut SelectChatBubbleScRsp| { &mut m.cur_chat_bubble },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NGJMMMBJFHD",
             |m: &SelectChatBubbleScRsp| { &m.NGJMMMBJFHD },
             |m: &mut SelectChatBubbleScRsp| { &mut m.NGJMMMBJFHD },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "cur_chat_bubble",
+            |m: &SelectChatBubbleScRsp| { &m.cur_chat_bubble },
+            |m: &mut SelectChatBubbleScRsp| { &mut m.cur_chat_bubble },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for SelectChatBubbleScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.cur_chat_bubble = is.read_uint32()?;
-                },
-                56 => {
+                64 => {
                     self.NGJMMMBJFHD = is.read_uint32()?;
                 },
                 72 => {
+                    self.cur_chat_bubble = is.read_uint32()?;
+                },
+                80 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for SelectChatBubbleScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.cur_chat_bubble != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.cur_chat_bubble);
-        }
         if self.NGJMMMBJFHD != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.NGJMMMBJFHD);
+            my_size += ::protobuf::rt::uint32_size(8, self.NGJMMMBJFHD);
+        }
+        if self.cur_chat_bubble != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.cur_chat_bubble);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for SelectChatBubbleScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.cur_chat_bubble != 0 {
-            os.write_uint32(2, self.cur_chat_bubble)?;
-        }
         if self.NGJMMMBJFHD != 0 {
-            os.write_uint32(7, self.NGJMMMBJFHD)?;
+            os.write_uint32(8, self.NGJMMMBJFHD)?;
+        }
+        if self.cur_chat_bubble != 0 {
+            os.write_uint32(9, self.cur_chat_bubble)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(9, self.retcode)?;
+            os.write_uint32(10, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for SelectChatBubbleScRsp {
     }
 
     fn clear(&mut self) {
-        self.cur_chat_bubble = 0;
         self.NGJMMMBJFHD = 0;
+        self.cur_chat_bubble = 0;
         self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SelectChatBubbleScRsp {
         static instance: SelectChatBubbleScRsp = SelectChatBubbleScRsp {
-            cur_chat_bubble: 0,
             NGJMMMBJFHD: 0,
+            cur_chat_bubble: 0,
             retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for SelectChatBubbleScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1bSelectChatBubbleScRsp.proto\"{\n\x15SelectChatBubbleScRsp\x12&\n\
-    \x0fcur_chat_bubble\x18\x02\x20\x01(\rR\rcurChatBubble\x12\x20\n\x0bNGJM\
-    MMBJFHD\x18\x07\x20\x01(\rR\x0bNGJMMMBJFHD\x12\x18\n\x07retcode\x18\t\
-    \x20\x01(\rR\x07retcodeb\x06proto3\
+    \n\x1bSelectChatBubbleScRsp.proto\"{\n\x15SelectChatBubbleScRsp\x12\x20\
+    \n\x0bNGJMMMBJFHD\x18\x08\x20\x01(\rR\x0bNGJMMMBJFHD\x12&\n\x0fcur_chat_\
+    bubble\x18\t\x20\x01(\rR\rcurChatBubble\x12\x18\n\x07retcode\x18\n\x20\
+    \x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

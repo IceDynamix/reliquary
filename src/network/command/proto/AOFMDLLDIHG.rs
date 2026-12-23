@@ -30,8 +30,8 @@ pub struct AOFMDLLDIHG {
     // message fields
     // @@protoc_insertion_point(field:AOFMDLLDIHG.skill_id)
     pub skill_id: u32,
-    // @@protoc_insertion_point(field:AOFMDLLDIHG.PNJEGPAFNCI)
-    pub PNJEGPAFNCI: f64,
+    // @@protoc_insertion_point(field:AOFMDLLDIHG.delay)
+    pub delay: f64,
     // @@protoc_insertion_point(field:AOFMDLLDIHG.battle_target_list)
     pub battle_target_list: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:AOFMDLLDIHG.damage)
@@ -63,9 +63,9 @@ impl AOFMDLLDIHG {
             |m: &mut AOFMDLLDIHG| { &mut m.skill_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PNJEGPAFNCI",
-            |m: &AOFMDLLDIHG| { &m.PNJEGPAFNCI },
-            |m: &mut AOFMDLLDIHG| { &mut m.PNJEGPAFNCI },
+            "delay",
+            |m: &AOFMDLLDIHG| { &m.delay },
+            |m: &mut AOFMDLLDIHG| { &mut m.delay },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "battle_target_list",
@@ -104,7 +104,7 @@ impl ::protobuf::Message for AOFMDLLDIHG {
                     self.skill_id = is.read_uint32()?;
                 },
                 17 => {
-                    self.PNJEGPAFNCI = is.read_double()?;
+                    self.delay = is.read_double()?;
                 },
                 26 => {
                     is.read_repeated_packed_uint32_into(&mut self.battle_target_list)?;
@@ -133,7 +133,7 @@ impl ::protobuf::Message for AOFMDLLDIHG {
         if self.skill_id != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.skill_id);
         }
-        if self.PNJEGPAFNCI != 0. {
+        if self.delay != 0. {
             my_size += 1 + 8;
         }
         my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.battle_target_list);
@@ -152,8 +152,8 @@ impl ::protobuf::Message for AOFMDLLDIHG {
         if self.skill_id != 0 {
             os.write_uint32(1, self.skill_id)?;
         }
-        if self.PNJEGPAFNCI != 0. {
-            os.write_double(2, self.PNJEGPAFNCI)?;
+        if self.delay != 0. {
+            os.write_double(2, self.delay)?;
         }
         os.write_repeated_packed_uint32(3, &self.battle_target_list)?;
         if self.damage != 0. {
@@ -180,7 +180,7 @@ impl ::protobuf::Message for AOFMDLLDIHG {
 
     fn clear(&mut self) {
         self.skill_id = 0;
-        self.PNJEGPAFNCI = 0.;
+        self.delay = 0.;
         self.battle_target_list.clear();
         self.damage = 0.;
         self.LHJMDKJDGAH = 0.;
@@ -190,7 +190,7 @@ impl ::protobuf::Message for AOFMDLLDIHG {
     fn default_instance() -> &'static AOFMDLLDIHG {
         static instance: AOFMDLLDIHG = AOFMDLLDIHG {
             skill_id: 0,
-            PNJEGPAFNCI: 0.,
+            delay: 0.,
             battle_target_list: ::std::vec::Vec::new(),
             damage: 0.,
             LHJMDKJDGAH: 0.,
@@ -218,12 +218,11 @@ impl ::protobuf::reflect::ProtobufValue for AOFMDLLDIHG {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11AOFMDLLDIHG.proto\"\xb2\x01\n\x0bAOFMDLLDIHG\x12\x19\n\x08skill_id\
-    \x18\x01\x20\x01(\rR\x07skillId\x12\x20\n\x0bPNJEGPAFNCI\x18\x02\x20\x01\
-    (\x01R\x0bPNJEGPAFNCI\x12,\n\x12battle_target_list\x18\x03\x20\x03(\rR\
-    \x10battleTargetList\x12\x16\n\x06damage\x18\x04\x20\x01(\x01R\x06damage\
-    \x12\x20\n\x0bLHJMDKJDGAH\x18\x05\x20\x01(\x01R\x0bLHJMDKJDGAHb\x06proto\
-    3\
+    \n\x11AOFMDLLDIHG.proto\"\xa6\x01\n\x0bAOFMDLLDIHG\x12\x19\n\x08skill_id\
+    \x18\x01\x20\x01(\rR\x07skillId\x12\x14\n\x05delay\x18\x02\x20\x01(\x01R\
+    \x05delay\x12,\n\x12battle_target_list\x18\x03\x20\x03(\rR\x10battleTarg\
+    etList\x12\x16\n\x06damage\x18\x04\x20\x01(\x01R\x06damage\x12\x20\n\x0b\
+    LHJMDKJDGAH\x18\x05\x20\x01(\x01R\x0bLHJMDKJDGAHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -27,14 +27,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
 // @@protoc_insertion_point(enum:TrackMainMissionUpdateReasonId)
 pub enum TrackMainMissionUpdateReasonId {
-    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone)
-    TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone = 0,
-    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_TrackMainMissionUpdateAuto)
-    TrackMainMissionUpdateReasonId_TrackMainMissionUpdateAuto = 1,
-    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_TrackMainMissionUpdateManual)
-    TrackMainMissionUpdateReasonId_TrackMainMissionUpdateManual = 2,
-    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_TrackMainMissionUpdateLoginReport)
-    TrackMainMissionUpdateReasonId_TrackMainMissionUpdateLoginReport = 3,
+    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_DJAOKMDALMI)
+    TrackMainMissionUpdateReasonId_DJAOKMDALMI = 0,
+    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_FEFMPGIAGBP)
+    TrackMainMissionUpdateReasonId_FEFMPGIAGBP = 1,
+    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_OGIADPFFHEF)
+    TrackMainMissionUpdateReasonId_OGIADPFFHEF = 2,
+    // @@protoc_insertion_point(enum_value:TrackMainMissionUpdateReasonId.TrackMainMissionUpdateReasonId_OJBIMIOEABG)
+    TrackMainMissionUpdateReasonId_OJBIMIOEABG = 3,
 }
 
 impl ::protobuf::Enum for TrackMainMissionUpdateReasonId {
@@ -46,29 +46,29 @@ impl ::protobuf::Enum for TrackMainMissionUpdateReasonId {
 
     fn from_i32(value: i32) -> ::std::option::Option<TrackMainMissionUpdateReasonId> {
         match value {
-            0 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone),
-            1 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateAuto),
-            2 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateManual),
-            3 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateLoginReport),
+            0 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_DJAOKMDALMI),
+            1 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_FEFMPGIAGBP),
+            2 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_OGIADPFFHEF),
+            3 => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_OJBIMIOEABG),
             _ => ::std::option::Option::None
         }
     }
 
     fn from_str(str: &str) -> ::std::option::Option<TrackMainMissionUpdateReasonId> {
         match str {
-            "TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone),
-            "TrackMainMissionUpdateReasonId_TrackMainMissionUpdateAuto" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateAuto),
-            "TrackMainMissionUpdateReasonId_TrackMainMissionUpdateManual" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateManual),
-            "TrackMainMissionUpdateReasonId_TrackMainMissionUpdateLoginReport" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateLoginReport),
+            "TrackMainMissionUpdateReasonId_DJAOKMDALMI" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_DJAOKMDALMI),
+            "TrackMainMissionUpdateReasonId_FEFMPGIAGBP" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_FEFMPGIAGBP),
+            "TrackMainMissionUpdateReasonId_OGIADPFFHEF" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_OGIADPFFHEF),
+            "TrackMainMissionUpdateReasonId_OJBIMIOEABG" => ::std::option::Option::Some(TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_OJBIMIOEABG),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [TrackMainMissionUpdateReasonId] = &[
-        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone,
-        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateAuto,
-        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateManual,
-        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateLoginReport,
+        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_DJAOKMDALMI,
+        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_FEFMPGIAGBP,
+        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_OGIADPFFHEF,
+        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_OJBIMIOEABG,
     ];
 }
 
@@ -86,7 +86,7 @@ impl ::protobuf::EnumFull for TrackMainMissionUpdateReasonId {
 
 impl ::std::default::Default for TrackMainMissionUpdateReasonId {
     fn default() -> Self {
-        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_TrackMainMissionUpdateNone
+        TrackMainMissionUpdateReasonId::TrackMainMissionUpdateReasonId_DJAOKMDALMI
     }
 }
 
@@ -97,12 +97,11 @@ impl TrackMainMissionUpdateReasonId {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n$TrackMainMissionUpdateReasonId.proto*\xa5\x02\n\x1eTrackMainMissionUp\
-    dateReasonId\x12=\n9TrackMainMissionUpdateReasonId_TrackMainMissionUpdat\
-    eNone\x10\0\x12=\n9TrackMainMissionUpdateReasonId_TrackMainMissionUpdate\
-    Auto\x10\x01\x12?\n;TrackMainMissionUpdateReasonId_TrackMainMissionUpdat\
-    eManual\x10\x02\x12D\n@TrackMainMissionUpdateReasonId_TrackMainMissionUp\
-    dateLoginReport\x10\x03b\x06proto3\
+    \n$TrackMainMissionUpdateReasonId.proto*\xe0\x01\n\x1eTrackMainMissionUp\
+    dateReasonId\x12.\n*TrackMainMissionUpdateReasonId_DJAOKMDALMI\x10\0\x12\
+    .\n*TrackMainMissionUpdateReasonId_FEFMPGIAGBP\x10\x01\x12.\n*TrackMainM\
+    issionUpdateReasonId_OGIADPFFHEF\x10\x02\x12.\n*TrackMainMissionUpdateRe\
+    asonId_OJBIMIOEABG\x10\x03b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

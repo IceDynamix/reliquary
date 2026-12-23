@@ -72,6 +72,7 @@ in the generated protobuf types, hence the major version bumps.
 | `23.0.0`        | `4.5`        |
 | `24.0.0`        | `4.6`        |
 | `25.0.1`        | `4.7`        |
+| `26.0.0`        | `4.8`        |
 
 ## related
 

@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GAOBHBLFPEC {
     // message fields
-    // @@protoc_insertion_point(field:GAOBHBLFPEC.GBIEAMKLONK)
-    pub GBIEAMKLONK: u32,
     // @@protoc_insertion_point(field:GAOBHBLFPEC.DBHOIDLKMAB)
     pub DBHOIDLKMAB: u32,
     // @@protoc_insertion_point(field:GAOBHBLFPEC.OFHBBKOKANF)
     pub OFHBBKOKANF: u32,
+    // @@protoc_insertion_point(field:GAOBHBLFPEC.GBIEAMKLONK)
+    pub GBIEAMKLONK: u32,
     // @@protoc_insertion_point(field:GAOBHBLFPEC.LKHAIEIDAJL)
     pub LKHAIEIDAJL: u32,
     // special fields
@@ -56,11 +56,6 @@ impl GAOBHBLFPEC {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GBIEAMKLONK",
-            |m: &GAOBHBLFPEC| { &m.GBIEAMKLONK },
-            |m: &mut GAOBHBLFPEC| { &mut m.GBIEAMKLONK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DBHOIDLKMAB",
             |m: &GAOBHBLFPEC| { &m.DBHOIDLKMAB },
             |m: &mut GAOBHBLFPEC| { &mut m.DBHOIDLKMAB },
@@ -69,6 +64,11 @@ impl GAOBHBLFPEC {
             "OFHBBKOKANF",
             |m: &GAOBHBLFPEC| { &m.OFHBBKOKANF },
             |m: &mut GAOBHBLFPEC| { &mut m.OFHBBKOKANF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GBIEAMKLONK",
+            |m: &GAOBHBLFPEC| { &m.GBIEAMKLONK },
+            |m: &mut GAOBHBLFPEC| { &mut m.GBIEAMKLONK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LKHAIEIDAJL",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for GAOBHBLFPEC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.GBIEAMKLONK = is.read_uint32()?;
-                },
-                40 => {
+                16 => {
                     self.DBHOIDLKMAB = is.read_uint32()?;
                 },
-                64 => {
+                24 => {
                     self.OFHBBKOKANF = is.read_uint32()?;
                 },
-                96 => {
+                48 => {
+                    self.GBIEAMKLONK = is.read_uint32()?;
+                },
+                56 => {
                     self.LKHAIEIDAJL = is.read_uint32()?;
                 },
                 tag => {
@@ -117,17 +117,17 @@ impl ::protobuf::Message for GAOBHBLFPEC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.GBIEAMKLONK != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.GBIEAMKLONK);
-        }
         if self.DBHOIDLKMAB != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.DBHOIDLKMAB);
+            my_size += ::protobuf::rt::uint32_size(2, self.DBHOIDLKMAB);
         }
         if self.OFHBBKOKANF != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.OFHBBKOKANF);
+            my_size += ::protobuf::rt::uint32_size(3, self.OFHBBKOKANF);
+        }
+        if self.GBIEAMKLONK != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.GBIEAMKLONK);
         }
         if self.LKHAIEIDAJL != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.LKHAIEIDAJL);
+            my_size += ::protobuf::rt::uint32_size(7, self.LKHAIEIDAJL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -135,17 +135,17 @@ impl ::protobuf::Message for GAOBHBLFPEC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.GBIEAMKLONK != 0 {
-            os.write_uint32(3, self.GBIEAMKLONK)?;
-        }
         if self.DBHOIDLKMAB != 0 {
-            os.write_uint32(5, self.DBHOIDLKMAB)?;
+            os.write_uint32(2, self.DBHOIDLKMAB)?;
         }
         if self.OFHBBKOKANF != 0 {
-            os.write_uint32(8, self.OFHBBKOKANF)?;
+            os.write_uint32(3, self.OFHBBKOKANF)?;
+        }
+        if self.GBIEAMKLONK != 0 {
+            os.write_uint32(6, self.GBIEAMKLONK)?;
         }
         if self.LKHAIEIDAJL != 0 {
-            os.write_uint32(12, self.LKHAIEIDAJL)?;
+            os.write_uint32(7, self.LKHAIEIDAJL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,18 +164,18 @@ impl ::protobuf::Message for GAOBHBLFPEC {
     }
 
     fn clear(&mut self) {
-        self.GBIEAMKLONK = 0;
         self.DBHOIDLKMAB = 0;
         self.OFHBBKOKANF = 0;
+        self.GBIEAMKLONK = 0;
         self.LKHAIEIDAJL = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GAOBHBLFPEC {
         static instance: GAOBHBLFPEC = GAOBHBLFPEC {
-            GBIEAMKLONK: 0,
             DBHOIDLKMAB: 0,
             OFHBBKOKANF: 0,
+            GBIEAMKLONK: 0,
             LKHAIEIDAJL: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -201,10 +201,10 @@ impl ::protobuf::reflect::ProtobufValue for GAOBHBLFPEC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GAOBHBLFPEC.proto\"\x95\x01\n\x0bGAOBHBLFPEC\x12\x20\n\x0bGBIEAMKL\
-    ONK\x18\x03\x20\x01(\rR\x0bGBIEAMKLONK\x12\x20\n\x0bDBHOIDLKMAB\x18\x05\
-    \x20\x01(\rR\x0bDBHOIDLKMAB\x12\x20\n\x0bOFHBBKOKANF\x18\x08\x20\x01(\rR\
-    \x0bOFHBBKOKANF\x12\x20\n\x0bLKHAIEIDAJL\x18\x0c\x20\x01(\rR\x0bLKHAIEID\
+    \n\x11GAOBHBLFPEC.proto\"\x95\x01\n\x0bGAOBHBLFPEC\x12\x20\n\x0bDBHOIDLK\
+    MAB\x18\x02\x20\x01(\rR\x0bDBHOIDLKMAB\x12\x20\n\x0bOFHBBKOKANF\x18\x03\
+    \x20\x01(\rR\x0bOFHBBKOKANF\x12\x20\n\x0bGBIEAMKLONK\x18\x06\x20\x01(\rR\
+    \x0bGBIEAMKLONK\x12\x20\n\x0bLKHAIEIDAJL\x18\x07\x20\x01(\rR\x0bLKHAIEID\
     AJLb\x06proto3\
 ";
 

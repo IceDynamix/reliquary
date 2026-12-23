@@ -30,8 +30,8 @@ pub struct GetMailCsReq {
     // message fields
     // @@protoc_insertion_point(field:GetMailCsReq.HFKFNFKIEON)
     pub HFKFNFKIEON: u32,
-    // @@protoc_insertion_point(field:GetMailCsReq.NPAFMEBNFOB)
-    pub NPAFMEBNFOB: u32,
+    // @@protoc_insertion_point(field:GetMailCsReq.start)
+    pub start: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GetMailCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl GetMailCsReq {
             |m: &mut GetMailCsReq| { &mut m.HFKFNFKIEON },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NPAFMEBNFOB",
-            |m: &GetMailCsReq| { &m.NPAFMEBNFOB },
-            |m: &mut GetMailCsReq| { &mut m.NPAFMEBNFOB },
+            "start",
+            |m: &GetMailCsReq| { &m.start },
+            |m: &mut GetMailCsReq| { &mut m.start },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetMailCsReq>(
             "GetMailCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for GetMailCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
+                88 => {
                     self.HFKFNFKIEON = is.read_uint32()?;
                 },
                 104 => {
-                    self.NPAFMEBNFOB = is.read_uint32()?;
+                    self.start = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -98,10 +98,10 @@ impl ::protobuf::Message for GetMailCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.HFKFNFKIEON != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.HFKFNFKIEON);
+            my_size += ::protobuf::rt::uint32_size(11, self.HFKFNFKIEON);
         }
-        if self.NPAFMEBNFOB != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.NPAFMEBNFOB);
+        if self.start != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.start);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for GetMailCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.HFKFNFKIEON != 0 {
-            os.write_uint32(7, self.HFKFNFKIEON)?;
+            os.write_uint32(11, self.HFKFNFKIEON)?;
         }
-        if self.NPAFMEBNFOB != 0 {
-            os.write_uint32(13, self.NPAFMEBNFOB)?;
+        if self.start != 0 {
+            os.write_uint32(13, self.start)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for GetMailCsReq {
 
     fn clear(&mut self) {
         self.HFKFNFKIEON = 0;
-        self.NPAFMEBNFOB = 0;
+        self.start = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetMailCsReq {
         static instance: GetMailCsReq = GetMailCsReq {
             HFKFNFKIEON: 0,
-            NPAFMEBNFOB: 0,
+            start: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for GetMailCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x12GetMailCsReq.proto\"R\n\x0cGetMailCsReq\x12\x20\n\x0bHFKFNFKIEON\
-    \x18\x07\x20\x01(\rR\x0bHFKFNFKIEON\x12\x20\n\x0bNPAFMEBNFOB\x18\r\x20\
-    \x01(\rR\x0bNPAFMEBNFOBb\x06proto3\
+    \n\x12GetMailCsReq.proto\"F\n\x0cGetMailCsReq\x12\x20\n\x0bHFKFNFKIEON\
+    \x18\x0b\x20\x01(\rR\x0bHFKFNFKIEON\x12\x14\n\x05start\x18\r\x20\x01(\rR\
+    \x05startb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -79,7 +79,7 @@ impl ::protobuf::Message for GetFantasticStoryActivityDataScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                50 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.ONIEMLICONB)?;
                 },
                 88 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for GetFantasticStoryActivityDataScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.ONIEMLICONB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         if self.retcode != 0 {
             os.write_uint32(11, self.retcode)?;
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for GetFantasticStoryActivityDataScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n(GetFantasticStoryActivityDataScRsp.proto\x1a\x11GCFDJCPFOGG.proto\"n\
-    \n\"GetFantasticStoryActivityDataScRsp\x12.\n\x0bONIEMLICONB\x18\x01\x20\
+    \n\"GetFantasticStoryActivityDataScRsp\x12.\n\x0bONIEMLICONB\x18\x06\x20\
     \x01(\x0b2\x0c.GCFDJCPFOGGR\x0bONIEMLICONB\x12\x18\n\x07retcode\x18\x0b\
     \x20\x01(\rR\x07retcodeb\x06proto3\
 ";

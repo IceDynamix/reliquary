@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ConfirmRelicBoxScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ConfirmRelicBoxScRsp.HMBNJLNBLIF)
-    pub HMBNJLNBLIF: u32,
     // @@protoc_insertion_point(field:ConfirmRelicBoxScRsp.relic_id_list)
     pub relic_id_list: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:ConfirmRelicBoxScRsp.retcode)
-    pub retcode: u32,
+    // @@protoc_insertion_point(field:ConfirmRelicBoxScRsp.HMBNJLNBLIF)
+    pub HMBNJLNBLIF: u32,
     // @@protoc_insertion_point(field:ConfirmRelicBoxScRsp.BBNIFADMHHO)
     pub BBNIFADMHHO: bool,
+    // @@protoc_insertion_point(field:ConfirmRelicBoxScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ConfirmRelicBoxScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,25 +55,25 @@ impl ConfirmRelicBoxScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HMBNJLNBLIF",
-            |m: &ConfirmRelicBoxScRsp| { &m.HMBNJLNBLIF },
-            |m: &mut ConfirmRelicBoxScRsp| { &mut m.HMBNJLNBLIF },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "relic_id_list",
             |m: &ConfirmRelicBoxScRsp| { &m.relic_id_list },
             |m: &mut ConfirmRelicBoxScRsp| { &mut m.relic_id_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ConfirmRelicBoxScRsp| { &m.retcode },
-            |m: &mut ConfirmRelicBoxScRsp| { &mut m.retcode },
+            "HMBNJLNBLIF",
+            |m: &ConfirmRelicBoxScRsp| { &m.HMBNJLNBLIF },
+            |m: &mut ConfirmRelicBoxScRsp| { &mut m.HMBNJLNBLIF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BBNIFADMHHO",
             |m: &ConfirmRelicBoxScRsp| { &m.BBNIFADMHHO },
             |m: &mut ConfirmRelicBoxScRsp| { &mut m.BBNIFADMHHO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &ConfirmRelicBoxScRsp| { &m.retcode },
+            |m: &mut ConfirmRelicBoxScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ConfirmRelicBoxScRsp>(
             "ConfirmRelicBoxScRsp",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for ConfirmRelicBoxScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.HMBNJLNBLIF = is.read_uint32()?;
-                },
-                82 => {
+                26 => {
                     is.read_repeated_packed_uint32_into(&mut self.relic_id_list)?;
                 },
-                80 => {
+                24 => {
                     self.relic_id_list.push(is.read_uint32()?);
                 },
-                96 => {
-                    self.retcode = is.read_uint32()?;
+                48 => {
+                    self.HMBNJLNBLIF = is.read_uint32()?;
                 },
                 112 => {
                     self.BBNIFADMHHO = is.read_bool()?;
+                },
+                120 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,15 +120,15 @@ impl ::protobuf::Message for ConfirmRelicBoxScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.relic_id_list);
         if self.HMBNJLNBLIF != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.HMBNJLNBLIF);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.relic_id_list);
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(6, self.HMBNJLNBLIF);
         }
         if self.BBNIFADMHHO != false {
             my_size += 1 + 1;
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,15 +136,15 @@ impl ::protobuf::Message for ConfirmRelicBoxScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        os.write_repeated_packed_uint32(3, &self.relic_id_list)?;
         if self.HMBNJLNBLIF != 0 {
-            os.write_uint32(1, self.HMBNJLNBLIF)?;
-        }
-        os.write_repeated_packed_uint32(10, &self.relic_id_list)?;
-        if self.retcode != 0 {
-            os.write_uint32(12, self.retcode)?;
+            os.write_uint32(6, self.HMBNJLNBLIF)?;
         }
         if self.BBNIFADMHHO != false {
             os.write_bool(14, self.BBNIFADMHHO)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(15, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -163,19 +163,19 @@ impl ::protobuf::Message for ConfirmRelicBoxScRsp {
     }
 
     fn clear(&mut self) {
-        self.HMBNJLNBLIF = 0;
         self.relic_id_list.clear();
-        self.retcode = 0;
+        self.HMBNJLNBLIF = 0;
         self.BBNIFADMHHO = false;
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ConfirmRelicBoxScRsp {
         static instance: ConfirmRelicBoxScRsp = ConfirmRelicBoxScRsp {
-            HMBNJLNBLIF: 0,
             relic_id_list: ::std::vec::Vec::new(),
-            retcode: 0,
+            HMBNJLNBLIF: 0,
             BBNIFADMHHO: false,
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,10 +201,10 @@ impl ::protobuf::reflect::ProtobufValue for ConfirmRelicBoxScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aConfirmRelicBoxScRsp.proto\"\x98\x01\n\x14ConfirmRelicBoxScRsp\x12\
-    \x20\n\x0bHMBNJLNBLIF\x18\x01\x20\x01(\rR\x0bHMBNJLNBLIF\x12\"\n\rrelic_\
-    id_list\x18\n\x20\x03(\rR\x0brelicIdList\x12\x18\n\x07retcode\x18\x0c\
-    \x20\x01(\rR\x07retcode\x12\x20\n\x0bBBNIFADMHHO\x18\x0e\x20\x01(\x08R\
-    \x0bBBNIFADMHHOb\x06proto3\
+    \"\n\rrelic_id_list\x18\x03\x20\x03(\rR\x0brelicIdList\x12\x20\n\x0bHMBN\
+    JLNBLIF\x18\x06\x20\x01(\rR\x0bHMBNJLNBLIF\x12\x20\n\x0bBBNIFADMHHO\x18\
+    \x0e\x20\x01(\x08R\x0bBBNIFADMHHO\x12\x18\n\x07retcode\x18\x0f\x20\x01(\
+    \rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

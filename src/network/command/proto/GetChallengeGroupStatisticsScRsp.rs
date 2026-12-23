@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetChallengeGroupStatisticsScRsp {
     // message fields
-    // @@protoc_insertion_point(field:GetChallengeGroupStatisticsScRsp.group_id)
-    pub group_id: u32,
     // @@protoc_insertion_point(field:GetChallengeGroupStatisticsScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:GetChallengeGroupStatisticsScRsp.group_id)
+    pub group_id: u32,
     // @@protoc_insertion_point(field:GetChallengeGroupStatisticsScRsp.MEGBIPBAFBP)
-    pub MEGBIPBAFBP: ::protobuf::MessageField<super::BBBIAPEHABA::BBBIAPEHABA>,
+    pub MEGBIPBAFBP: ::protobuf::MessageField<super::PlayerChallengeTierceRecord::PlayerChallengeTierceRecord>,
     // message oneof groups
     pub EDKOHAAMONH: ::std::option::Option<get_challenge_group_statistics_sc_rsp::EDKOHAAMONH>,
     // special fields
@@ -52,56 +52,7 @@ impl GetChallengeGroupStatisticsScRsp {
         ::std::default::Default::default()
     }
 
-    // .ChallengeBossStatistics challenge_boss = 1;
-
-    pub fn challenge_boss(&self) -> &super::ChallengeBossStatistics::ChallengeBossStatistics {
-        match self.EDKOHAAMONH {
-            ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref v)) => v,
-            _ => <super::ChallengeBossStatistics::ChallengeBossStatistics as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_challenge_boss(&mut self) {
-        self.EDKOHAAMONH = ::std::option::Option::None;
-    }
-
-    pub fn has_challenge_boss(&self) -> bool {
-        match self.EDKOHAAMONH {
-            ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_challenge_boss(&mut self, v: super::ChallengeBossStatistics::ChallengeBossStatistics) {
-        self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_challenge_boss(&mut self) -> &mut super::ChallengeBossStatistics::ChallengeBossStatistics {
-        if let ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(_)) = self.EDKOHAAMONH {
-        } else {
-            self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(super::ChallengeBossStatistics::ChallengeBossStatistics::new()));
-        }
-        match self.EDKOHAAMONH {
-            ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_challenge_boss(&mut self) -> super::ChallengeBossStatistics::ChallengeBossStatistics {
-        if self.has_challenge_boss() {
-            match self.EDKOHAAMONH.take() {
-                ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::ChallengeBossStatistics::ChallengeBossStatistics::new()
-        }
-    }
-
-    // .ChallengeStoryStatistics challenge_story = 3;
+    // .ChallengeStoryStatistics challenge_story = 1;
 
     pub fn challenge_story(&self) -> &super::ChallengeStoryStatistics::ChallengeStoryStatistics {
         match self.EDKOHAAMONH {
@@ -150,7 +101,56 @@ impl GetChallengeGroupStatisticsScRsp {
         }
     }
 
-    // .ChallengeStatistics challenge_default = 11;
+    // .ChallengeBossStatistics challenge_boss = 3;
+
+    pub fn challenge_boss(&self) -> &super::ChallengeBossStatistics::ChallengeBossStatistics {
+        match self.EDKOHAAMONH {
+            ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref v)) => v,
+            _ => <super::ChallengeBossStatistics::ChallengeBossStatistics as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_challenge_boss(&mut self) {
+        self.EDKOHAAMONH = ::std::option::Option::None;
+    }
+
+    pub fn has_challenge_boss(&self) -> bool {
+        match self.EDKOHAAMONH {
+            ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_challenge_boss(&mut self, v: super::ChallengeBossStatistics::ChallengeBossStatistics) {
+        self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_challenge_boss(&mut self) -> &mut super::ChallengeBossStatistics::ChallengeBossStatistics {
+        if let ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(_)) = self.EDKOHAAMONH {
+        } else {
+            self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(super::ChallengeBossStatistics::ChallengeBossStatistics::new()));
+        }
+        match self.EDKOHAAMONH {
+            ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_challenge_boss(&mut self) -> super::ChallengeBossStatistics::ChallengeBossStatistics {
+        if self.has_challenge_boss() {
+            match self.EDKOHAAMONH.take() {
+                ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::ChallengeBossStatistics::ChallengeBossStatistics::new()
+        }
+    }
+
+    // .ChallengeStatistics challenge_default = 5;
 
     pub fn challenge_default(&self) -> &super::ChallengeStatistics::ChallengeStatistics {
         match self.EDKOHAAMONH {
@@ -202,20 +202,12 @@ impl GetChallengeGroupStatisticsScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "group_id",
-            |m: &GetChallengeGroupStatisticsScRsp| { &m.group_id },
-            |m: &mut GetChallengeGroupStatisticsScRsp| { &mut m.group_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetChallengeGroupStatisticsScRsp| { &m.retcode },
-            |m: &mut GetChallengeGroupStatisticsScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BBBIAPEHABA::BBBIAPEHABA>(
-            "MEGBIPBAFBP",
-            |m: &GetChallengeGroupStatisticsScRsp| { &m.MEGBIPBAFBP },
-            |m: &mut GetChallengeGroupStatisticsScRsp| { &mut m.MEGBIPBAFBP },
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ChallengeStoryStatistics::ChallengeStoryStatistics>(
+            "challenge_story",
+            GetChallengeGroupStatisticsScRsp::has_challenge_story,
+            GetChallengeGroupStatisticsScRsp::challenge_story,
+            GetChallengeGroupStatisticsScRsp::mut_challenge_story,
+            GetChallengeGroupStatisticsScRsp::set_challenge_story,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ChallengeBossStatistics::ChallengeBossStatistics>(
             "challenge_boss",
@@ -224,19 +216,27 @@ impl GetChallengeGroupStatisticsScRsp {
             GetChallengeGroupStatisticsScRsp::mut_challenge_boss,
             GetChallengeGroupStatisticsScRsp::set_challenge_boss,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ChallengeStoryStatistics::ChallengeStoryStatistics>(
-            "challenge_story",
-            GetChallengeGroupStatisticsScRsp::has_challenge_story,
-            GetChallengeGroupStatisticsScRsp::challenge_story,
-            GetChallengeGroupStatisticsScRsp::mut_challenge_story,
-            GetChallengeGroupStatisticsScRsp::set_challenge_story,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ChallengeStatistics::ChallengeStatistics>(
             "challenge_default",
             GetChallengeGroupStatisticsScRsp::has_challenge_default,
             GetChallengeGroupStatisticsScRsp::challenge_default,
             GetChallengeGroupStatisticsScRsp::mut_challenge_default,
             GetChallengeGroupStatisticsScRsp::set_challenge_default,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetChallengeGroupStatisticsScRsp| { &m.retcode },
+            |m: &mut GetChallengeGroupStatisticsScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "group_id",
+            |m: &GetChallengeGroupStatisticsScRsp| { &m.group_id },
+            |m: &mut GetChallengeGroupStatisticsScRsp| { &mut m.group_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PlayerChallengeTierceRecord::PlayerChallengeTierceRecord>(
+            "MEGBIPBAFBP",
+            |m: &GetChallengeGroupStatisticsScRsp| { &m.MEGBIPBAFBP },
+            |m: &mut GetChallengeGroupStatisticsScRsp| { &mut m.MEGBIPBAFBP },
         ));
         oneofs.push(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetChallengeGroupStatisticsScRsp>(
@@ -257,23 +257,23 @@ impl ::protobuf::Message for GetChallengeGroupStatisticsScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.group_id = is.read_uint32()?;
-                },
-                72 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                11690 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MEGBIPBAFBP)?;
-                },
                 10 => {
-                    self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(is.read_message()?));
-                },
-                26 => {
                     self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeStory(is.read_message()?));
                 },
-                90 => {
+                26 => {
+                    self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(is.read_message()?));
+                },
+                42 => {
                     self.EDKOHAAMONH = ::std::option::Option::Some(get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeDefault(is.read_message()?));
+                },
+                32 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                64 => {
+                    self.group_id = is.read_uint32()?;
+                },
+                14154 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MEGBIPBAFBP)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -287,11 +287,11 @@ impl ::protobuf::Message for GetChallengeGroupStatisticsScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.group_id);
-        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
+        }
+        if self.group_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.group_id);
         }
         if let Some(v) = self.MEGBIPBAFBP.as_ref() {
             let len = v.compute_size();
@@ -299,11 +299,11 @@ impl ::protobuf::Message for GetChallengeGroupStatisticsScRsp {
         }
         if let ::std::option::Option::Some(ref v) = self.EDKOHAAMONH {
             match v {
-                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref v) => {
+                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeStory(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeStory(ref v) => {
+                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -319,25 +319,25 @@ impl ::protobuf::Message for GetChallengeGroupStatisticsScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.group_id != 0 {
-            os.write_uint32(5, self.group_id)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(9, self.retcode)?;
+            os.write_uint32(4, self.retcode)?;
+        }
+        if self.group_id != 0 {
+            os.write_uint32(8, self.group_id)?;
         }
         if let Some(v) = self.MEGBIPBAFBP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1461, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1769, v, os)?;
         }
         if let ::std::option::Option::Some(ref v) = self.EDKOHAAMONH {
             match v {
-                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref v) => {
+                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeStory(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
                 },
-                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeStory(ref v) => {
+                &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeBoss(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
                 },
                 &get_challenge_group_statistics_sc_rsp::EDKOHAAMONH::ChallengeDefault(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
                 },
             };
         }
@@ -358,19 +358,19 @@ impl ::protobuf::Message for GetChallengeGroupStatisticsScRsp {
     }
 
     fn clear(&mut self) {
-        self.group_id = 0;
+        self.EDKOHAAMONH = ::std::option::Option::None;
+        self.EDKOHAAMONH = ::std::option::Option::None;
+        self.EDKOHAAMONH = ::std::option::Option::None;
         self.retcode = 0;
+        self.group_id = 0;
         self.MEGBIPBAFBP.clear();
-        self.EDKOHAAMONH = ::std::option::Option::None;
-        self.EDKOHAAMONH = ::std::option::Option::None;
-        self.EDKOHAAMONH = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetChallengeGroupStatisticsScRsp {
         static instance: GetChallengeGroupStatisticsScRsp = GetChallengeGroupStatisticsScRsp {
-            group_id: 0,
             retcode: 0,
+            group_id: 0,
             MEGBIPBAFBP: ::protobuf::MessageField::none(),
             EDKOHAAMONH: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -403,10 +403,10 @@ pub mod get_challenge_group_statistics_sc_rsp {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:GetChallengeGroupStatisticsScRsp.EDKOHAAMONH)
     pub enum EDKOHAAMONH {
-        // @@protoc_insertion_point(oneof_field:GetChallengeGroupStatisticsScRsp.challenge_boss)
-        ChallengeBoss(super::super::ChallengeBossStatistics::ChallengeBossStatistics),
         // @@protoc_insertion_point(oneof_field:GetChallengeGroupStatisticsScRsp.challenge_story)
         ChallengeStory(super::super::ChallengeStoryStatistics::ChallengeStoryStatistics),
+        // @@protoc_insertion_point(oneof_field:GetChallengeGroupStatisticsScRsp.challenge_boss)
+        ChallengeBoss(super::super::ChallengeBossStatistics::ChallengeBossStatistics),
         // @@protoc_insertion_point(oneof_field:GetChallengeGroupStatisticsScRsp.challenge_default)
         ChallengeDefault(super::super::ChallengeStatistics::ChallengeStatistics),
     }
@@ -429,17 +429,17 @@ pub mod get_challenge_group_statistics_sc_rsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n&GetChallengeGroupStatisticsScRsp.proto\x1a\x11BBBIAPEHABA.proto\x1a\
-    \x1dChallengeBossStatistics.proto\x1a\x19ChallengeStatistics.proto\x1a\
-    \x1eChallengeStoryStatistics.proto\"\xe5\x02\n\x20GetChallengeGroupStati\
-    sticsScRsp\x12\x19\n\x08group_id\x18\x05\x20\x01(\rR\x07groupId\x12\x18\
-    \n\x07retcode\x18\t\x20\x01(\rR\x07retcode\x12/\n\x0bMEGBIPBAFBP\x18\xb5\
-    \x0b\x20\x01(\x0b2\x0c.BBBIAPEHABAR\x0bMEGBIPBAFBP\x12A\n\x0echallenge_b\
-    oss\x18\x01\x20\x01(\x0b2\x18.ChallengeBossStatisticsH\0R\rchallengeBoss\
-    \x12D\n\x0fchallenge_story\x18\x03\x20\x01(\x0b2\x19.ChallengeStoryStati\
-    sticsH\0R\x0echallengeStory\x12C\n\x11challenge_default\x18\x0b\x20\x01(\
-    \x0b2\x14.ChallengeStatisticsH\0R\x10challengeDefaultB\r\n\x0bEDKOHAAMON\
-    Hb\x06proto3\
+    \n&GetChallengeGroupStatisticsScRsp.proto\x1a\x1dChallengeBossStatistics\
+    .proto\x1a\x19ChallengeStatistics.proto\x1a\x1eChallengeStoryStatistics.\
+    proto\x1a!PlayerChallengeTierceRecord.proto\"\xf5\x02\n\x20GetChallengeG\
+    roupStatisticsScRsp\x12D\n\x0fchallenge_story\x18\x01\x20\x01(\x0b2\x19.\
+    ChallengeStoryStatisticsH\0R\x0echallengeStory\x12A\n\x0echallenge_boss\
+    \x18\x03\x20\x01(\x0b2\x18.ChallengeBossStatisticsH\0R\rchallengeBoss\
+    \x12C\n\x11challenge_default\x18\x05\x20\x01(\x0b2\x14.ChallengeStatisti\
+    csH\0R\x10challengeDefault\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\x07r\
+    etcode\x12\x19\n\x08group_id\x18\x08\x20\x01(\rR\x07groupId\x12?\n\x0bME\
+    GBIPBAFBP\x18\xe9\r\x20\x01(\x0b2\x1c.PlayerChallengeTierceRecordR\x0bME\
+    GBIPBAFBPB\r\n\x0bEDKOHAAMONHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -457,10 +457,10 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(4);
-            deps.push(super::BBBIAPEHABA::file_descriptor().clone());
             deps.push(super::ChallengeBossStatistics::file_descriptor().clone());
             deps.push(super::ChallengeStatistics::file_descriptor().clone());
             deps.push(super::ChallengeStoryStatistics::file_descriptor().clone());
+            deps.push(super::PlayerChallengeTierceRecord::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(GetChallengeGroupStatisticsScRsp::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChessRogueStartScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ChessRogueStartScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:ChessRogueStartScRsp.HPHKDGJHIJL)
     pub HPHKDGJHIJL: ::protobuf::MessageField<super::OFGJFLCBBJP::OFGJFLCBBJP>,
+    // @@protoc_insertion_point(field:ChessRogueStartScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:ChessRogueStartScRsp.info)
+    pub info: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
     // @@protoc_insertion_point(field:ChessRogueStartScRsp.stage_info)
     pub stage_info: ::protobuf::MessageField<super::MANINNKMFHG::MANINNKMFHG>,
-    // @@protoc_insertion_point(field:ChessRogueStartScRsp.CIKPBGDIABO)
-    pub CIKPBGDIABO: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
     // special fields
     // @@protoc_insertion_point(special_field:ChessRogueStartScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,25 +55,25 @@ impl ChessRogueStartScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ChessRogueStartScRsp| { &m.retcode },
-            |m: &mut ChessRogueStartScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OFGJFLCBBJP::OFGJFLCBBJP>(
             "HPHKDGJHIJL",
             |m: &ChessRogueStartScRsp| { &m.HPHKDGJHIJL },
             |m: &mut ChessRogueStartScRsp| { &mut m.HPHKDGJHIJL },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &ChessRogueStartScRsp| { &m.retcode },
+            |m: &mut ChessRogueStartScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
+            "info",
+            |m: &ChessRogueStartScRsp| { &m.info },
+            |m: &mut ChessRogueStartScRsp| { &mut m.info },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MANINNKMFHG::MANINNKMFHG>(
             "stage_info",
             |m: &ChessRogueStartScRsp| { &m.stage_info },
             |m: &mut ChessRogueStartScRsp| { &mut m.stage_info },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
-            "CIKPBGDIABO",
-            |m: &ChessRogueStartScRsp| { &m.CIKPBGDIABO },
-            |m: &mut ChessRogueStartScRsp| { &mut m.CIKPBGDIABO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChessRogueStartScRsp>(
             "ChessRogueStartScRsp",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for ChessRogueStartScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                58 => {
+                66 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.HPHKDGJHIJL)?;
                 },
-                74 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stage_info)?;
+                96 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 114 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CIKPBGDIABO)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.info)?;
+                },
+                122 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stage_info)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,18 +117,18 @@ impl ::protobuf::Message for ChessRogueStartScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
-        }
         if let Some(v) = self.HPHKDGJHIJL.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.stage_info.as_ref() {
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+        }
+        if let Some(v) = self.info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
+        if let Some(v) = self.stage_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -138,17 +138,17 @@ impl ::protobuf::Message for ChessRogueStartScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(5, self.retcode)?;
-        }
         if let Some(v) = self.HPHKDGJHIJL.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(12, self.retcode)?;
+        }
+        if let Some(v) = self.info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         if let Some(v) = self.stage_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        }
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,19 +167,19 @@ impl ::protobuf::Message for ChessRogueStartScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
         self.HPHKDGJHIJL.clear();
+        self.retcode = 0;
+        self.info.clear();
         self.stage_info.clear();
-        self.CIKPBGDIABO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChessRogueStartScRsp {
         static instance: ChessRogueStartScRsp = ChessRogueStartScRsp {
-            retcode: 0,
             HPHKDGJHIJL: ::protobuf::MessageField::none(),
+            retcode: 0,
+            info: ::protobuf::MessageField::none(),
             stage_info: ::protobuf::MessageField::none(),
-            CIKPBGDIABO: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -205,11 +205,11 @@ impl ::protobuf::reflect::ProtobufValue for ChessRogueStartScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aChessRogueStartScRsp.proto\x1a\x11DJEKEGMEHLK.proto\x1a\x11MANINNK\
-    MFHG.proto\x1a\x11OFGJFLCBBJP.proto\"\xbd\x01\n\x14ChessRogueStartScRsp\
-    \x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcode\x12.\n\x0bHPHKDGJHI\
-    JL\x18\x07\x20\x01(\x0b2\x0c.OFGJFLCBBJPR\x0bHPHKDGJHIJL\x12+\n\nstage_i\
-    nfo\x18\t\x20\x01(\x0b2\x0c.MANINNKMFHGR\tstageInfo\x12.\n\x0bCIKPBGDIAB\
-    O\x18\x0e\x20\x01(\x0b2\x0c.DJEKEGMEHLKR\x0bCIKPBGDIABOb\x06proto3\
+    MFHG.proto\x1a\x11OFGJFLCBBJP.proto\"\xaf\x01\n\x14ChessRogueStartScRsp\
+    \x12.\n\x0bHPHKDGJHIJL\x18\x08\x20\x01(\x0b2\x0c.OFGJFLCBBJPR\x0bHPHKDGJ\
+    HIJL\x12\x18\n\x07retcode\x18\x0c\x20\x01(\rR\x07retcode\x12\x20\n\x04in\
+    fo\x18\x0e\x20\x01(\x0b2\x0c.DJEKEGMEHLKR\x04info\x12+\n\nstage_info\x18\
+    \x0f\x20\x01(\x0b2\x0c.MANINNKMFHGR\tstageInfob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

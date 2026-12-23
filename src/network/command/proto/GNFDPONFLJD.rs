@@ -86,13 +86,13 @@ impl ::protobuf::Message for GNFDPONFLJD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
+                26 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.cost_data)?;
                 },
-                48 => {
+                64 => {
                     self.LIAGGDDILGO = is.read_int32()?;
                 },
-                88 => {
+                96 => {
                     self.JFIGNBBLCIM = is.read_uint32()?;
                 },
                 tag => {
@@ -112,10 +112,10 @@ impl ::protobuf::Message for GNFDPONFLJD {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.LIAGGDDILGO != 0 {
-            my_size += ::protobuf::rt::int32_size(6, self.LIAGGDDILGO);
+            my_size += ::protobuf::rt::int32_size(8, self.LIAGGDDILGO);
         }
         if self.JFIGNBBLCIM != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.JFIGNBBLCIM);
+            my_size += ::protobuf::rt::uint32_size(12, self.JFIGNBBLCIM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for GNFDPONFLJD {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.cost_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
         if self.LIAGGDDILGO != 0 {
-            os.write_int32(6, self.LIAGGDDILGO)?;
+            os.write_int32(8, self.LIAGGDDILGO)?;
         }
         if self.JFIGNBBLCIM != 0 {
-            os.write_uint32(11, self.JFIGNBBLCIM)?;
+            os.write_uint32(12, self.JFIGNBBLCIM)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for GNFDPONFLJD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GNFDPONFLJD.proto\x1a\x12ItemCostData.proto\"}\n\x0bGNFDPONFLJD\
-    \x12*\n\tcost_data\x18\x05\x20\x01(\x0b2\r.ItemCostDataR\x08costData\x12\
-    \x20\n\x0bLIAGGDDILGO\x18\x06\x20\x01(\x05R\x0bLIAGGDDILGO\x12\x20\n\x0b\
-    JFIGNBBLCIM\x18\x0b\x20\x01(\rR\x0bJFIGNBBLCIMb\x06proto3\
+    \x12*\n\tcost_data\x18\x03\x20\x01(\x0b2\r.ItemCostDataR\x08costData\x12\
+    \x20\n\x0bLIAGGDDILGO\x18\x08\x20\x01(\x05R\x0bLIAGGDDILGO\x12\x20\n\x0b\
+    JFIGNBBLCIM\x18\x0c\x20\x01(\rR\x0bJFIGNBBLCIMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

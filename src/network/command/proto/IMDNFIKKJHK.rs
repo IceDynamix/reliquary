@@ -32,8 +32,8 @@ pub struct IMDNFIKKJHK {
     pub KNDIIBJEIDG: u32,
     // @@protoc_insertion_point(field:IMDNFIKKJHK.GBDEBOBKKHK)
     pub GBDEBOBKKHK: u32,
-    // @@protoc_insertion_point(field:IMDNFIKKJHK.damage)
-    pub damage: u32,
+    // @@protoc_insertion_point(field:IMDNFIKKJHK.IMKHIDEBGEB)
+    pub IMKHIDEBGEB: u32,
     // special fields
     // @@protoc_insertion_point(special_field:IMDNFIKKJHK.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,9 +64,9 @@ impl IMDNFIKKJHK {
             |m: &mut IMDNFIKKJHK| { &mut m.GBDEBOBKKHK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "damage",
-            |m: &IMDNFIKKJHK| { &m.damage },
-            |m: &mut IMDNFIKKJHK| { &mut m.damage },
+            "IMKHIDEBGEB",
+            |m: &IMDNFIKKJHK| { &m.IMKHIDEBGEB },
+            |m: &mut IMDNFIKKJHK| { &mut m.IMKHIDEBGEB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<IMDNFIKKJHK>(
             "IMDNFIKKJHK",
@@ -93,7 +93,7 @@ impl ::protobuf::Message for IMDNFIKKJHK {
                     self.GBDEBOBKKHK = is.read_uint32()?;
                 },
                 24 => {
-                    self.damage = is.read_uint32()?;
+                    self.IMKHIDEBGEB = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -113,8 +113,8 @@ impl ::protobuf::Message for IMDNFIKKJHK {
         if self.GBDEBOBKKHK != 0 {
             my_size += ::protobuf::rt::uint32_size(2, self.GBDEBOBKKHK);
         }
-        if self.damage != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.damage);
+        if self.IMKHIDEBGEB != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.IMKHIDEBGEB);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -128,8 +128,8 @@ impl ::protobuf::Message for IMDNFIKKJHK {
         if self.GBDEBOBKKHK != 0 {
             os.write_uint32(2, self.GBDEBOBKKHK)?;
         }
-        if self.damage != 0 {
-            os.write_uint32(3, self.damage)?;
+        if self.IMKHIDEBGEB != 0 {
+            os.write_uint32(3, self.IMKHIDEBGEB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,7 +150,7 @@ impl ::protobuf::Message for IMDNFIKKJHK {
     fn clear(&mut self) {
         self.KNDIIBJEIDG = 0;
         self.GBDEBOBKKHK = 0;
-        self.damage = 0;
+        self.IMKHIDEBGEB = 0;
         self.special_fields.clear();
     }
 
@@ -158,7 +158,7 @@ impl ::protobuf::Message for IMDNFIKKJHK {
         static instance: IMDNFIKKJHK = IMDNFIKKJHK {
             KNDIIBJEIDG: 0,
             GBDEBOBKKHK: 0,
-            damage: 0,
+            IMKHIDEBGEB: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for IMDNFIKKJHK {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11IMDNFIKKJHK.proto\"i\n\x0bIMDNFIKKJHK\x12\x20\n\x0bKNDIIBJEIDG\x18\
+    \n\x11IMDNFIKKJHK.proto\"s\n\x0bIMDNFIKKJHK\x12\x20\n\x0bKNDIIBJEIDG\x18\
     \x01\x20\x01(\rR\x0bKNDIIBJEIDG\x12\x20\n\x0bGBDEBOBKKHK\x18\x02\x20\x01\
-    (\rR\x0bGBDEBOBKKHK\x12\x16\n\x06damage\x18\x03\x20\x01(\rR\x06damageb\
-    \x06proto3\
+    (\rR\x0bGBDEBOBKKHK\x12\x20\n\x0bIMKHIDEBGEB\x18\x03\x20\x01(\rR\x0bIMKH\
+    IDEBGEBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PIFMLFKCOOG {
     // message fields
-    // @@protoc_insertion_point(field:PIFMLFKCOOG.IIJHFJFPIHK)
-    pub IIJHFJFPIHK: u32,
+    // @@protoc_insertion_point(field:PIFMLFKCOOG.MJGCDMOFALP)
+    pub MJGCDMOFALP: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PIFMLFKCOOG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl PIFMLFKCOOG {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IIJHFJFPIHK",
-            |m: &PIFMLFKCOOG| { &m.IIJHFJFPIHK },
-            |m: &mut PIFMLFKCOOG| { &mut m.IIJHFJFPIHK },
+            "MJGCDMOFALP",
+            |m: &PIFMLFKCOOG| { &m.MJGCDMOFALP },
+            |m: &mut PIFMLFKCOOG| { &mut m.MJGCDMOFALP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PIFMLFKCOOG>(
             "PIFMLFKCOOG",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for PIFMLFKCOOG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
-                    self.IIJHFJFPIHK = is.read_uint32()?;
+                40 => {
+                    self.MJGCDMOFALP = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for PIFMLFKCOOG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IIJHFJFPIHK != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.IIJHFJFPIHK);
+        if self.MJGCDMOFALP != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.MJGCDMOFALP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for PIFMLFKCOOG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IIJHFJFPIHK != 0 {
-            os.write_uint32(9, self.IIJHFJFPIHK)?;
+        if self.MJGCDMOFALP != 0 {
+            os.write_uint32(5, self.MJGCDMOFALP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for PIFMLFKCOOG {
     }
 
     fn clear(&mut self) {
-        self.IIJHFJFPIHK = 0;
+        self.MJGCDMOFALP = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PIFMLFKCOOG {
         static instance: PIFMLFKCOOG = PIFMLFKCOOG {
-            IIJHFJFPIHK: 0,
+            MJGCDMOFALP: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for PIFMLFKCOOG {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PIFMLFKCOOG.proto\"/\n\x0bPIFMLFKCOOG\x12\x20\n\x0bIIJHFJFPIHK\x18\
-    \t\x20\x01(\rR\x0bIIJHFJFPIHKb\x06proto3\
+    \n\x11PIFMLFKCOOG.proto\"/\n\x0bPIFMLFKCOOG\x12\x20\n\x0bMJGCDMOFALP\x18\
+    \x05\x20\x01(\rR\x0bMJGCDMOFALPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

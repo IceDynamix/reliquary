@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct VoracityInvasionChangeScNotify {
     // message fields
-    // @@protoc_insertion_point(field:VoracityInvasionChangeScNotify.type)
-    pub type_: u32,
     // @@protoc_insertion_point(field:VoracityInvasionChangeScNotify.GHAMIKJEAFO)
     pub GHAMIKJEAFO: bool,
+    // @@protoc_insertion_point(field:VoracityInvasionChangeScNotify.type)
+    pub type_: u32,
     // @@protoc_insertion_point(field:VoracityInvasionChangeScNotify.id)
     pub id: u32,
     // special fields
@@ -54,14 +54,14 @@ impl VoracityInvasionChangeScNotify {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "type",
-            |m: &VoracityInvasionChangeScNotify| { &m.type_ },
-            |m: &mut VoracityInvasionChangeScNotify| { &mut m.type_ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GHAMIKJEAFO",
             |m: &VoracityInvasionChangeScNotify| { &m.GHAMIKJEAFO },
             |m: &mut VoracityInvasionChangeScNotify| { &mut m.GHAMIKJEAFO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "type",
+            |m: &VoracityInvasionChangeScNotify| { &m.type_ },
+            |m: &mut VoracityInvasionChangeScNotify| { &mut m.type_ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "id",
@@ -87,12 +87,12 @@ impl ::protobuf::Message for VoracityInvasionChangeScNotify {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 32 => {
-                    self.type_ = is.read_uint32()?;
-                },
-                40 => {
                     self.GHAMIKJEAFO = is.read_bool()?;
                 },
-                48 => {
+                104 => {
+                    self.type_ = is.read_uint32()?;
+                },
+                112 => {
                     self.id = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for VoracityInvasionChangeScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.type_ != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.type_);
-        }
         if self.GHAMIKJEAFO != false {
             my_size += 1 + 1;
         }
+        if self.type_ != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.type_);
+        }
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.id);
+            my_size += ::protobuf::rt::uint32_size(14, self.id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for VoracityInvasionChangeScNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.type_ != 0 {
-            os.write_uint32(4, self.type_)?;
-        }
         if self.GHAMIKJEAFO != false {
-            os.write_bool(5, self.GHAMIKJEAFO)?;
+            os.write_bool(4, self.GHAMIKJEAFO)?;
+        }
+        if self.type_ != 0 {
+            os.write_uint32(13, self.type_)?;
         }
         if self.id != 0 {
-            os.write_uint32(6, self.id)?;
+            os.write_uint32(14, self.id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for VoracityInvasionChangeScNotify {
     }
 
     fn clear(&mut self) {
-        self.type_ = 0;
         self.GHAMIKJEAFO = false;
+        self.type_ = 0;
         self.id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static VoracityInvasionChangeScNotify {
         static instance: VoracityInvasionChangeScNotify = VoracityInvasionChangeScNotify {
-            type_: 0,
             GHAMIKJEAFO: false,
+            type_: 0,
             id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for VoracityInvasionChangeScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$VoracityInvasionChangeScNotify.proto\"f\n\x1eVoracityInvasionChangeSc\
-    Notify\x12\x12\n\x04type\x18\x04\x20\x01(\rR\x04type\x12\x20\n\x0bGHAMIK\
-    JEAFO\x18\x05\x20\x01(\x08R\x0bGHAMIKJEAFO\x12\x0e\n\x02id\x18\x06\x20\
-    \x01(\rR\x02idb\x06proto3\
+    Notify\x12\x20\n\x0bGHAMIKJEAFO\x18\x04\x20\x01(\x08R\x0bGHAMIKJEAFO\x12\
+    \x12\n\x04type\x18\r\x20\x01(\rR\x04type\x12\x0e\n\x02id\x18\x0e\x20\x01\
+    (\rR\x02idb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

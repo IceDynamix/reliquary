@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HOKCDEEABII {
     // message fields
-    // @@protoc_insertion_point(field:HOKCDEEABII.KNMADMBFEDB)
-    pub KNMADMBFEDB: ::protobuf::MessageField<super::ECDINHEHKOJ::ECDINHEHKOJ>,
-    // @@protoc_insertion_point(field:HOKCDEEABII.IEDKELDFHLP)
-    pub IEDKELDFHLP: ::std::vec::Vec<super::CNLAOMCKFKD::CNLAOMCKFKD>,
     // @@protoc_insertion_point(field:HOKCDEEABII.FJPEIFMFPAN)
     pub FJPEIFMFPAN: u32,
     // @@protoc_insertion_point(field:HOKCDEEABII.IDCJPIJHNCL)
     pub IDCJPIJHNCL: u32,
+    // @@protoc_insertion_point(field:HOKCDEEABII.KNMADMBFEDB)
+    pub KNMADMBFEDB: ::protobuf::MessageField<super::ECDINHEHKOJ::ECDINHEHKOJ>,
+    // @@protoc_insertion_point(field:HOKCDEEABII.IEDKELDFHLP)
+    pub IEDKELDFHLP: ::std::vec::Vec<super::CNLAOMCKFKD::CNLAOMCKFKD>,
     // special fields
     // @@protoc_insertion_point(special_field:HOKCDEEABII.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,16 +55,6 @@ impl HOKCDEEABII {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ECDINHEHKOJ::ECDINHEHKOJ>(
-            "KNMADMBFEDB",
-            |m: &HOKCDEEABII| { &m.KNMADMBFEDB },
-            |m: &mut HOKCDEEABII| { &mut m.KNMADMBFEDB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "IEDKELDFHLP",
-            |m: &HOKCDEEABII| { &m.IEDKELDFHLP },
-            |m: &mut HOKCDEEABII| { &mut m.IEDKELDFHLP },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FJPEIFMFPAN",
             |m: &HOKCDEEABII| { &m.FJPEIFMFPAN },
@@ -74,6 +64,16 @@ impl HOKCDEEABII {
             "IDCJPIJHNCL",
             |m: &HOKCDEEABII| { &m.IDCJPIJHNCL },
             |m: &mut HOKCDEEABII| { &mut m.IDCJPIJHNCL },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ECDINHEHKOJ::ECDINHEHKOJ>(
+            "KNMADMBFEDB",
+            |m: &HOKCDEEABII| { &m.KNMADMBFEDB },
+            |m: &mut HOKCDEEABII| { &mut m.KNMADMBFEDB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "IEDKELDFHLP",
+            |m: &HOKCDEEABII| { &m.IEDKELDFHLP },
+            |m: &mut HOKCDEEABII| { &mut m.IEDKELDFHLP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HOKCDEEABII>(
             "HOKCDEEABII",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for HOKCDEEABII {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                34 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KNMADMBFEDB)?;
-                },
-                58 => {
-                    self.IEDKELDFHLP.push(is.read_message()?);
-                },
-                64 => {
+                40 => {
                     self.FJPEIFMFPAN = is.read_uint32()?;
                 },
-                96 => {
+                64 => {
                     self.IDCJPIJHNCL = is.read_uint32()?;
+                },
+                106 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KNMADMBFEDB)?;
+                },
+                114 => {
+                    self.IEDKELDFHLP.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,6 +117,12 @@ impl ::protobuf::Message for HOKCDEEABII {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.FJPEIFMFPAN != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.FJPEIFMFPAN);
+        }
+        if self.IDCJPIJHNCL != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.IDCJPIJHNCL);
+        }
         if let Some(v) = self.KNMADMBFEDB.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -125,30 +131,24 @@ impl ::protobuf::Message for HOKCDEEABII {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.FJPEIFMFPAN != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.FJPEIFMFPAN);
-        }
-        if self.IDCJPIJHNCL != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.IDCJPIJHNCL);
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.KNMADMBFEDB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-        }
-        for v in &self.IEDKELDFHLP {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-        };
         if self.FJPEIFMFPAN != 0 {
-            os.write_uint32(8, self.FJPEIFMFPAN)?;
+            os.write_uint32(5, self.FJPEIFMFPAN)?;
         }
         if self.IDCJPIJHNCL != 0 {
-            os.write_uint32(12, self.IDCJPIJHNCL)?;
+            os.write_uint32(8, self.IDCJPIJHNCL)?;
         }
+        if let Some(v) = self.KNMADMBFEDB.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+        }
+        for v in &self.IEDKELDFHLP {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -166,19 +166,19 @@ impl ::protobuf::Message for HOKCDEEABII {
     }
 
     fn clear(&mut self) {
-        self.KNMADMBFEDB.clear();
-        self.IEDKELDFHLP.clear();
         self.FJPEIFMFPAN = 0;
         self.IDCJPIJHNCL = 0;
+        self.KNMADMBFEDB.clear();
+        self.IEDKELDFHLP.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HOKCDEEABII {
         static instance: HOKCDEEABII = HOKCDEEABII {
-            KNMADMBFEDB: ::protobuf::MessageField::none(),
-            IEDKELDFHLP: ::std::vec::Vec::new(),
             FJPEIFMFPAN: 0,
             IDCJPIJHNCL: 0,
+            KNMADMBFEDB: ::protobuf::MessageField::none(),
+            IEDKELDFHLP: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for HOKCDEEABII {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11HOKCDEEABII.proto\x1a\x11CNLAOMCKFKD.proto\x1a\x11ECDINHEHKOJ.prot\
-    o\"\xb1\x01\n\x0bHOKCDEEABII\x12.\n\x0bKNMADMBFEDB\x18\x04\x20\x01(\x0b2\
-    \x0c.ECDINHEHKOJR\x0bKNMADMBFEDB\x12.\n\x0bIEDKELDFHLP\x18\x07\x20\x03(\
-    \x0b2\x0c.CNLAOMCKFKDR\x0bIEDKELDFHLP\x12\x20\n\x0bFJPEIFMFPAN\x18\x08\
-    \x20\x01(\rR\x0bFJPEIFMFPAN\x12\x20\n\x0bIDCJPIJHNCL\x18\x0c\x20\x01(\rR\
-    \x0bIDCJPIJHNCLb\x06proto3\
+    o\"\xb1\x01\n\x0bHOKCDEEABII\x12\x20\n\x0bFJPEIFMFPAN\x18\x05\x20\x01(\r\
+    R\x0bFJPEIFMFPAN\x12\x20\n\x0bIDCJPIJHNCL\x18\x08\x20\x01(\rR\x0bIDCJPIJ\
+    HNCL\x12.\n\x0bKNMADMBFEDB\x18\r\x20\x01(\x0b2\x0c.ECDINHEHKOJR\x0bKNMAD\
+    MBFEDB\x12.\n\x0bIEDKELDFHLP\x18\x0e\x20\x03(\x0b2\x0c.CNLAOMCKFKDR\x0bI\
+    EDKELDFHLPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

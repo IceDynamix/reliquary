@@ -45,56 +45,7 @@ impl CommonRogueUpdateScNotify {
         ::std::default::Default::default()
     }
 
-    // .KPIHDPGDMKB BMGOLFNGHGH = 8;
-
-    pub fn BMGOLFNGHGH(&self) -> &super::KPIHDPGDMKB::KPIHDPGDMKB {
-        match self.NOKMOIHLGBN {
-            ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref v)) => v,
-            _ => <super::KPIHDPGDMKB::KPIHDPGDMKB as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_BMGOLFNGHGH(&mut self) {
-        self.NOKMOIHLGBN = ::std::option::Option::None;
-    }
-
-    pub fn has_BMGOLFNGHGH(&self) -> bool {
-        match self.NOKMOIHLGBN {
-            ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_BMGOLFNGHGH(&mut self, v: super::KPIHDPGDMKB::KPIHDPGDMKB) {
-        self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_BMGOLFNGHGH(&mut self) -> &mut super::KPIHDPGDMKB::KPIHDPGDMKB {
-        if let ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(_)) = self.NOKMOIHLGBN {
-        } else {
-            self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(super::KPIHDPGDMKB::KPIHDPGDMKB::new()));
-        }
-        match self.NOKMOIHLGBN {
-            ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_BMGOLFNGHGH(&mut self) -> super::KPIHDPGDMKB::KPIHDPGDMKB {
-        if self.has_BMGOLFNGHGH() {
-            match self.NOKMOIHLGBN.take() {
-                ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::KPIHDPGDMKB::KPIHDPGDMKB::new()
-        }
-    }
-
-    // .AHLALEEJOEG BBEKBJPHEJK = 9;
+    // .AHLALEEJOEG BBEKBJPHEJK = 8;
 
     pub fn BBEKBJPHEJK(&self) -> &super::AHLALEEJOEG::AHLALEEJOEG {
         match self.NOKMOIHLGBN {
@@ -143,7 +94,56 @@ impl CommonRogueUpdateScNotify {
         }
     }
 
-    // .CDDEIPOBBCN MECOEFEJANE = 10;
+    // .KPIHDPGDMKB BMGOLFNGHGH = 10;
+
+    pub fn BMGOLFNGHGH(&self) -> &super::KPIHDPGDMKB::KPIHDPGDMKB {
+        match self.NOKMOIHLGBN {
+            ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref v)) => v,
+            _ => <super::KPIHDPGDMKB::KPIHDPGDMKB as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_BMGOLFNGHGH(&mut self) {
+        self.NOKMOIHLGBN = ::std::option::Option::None;
+    }
+
+    pub fn has_BMGOLFNGHGH(&self) -> bool {
+        match self.NOKMOIHLGBN {
+            ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_BMGOLFNGHGH(&mut self, v: super::KPIHDPGDMKB::KPIHDPGDMKB) {
+        self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_BMGOLFNGHGH(&mut self) -> &mut super::KPIHDPGDMKB::KPIHDPGDMKB {
+        if let ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(_)) = self.NOKMOIHLGBN {
+        } else {
+            self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(super::KPIHDPGDMKB::KPIHDPGDMKB::new()));
+        }
+        match self.NOKMOIHLGBN {
+            ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_BMGOLFNGHGH(&mut self) -> super::KPIHDPGDMKB::KPIHDPGDMKB {
+        if self.has_BMGOLFNGHGH() {
+            match self.NOKMOIHLGBN.take() {
+                ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::KPIHDPGDMKB::KPIHDPGDMKB::new()
+        }
+    }
+
+    // .CDDEIPOBBCN MECOEFEJANE = 14;
 
     pub fn MECOEFEJANE(&self) -> &super::CDDEIPOBBCN::CDDEIPOBBCN {
         match self.NOKMOIHLGBN {
@@ -195,19 +195,19 @@ impl CommonRogueUpdateScNotify {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::KPIHDPGDMKB::KPIHDPGDMKB>(
-            "BMGOLFNGHGH",
-            CommonRogueUpdateScNotify::has_BMGOLFNGHGH,
-            CommonRogueUpdateScNotify::BMGOLFNGHGH,
-            CommonRogueUpdateScNotify::mut_BMGOLFNGHGH,
-            CommonRogueUpdateScNotify::set_BMGOLFNGHGH,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::AHLALEEJOEG::AHLALEEJOEG>(
             "BBEKBJPHEJK",
             CommonRogueUpdateScNotify::has_BBEKBJPHEJK,
             CommonRogueUpdateScNotify::BBEKBJPHEJK,
             CommonRogueUpdateScNotify::mut_BBEKBJPHEJK,
             CommonRogueUpdateScNotify::set_BBEKBJPHEJK,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::KPIHDPGDMKB::KPIHDPGDMKB>(
+            "BMGOLFNGHGH",
+            CommonRogueUpdateScNotify::has_BMGOLFNGHGH,
+            CommonRogueUpdateScNotify::BMGOLFNGHGH,
+            CommonRogueUpdateScNotify::mut_BMGOLFNGHGH,
+            CommonRogueUpdateScNotify::set_BMGOLFNGHGH,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::CDDEIPOBBCN::CDDEIPOBBCN>(
             "MECOEFEJANE",
@@ -236,12 +236,12 @@ impl ::protobuf::Message for CommonRogueUpdateScNotify {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 66 => {
-                    self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(is.read_message()?));
-                },
-                74 => {
                     self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BBEKBJPHEJK(is.read_message()?));
                 },
                 82 => {
+                    self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(is.read_message()?));
+                },
+                114 => {
                     self.NOKMOIHLGBN = ::std::option::Option::Some(common_rogue_update_sc_notify::NOKMOIHLGBN::MECOEFEJANE(is.read_message()?));
                 },
                 tag => {
@@ -258,11 +258,11 @@ impl ::protobuf::Message for CommonRogueUpdateScNotify {
         let mut my_size = 0;
         if let ::std::option::Option::Some(ref v) = self.NOKMOIHLGBN {
             match v {
-                &common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref v) => {
+                &common_rogue_update_sc_notify::NOKMOIHLGBN::BBEKBJPHEJK(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &common_rogue_update_sc_notify::NOKMOIHLGBN::BBEKBJPHEJK(ref v) => {
+                &common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -280,14 +280,14 @@ impl ::protobuf::Message for CommonRogueUpdateScNotify {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let ::std::option::Option::Some(ref v) = self.NOKMOIHLGBN {
             match v {
-                &common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref v) => {
+                &common_rogue_update_sc_notify::NOKMOIHLGBN::BBEKBJPHEJK(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
                 },
-                &common_rogue_update_sc_notify::NOKMOIHLGBN::BBEKBJPHEJK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+                &common_rogue_update_sc_notify::NOKMOIHLGBN::BMGOLFNGHGH(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
                 },
                 &common_rogue_update_sc_notify::NOKMOIHLGBN::MECOEFEJANE(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
                 },
             };
         }
@@ -347,10 +347,10 @@ pub mod common_rogue_update_sc_notify {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:CommonRogueUpdateScNotify.NOKMOIHLGBN)
     pub enum NOKMOIHLGBN {
-        // @@protoc_insertion_point(oneof_field:CommonRogueUpdateScNotify.BMGOLFNGHGH)
-        BMGOLFNGHGH(super::super::KPIHDPGDMKB::KPIHDPGDMKB),
         // @@protoc_insertion_point(oneof_field:CommonRogueUpdateScNotify.BBEKBJPHEJK)
         BBEKBJPHEJK(super::super::AHLALEEJOEG::AHLALEEJOEG),
+        // @@protoc_insertion_point(oneof_field:CommonRogueUpdateScNotify.BMGOLFNGHGH)
+        BMGOLFNGHGH(super::super::KPIHDPGDMKB::KPIHDPGDMKB),
         // @@protoc_insertion_point(oneof_field:CommonRogueUpdateScNotify.MECOEFEJANE)
         MECOEFEJANE(super::super::CDDEIPOBBCN::CDDEIPOBBCN),
     }
@@ -375,10 +375,10 @@ pub mod common_rogue_update_sc_notify {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1fCommonRogueUpdateScNotify.proto\x1a\x11AHLALEEJOEG.proto\x1a\x11CD\
     DEIPOBBCN.proto\x1a\x11KPIHDPGDMKB.proto\"\xc0\x01\n\x19CommonRogueUpdat\
-    eScNotify\x120\n\x0bBMGOLFNGHGH\x18\x08\x20\x01(\x0b2\x0c.KPIHDPGDMKBH\0\
-    R\x0bBMGOLFNGHGH\x120\n\x0bBBEKBJPHEJK\x18\t\x20\x01(\x0b2\x0c.AHLALEEJO\
-    EGH\0R\x0bBBEKBJPHEJK\x120\n\x0bMECOEFEJANE\x18\n\x20\x01(\x0b2\x0c.CDDE\
-    IPOBBCNH\0R\x0bMECOEFEJANEB\r\n\x0bNOKMOIHLGBNb\x06proto3\
+    eScNotify\x120\n\x0bBBEKBJPHEJK\x18\x08\x20\x01(\x0b2\x0c.AHLALEEJOEGH\0\
+    R\x0bBBEKBJPHEJK\x120\n\x0bBMGOLFNGHGH\x18\n\x20\x01(\x0b2\x0c.KPIHDPGDM\
+    KBH\0R\x0bBMGOLFNGHGH\x120\n\x0bMECOEFEJANE\x18\x0e\x20\x01(\x0b2\x0c.CD\
+    DEIPOBBCNH\0R\x0bMECOEFEJANEB\r\n\x0bNOKMOIHLGBNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

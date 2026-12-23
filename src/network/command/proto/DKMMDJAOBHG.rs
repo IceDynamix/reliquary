@@ -72,7 +72,7 @@ impl ::protobuf::Message for DKMMDJAOBHG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                104 => {
                     self.type_ = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -88,7 +88,7 @@ impl ::protobuf::Message for DKMMDJAOBHG {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::HOIDGPICBOJ::HOIDGPICBOJ::HOIDGPICBOJ_PBLLGELFECN) {
-            my_size += ::protobuf::rt::int32_size(6, self.type_.value());
+            my_size += ::protobuf::rt::int32_size(13, self.type_.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -97,7 +97,7 @@ impl ::protobuf::Message for DKMMDJAOBHG {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::HOIDGPICBOJ::HOIDGPICBOJ::HOIDGPICBOJ_PBLLGELFECN) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.type_))?;
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.type_))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for DKMMDJAOBHG {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DKMMDJAOBHG.proto\x1a\x11HOIDGPICBOJ.proto\"/\n\x0bDKMMDJAOBHG\x12\
-    \x20\n\x04type\x18\x06\x20\x01(\x0e2\x0c.HOIDGPICBOJR\x04typeb\x06proto3\
+    \x20\n\x04type\x18\r\x20\x01(\x0e2\x0c.HOIDGPICBOJR\x04typeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

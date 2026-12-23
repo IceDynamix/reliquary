@@ -82,7 +82,7 @@ impl ::protobuf::Message for SetLanguageScRsp {
                 64 => {
                     self.retcode = is.read_uint32()?;
                 },
-                80 => {
+                88 => {
                     self.HOFEMNAIIHB = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -100,8 +100,8 @@ impl ::protobuf::Message for SetLanguageScRsp {
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(8, self.retcode);
         }
-        if self.HOFEMNAIIHB != ::protobuf::EnumOrUnknown::new(super::LanguageType::LanguageType::LanguageType_KNBMAAKIECL) {
-            my_size += ::protobuf::rt::int32_size(10, self.HOFEMNAIIHB.value());
+        if self.HOFEMNAIIHB != ::protobuf::EnumOrUnknown::new(super::LanguageType::LanguageType::LANGUAGE_NONE) {
+            my_size += ::protobuf::rt::int32_size(11, self.HOFEMNAIIHB.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -112,8 +112,8 @@ impl ::protobuf::Message for SetLanguageScRsp {
         if self.retcode != 0 {
             os.write_uint32(8, self.retcode)?;
         }
-        if self.HOFEMNAIIHB != ::protobuf::EnumOrUnknown::new(super::LanguageType::LanguageType::LanguageType_KNBMAAKIECL) {
-            os.write_enum(10, ::protobuf::EnumOrUnknown::value(&self.HOFEMNAIIHB))?;
+        if self.HOFEMNAIIHB != ::protobuf::EnumOrUnknown::new(super::LanguageType::LanguageType::LANGUAGE_NONE) {
+            os.write_enum(11, ::protobuf::EnumOrUnknown::value(&self.HOFEMNAIIHB))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,7 +133,7 @@ impl ::protobuf::Message for SetLanguageScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
-        self.HOFEMNAIIHB = ::protobuf::EnumOrUnknown::new(super::LanguageType::LanguageType::LanguageType_KNBMAAKIECL);
+        self.HOFEMNAIIHB = ::protobuf::EnumOrUnknown::new(super::LanguageType::LanguageType::LANGUAGE_NONE);
         self.special_fields.clear();
     }
 
@@ -167,7 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for SetLanguageScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16SetLanguageScRsp.proto\x1a\x12LanguageType.proto\"]\n\x10SetLangua\
     geScRsp\x12\x18\n\x07retcode\x18\x08\x20\x01(\rR\x07retcode\x12/\n\x0bHO\
-    FEMNAIIHB\x18\n\x20\x01(\x0e2\r.LanguageTypeR\x0bHOFEMNAIIHBb\x06proto3\
+    FEMNAIIHB\x18\x0b\x20\x01(\x0e2\r.LanguageTypeR\x0bHOFEMNAIIHBb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

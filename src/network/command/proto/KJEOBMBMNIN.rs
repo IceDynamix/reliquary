@@ -30,12 +30,12 @@ pub struct KJEOBMBMNIN {
     // message fields
     // @@protoc_insertion_point(field:KJEOBMBMNIN.KINNMAGDDJJ)
     pub KINNMAGDDJJ: ::protobuf::MessageField<super::ItemCostData::ItemCostData>,
+    // @@protoc_insertion_point(field:KJEOBMBMNIN.GCIHGKCJOGB)
+    pub GCIHGKCJOGB: bool,
     // @@protoc_insertion_point(field:KJEOBMBMNIN.cost_data)
     pub cost_data: ::protobuf::MessageField<super::ItemCostData::ItemCostData>,
     // @@protoc_insertion_point(field:KJEOBMBMNIN.buff_id)
     pub buff_id: u32,
-    // @@protoc_insertion_point(field:KJEOBMBMNIN.GCIHGKCJOGB)
-    pub GCIHGKCJOGB: bool,
     // @@protoc_insertion_point(field:KJEOBMBMNIN.JBGENFIKGGF)
     pub JBGENFIKGGF: u32,
     // @@protoc_insertion_point(field:KJEOBMBMNIN.BELPGDAGFIH)
@@ -64,6 +64,11 @@ impl KJEOBMBMNIN {
             |m: &KJEOBMBMNIN| { &m.KINNMAGDDJJ },
             |m: &mut KJEOBMBMNIN| { &mut m.KINNMAGDDJJ },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GCIHGKCJOGB",
+            |m: &KJEOBMBMNIN| { &m.GCIHGKCJOGB },
+            |m: &mut KJEOBMBMNIN| { &mut m.GCIHGKCJOGB },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemCostData::ItemCostData>(
             "cost_data",
             |m: &KJEOBMBMNIN| { &m.cost_data },
@@ -73,11 +78,6 @@ impl KJEOBMBMNIN {
             "buff_id",
             |m: &KJEOBMBMNIN| { &m.buff_id },
             |m: &mut KJEOBMBMNIN| { &mut m.buff_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GCIHGKCJOGB",
-            |m: &KJEOBMBMNIN| { &m.GCIHGKCJOGB },
-            |m: &mut KJEOBMBMNIN| { &mut m.GCIHGKCJOGB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JBGENFIKGGF",
@@ -107,17 +107,17 @@ impl ::protobuf::Message for KJEOBMBMNIN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                34 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.KINNMAGDDJJ)?;
                 },
-                42 => {
+                48 => {
+                    self.GCIHGKCJOGB = is.read_bool()?;
+                },
+                58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.cost_data)?;
                 },
-                48 => {
-                    self.buff_id = is.read_uint32()?;
-                },
                 72 => {
-                    self.GCIHGKCJOGB = is.read_bool()?;
+                    self.buff_id = is.read_uint32()?;
                 },
                 112 => {
                     self.JBGENFIKGGF = is.read_uint32()?;
@@ -141,15 +141,15 @@ impl ::protobuf::Message for KJEOBMBMNIN {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if self.GCIHGKCJOGB != false {
+            my_size += 1 + 1;
+        }
         if let Some(v) = self.cost_data.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.buff_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.buff_id);
-        }
-        if self.GCIHGKCJOGB != false {
-            my_size += 1 + 1;
+            my_size += ::protobuf::rt::uint32_size(9, self.buff_id);
         }
         if self.JBGENFIKGGF != 0 {
             my_size += ::protobuf::rt::uint32_size(14, self.JBGENFIKGGF);
@@ -164,16 +164,16 @@ impl ::protobuf::Message for KJEOBMBMNIN {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.KINNMAGDDJJ.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-        }
-        if let Some(v) = self.cost_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        }
-        if self.buff_id != 0 {
-            os.write_uint32(6, self.buff_id)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
         if self.GCIHGKCJOGB != false {
-            os.write_bool(9, self.GCIHGKCJOGB)?;
+            os.write_bool(6, self.GCIHGKCJOGB)?;
+        }
+        if let Some(v) = self.cost_data.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        }
+        if self.buff_id != 0 {
+            os.write_uint32(9, self.buff_id)?;
         }
         if self.JBGENFIKGGF != 0 {
             os.write_uint32(14, self.JBGENFIKGGF)?;
@@ -199,9 +199,9 @@ impl ::protobuf::Message for KJEOBMBMNIN {
 
     fn clear(&mut self) {
         self.KINNMAGDDJJ.clear();
+        self.GCIHGKCJOGB = false;
         self.cost_data.clear();
         self.buff_id = 0;
-        self.GCIHGKCJOGB = false;
         self.JBGENFIKGGF = 0;
         self.BELPGDAGFIH = false;
         self.special_fields.clear();
@@ -210,9 +210,9 @@ impl ::protobuf::Message for KJEOBMBMNIN {
     fn default_instance() -> &'static KJEOBMBMNIN {
         static instance: KJEOBMBMNIN = KJEOBMBMNIN {
             KINNMAGDDJJ: ::protobuf::MessageField::none(),
+            GCIHGKCJOGB: false,
             cost_data: ::protobuf::MessageField::none(),
             buff_id: 0,
-            GCIHGKCJOGB: false,
             JBGENFIKGGF: 0,
             BELPGDAGFIH: false,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -240,12 +240,12 @@ impl ::protobuf::reflect::ProtobufValue for KJEOBMBMNIN {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KJEOBMBMNIN.proto\x1a\x12ItemCostData.proto\"\xe9\x01\n\x0bKJEOBMB\
-    MNIN\x12/\n\x0bKINNMAGDDJJ\x18\x03\x20\x01(\x0b2\r.ItemCostDataR\x0bKINN\
-    MAGDDJJ\x12*\n\tcost_data\x18\x05\x20\x01(\x0b2\r.ItemCostDataR\x08costD\
-    ata\x12\x17\n\x07buff_id\x18\x06\x20\x01(\rR\x06buffId\x12\x20\n\x0bGCIH\
-    GKCJOGB\x18\t\x20\x01(\x08R\x0bGCIHGKCJOGB\x12\x20\n\x0bJBGENFIKGGF\x18\
-    \x0e\x20\x01(\rR\x0bJBGENFIKGGF\x12\x20\n\x0bBELPGDAGFIH\x18\x0f\x20\x01\
-    (\x08R\x0bBELPGDAGFIHb\x06proto3\
+    MNIN\x12/\n\x0bKINNMAGDDJJ\x18\x04\x20\x01(\x0b2\r.ItemCostDataR\x0bKINN\
+    MAGDDJJ\x12\x20\n\x0bGCIHGKCJOGB\x18\x06\x20\x01(\x08R\x0bGCIHGKCJOGB\
+    \x12*\n\tcost_data\x18\x07\x20\x01(\x0b2\r.ItemCostDataR\x08costData\x12\
+    \x17\n\x07buff_id\x18\t\x20\x01(\rR\x06buffId\x12\x20\n\x0bJBGENFIKGGF\
+    \x18\x0e\x20\x01(\rR\x0bJBGENFIKGGF\x12\x20\n\x0bBELPGDAGFIH\x18\x0f\x20\
+    \x01(\x08R\x0bBELPGDAGFIHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

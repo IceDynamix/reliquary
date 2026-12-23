@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HeliobusSnsPostCsReq {
     // message fields
-    // @@protoc_insertion_point(field:HeliobusSnsPostCsReq.MDAIPFLCNAJ)
-    pub MDAIPFLCNAJ: u32,
     // @@protoc_insertion_point(field:HeliobusSnsPostCsReq.DNNCAGJIOAP)
     pub DNNCAGJIOAP: u32,
+    // @@protoc_insertion_point(field:HeliobusSnsPostCsReq.MDAIPFLCNAJ)
+    pub MDAIPFLCNAJ: u32,
     // @@protoc_insertion_point(field:HeliobusSnsPostCsReq.CBGODLHCLPK)
     pub CBGODLHCLPK: u32,
     // special fields
@@ -54,14 +54,14 @@ impl HeliobusSnsPostCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MDAIPFLCNAJ",
-            |m: &HeliobusSnsPostCsReq| { &m.MDAIPFLCNAJ },
-            |m: &mut HeliobusSnsPostCsReq| { &mut m.MDAIPFLCNAJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DNNCAGJIOAP",
             |m: &HeliobusSnsPostCsReq| { &m.DNNCAGJIOAP },
             |m: &mut HeliobusSnsPostCsReq| { &mut m.DNNCAGJIOAP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MDAIPFLCNAJ",
+            |m: &HeliobusSnsPostCsReq| { &m.MDAIPFLCNAJ },
+            |m: &mut HeliobusSnsPostCsReq| { &mut m.MDAIPFLCNAJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CBGODLHCLPK",
@@ -87,12 +87,12 @@ impl ::protobuf::Message for HeliobusSnsPostCsReq {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 16 => {
-                    self.MDAIPFLCNAJ = is.read_uint32()?;
-                },
-                64 => {
                     self.DNNCAGJIOAP = is.read_uint32()?;
                 },
-                80 => {
+                48 => {
+                    self.MDAIPFLCNAJ = is.read_uint32()?;
+                },
+                104 => {
                     self.CBGODLHCLPK = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for HeliobusSnsPostCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.MDAIPFLCNAJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.MDAIPFLCNAJ);
-        }
         if self.DNNCAGJIOAP != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.DNNCAGJIOAP);
+            my_size += ::protobuf::rt::uint32_size(2, self.DNNCAGJIOAP);
+        }
+        if self.MDAIPFLCNAJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.MDAIPFLCNAJ);
         }
         if self.CBGODLHCLPK != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.CBGODLHCLPK);
+            my_size += ::protobuf::rt::uint32_size(13, self.CBGODLHCLPK);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for HeliobusSnsPostCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.MDAIPFLCNAJ != 0 {
-            os.write_uint32(2, self.MDAIPFLCNAJ)?;
-        }
         if self.DNNCAGJIOAP != 0 {
-            os.write_uint32(8, self.DNNCAGJIOAP)?;
+            os.write_uint32(2, self.DNNCAGJIOAP)?;
+        }
+        if self.MDAIPFLCNAJ != 0 {
+            os.write_uint32(6, self.MDAIPFLCNAJ)?;
         }
         if self.CBGODLHCLPK != 0 {
-            os.write_uint32(10, self.CBGODLHCLPK)?;
+            os.write_uint32(13, self.CBGODLHCLPK)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for HeliobusSnsPostCsReq {
     }
 
     fn clear(&mut self) {
-        self.MDAIPFLCNAJ = 0;
         self.DNNCAGJIOAP = 0;
+        self.MDAIPFLCNAJ = 0;
         self.CBGODLHCLPK = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HeliobusSnsPostCsReq {
         static instance: HeliobusSnsPostCsReq = HeliobusSnsPostCsReq {
-            MDAIPFLCNAJ: 0,
             DNNCAGJIOAP: 0,
+            MDAIPFLCNAJ: 0,
             CBGODLHCLPK: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,8 +184,8 @@ impl ::protobuf::reflect::ProtobufValue for HeliobusSnsPostCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aHeliobusSnsPostCsReq.proto\"|\n\x14HeliobusSnsPostCsReq\x12\x20\n\
-    \x0bMDAIPFLCNAJ\x18\x02\x20\x01(\rR\x0bMDAIPFLCNAJ\x12\x20\n\x0bDNNCAGJI\
-    OAP\x18\x08\x20\x01(\rR\x0bDNNCAGJIOAP\x12\x20\n\x0bCBGODLHCLPK\x18\n\
+    \x0bDNNCAGJIOAP\x18\x02\x20\x01(\rR\x0bDNNCAGJIOAP\x12\x20\n\x0bMDAIPFLC\
+    NAJ\x18\x06\x20\x01(\rR\x0bMDAIPFLCNAJ\x12\x20\n\x0bCBGODLHCLPK\x18\r\
     \x20\x01(\rR\x0bCBGODLHCLPKb\x06proto3\
 ";
 

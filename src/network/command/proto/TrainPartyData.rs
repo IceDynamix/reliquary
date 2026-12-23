@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TrainPartyData {
     // message fields
-    // @@protoc_insertion_point(field:TrainPartyData.record_id)
-    pub record_id: u32,
     // @@protoc_insertion_point(field:TrainPartyData.LNMFDPFOKFF)
     pub LNMFDPFOKFF: bool,
-    // @@protoc_insertion_point(field:TrainPartyData.unlock_area_num)
-    pub unlock_area_num: u32,
+    // @@protoc_insertion_point(field:TrainPartyData.record_id)
+    pub record_id: u32,
     // @@protoc_insertion_point(field:TrainPartyData.train_party_info)
     pub train_party_info: ::protobuf::MessageField<super::TrainPartyInfo::TrainPartyInfo>,
     // @@protoc_insertion_point(field:TrainPartyData.passenger_info)
     pub passenger_info: ::protobuf::MessageField<super::TrainPartyPassengerInfo::TrainPartyPassengerInfo>,
+    // @@protoc_insertion_point(field:TrainPartyData.unlock_area_num)
+    pub unlock_area_num: u32,
     // @@protoc_insertion_point(field:TrainPartyData.HCJJPLKELGC)
     pub HCJJPLKELGC: ::protobuf::MessageField<super::EPHKIEHONGB::EPHKIEHONGB>,
     // special fields
@@ -60,19 +60,14 @@ impl TrainPartyData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "record_id",
-            |m: &TrainPartyData| { &m.record_id },
-            |m: &mut TrainPartyData| { &mut m.record_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LNMFDPFOKFF",
             |m: &TrainPartyData| { &m.LNMFDPFOKFF },
             |m: &mut TrainPartyData| { &mut m.LNMFDPFOKFF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unlock_area_num",
-            |m: &TrainPartyData| { &m.unlock_area_num },
-            |m: &mut TrainPartyData| { &mut m.unlock_area_num },
+            "record_id",
+            |m: &TrainPartyData| { &m.record_id },
+            |m: &mut TrainPartyData| { &mut m.record_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::TrainPartyInfo::TrainPartyInfo>(
             "train_party_info",
@@ -83,6 +78,11 @@ impl TrainPartyData {
             "passenger_info",
             |m: &TrainPartyData| { &m.passenger_info },
             |m: &mut TrainPartyData| { &mut m.passenger_info },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "unlock_area_num",
+            |m: &TrainPartyData| { &m.unlock_area_num },
+            |m: &mut TrainPartyData| { &mut m.unlock_area_num },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::EPHKIEHONGB::EPHKIEHONGB>(
             "HCJJPLKELGC",
@@ -108,19 +108,19 @@ impl ::protobuf::Message for TrainPartyData {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.record_id = is.read_uint32()?;
-                },
-                16 => {
                     self.LNMFDPFOKFF = is.read_bool()?;
                 },
-                40 => {
-                    self.unlock_area_num = is.read_uint32()?;
+                32 => {
+                    self.record_id = is.read_uint32()?;
                 },
-                74 => {
+                58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.train_party_info)?;
                 },
-                90 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.passenger_info)?;
+                },
+                88 => {
+                    self.unlock_area_num = is.read_uint32()?;
                 },
                 122 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.HCJJPLKELGC)?;
@@ -137,14 +137,11 @@ impl ::protobuf::Message for TrainPartyData {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.record_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.record_id);
-        }
         if self.LNMFDPFOKFF != false {
             my_size += 1 + 1;
         }
-        if self.unlock_area_num != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.unlock_area_num);
+        if self.record_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.record_id);
         }
         if let Some(v) = self.train_party_info.as_ref() {
             let len = v.compute_size();
@@ -153,6 +150,9 @@ impl ::protobuf::Message for TrainPartyData {
         if let Some(v) = self.passenger_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.unlock_area_num != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.unlock_area_num);
         }
         if let Some(v) = self.HCJJPLKELGC.as_ref() {
             let len = v.compute_size();
@@ -164,20 +164,20 @@ impl ::protobuf::Message for TrainPartyData {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.record_id != 0 {
-            os.write_uint32(1, self.record_id)?;
-        }
         if self.LNMFDPFOKFF != false {
-            os.write_bool(2, self.LNMFDPFOKFF)?;
+            os.write_bool(1, self.LNMFDPFOKFF)?;
         }
-        if self.unlock_area_num != 0 {
-            os.write_uint32(5, self.unlock_area_num)?;
+        if self.record_id != 0 {
+            os.write_uint32(4, self.record_id)?;
         }
         if let Some(v) = self.train_party_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         if let Some(v) = self.passenger_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        }
+        if self.unlock_area_num != 0 {
+            os.write_uint32(11, self.unlock_area_num)?;
         }
         if let Some(v) = self.HCJJPLKELGC.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
@@ -199,22 +199,22 @@ impl ::protobuf::Message for TrainPartyData {
     }
 
     fn clear(&mut self) {
-        self.record_id = 0;
         self.LNMFDPFOKFF = false;
-        self.unlock_area_num = 0;
+        self.record_id = 0;
         self.train_party_info.clear();
         self.passenger_info.clear();
+        self.unlock_area_num = 0;
         self.HCJJPLKELGC.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TrainPartyData {
         static instance: TrainPartyData = TrainPartyData {
-            record_id: 0,
             LNMFDPFOKFF: false,
-            unlock_area_num: 0,
+            record_id: 0,
             train_party_info: ::protobuf::MessageField::none(),
             passenger_info: ::protobuf::MessageField::none(),
+            unlock_area_num: 0,
             HCJJPLKELGC: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -242,11 +242,11 @@ impl ::protobuf::reflect::ProtobufValue for TrainPartyData {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x14TrainPartyData.proto\x1a\x11EPHKIEHONGB.proto\x1a\x14TrainPartyInf\
     o.proto\x1a\x1dTrainPartyPassengerInfo.proto\"\xa3\x02\n\x0eTrainPartyDa\
-    ta\x12\x1b\n\trecord_id\x18\x01\x20\x01(\rR\x08recordId\x12\x20\n\x0bLNM\
-    FDPFOKFF\x18\x02\x20\x01(\x08R\x0bLNMFDPFOKFF\x12&\n\x0funlock_area_num\
-    \x18\x05\x20\x01(\rR\runlockAreaNum\x129\n\x10train_party_info\x18\t\x20\
-    \x01(\x0b2\x0f.TrainPartyInfoR\x0etrainPartyInfo\x12?\n\x0epassenger_inf\
-    o\x18\x0b\x20\x01(\x0b2\x18.TrainPartyPassengerInfoR\rpassengerInfo\x12.\
+    ta\x12\x20\n\x0bLNMFDPFOKFF\x18\x01\x20\x01(\x08R\x0bLNMFDPFOKFF\x12\x1b\
+    \n\trecord_id\x18\x04\x20\x01(\rR\x08recordId\x129\n\x10train_party_info\
+    \x18\x07\x20\x01(\x0b2\x0f.TrainPartyInfoR\x0etrainPartyInfo\x12?\n\x0ep\
+    assenger_info\x18\n\x20\x01(\x0b2\x18.TrainPartyPassengerInfoR\rpassenge\
+    rInfo\x12&\n\x0funlock_area_num\x18\x0b\x20\x01(\rR\runlockAreaNum\x12.\
     \n\x0bHCJJPLKELGC\x18\x0f\x20\x01(\x0b2\x0c.EPHKIEHONGBR\x0bHCJJPLKELGCb\
     \x06proto3\
 ";

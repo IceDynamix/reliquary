@@ -32,16 +32,16 @@ pub struct KPBCIIFIAGI {
     pub NIELDCLPOLA: ::std::vec::Vec<super::JOFHMCJPBCE::JOFHMCJPBCE>,
     // @@protoc_insertion_point(field:KPBCIIFIAGI.NAIFOMCLGLN)
     pub NAIFOMCLGLN: ::protobuf::MessageField<super::ONAADAJBLEB::ONAADAJBLEB>,
-    // @@protoc_insertion_point(field:KPBCIIFIAGI.CMHKFNFKGOI)
-    pub CMHKFNFKGOI: i64,
     // @@protoc_insertion_point(field:KPBCIIFIAGI.JIELLGELABA)
     pub JIELLGELABA: ::protobuf::MessageField<super::KKACLNNMMAM::KKACLNNMMAM>,
-    // @@protoc_insertion_point(field:KPBCIIFIAGI.NLJBJMDPBGN)
-    pub NLJBJMDPBGN: ::protobuf::MessageField<super::BFAKMCIJFCB::BFAKMCIJFCB>,
-    // @@protoc_insertion_point(field:KPBCIIFIAGI.performance_id_list)
-    pub performance_id_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:KPBCIIFIAGI.CMHKFNFKGOI)
+    pub CMHKFNFKGOI: i64,
     // @@protoc_insertion_point(field:KPBCIIFIAGI.CEMFBJPOLNP)
     pub CEMFBJPOLNP: ::std::vec::Vec<super::PJFIMFJPMCN::PJFIMFJPMCN>,
+    // @@protoc_insertion_point(field:KPBCIIFIAGI.NLJBJMDPBGN)
+    pub NLJBJMDPBGN: ::protobuf::MessageField<super::BFAKMCIJFCB::BFAKMCIJFCB>,
+    // @@protoc_insertion_point(field:KPBCIIFIAGI.KBEGMPBAJIL)
+    pub KBEGMPBAJIL: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:KPBCIIFIAGI.BJPHDKEBOBK)
     pub BJPHDKEBOBK: ::std::vec::Vec<super::IKAHKMNCFDN::IKAHKMNCFDN>,
     // @@protoc_insertion_point(field:KPBCIIFIAGI.KABGCGENKLK)
@@ -75,15 +75,20 @@ impl KPBCIIFIAGI {
             |m: &KPBCIIFIAGI| { &m.NAIFOMCLGLN },
             |m: &mut KPBCIIFIAGI| { &mut m.NAIFOMCLGLN },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KKACLNNMMAM::KKACLNNMMAM>(
+            "JIELLGELABA",
+            |m: &KPBCIIFIAGI| { &m.JIELLGELABA },
+            |m: &mut KPBCIIFIAGI| { &mut m.JIELLGELABA },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CMHKFNFKGOI",
             |m: &KPBCIIFIAGI| { &m.CMHKFNFKGOI },
             |m: &mut KPBCIIFIAGI| { &mut m.CMHKFNFKGOI },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KKACLNNMMAM::KKACLNNMMAM>(
-            "JIELLGELABA",
-            |m: &KPBCIIFIAGI| { &m.JIELLGELABA },
-            |m: &mut KPBCIIFIAGI| { &mut m.JIELLGELABA },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "CEMFBJPOLNP",
+            |m: &KPBCIIFIAGI| { &m.CEMFBJPOLNP },
+            |m: &mut KPBCIIFIAGI| { &mut m.CEMFBJPOLNP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BFAKMCIJFCB::BFAKMCIJFCB>(
             "NLJBJMDPBGN",
@@ -91,14 +96,9 @@ impl KPBCIIFIAGI {
             |m: &mut KPBCIIFIAGI| { &mut m.NLJBJMDPBGN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "performance_id_list",
-            |m: &KPBCIIFIAGI| { &m.performance_id_list },
-            |m: &mut KPBCIIFIAGI| { &mut m.performance_id_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "CEMFBJPOLNP",
-            |m: &KPBCIIFIAGI| { &m.CEMFBJPOLNP },
-            |m: &mut KPBCIIFIAGI| { &mut m.CEMFBJPOLNP },
+            "KBEGMPBAJIL",
+            |m: &KPBCIIFIAGI| { &m.KBEGMPBAJIL },
+            |m: &mut KPBCIIFIAGI| { &mut m.KBEGMPBAJIL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BJPHDKEBOBK",
@@ -128,29 +128,29 @@ impl ::protobuf::Message for KPBCIIFIAGI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                10 => {
                     self.NIELDCLPOLA.push(is.read_message()?);
                 },
-                50 => {
+                26 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.NAIFOMCLGLN)?;
+                },
+                34 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JIELLGELABA)?;
                 },
                 56 => {
                     self.CMHKFNFKGOI = is.read_int64()?;
                 },
                 66 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JIELLGELABA)?;
+                    self.CEMFBJPOLNP.push(is.read_message()?);
                 },
-                74 => {
+                90 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.NLJBJMDPBGN)?;
                 },
-                82 => {
-                    is.read_repeated_packed_uint32_into(&mut self.performance_id_list)?;
-                },
-                80 => {
-                    self.performance_id_list.push(is.read_uint32()?);
-                },
                 98 => {
-                    self.CEMFBJPOLNP.push(is.read_message()?);
+                    is.read_repeated_packed_uint32_into(&mut self.KBEGMPBAJIL)?;
+                },
+                96 => {
+                    self.KBEGMPBAJIL.push(is.read_uint32()?);
                 },
                 114 => {
                     self.BJPHDKEBOBK.push(is.read_message()?);
@@ -178,22 +178,22 @@ impl ::protobuf::Message for KPBCIIFIAGI {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.CMHKFNFKGOI != 0 {
-            my_size += ::protobuf::rt::int64_size(7, self.CMHKFNFKGOI);
-        }
         if let Some(v) = self.JIELLGELABA.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.NLJBJMDPBGN.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        if self.CMHKFNFKGOI != 0 {
+            my_size += ::protobuf::rt::int64_size(7, self.CMHKFNFKGOI);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.performance_id_list);
         for value in &self.CEMFBJPOLNP {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if let Some(v) = self.NLJBJMDPBGN.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.KBEGMPBAJIL);
         for value in &self.BJPHDKEBOBK {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -209,24 +209,24 @@ impl ::protobuf::Message for KPBCIIFIAGI {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.NIELDCLPOLA {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
         if let Some(v) = self.NAIFOMCLGLN.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+        }
+        if let Some(v) = self.JIELLGELABA.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
         if self.CMHKFNFKGOI != 0 {
             os.write_int64(7, self.CMHKFNFKGOI)?;
         }
-        if let Some(v) = self.JIELLGELABA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
-        }
-        if let Some(v) = self.NLJBJMDPBGN.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        }
-        os.write_repeated_packed_uint32(10, &self.performance_id_list)?;
         for v in &self.CEMFBJPOLNP {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
+        if let Some(v) = self.NLJBJMDPBGN.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+        }
+        os.write_repeated_packed_uint32(12, &self.KBEGMPBAJIL)?;
         for v in &self.BJPHDKEBOBK {
             ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
@@ -252,11 +252,11 @@ impl ::protobuf::Message for KPBCIIFIAGI {
     fn clear(&mut self) {
         self.NIELDCLPOLA.clear();
         self.NAIFOMCLGLN.clear();
-        self.CMHKFNFKGOI = 0;
         self.JIELLGELABA.clear();
-        self.NLJBJMDPBGN.clear();
-        self.performance_id_list.clear();
+        self.CMHKFNFKGOI = 0;
         self.CEMFBJPOLNP.clear();
+        self.NLJBJMDPBGN.clear();
+        self.KBEGMPBAJIL.clear();
         self.BJPHDKEBOBK.clear();
         self.KABGCGENKLK.clear();
         self.special_fields.clear();
@@ -266,11 +266,11 @@ impl ::protobuf::Message for KPBCIIFIAGI {
         static instance: KPBCIIFIAGI = KPBCIIFIAGI {
             NIELDCLPOLA: ::std::vec::Vec::new(),
             NAIFOMCLGLN: ::protobuf::MessageField::none(),
-            CMHKFNFKGOI: 0,
             JIELLGELABA: ::protobuf::MessageField::none(),
-            NLJBJMDPBGN: ::protobuf::MessageField::none(),
-            performance_id_list: ::std::vec::Vec::new(),
+            CMHKFNFKGOI: 0,
             CEMFBJPOLNP: ::std::vec::Vec::new(),
+            NLJBJMDPBGN: ::protobuf::MessageField::none(),
+            KBEGMPBAJIL: ::std::vec::Vec::new(),
             BJPHDKEBOBK: ::std::vec::Vec::new(),
             KABGCGENKLK: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -299,17 +299,17 @@ impl ::protobuf::reflect::ProtobufValue for KPBCIIFIAGI {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KPBCIIFIAGI.proto\x1a\x11BFAKMCIJFCB.proto\x1a\x11CGLJLBDFNBK.prot\
     o\x1a\x11IKAHKMNCFDN.proto\x1a\x11JOFHMCJPBCE.proto\x1a\x11KKACLNNMMAM.p\
-    roto\x1a\x11ONAADAJBLEB.proto\x1a\x11PJFIMFJPMCN.proto\"\xaf\x03\n\x0bKP\
-    BCIIFIAGI\x12.\n\x0bNIELDCLPOLA\x18\x02\x20\x03(\x0b2\x0c.JOFHMCJPBCER\
-    \x0bNIELDCLPOLA\x12.\n\x0bNAIFOMCLGLN\x18\x06\x20\x01(\x0b2\x0c.ONAADAJB\
-    LEBR\x0bNAIFOMCLGLN\x12\x20\n\x0bCMHKFNFKGOI\x18\x07\x20\x01(\x03R\x0bCM\
-    HKFNFKGOI\x12.\n\x0bJIELLGELABA\x18\x08\x20\x01(\x0b2\x0c.KKACLNNMMAMR\
-    \x0bJIELLGELABA\x12.\n\x0bNLJBJMDPBGN\x18\t\x20\x01(\x0b2\x0c.BFAKMCIJFC\
-    BR\x0bNLJBJMDPBGN\x12.\n\x13performance_id_list\x18\n\x20\x03(\rR\x11per\
-    formanceIdList\x12.\n\x0bCEMFBJPOLNP\x18\x0c\x20\x03(\x0b2\x0c.PJFIMFJPM\
-    CNR\x0bCEMFBJPOLNP\x12.\n\x0bBJPHDKEBOBK\x18\x0e\x20\x03(\x0b2\x0c.IKAHK\
-    MNCFDNR\x0bBJPHDKEBOBK\x12.\n\x0bKABGCGENKLK\x18\x0f\x20\x01(\x0b2\x0c.C\
-    GLJLBDFNBKR\x0bKABGCGENKLKb\x06proto3\
+    roto\x1a\x11ONAADAJBLEB.proto\x1a\x11PJFIMFJPMCN.proto\"\xa1\x03\n\x0bKP\
+    BCIIFIAGI\x12.\n\x0bNIELDCLPOLA\x18\x01\x20\x03(\x0b2\x0c.JOFHMCJPBCER\
+    \x0bNIELDCLPOLA\x12.\n\x0bNAIFOMCLGLN\x18\x03\x20\x01(\x0b2\x0c.ONAADAJB\
+    LEBR\x0bNAIFOMCLGLN\x12.\n\x0bJIELLGELABA\x18\x04\x20\x01(\x0b2\x0c.KKAC\
+    LNNMMAMR\x0bJIELLGELABA\x12\x20\n\x0bCMHKFNFKGOI\x18\x07\x20\x01(\x03R\
+    \x0bCMHKFNFKGOI\x12.\n\x0bCEMFBJPOLNP\x18\x08\x20\x03(\x0b2\x0c.PJFIMFJP\
+    MCNR\x0bCEMFBJPOLNP\x12.\n\x0bNLJBJMDPBGN\x18\x0b\x20\x01(\x0b2\x0c.BFAK\
+    MCIJFCBR\x0bNLJBJMDPBGN\x12\x20\n\x0bKBEGMPBAJIL\x18\x0c\x20\x03(\rR\x0b\
+    KBEGMPBAJIL\x12.\n\x0bBJPHDKEBOBK\x18\x0e\x20\x03(\x0b2\x0c.IKAHKMNCFDNR\
+    \x0bBJPHDKEBOBK\x12.\n\x0bKABGCGENKLK\x18\x0f\x20\x01(\x0b2\x0c.CGLJLBDF\
+    NBKR\x0bKABGCGENKLKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

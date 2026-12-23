@@ -79,7 +79,7 @@ impl ::protobuf::Message for SubmitOfferingItemCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                72 => {
                     self.offering_id = is.read_uint32()?;
                 },
                 80 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for SubmitOfferingItemCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.offering_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.offering_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.offering_id);
         }
         if self.interacted_prop_entity_id != 0 {
             my_size += ::protobuf::rt::uint32_size(10, self.interacted_prop_entity_id);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for SubmitOfferingItemCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.offering_id != 0 {
-            os.write_uint32(4, self.offering_id)?;
+            os.write_uint32(9, self.offering_id)?;
         }
         if self.interacted_prop_entity_id != 0 {
             os.write_uint32(10, self.interacted_prop_entity_id)?;
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for SubmitOfferingItemCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dSubmitOfferingItemCsReq.proto\"u\n\x17SubmitOfferingItemCsReq\x12\
-    \x1f\n\x0boffering_id\x18\x04\x20\x01(\rR\nofferingId\x129\n\x19interact\
-    ed_prop_entity_id\x18\n\x20\x01(\rR\x16interactedPropEntityIdb\x06proto3\
+    \x1f\n\x0boffering_id\x18\t\x20\x01(\rR\nofferingId\x129\n\x19interacted\
+    _prop_entity_id\x18\n\x20\x01(\rR\x16interactedPropEntityIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

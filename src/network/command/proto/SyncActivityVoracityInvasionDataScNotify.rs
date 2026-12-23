@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SyncActivityVoracityInvasionDataScNotify {
     // message fields
-    // @@protoc_insertion_point(field:SyncActivityVoracityInvasionDataScNotify.logout_time)
-    pub logout_time: i64,
-    // @@protoc_insertion_point(field:SyncActivityVoracityInvasionDataScNotify.score_id)
-    pub score_id: u32,
-    // @@protoc_insertion_point(field:SyncActivityVoracityInvasionDataScNotify.LOPGJCDNLJF)
-    pub LOPGJCDNLJF: u64,
+    // @@protoc_insertion_point(field:SyncActivityVoracityInvasionDataScNotify.score)
+    pub score: u32,
+    // @@protoc_insertion_point(field:SyncActivityVoracityInvasionDataScNotify.LBEGAHHDKBE)
+    pub LBEGAHHDKBE: i64,
     // @@protoc_insertion_point(field:SyncActivityVoracityInvasionDataScNotify.JKFLIHPNDHE)
     pub JKFLIHPNDHE: f64,
+    // @@protoc_insertion_point(field:SyncActivityVoracityInvasionDataScNotify.LOPGJCDNLJF)
+    pub LOPGJCDNLJF: u64,
     // special fields
     // @@protoc_insertion_point(special_field:SyncActivityVoracityInvasionDataScNotify.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,24 +56,24 @@ impl SyncActivityVoracityInvasionDataScNotify {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "logout_time",
-            |m: &SyncActivityVoracityInvasionDataScNotify| { &m.logout_time },
-            |m: &mut SyncActivityVoracityInvasionDataScNotify| { &mut m.logout_time },
+            "score",
+            |m: &SyncActivityVoracityInvasionDataScNotify| { &m.score },
+            |m: &mut SyncActivityVoracityInvasionDataScNotify| { &mut m.score },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "score_id",
-            |m: &SyncActivityVoracityInvasionDataScNotify| { &m.score_id },
-            |m: &mut SyncActivityVoracityInvasionDataScNotify| { &mut m.score_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LOPGJCDNLJF",
-            |m: &SyncActivityVoracityInvasionDataScNotify| { &m.LOPGJCDNLJF },
-            |m: &mut SyncActivityVoracityInvasionDataScNotify| { &mut m.LOPGJCDNLJF },
+            "LBEGAHHDKBE",
+            |m: &SyncActivityVoracityInvasionDataScNotify| { &m.LBEGAHHDKBE },
+            |m: &mut SyncActivityVoracityInvasionDataScNotify| { &mut m.LBEGAHHDKBE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JKFLIHPNDHE",
             |m: &SyncActivityVoracityInvasionDataScNotify| { &m.JKFLIHPNDHE },
             |m: &mut SyncActivityVoracityInvasionDataScNotify| { &mut m.JKFLIHPNDHE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LOPGJCDNLJF",
+            |m: &SyncActivityVoracityInvasionDataScNotify| { &m.LOPGJCDNLJF },
+            |m: &mut SyncActivityVoracityInvasionDataScNotify| { &mut m.LOPGJCDNLJF },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SyncActivityVoracityInvasionDataScNotify>(
             "SyncActivityVoracityInvasionDataScNotify",
@@ -94,16 +94,16 @@ impl ::protobuf::Message for SyncActivityVoracityInvasionDataScNotify {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 16 => {
-                    self.logout_time = is.read_int64()?;
+                    self.score = is.read_uint32()?;
                 },
-                72 => {
-                    self.score_id = is.read_uint32()?;
+                24 => {
+                    self.LBEGAHHDKBE = is.read_int64()?;
                 },
-                112 => {
-                    self.LOPGJCDNLJF = is.read_uint64()?;
-                },
-                121 => {
+                33 => {
                     self.JKFLIHPNDHE = is.read_double()?;
+                },
+                96 => {
+                    self.LOPGJCDNLJF = is.read_uint64()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,17 +117,17 @@ impl ::protobuf::Message for SyncActivityVoracityInvasionDataScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.logout_time != 0 {
-            my_size += ::protobuf::rt::int64_size(2, self.logout_time);
+        if self.score != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.score);
         }
-        if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.score_id);
-        }
-        if self.LOPGJCDNLJF != 0 {
-            my_size += ::protobuf::rt::uint64_size(14, self.LOPGJCDNLJF);
+        if self.LBEGAHHDKBE != 0 {
+            my_size += ::protobuf::rt::int64_size(3, self.LBEGAHHDKBE);
         }
         if self.JKFLIHPNDHE != 0. {
             my_size += 1 + 8;
+        }
+        if self.LOPGJCDNLJF != 0 {
+            my_size += ::protobuf::rt::uint64_size(12, self.LOPGJCDNLJF);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -135,17 +135,17 @@ impl ::protobuf::Message for SyncActivityVoracityInvasionDataScNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.logout_time != 0 {
-            os.write_int64(2, self.logout_time)?;
+        if self.score != 0 {
+            os.write_uint32(2, self.score)?;
         }
-        if self.score_id != 0 {
-            os.write_uint32(9, self.score_id)?;
-        }
-        if self.LOPGJCDNLJF != 0 {
-            os.write_uint64(14, self.LOPGJCDNLJF)?;
+        if self.LBEGAHHDKBE != 0 {
+            os.write_int64(3, self.LBEGAHHDKBE)?;
         }
         if self.JKFLIHPNDHE != 0. {
-            os.write_double(15, self.JKFLIHPNDHE)?;
+            os.write_double(4, self.JKFLIHPNDHE)?;
+        }
+        if self.LOPGJCDNLJF != 0 {
+            os.write_uint64(12, self.LOPGJCDNLJF)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,19 +164,19 @@ impl ::protobuf::Message for SyncActivityVoracityInvasionDataScNotify {
     }
 
     fn clear(&mut self) {
-        self.logout_time = 0;
-        self.score_id = 0;
-        self.LOPGJCDNLJF = 0;
+        self.score = 0;
+        self.LBEGAHHDKBE = 0;
         self.JKFLIHPNDHE = 0.;
+        self.LOPGJCDNLJF = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SyncActivityVoracityInvasionDataScNotify {
         static instance: SyncActivityVoracityInvasionDataScNotify = SyncActivityVoracityInvasionDataScNotify {
-            logout_time: 0,
-            score_id: 0,
-            LOPGJCDNLJF: 0,
+            score: 0,
+            LBEGAHHDKBE: 0,
             JKFLIHPNDHE: 0.,
+            LOPGJCDNLJF: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for SyncActivityVoracityInvasionDataScNo
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n.SyncActivityVoracityInvasionDataScNotify.proto\"\xaa\x01\n(SyncActivi\
-    tyVoracityInvasionDataScNotify\x12\x1f\n\x0blogout_time\x18\x02\x20\x01(\
-    \x03R\nlogoutTime\x12\x19\n\x08score_id\x18\t\x20\x01(\rR\x07scoreId\x12\
-    \x20\n\x0bLOPGJCDNLJF\x18\x0e\x20\x01(\x04R\x0bLOPGJCDNLJF\x12\x20\n\x0b\
-    JKFLIHPNDHE\x18\x0f\x20\x01(\x01R\x0bJKFLIHPNDHEb\x06proto3\
+    \n.SyncActivityVoracityInvasionDataScNotify.proto\"\xa6\x01\n(SyncActivi\
+    tyVoracityInvasionDataScNotify\x12\x14\n\x05score\x18\x02\x20\x01(\rR\
+    \x05score\x12\x20\n\x0bLBEGAHHDKBE\x18\x03\x20\x01(\x03R\x0bLBEGAHHDKBE\
+    \x12\x20\n\x0bJKFLIHPNDHE\x18\x04\x20\x01(\x01R\x0bJKFLIHPNDHE\x12\x20\n\
+    \x0bLOPGJCDNLJF\x18\x0c\x20\x01(\x04R\x0bLOPGJCDNLJFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

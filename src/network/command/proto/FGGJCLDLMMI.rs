@@ -82,10 +82,10 @@ impl ::protobuf::Message for FGGJCLDLMMI {
                 8 => {
                     self.PLJPIPDFAHA = is.read_uint32()?;
                 },
-                18 => {
+                98 => {
                     is.read_repeated_packed_uint32_into(&mut self.OHKHMDEOCLA)?;
                 },
-                16 => {
+                96 => {
                     self.OHKHMDEOCLA.push(is.read_uint32()?);
                 },
                 tag => {
@@ -103,7 +103,7 @@ impl ::protobuf::Message for FGGJCLDLMMI {
         if self.PLJPIPDFAHA != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.PLJPIPDFAHA);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.OHKHMDEOCLA);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.OHKHMDEOCLA);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -113,7 +113,7 @@ impl ::protobuf::Message for FGGJCLDLMMI {
         if self.PLJPIPDFAHA != 0 {
             os.write_uint32(1, self.PLJPIPDFAHA)?;
         }
-        os.write_repeated_packed_uint32(2, &self.OHKHMDEOCLA)?;
+        os.write_repeated_packed_uint32(12, &self.OHKHMDEOCLA)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -165,7 +165,7 @@ impl ::protobuf::reflect::ProtobufValue for FGGJCLDLMMI {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FGGJCLDLMMI.proto\"Q\n\x0bFGGJCLDLMMI\x12\x20\n\x0bPLJPIPDFAHA\x18\
-    \x01\x20\x01(\rR\x0bPLJPIPDFAHA\x12\x20\n\x0bOHKHMDEOCLA\x18\x02\x20\x03\
+    \x01\x20\x01(\rR\x0bPLJPIPDFAHA\x12\x20\n\x0bOHKHMDEOCLA\x18\x0c\x20\x03\
     (\rR\x0bOHKHMDEOCLAb\x06proto3\
 ";
 

@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ElfRestaurantBuyShopItemScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ElfRestaurantBuyShopItemScRsp.GLAPKNMCIBI)
-    pub GLAPKNMCIBI: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:ElfRestaurantBuyShopItemScRsp.ICNCMMEEJKM)
     pub ICNCMMEEJKM: u32,
+    // @@protoc_insertion_point(field:ElfRestaurantBuyShopItemScRsp.GLAPKNMCIBI)
+    pub GLAPKNMCIBI: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:ElfRestaurantBuyShopItemScRsp.retcode)
     pub retcode: u32,
     // @@protoc_insertion_point(field:ElfRestaurantBuyShopItemScRsp.FKMFHAAJMMF)
@@ -55,15 +55,15 @@ impl ElfRestaurantBuyShopItemScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
-            "GLAPKNMCIBI",
-            |m: &ElfRestaurantBuyShopItemScRsp| { &m.GLAPKNMCIBI },
-            |m: &mut ElfRestaurantBuyShopItemScRsp| { &mut m.GLAPKNMCIBI },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "ICNCMMEEJKM",
             |m: &ElfRestaurantBuyShopItemScRsp| { &m.ICNCMMEEJKM },
             |m: &mut ElfRestaurantBuyShopItemScRsp| { &mut m.ICNCMMEEJKM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
+            "GLAPKNMCIBI",
+            |m: &ElfRestaurantBuyShopItemScRsp| { &m.GLAPKNMCIBI },
+            |m: &mut ElfRestaurantBuyShopItemScRsp| { &mut m.GLAPKNMCIBI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for ElfRestaurantBuyShopItemScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GLAPKNMCIBI)?;
-                },
-                48 => {
+                72 => {
                     self.ICNCMMEEJKM = is.read_uint32()?;
                 },
-                88 => {
+                98 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GLAPKNMCIBI)?;
+                },
+                104 => {
                     self.retcode = is.read_uint32()?;
                 },
-                114 => {
+                122 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.FKMFHAAJMMF)?;
                 },
                 tag => {
@@ -117,15 +117,15 @@ impl ::protobuf::Message for ElfRestaurantBuyShopItemScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.ICNCMMEEJKM != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.ICNCMMEEJKM);
+        }
         if let Some(v) = self.GLAPKNMCIBI.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.ICNCMMEEJKM != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.ICNCMMEEJKM);
-        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(13, self.retcode);
         }
         if let Some(v) = self.FKMFHAAJMMF.as_ref() {
             let len = v.compute_size();
@@ -137,17 +137,17 @@ impl ::protobuf::Message for ElfRestaurantBuyShopItemScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.GLAPKNMCIBI.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        }
         if self.ICNCMMEEJKM != 0 {
-            os.write_uint32(6, self.ICNCMMEEJKM)?;
+            os.write_uint32(9, self.ICNCMMEEJKM)?;
+        }
+        if let Some(v) = self.GLAPKNMCIBI.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(11, self.retcode)?;
+            os.write_uint32(13, self.retcode)?;
         }
         if let Some(v) = self.FKMFHAAJMMF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::Message for ElfRestaurantBuyShopItemScRsp {
     }
 
     fn clear(&mut self) {
-        self.GLAPKNMCIBI.clear();
         self.ICNCMMEEJKM = 0;
+        self.GLAPKNMCIBI.clear();
         self.retcode = 0;
         self.FKMFHAAJMMF.clear();
         self.special_fields.clear();
@@ -175,8 +175,8 @@ impl ::protobuf::Message for ElfRestaurantBuyShopItemScRsp {
 
     fn default_instance() -> &'static ElfRestaurantBuyShopItemScRsp {
         static instance: ElfRestaurantBuyShopItemScRsp = ElfRestaurantBuyShopItemScRsp {
-            GLAPKNMCIBI: ::protobuf::MessageField::none(),
             ICNCMMEEJKM: 0,
+            GLAPKNMCIBI: ::protobuf::MessageField::none(),
             retcode: 0,
             FKMFHAAJMMF: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for ElfRestaurantBuyShopItemScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n#ElfRestaurantBuyShopItemScRsp.proto\x1a\x12ItemCostData.proto\x1a\x0e\
-    ItemList.proto\"\xb9\x01\n\x1dElfRestaurantBuyShopItemScRsp\x12+\n\x0bGL\
-    APKNMCIBI\x18\x05\x20\x01(\x0b2\t.ItemListR\x0bGLAPKNMCIBI\x12\x20\n\x0b\
-    ICNCMMEEJKM\x18\x06\x20\x01(\rR\x0bICNCMMEEJKM\x12\x18\n\x07retcode\x18\
-    \x0b\x20\x01(\rR\x07retcode\x12/\n\x0bFKMFHAAJMMF\x18\x0e\x20\x01(\x0b2\
-    \r.ItemCostDataR\x0bFKMFHAAJMMFb\x06proto3\
+    ItemList.proto\"\xb9\x01\n\x1dElfRestaurantBuyShopItemScRsp\x12\x20\n\
+    \x0bICNCMMEEJKM\x18\t\x20\x01(\rR\x0bICNCMMEEJKM\x12+\n\x0bGLAPKNMCIBI\
+    \x18\x0c\x20\x01(\x0b2\t.ItemListR\x0bGLAPKNMCIBI\x12\x18\n\x07retcode\
+    \x18\r\x20\x01(\rR\x07retcode\x12/\n\x0bFKMFHAAJMMF\x18\x0f\x20\x01(\x0b\
+    2\r.ItemCostDataR\x0bFKMFHAAJMMFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -86,10 +86,10 @@ impl ::protobuf::Message for OIIPJFDNPAH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                82 => {
                     self.OFOKOHGPEDO.push(is.read_message()?);
                 },
-                106 => {
+                114 => {
                     self.GOEJIMNENDC.push(is.read_message()?);
                 },
                 122 => {
@@ -126,10 +126,10 @@ impl ::protobuf::Message for OIIPJFDNPAH {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.OFOKOHGPEDO {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         };
         for v in &self.GOEJIMNENDC {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         for v in &self.POLMJFIKNHN {
             ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
@@ -188,8 +188,8 @@ impl ::protobuf::reflect::ProtobufValue for OIIPJFDNPAH {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OIIPJFDNPAH.proto\x1a\x15AreaDynamicInfo.proto\x1a\x11CLLBJDEJFNF.\
     proto\x1a\x11POFNNGOCEOK.proto\"\xa1\x01\n\x0bOIIPJFDNPAH\x12.\n\x0bOFOK\
-    OHGPEDO\x18\x03\x20\x03(\x0b2\x0c.CLLBJDEJFNFR\x0bOFOKOHGPEDO\x122\n\x0b\
-    GOEJIMNENDC\x18\r\x20\x03(\x0b2\x10.AreaDynamicInfoR\x0bGOEJIMNENDC\x12.\
+    OHGPEDO\x18\n\x20\x03(\x0b2\x0c.CLLBJDEJFNFR\x0bOFOKOHGPEDO\x122\n\x0bGO\
+    EJIMNENDC\x18\x0e\x20\x03(\x0b2\x10.AreaDynamicInfoR\x0bGOEJIMNENDC\x12.\
     \n\x0bPOLMJFIKNHN\x18\x0f\x20\x03(\x0b2\x0c.POFNNGOCEOKR\x0bPOLMJFIKNHNb\
     \x06proto3\
 ";

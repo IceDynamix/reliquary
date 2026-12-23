@@ -94,7 +94,7 @@ impl KFAIFLHPEIE {
         }
     }
 
-    // .JCMKKEKMHNC NPBKAADBHHC = 15;
+    // .JCMKKEKMHNC NPBKAADBHHC = 13;
 
     pub fn NPBKAADBHHC(&self) -> &super::JCMKKEKMHNC::JCMKKEKMHNC {
         match self.MMCGBGDJIPN {
@@ -182,7 +182,7 @@ impl ::protobuf::Message for KFAIFLHPEIE {
                 90 => {
                     self.MMCGBGDJIPN = ::std::option::Option::Some(kfaiflhpeie::MMCGBGDJIPN::HNPBCGILAJP(is.read_message()?));
                 },
-                122 => {
+                106 => {
                     self.MMCGBGDJIPN = ::std::option::Option::Some(kfaiflhpeie::MMCGBGDJIPN::NPBKAADBHHC(is.read_message()?));
                 },
                 tag => {
@@ -221,7 +221,7 @@ impl ::protobuf::Message for KFAIFLHPEIE {
                     ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
                 },
                 &kfaiflhpeie::MMCGBGDJIPN::NPBKAADBHHC(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
             };
         }
@@ -306,9 +306,8 @@ pub mod kfaiflhpeie {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KFAIFLHPEIE.proto\x1a\x11DAFHOKGICNG.proto\x1a\x11JCMKKEKMHNC.prot\
     o\"\x80\x01\n\x0bKFAIFLHPEIE\x120\n\x0bHNPBCGILAJP\x18\x0b\x20\x01(\x0b2\
-    \x0c.DAFHOKGICNGH\0R\x0bHNPBCGILAJP\x120\n\x0bNPBKAADBHHC\x18\x0f\x20\
-    \x01(\x0b2\x0c.JCMKKEKMHNCH\0R\x0bNPBKAADBHHCB\r\n\x0bMMCGBGDJIPNb\x06pr\
-    oto3\
+    \x0c.DAFHOKGICNGH\0R\x0bHNPBCGILAJP\x120\n\x0bNPBKAADBHHC\x18\r\x20\x01(\
+    \x0b2\x0c.JCMKKEKMHNCH\0R\x0bNPBKAADBHHCB\r\n\x0bMMCGBGDJIPNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

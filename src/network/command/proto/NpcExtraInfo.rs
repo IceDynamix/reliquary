@@ -45,7 +45,7 @@ impl NpcExtraInfo {
         ::std::default::Default::default()
     }
 
-    // .MHGAOLCDONK DKPFHLBFFHI = 5;
+    // .MHGAOLCDONK DKPFHLBFFHI = 1;
 
     pub fn DKPFHLBFFHI(&self) -> &super::MHGAOLCDONK::MHGAOLCDONK {
         match self.KKNBOACNCON {
@@ -94,7 +94,7 @@ impl NpcExtraInfo {
         }
     }
 
-    // .PAGOHCJGOLC MBLFFIKGMOP = 8;
+    // .PAGOHCJGOLC MBLFFIKGMOP = 7;
 
     pub fn MBLFFIKGMOP(&self) -> &super::PAGOHCJGOLC::PAGOHCJGOLC {
         match self.KKNBOACNCON {
@@ -143,7 +143,7 @@ impl NpcExtraInfo {
         }
     }
 
-    // .NpcRogueGameInfo rogue_game_info = 12;
+    // .NpcRogueGameInfo rogue_game_info = 11;
 
     pub fn rogue_game_info(&self) -> &super::NpcRogueGameInfo::NpcRogueGameInfo {
         match self.KKNBOACNCON {
@@ -235,13 +235,13 @@ impl ::protobuf::Message for NpcExtraInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
+                10 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(npc_extra_info::KKNBOACNCON::DKPFHLBFFHI(is.read_message()?));
                 },
-                66 => {
+                58 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(npc_extra_info::KKNBOACNCON::MBLFFIKGMOP(is.read_message()?));
                 },
-                98 => {
+                90 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(npc_extra_info::KKNBOACNCON::RogueGameInfo(is.read_message()?));
                 },
                 tag => {
@@ -281,13 +281,13 @@ impl ::protobuf::Message for NpcExtraInfo {
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
                 &npc_extra_info::KKNBOACNCON::DKPFHLBFFHI(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
                 },
                 &npc_extra_info::KKNBOACNCON::MBLFFIKGMOP(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
                 },
                 &npc_extra_info::KKNBOACNCON::RogueGameInfo(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
                 },
             };
         }
@@ -375,9 +375,9 @@ pub mod npc_extra_info {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x12NpcExtraInfo.proto\x1a\x11MHGAOLCDONK.proto\x1a\x16NpcRogueGameInf\
     o.proto\x1a\x11PAGOHCJGOLC.proto\"\xbe\x01\n\x0cNpcExtraInfo\x120\n\x0bD\
-    KPFHLBFFHI\x18\x05\x20\x01(\x0b2\x0c.MHGAOLCDONKH\0R\x0bDKPFHLBFFHI\x120\
-    \n\x0bMBLFFIKGMOP\x18\x08\x20\x01(\x0b2\x0c.PAGOHCJGOLCH\0R\x0bMBLFFIKGM\
-    OP\x12;\n\x0frogue_game_info\x18\x0c\x20\x01(\x0b2\x11.NpcRogueGameInfoH\
+    KPFHLBFFHI\x18\x01\x20\x01(\x0b2\x0c.MHGAOLCDONKH\0R\x0bDKPFHLBFFHI\x120\
+    \n\x0bMBLFFIKGMOP\x18\x07\x20\x01(\x0b2\x0c.PAGOHCJGOLCH\0R\x0bMBLFFIKGM\
+    OP\x12;\n\x0frogue_game_info\x18\x0b\x20\x01(\x0b2\x11.NpcRogueGameInfoH\
     \0R\rrogueGameInfoB\r\n\x0bKKNBOACNCONb\x06proto3\
 ";
 

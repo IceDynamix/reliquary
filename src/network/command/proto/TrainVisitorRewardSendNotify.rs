@@ -86,13 +86,13 @@ impl ::protobuf::Message for TrainVisitorRewardSendNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                50 => {
+                10 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
-                88 => {
+                64 => {
                     self.type_ = is.read_enum_or_unknown()?;
                 },
-                120 => {
+                96 => {
                     self.DOOACEHOPEE = is.read_uint32()?;
                 },
                 tag => {
@@ -112,10 +112,10 @@ impl ::protobuf::Message for TrainVisitorRewardSendNotify {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::CFCPOEDPPKB::CFCPOEDPPKB::CFCPOEDPPKB_ABECLEIGDEF) {
-            my_size += ::protobuf::rt::int32_size(11, self.type_.value());
+            my_size += ::protobuf::rt::int32_size(8, self.type_.value());
         }
         if self.DOOACEHOPEE != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.DOOACEHOPEE);
+            my_size += ::protobuf::rt::uint32_size(12, self.DOOACEHOPEE);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for TrainVisitorRewardSendNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::CFCPOEDPPKB::CFCPOEDPPKB::CFCPOEDPPKB_ABECLEIGDEF) {
-            os.write_enum(11, ::protobuf::EnumOrUnknown::value(&self.type_))?;
+            os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.type_))?;
         }
         if self.DOOACEHOPEE != 0 {
-            os.write_uint32(15, self.DOOACEHOPEE)?;
+            os.write_uint32(12, self.DOOACEHOPEE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -186,8 +186,8 @@ impl ::protobuf::reflect::ProtobufValue for TrainVisitorRewardSendNotify {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\"TrainVisitorRewardSendNotify.proto\x1a\x11CFCPOEDPPKB.proto\x1a\x0eI\
     temList.proto\"\x85\x01\n\x1cTrainVisitorRewardSendNotify\x12!\n\x06rewa\
-    rd\x18\x06\x20\x01(\x0b2\t.ItemListR\x06reward\x12\x20\n\x04type\x18\x0b\
-    \x20\x01(\x0e2\x0c.CFCPOEDPPKBR\x04type\x12\x20\n\x0bDOOACEHOPEE\x18\x0f\
+    rd\x18\x01\x20\x01(\x0b2\t.ItemListR\x06reward\x12\x20\n\x04type\x18\x08\
+    \x20\x01(\x0e2\x0c.CFCPOEDPPKBR\x04type\x12\x20\n\x0bDOOACEHOPEE\x18\x0c\
     \x20\x01(\rR\x0bDOOACEHOPEEb\x06proto3\
 ";
 

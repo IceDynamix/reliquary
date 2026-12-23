@@ -30,22 +30,22 @@ pub struct AvatarPathData {
     // message fields
     // @@protoc_insertion_point(field:AvatarPathData.avatar_id)
     pub avatar_id: u32,
-    // @@protoc_insertion_point(field:AvatarPathData.avatar_path_skill_tree)
-    pub avatar_path_skill_tree: ::std::vec::Vec<super::AvatarPathSkillTree::AvatarPathSkillTree>,
-    // @@protoc_insertion_point(field:AvatarPathData.equip_relic_list)
-    pub equip_relic_list: ::std::vec::Vec<super::EquipRelic::EquipRelic>,
-    // @@protoc_insertion_point(field:AvatarPathData.skilltree_version)
-    pub skilltree_version: u32,
-    // @@protoc_insertion_point(field:AvatarPathData.unlock_timestamp)
-    pub unlock_timestamp: u64,
     // @@protoc_insertion_point(field:AvatarPathData.path_equipment_id)
     pub path_equipment_id: u32,
     // @@protoc_insertion_point(field:AvatarPathData.ExRankList)
     pub ExRankList: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:AvatarPathData.avatar_path_skill_tree)
+    pub avatar_path_skill_tree: ::std::vec::Vec<super::AvatarPathSkillTree::AvatarPathSkillTree>,
     // @@protoc_insertion_point(field:AvatarPathData.rank)
     pub rank: u32,
+    // @@protoc_insertion_point(field:AvatarPathData.unlock_time)
+    pub unlock_time: u64,
     // @@protoc_insertion_point(field:AvatarPathData.dressed_skin_id)
     pub dressed_skin_id: u32,
+    // @@protoc_insertion_point(field:AvatarPathData.skilltree_version)
+    pub skilltree_version: u32,
+    // @@protoc_insertion_point(field:AvatarPathData.equip_relic_list)
+    pub equip_relic_list: ::std::vec::Vec<super::EquipRelic::EquipRelic>,
     // special fields
     // @@protoc_insertion_point(special_field:AvatarPathData.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -70,26 +70,6 @@ impl AvatarPathData {
             |m: &AvatarPathData| { &m.avatar_id },
             |m: &mut AvatarPathData| { &mut m.avatar_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "avatar_path_skill_tree",
-            |m: &AvatarPathData| { &m.avatar_path_skill_tree },
-            |m: &mut AvatarPathData| { &mut m.avatar_path_skill_tree },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "equip_relic_list",
-            |m: &AvatarPathData| { &m.equip_relic_list },
-            |m: &mut AvatarPathData| { &mut m.equip_relic_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "skilltree_version",
-            |m: &AvatarPathData| { &m.skilltree_version },
-            |m: &mut AvatarPathData| { &mut m.skilltree_version },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unlock_timestamp",
-            |m: &AvatarPathData| { &m.unlock_timestamp },
-            |m: &mut AvatarPathData| { &mut m.unlock_timestamp },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "path_equipment_id",
             |m: &AvatarPathData| { &m.path_equipment_id },
@@ -100,15 +80,35 @@ impl AvatarPathData {
             |m: &AvatarPathData| { &m.ExRankList },
             |m: &mut AvatarPathData| { &mut m.ExRankList },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "avatar_path_skill_tree",
+            |m: &AvatarPathData| { &m.avatar_path_skill_tree },
+            |m: &mut AvatarPathData| { &mut m.avatar_path_skill_tree },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "rank",
             |m: &AvatarPathData| { &m.rank },
             |m: &mut AvatarPathData| { &mut m.rank },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "unlock_time",
+            |m: &AvatarPathData| { &m.unlock_time },
+            |m: &mut AvatarPathData| { &mut m.unlock_time },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "dressed_skin_id",
             |m: &AvatarPathData| { &m.dressed_skin_id },
             |m: &mut AvatarPathData| { &mut m.dressed_skin_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "skilltree_version",
+            |m: &AvatarPathData| { &m.skilltree_version },
+            |m: &mut AvatarPathData| { &mut m.skilltree_version },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "equip_relic_list",
+            |m: &AvatarPathData| { &m.equip_relic_list },
+            |m: &mut AvatarPathData| { &mut m.equip_relic_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<AvatarPathData>(
             "AvatarPathData",
@@ -131,32 +131,32 @@ impl ::protobuf::Message for AvatarPathData {
                 8 => {
                     self.avatar_id = is.read_uint32()?;
                 },
-                18 => {
-                    self.avatar_path_skill_tree.push(is.read_message()?);
-                },
-                34 => {
-                    self.equip_relic_list.push(is.read_message()?);
-                },
-                40 => {
-                    self.skilltree_version = is.read_uint32()?;
-                },
-                48 => {
-                    self.unlock_timestamp = is.read_uint64()?;
-                },
-                56 => {
+                16 => {
                     self.path_equipment_id = is.read_uint32()?;
                 },
-                66 => {
+                42 => {
                     is.read_repeated_packed_uint32_into(&mut self.ExRankList)?;
                 },
-                64 => {
+                40 => {
                     self.ExRankList.push(is.read_uint32()?);
                 },
-                80 => {
+                50 => {
+                    self.avatar_path_skill_tree.push(is.read_message()?);
+                },
+                64 => {
                     self.rank = is.read_uint32()?;
                 },
-                88 => {
+                72 => {
+                    self.unlock_time = is.read_uint64()?;
+                },
+                80 => {
                     self.dressed_skin_id = is.read_uint32()?;
+                },
+                88 => {
+                    self.skilltree_version = is.read_uint32()?;
+                },
+                122 => {
+                    self.equip_relic_list.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -173,30 +173,30 @@ impl ::protobuf::Message for AvatarPathData {
         if self.avatar_id != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.avatar_id);
         }
+        if self.path_equipment_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.path_equipment_id);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.ExRankList);
         for value in &self.avatar_path_skill_tree {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.rank != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.rank);
+        }
+        if self.unlock_time != 0 {
+            my_size += ::protobuf::rt::uint64_size(9, self.unlock_time);
+        }
+        if self.dressed_skin_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.dressed_skin_id);
+        }
+        if self.skilltree_version != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.skilltree_version);
+        }
         for value in &self.equip_relic_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.skilltree_version != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.skilltree_version);
-        }
-        if self.unlock_timestamp != 0 {
-            my_size += ::protobuf::rt::uint64_size(6, self.unlock_timestamp);
-        }
-        if self.path_equipment_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.path_equipment_id);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.ExRankList);
-        if self.rank != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.rank);
-        }
-        if self.dressed_skin_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.dressed_skin_id);
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -206,28 +206,28 @@ impl ::protobuf::Message for AvatarPathData {
         if self.avatar_id != 0 {
             os.write_uint32(1, self.avatar_id)?;
         }
-        for v in &self.avatar_path_skill_tree {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        };
-        for v in &self.equip_relic_list {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-        };
-        if self.skilltree_version != 0 {
-            os.write_uint32(5, self.skilltree_version)?;
-        }
-        if self.unlock_timestamp != 0 {
-            os.write_uint64(6, self.unlock_timestamp)?;
-        }
         if self.path_equipment_id != 0 {
-            os.write_uint32(7, self.path_equipment_id)?;
+            os.write_uint32(2, self.path_equipment_id)?;
         }
-        os.write_repeated_packed_uint32(8, &self.ExRankList)?;
+        os.write_repeated_packed_uint32(5, &self.ExRankList)?;
+        for v in &self.avatar_path_skill_tree {
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+        };
         if self.rank != 0 {
-            os.write_uint32(10, self.rank)?;
+            os.write_uint32(8, self.rank)?;
+        }
+        if self.unlock_time != 0 {
+            os.write_uint64(9, self.unlock_time)?;
         }
         if self.dressed_skin_id != 0 {
-            os.write_uint32(11, self.dressed_skin_id)?;
+            os.write_uint32(10, self.dressed_skin_id)?;
         }
+        if self.skilltree_version != 0 {
+            os.write_uint32(11, self.skilltree_version)?;
+        }
+        for v in &self.equip_relic_list {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -246,28 +246,28 @@ impl ::protobuf::Message for AvatarPathData {
 
     fn clear(&mut self) {
         self.avatar_id = 0;
-        self.avatar_path_skill_tree.clear();
-        self.equip_relic_list.clear();
-        self.skilltree_version = 0;
-        self.unlock_timestamp = 0;
         self.path_equipment_id = 0;
         self.ExRankList.clear();
+        self.avatar_path_skill_tree.clear();
         self.rank = 0;
+        self.unlock_time = 0;
         self.dressed_skin_id = 0;
+        self.skilltree_version = 0;
+        self.equip_relic_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static AvatarPathData {
         static instance: AvatarPathData = AvatarPathData {
             avatar_id: 0,
-            avatar_path_skill_tree: ::std::vec::Vec::new(),
-            equip_relic_list: ::std::vec::Vec::new(),
-            skilltree_version: 0,
-            unlock_timestamp: 0,
             path_equipment_id: 0,
             ExRankList: ::std::vec::Vec::new(),
+            avatar_path_skill_tree: ::std::vec::Vec::new(),
             rank: 0,
+            unlock_time: 0,
             dressed_skin_id: 0,
+            skilltree_version: 0,
+            equip_relic_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -293,16 +293,15 @@ impl ::protobuf::reflect::ProtobufValue for AvatarPathData {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x14AvatarPathData.proto\x1a\x19AvatarPathSkillTree.proto\x1a\x10Equip\
-    Relic.proto\"\x8f\x03\n\x0eAvatarPathData\x12\x1b\n\tavatar_id\x18\x01\
-    \x20\x01(\rR\x08avatarId\x12I\n\x16avatar_path_skill_tree\x18\x02\x20\
-    \x03(\x0b2\x14.AvatarPathSkillTreeR\x13avatarPathSkillTree\x125\n\x10equ\
-    ip_relic_list\x18\x04\x20\x03(\x0b2\x0b.EquipRelicR\x0eequipRelicList\
-    \x12+\n\x11skilltree_version\x18\x05\x20\x01(\rR\x10skilltreeVersion\x12\
-    )\n\x10unlock_timestamp\x18\x06\x20\x01(\x04R\x0funlockTimestamp\x12*\n\
-    \x11path_equipment_id\x18\x07\x20\x01(\rR\x0fpathEquipmentId\x12\x1e\n\n\
-    ExRankList\x18\x08\x20\x03(\rR\nExRankList\x12\x12\n\x04rank\x18\n\x20\
-    \x01(\rR\x04rank\x12&\n\x0fdressed_skin_id\x18\x0b\x20\x01(\rR\rdressedS\
-    kinIdb\x06proto3\
+    Relic.proto\"\x85\x03\n\x0eAvatarPathData\x12\x1b\n\tavatar_id\x18\x01\
+    \x20\x01(\rR\x08avatarId\x12*\n\x11path_equipment_id\x18\x02\x20\x01(\rR\
+    \x0fpathEquipmentId\x12\x1e\n\nExRankList\x18\x05\x20\x03(\rR\nExRankLis\
+    t\x12I\n\x16avatar_path_skill_tree\x18\x06\x20\x03(\x0b2\x14.AvatarPathS\
+    killTreeR\x13avatarPathSkillTree\x12\x12\n\x04rank\x18\x08\x20\x01(\rR\
+    \x04rank\x12\x1f\n\x0bunlock_time\x18\t\x20\x01(\x04R\nunlockTime\x12&\n\
+    \x0fdressed_skin_id\x18\n\x20\x01(\rR\rdressedSkinId\x12+\n\x11skilltree\
+    _version\x18\x0b\x20\x01(\rR\x10skilltreeVersion\x125\n\x10equip_relic_l\
+    ist\x18\x0f\x20\x03(\x0b2\x0b.EquipRelicR\x0eequipRelicListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

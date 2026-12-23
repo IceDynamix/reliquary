@@ -48,32 +48,7 @@ impl SummonPetCsReq {
         ::std::default::Default::default()
     }
 
-    // uint32 ODNGMIJLKKA = 2;
-
-    pub fn ODNGMIJLKKA(&self) -> u32 {
-        match self.HGEOKHHJAIE {
-            ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::ODNGMIJLKKA(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_ODNGMIJLKKA(&mut self) {
-        self.HGEOKHHJAIE = ::std::option::Option::None;
-    }
-
-    pub fn has_ODNGMIJLKKA(&self) -> bool {
-        match self.HGEOKHHJAIE {
-            ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::ODNGMIJLKKA(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_ODNGMIJLKKA(&mut self, v: u32) {
-        self.HGEOKHHJAIE = ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::ODNGMIJLKKA(v))
-    }
-
-    // uint64 EBAAFDHEPLO = 3;
+    // uint64 EBAAFDHEPLO = 5;
 
     pub fn EBAAFDHEPLO(&self) -> u64 {
         match self.HGEOKHHJAIE {
@@ -98,25 +73,50 @@ impl SummonPetCsReq {
         self.HGEOKHHJAIE = ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::EBAAFDHEPLO(v))
     }
 
+    // uint32 summoned_pet_id = 13;
+
+    pub fn summoned_pet_id(&self) -> u32 {
+        match self.HGEOKHHJAIE {
+            ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::SummonedPetId(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_summoned_pet_id(&mut self) {
+        self.HGEOKHHJAIE = ::std::option::Option::None;
+    }
+
+    pub fn has_summoned_pet_id(&self) -> bool {
+        match self.HGEOKHHJAIE {
+            ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::SummonedPetId(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_summoned_pet_id(&mut self, v: u32) {
+        self.HGEOKHHJAIE = ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::SummonedPetId(v))
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LLGIIPALELD",
-            |m: &SummonPetCsReq| { &m.LLGIIPALELD },
-            |m: &mut SummonPetCsReq| { &mut m.LLGIIPALELD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "ODNGMIJLKKA",
-            SummonPetCsReq::has_ODNGMIJLKKA,
-            SummonPetCsReq::ODNGMIJLKKA,
-            SummonPetCsReq::set_ODNGMIJLKKA,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "EBAAFDHEPLO",
             SummonPetCsReq::has_EBAAFDHEPLO,
             SummonPetCsReq::EBAAFDHEPLO,
             SummonPetCsReq::set_EBAAFDHEPLO,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "summoned_pet_id",
+            SummonPetCsReq::has_summoned_pet_id,
+            SummonPetCsReq::summoned_pet_id,
+            SummonPetCsReq::set_summoned_pet_id,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LLGIIPALELD",
+            |m: &SummonPetCsReq| { &m.LLGIIPALELD },
+            |m: &mut SummonPetCsReq| { &mut m.LLGIIPALELD },
         ));
         oneofs.push(summon_pet_cs_req::HGEOKHHJAIE::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SummonPetCsReq>(
@@ -137,14 +137,14 @@ impl ::protobuf::Message for SummonPetCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                40 => {
+                    self.HGEOKHHJAIE = ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::EBAAFDHEPLO(is.read_uint64()?));
+                },
+                104 => {
+                    self.HGEOKHHJAIE = ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::SummonedPetId(is.read_uint32()?));
+                },
                 112 => {
                     self.LLGIIPALELD = is.read_enum_or_unknown()?;
-                },
-                16 => {
-                    self.HGEOKHHJAIE = ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::ODNGMIJLKKA(is.read_uint32()?));
-                },
-                24 => {
-                    self.HGEOKHHJAIE = ::std::option::Option::Some(summon_pet_cs_req::HGEOKHHJAIE::EBAAFDHEPLO(is.read_uint64()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -163,11 +163,11 @@ impl ::protobuf::Message for SummonPetCsReq {
         }
         if let ::std::option::Option::Some(ref v) = self.HGEOKHHJAIE {
             match v {
-                &summon_pet_cs_req::HGEOKHHJAIE::ODNGMIJLKKA(v) => {
-                    my_size += ::protobuf::rt::uint32_size(2, v);
-                },
                 &summon_pet_cs_req::HGEOKHHJAIE::EBAAFDHEPLO(v) => {
-                    my_size += ::protobuf::rt::uint64_size(3, v);
+                    my_size += ::protobuf::rt::uint64_size(5, v);
+                },
+                &summon_pet_cs_req::HGEOKHHJAIE::SummonedPetId(v) => {
+                    my_size += ::protobuf::rt::uint32_size(13, v);
                 },
             };
         }
@@ -182,11 +182,11 @@ impl ::protobuf::Message for SummonPetCsReq {
         }
         if let ::std::option::Option::Some(ref v) = self.HGEOKHHJAIE {
             match v {
-                &summon_pet_cs_req::HGEOKHHJAIE::ODNGMIJLKKA(v) => {
-                    os.write_uint32(2, v)?;
-                },
                 &summon_pet_cs_req::HGEOKHHJAIE::EBAAFDHEPLO(v) => {
-                    os.write_uint64(3, v)?;
+                    os.write_uint64(5, v)?;
+                },
+                &summon_pet_cs_req::HGEOKHHJAIE::SummonedPetId(v) => {
+                    os.write_uint32(13, v)?;
                 },
             };
         }
@@ -207,9 +207,9 @@ impl ::protobuf::Message for SummonPetCsReq {
     }
 
     fn clear(&mut self) {
+        self.HGEOKHHJAIE = ::std::option::Option::None;
+        self.HGEOKHHJAIE = ::std::option::Option::None;
         self.LLGIIPALELD = ::protobuf::EnumOrUnknown::new(super::EOGNOEJHAGN::EOGNOEJHAGN::EOGNOEJHAGN_NLCDGIPGFDJ);
-        self.HGEOKHHJAIE = ::std::option::Option::None;
-        self.HGEOKHHJAIE = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
@@ -247,10 +247,10 @@ pub mod summon_pet_cs_req {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:SummonPetCsReq.HGEOKHHJAIE)
     pub enum HGEOKHHJAIE {
-        // @@protoc_insertion_point(oneof_field:SummonPetCsReq.ODNGMIJLKKA)
-        ODNGMIJLKKA(u32),
         // @@protoc_insertion_point(oneof_field:SummonPetCsReq.EBAAFDHEPLO)
         EBAAFDHEPLO(u64),
+        // @@protoc_insertion_point(oneof_field:SummonPetCsReq.summoned_pet_id)
+        SummonedPetId(u32),
     }
 
     impl ::protobuf::Oneof for HGEOKHHJAIE {
@@ -271,11 +271,11 @@ pub mod summon_pet_cs_req {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x14SummonPetCsReq.proto\x1a\x11EOGNOEJHAGN.proto\"\x97\x01\n\x0eSummo\
-    nPetCsReq\x12.\n\x0bLLGIIPALELD\x18\x0e\x20\x01(\x0e2\x0c.EOGNOEJHAGNR\
-    \x0bLLGIIPALELD\x12\"\n\x0bODNGMIJLKKA\x18\x02\x20\x01(\rH\0R\x0bODNGMIJ\
-    LKKA\x12\"\n\x0bEBAAFDHEPLO\x18\x03\x20\x01(\x04H\0R\x0bEBAAFDHEPLOB\r\n\
-    \x0bHGEOKHHJAIEb\x06proto3\
+    \n\x14SummonPetCsReq.proto\x1a\x11EOGNOEJHAGN.proto\"\x9d\x01\n\x0eSummo\
+    nPetCsReq\x12\"\n\x0bEBAAFDHEPLO\x18\x05\x20\x01(\x04H\0R\x0bEBAAFDHEPLO\
+    \x12(\n\x0fsummoned_pet_id\x18\r\x20\x01(\rH\0R\rsummonedPetId\x12.\n\
+    \x0bLLGIIPALELD\x18\x0e\x20\x01(\x0e2\x0c.EOGNOEJHAGNR\x0bLLGIIPALELDB\r\
+    \n\x0bHGEOKHHJAIEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -79,10 +79,10 @@ impl ::protobuf::Message for KVP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
+                32 => {
                     self.value = is.read_uint32()?;
                 },
-                88 => {
+                80 => {
                     self.key = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for KVP {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.value != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.value);
+            my_size += ::protobuf::rt::uint32_size(4, self.value);
         }
         if self.key != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.key);
+            my_size += ::protobuf::rt::uint32_size(10, self.key);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for KVP {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.value != 0 {
-            os.write_uint32(7, self.value)?;
+            os.write_uint32(4, self.value)?;
         }
         if self.key != 0 {
-            os.write_uint32(11, self.key)?;
+            os.write_uint32(10, self.key)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,8 +165,8 @@ impl ::protobuf::reflect::ProtobufValue for KVP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\tKVP.proto\"-\n\x03KVP\x12\x14\n\x05value\x18\x07\x20\x01(\rR\x05valu\
-    e\x12\x10\n\x03key\x18\x0b\x20\x01(\rR\x03keyb\x06proto3\
+    \n\tKVP.proto\"-\n\x03KVP\x12\x14\n\x05value\x18\x04\x20\x01(\rR\x05valu\
+    e\x12\x10\n\x03key\x18\n\x20\x01(\rR\x03keyb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

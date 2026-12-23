@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ABNBDDCDBCA {
     // message fields
-    // @@protoc_insertion_point(field:ABNBDDCDBCA.dice_slot_id)
-    pub dice_slot_id: u32,
+    // @@protoc_insertion_point(field:ABNBDDCDBCA.slot_id)
+    pub slot_id: u32,
     // message oneof groups
     pub OIFBOHDMKNI: ::std::option::Option<abnbddcdbca::OIFBOHDMKNI>,
     // special fields
@@ -102,9 +102,9 @@ impl ABNBDDCDBCA {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "dice_slot_id",
-            |m: &ABNBDDCDBCA| { &m.dice_slot_id },
-            |m: &mut ABNBDDCDBCA| { &mut m.dice_slot_id },
+            "slot_id",
+            |m: &ABNBDDCDBCA| { &m.slot_id },
+            |m: &mut ABNBDDCDBCA| { &mut m.slot_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "ODNGMIJLKKA",
@@ -138,7 +138,7 @@ impl ::protobuf::Message for ABNBDDCDBCA {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.dice_slot_id = is.read_uint32()?;
+                    self.slot_id = is.read_uint32()?;
                 },
                 800 => {
                     self.OIFBOHDMKNI = ::std::option::Option::Some(abnbddcdbca::OIFBOHDMKNI::ODNGMIJLKKA(is.read_uint32()?));
@@ -158,8 +158,8 @@ impl ::protobuf::Message for ABNBDDCDBCA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.dice_slot_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.dice_slot_id);
+        if self.slot_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.slot_id);
         }
         if let ::std::option::Option::Some(ref v) = self.OIFBOHDMKNI {
             match v {
@@ -177,8 +177,8 @@ impl ::protobuf::Message for ABNBDDCDBCA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.dice_slot_id != 0 {
-            os.write_uint32(1, self.dice_slot_id)?;
+        if self.slot_id != 0 {
+            os.write_uint32(1, self.slot_id)?;
         }
         if let ::std::option::Option::Some(ref v) = self.OIFBOHDMKNI {
             match v {
@@ -207,7 +207,7 @@ impl ::protobuf::Message for ABNBDDCDBCA {
     }
 
     fn clear(&mut self) {
-        self.dice_slot_id = 0;
+        self.slot_id = 0;
         self.OIFBOHDMKNI = ::std::option::Option::None;
         self.OIFBOHDMKNI = ::std::option::Option::None;
         self.special_fields.clear();
@@ -215,7 +215,7 @@ impl ::protobuf::Message for ABNBDDCDBCA {
 
     fn default_instance() -> &'static ABNBDDCDBCA {
         static instance: ABNBDDCDBCA = ABNBDDCDBCA {
-            dice_slot_id: 0,
+            slot_id: 0,
             OIFBOHDMKNI: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -271,10 +271,10 @@ pub mod abnbddcdbca {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ABNBDDCDBCA.proto\"\x86\x01\n\x0bABNBDDCDBCA\x12\x20\n\x0cdice_slo\
-    t_id\x18\x01\x20\x01(\rR\ndiceSlotId\x12\"\n\x0bODNGMIJLKKA\x18d\x20\x01\
-    (\rH\0R\x0bODNGMIJLKKA\x12\"\n\x0bEBAAFDHEPLO\x18e\x20\x01(\x04H\0R\x0bE\
-    BAAFDHEPLOB\r\n\x0bOIFBOHDMKNIb\x06proto3\
+    \n\x11ABNBDDCDBCA.proto\"}\n\x0bABNBDDCDBCA\x12\x17\n\x07slot_id\x18\x01\
+    \x20\x01(\rR\x06slotId\x12\"\n\x0bODNGMIJLKKA\x18d\x20\x01(\rH\0R\x0bODN\
+    GMIJLKKA\x12\"\n\x0bEBAAFDHEPLO\x18e\x20\x01(\x04H\0R\x0bEBAAFDHEPLOB\r\
+    \n\x0bOIFBOHDMKNIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

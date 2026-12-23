@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LEGNLMENMJK {
     // message fields
-    // @@protoc_insertion_point(field:LEGNLMENMJK.unique_id)
-    pub unique_id: u32,
     // @@protoc_insertion_point(field:LEGNLMENMJK.card_id)
     pub card_id: u32,
+    // @@protoc_insertion_point(field:LEGNLMENMJK.unique_id)
+    pub unique_id: u32,
     // message oneof groups
     pub NPFEGGMNBOC: ::std::option::Option<legnlmenmjk::NPFEGGMNBOC>,
     // special fields
@@ -50,56 +50,7 @@ impl LEGNLMENMJK {
         ::std::default::Default::default()
     }
 
-    // .GKNOCNDPAJA BLLCMLBDLPC = 4;
-
-    pub fn BLLCMLBDLPC(&self) -> &super::GKNOCNDPAJA::GKNOCNDPAJA {
-        match self.NPFEGGMNBOC {
-            ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref v)) => v,
-            _ => <super::GKNOCNDPAJA::GKNOCNDPAJA as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_BLLCMLBDLPC(&mut self) {
-        self.NPFEGGMNBOC = ::std::option::Option::None;
-    }
-
-    pub fn has_BLLCMLBDLPC(&self) -> bool {
-        match self.NPFEGGMNBOC {
-            ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_BLLCMLBDLPC(&mut self, v: super::GKNOCNDPAJA::GKNOCNDPAJA) {
-        self.NPFEGGMNBOC = ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_BLLCMLBDLPC(&mut self) -> &mut super::GKNOCNDPAJA::GKNOCNDPAJA {
-        if let ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(_)) = self.NPFEGGMNBOC {
-        } else {
-            self.NPFEGGMNBOC = ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(super::GKNOCNDPAJA::GKNOCNDPAJA::new()));
-        }
-        match self.NPFEGGMNBOC {
-            ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_BLLCMLBDLPC(&mut self) -> super::GKNOCNDPAJA::GKNOCNDPAJA {
-        if self.has_BLLCMLBDLPC() {
-            match self.NPFEGGMNBOC.take() {
-                ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::GKNOCNDPAJA::GKNOCNDPAJA::new()
-        }
-    }
-
-    // .LDNFIICMCHA MLIGAFABJDP = 5;
+    // .LDNFIICMCHA MLIGAFABJDP = 11;
 
     pub fn MLIGAFABJDP(&self) -> &super::LDNFIICMCHA::LDNFIICMCHA {
         match self.NPFEGGMNBOC {
@@ -148,25 +99,67 @@ impl LEGNLMENMJK {
         }
     }
 
+    // .GKNOCNDPAJA BLLCMLBDLPC = 12;
+
+    pub fn BLLCMLBDLPC(&self) -> &super::GKNOCNDPAJA::GKNOCNDPAJA {
+        match self.NPFEGGMNBOC {
+            ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref v)) => v,
+            _ => <super::GKNOCNDPAJA::GKNOCNDPAJA as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_BLLCMLBDLPC(&mut self) {
+        self.NPFEGGMNBOC = ::std::option::Option::None;
+    }
+
+    pub fn has_BLLCMLBDLPC(&self) -> bool {
+        match self.NPFEGGMNBOC {
+            ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_BLLCMLBDLPC(&mut self, v: super::GKNOCNDPAJA::GKNOCNDPAJA) {
+        self.NPFEGGMNBOC = ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_BLLCMLBDLPC(&mut self) -> &mut super::GKNOCNDPAJA::GKNOCNDPAJA {
+        if let ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(_)) = self.NPFEGGMNBOC {
+        } else {
+            self.NPFEGGMNBOC = ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(super::GKNOCNDPAJA::GKNOCNDPAJA::new()));
+        }
+        match self.NPFEGGMNBOC {
+            ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_BLLCMLBDLPC(&mut self) -> super::GKNOCNDPAJA::GKNOCNDPAJA {
+        if self.has_BLLCMLBDLPC() {
+            match self.NPFEGGMNBOC.take() {
+                ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::GKNOCNDPAJA::GKNOCNDPAJA::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unique_id",
-            |m: &LEGNLMENMJK| { &m.unique_id },
-            |m: &mut LEGNLMENMJK| { &mut m.unique_id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "card_id",
             |m: &LEGNLMENMJK| { &m.card_id },
             |m: &mut LEGNLMENMJK| { &mut m.card_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GKNOCNDPAJA::GKNOCNDPAJA>(
-            "BLLCMLBDLPC",
-            LEGNLMENMJK::has_BLLCMLBDLPC,
-            LEGNLMENMJK::BLLCMLBDLPC,
-            LEGNLMENMJK::mut_BLLCMLBDLPC,
-            LEGNLMENMJK::set_BLLCMLBDLPC,
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "unique_id",
+            |m: &LEGNLMENMJK| { &m.unique_id },
+            |m: &mut LEGNLMENMJK| { &mut m.unique_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LDNFIICMCHA::LDNFIICMCHA>(
             "MLIGAFABJDP",
@@ -174,6 +167,13 @@ impl LEGNLMENMJK {
             LEGNLMENMJK::MLIGAFABJDP,
             LEGNLMENMJK::mut_MLIGAFABJDP,
             LEGNLMENMJK::set_MLIGAFABJDP,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GKNOCNDPAJA::GKNOCNDPAJA>(
+            "BLLCMLBDLPC",
+            LEGNLMENMJK::has_BLLCMLBDLPC,
+            LEGNLMENMJK::BLLCMLBDLPC,
+            LEGNLMENMJK::mut_BLLCMLBDLPC,
+            LEGNLMENMJK::set_BLLCMLBDLPC,
         ));
         oneofs.push(legnlmenmjk::NPFEGGMNBOC::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LEGNLMENMJK>(
@@ -195,16 +195,16 @@ impl ::protobuf::Message for LEGNLMENMJK {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.unique_id = is.read_uint32()?;
-                },
-                16 => {
                     self.card_id = is.read_uint32()?;
                 },
-                34 => {
-                    self.NPFEGGMNBOC = ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(is.read_message()?));
+                64 => {
+                    self.unique_id = is.read_uint32()?;
                 },
-                42 => {
+                90 => {
                     self.NPFEGGMNBOC = ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::MLIGAFABJDP(is.read_message()?));
+                },
+                98 => {
+                    self.NPFEGGMNBOC = ::std::option::Option::Some(legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -218,19 +218,19 @@ impl ::protobuf::Message for LEGNLMENMJK {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.unique_id);
-        }
         if self.card_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.card_id);
+            my_size += ::protobuf::rt::uint32_size(1, self.card_id);
+        }
+        if self.unique_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.unique_id);
         }
         if let ::std::option::Option::Some(ref v) = self.NPFEGGMNBOC {
             match v {
-                &legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref v) => {
+                &legnlmenmjk::NPFEGGMNBOC::MLIGAFABJDP(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &legnlmenmjk::NPFEGGMNBOC::MLIGAFABJDP(ref v) => {
+                &legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -242,19 +242,19 @@ impl ::protobuf::Message for LEGNLMENMJK {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.unique_id != 0 {
-            os.write_uint32(1, self.unique_id)?;
-        }
         if self.card_id != 0 {
-            os.write_uint32(2, self.card_id)?;
+            os.write_uint32(1, self.card_id)?;
+        }
+        if self.unique_id != 0 {
+            os.write_uint32(8, self.unique_id)?;
         }
         if let ::std::option::Option::Some(ref v) = self.NPFEGGMNBOC {
             match v {
-                &legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-                },
                 &legnlmenmjk::NPFEGGMNBOC::MLIGAFABJDP(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+                },
+                &legnlmenmjk::NPFEGGMNBOC::BLLCMLBDLPC(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
                 },
             };
         }
@@ -275,8 +275,8 @@ impl ::protobuf::Message for LEGNLMENMJK {
     }
 
     fn clear(&mut self) {
-        self.unique_id = 0;
         self.card_id = 0;
+        self.unique_id = 0;
         self.NPFEGGMNBOC = ::std::option::Option::None;
         self.NPFEGGMNBOC = ::std::option::Option::None;
         self.special_fields.clear();
@@ -284,8 +284,8 @@ impl ::protobuf::Message for LEGNLMENMJK {
 
     fn default_instance() -> &'static LEGNLMENMJK {
         static instance: LEGNLMENMJK = LEGNLMENMJK {
-            unique_id: 0,
             card_id: 0,
+            unique_id: 0,
             NPFEGGMNBOC: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -317,10 +317,10 @@ pub mod legnlmenmjk {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:LEGNLMENMJK.NPFEGGMNBOC)
     pub enum NPFEGGMNBOC {
-        // @@protoc_insertion_point(oneof_field:LEGNLMENMJK.BLLCMLBDLPC)
-        BLLCMLBDLPC(super::super::GKNOCNDPAJA::GKNOCNDPAJA),
         // @@protoc_insertion_point(oneof_field:LEGNLMENMJK.MLIGAFABJDP)
         MLIGAFABJDP(super::super::LDNFIICMCHA::LDNFIICMCHA),
+        // @@protoc_insertion_point(oneof_field:LEGNLMENMJK.BLLCMLBDLPC)
+        BLLCMLBDLPC(super::super::GKNOCNDPAJA::GKNOCNDPAJA),
     }
 
     impl ::protobuf::Oneof for NPFEGGMNBOC {
@@ -342,11 +342,11 @@ pub mod legnlmenmjk {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LEGNLMENMJK.proto\x1a\x11GKNOCNDPAJA.proto\x1a\x11LDNFIICMCHA.prot\
-    o\"\xb6\x01\n\x0bLEGNLMENMJK\x12\x1b\n\tunique_id\x18\x01\x20\x01(\rR\
-    \x08uniqueId\x12\x17\n\x07card_id\x18\x02\x20\x01(\rR\x06cardId\x120\n\
-    \x0bBLLCMLBDLPC\x18\x04\x20\x01(\x0b2\x0c.GKNOCNDPAJAH\0R\x0bBLLCMLBDLPC\
-    \x120\n\x0bMLIGAFABJDP\x18\x05\x20\x01(\x0b2\x0c.LDNFIICMCHAH\0R\x0bMLIG\
-    AFABJDPB\r\n\x0bNPFEGGMNBOCb\x06proto3\
+    o\"\xb6\x01\n\x0bLEGNLMENMJK\x12\x17\n\x07card_id\x18\x01\x20\x01(\rR\
+    \x06cardId\x12\x1b\n\tunique_id\x18\x08\x20\x01(\rR\x08uniqueId\x120\n\
+    \x0bMLIGAFABJDP\x18\x0b\x20\x01(\x0b2\x0c.LDNFIICMCHAH\0R\x0bMLIGAFABJDP\
+    \x120\n\x0bBLLCMLBDLPC\x18\x0c\x20\x01(\x0b2\x0c.GKNOCNDPAJAH\0R\x0bBLLC\
+    MLBDLPCB\r\n\x0bNPFEGGMNBOCb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

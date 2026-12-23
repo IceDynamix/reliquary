@@ -30,10 +30,10 @@ pub struct TakeOfferingRewardScRsp {
     // message fields
     // @@protoc_insertion_point(field:TakeOfferingRewardScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:TakeOfferingRewardScRsp.reward)
-    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:TakeOfferingRewardScRsp.offering_info)
     pub offering_info: ::protobuf::MessageField<super::OfferingInfo::OfferingInfo>,
+    // @@protoc_insertion_point(field:TakeOfferingRewardScRsp.reward)
+    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // special fields
     // @@protoc_insertion_point(special_field:TakeOfferingRewardScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,15 +58,15 @@ impl TakeOfferingRewardScRsp {
             |m: &TakeOfferingRewardScRsp| { &m.retcode },
             |m: &mut TakeOfferingRewardScRsp| { &mut m.retcode },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
-            "reward",
-            |m: &TakeOfferingRewardScRsp| { &m.reward },
-            |m: &mut TakeOfferingRewardScRsp| { &mut m.reward },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OfferingInfo::OfferingInfo>(
             "offering_info",
             |m: &TakeOfferingRewardScRsp| { &m.offering_info },
             |m: &mut TakeOfferingRewardScRsp| { &mut m.offering_info },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
+            "reward",
+            |m: &TakeOfferingRewardScRsp| { &m.reward },
+            |m: &mut TakeOfferingRewardScRsp| { &mut m.reward },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TakeOfferingRewardScRsp>(
             "TakeOfferingRewardScRsp",
@@ -89,11 +89,11 @@ impl ::protobuf::Message for TakeOfferingRewardScRsp {
                 48 => {
                     self.retcode = is.read_uint32()?;
                 },
-                82 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                98 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.offering_info)?;
                 },
                 122 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.offering_info)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,11 +110,11 @@ impl ::protobuf::Message for TakeOfferingRewardScRsp {
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
-        if let Some(v) = self.reward.as_ref() {
+        if let Some(v) = self.offering_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.offering_info.as_ref() {
+        if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -127,10 +127,10 @@ impl ::protobuf::Message for TakeOfferingRewardScRsp {
         if self.retcode != 0 {
             os.write_uint32(6, self.retcode)?;
         }
-        if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
-        }
         if let Some(v) = self.offering_info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        }
+        if let Some(v) = self.reward.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
@@ -151,16 +151,16 @@ impl ::protobuf::Message for TakeOfferingRewardScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
-        self.reward.clear();
         self.offering_info.clear();
+        self.reward.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TakeOfferingRewardScRsp {
         static instance: TakeOfferingRewardScRsp = TakeOfferingRewardScRsp {
             retcode: 0,
-            reward: ::protobuf::MessageField::none(),
             offering_info: ::protobuf::MessageField::none(),
+            reward: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -187,9 +187,9 @@ impl ::protobuf::reflect::ProtobufValue for TakeOfferingRewardScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dTakeOfferingRewardScRsp.proto\x1a\x0eItemList.proto\x1a\x12Offerin\
     gInfo.proto\"\x8a\x01\n\x17TakeOfferingRewardScRsp\x12\x18\n\x07retcode\
-    \x18\x06\x20\x01(\rR\x07retcode\x12!\n\x06reward\x18\n\x20\x01(\x0b2\t.I\
-    temListR\x06reward\x122\n\roffering_info\x18\x0f\x20\x01(\x0b2\r.Offerin\
-    gInfoR\x0cofferingInfob\x06proto3\
+    \x18\x06\x20\x01(\rR\x07retcode\x122\n\roffering_info\x18\x0c\x20\x01(\
+    \x0b2\r.OfferingInfoR\x0cofferingInfo\x12!\n\x06reward\x18\x0f\x20\x01(\
+    \x0b2\t.ItemListR\x06rewardb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

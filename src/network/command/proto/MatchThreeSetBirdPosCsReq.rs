@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MatchThreeSetBirdPosCsReq {
     // message fields
+    // @@protoc_insertion_point(field:MatchThreeSetBirdPosCsReq.pos)
+    pub pos: u32,
     // @@protoc_insertion_point(field:MatchThreeSetBirdPosCsReq.HBONKLEOEEI)
     pub HBONKLEOEEI: u32,
-    // @@protoc_insertion_point(field:MatchThreeSetBirdPosCsReq.pos_index)
-    pub pos_index: u32,
     // special fields
     // @@protoc_insertion_point(special_field:MatchThreeSetBirdPosCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl MatchThreeSetBirdPosCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "pos",
+            |m: &MatchThreeSetBirdPosCsReq| { &m.pos },
+            |m: &mut MatchThreeSetBirdPosCsReq| { &mut m.pos },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HBONKLEOEEI",
             |m: &MatchThreeSetBirdPosCsReq| { &m.HBONKLEOEEI },
             |m: &mut MatchThreeSetBirdPosCsReq| { &mut m.HBONKLEOEEI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "pos_index",
-            |m: &MatchThreeSetBirdPosCsReq| { &m.pos_index },
-            |m: &mut MatchThreeSetBirdPosCsReq| { &mut m.pos_index },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MatchThreeSetBirdPosCsReq>(
             "MatchThreeSetBirdPosCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for MatchThreeSetBirdPosCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.HBONKLEOEEI = is.read_uint32()?;
+                16 => {
+                    self.pos = is.read_uint32()?;
                 },
-                72 => {
-                    self.pos_index = is.read_uint32()?;
+                112 => {
+                    self.HBONKLEOEEI = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for MatchThreeSetBirdPosCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.HBONKLEOEEI != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.HBONKLEOEEI);
+        if self.pos != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.pos);
         }
-        if self.pos_index != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.pos_index);
+        if self.HBONKLEOEEI != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.HBONKLEOEEI);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for MatchThreeSetBirdPosCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.HBONKLEOEEI != 0 {
-            os.write_uint32(3, self.HBONKLEOEEI)?;
+        if self.pos != 0 {
+            os.write_uint32(2, self.pos)?;
         }
-        if self.pos_index != 0 {
-            os.write_uint32(9, self.pos_index)?;
+        if self.HBONKLEOEEI != 0 {
+            os.write_uint32(14, self.HBONKLEOEEI)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for MatchThreeSetBirdPosCsReq {
     }
 
     fn clear(&mut self) {
+        self.pos = 0;
         self.HBONKLEOEEI = 0;
-        self.pos_index = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MatchThreeSetBirdPosCsReq {
         static instance: MatchThreeSetBirdPosCsReq = MatchThreeSetBirdPosCsReq {
+            pos: 0,
             HBONKLEOEEI: 0,
-            pos_index: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for MatchThreeSetBirdPosCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1fMatchThreeSetBirdPosCsReq.proto\"Z\n\x19MatchThreeSetBirdPosCsReq\
-    \x12\x20\n\x0bHBONKLEOEEI\x18\x03\x20\x01(\rR\x0bHBONKLEOEEI\x12\x1b\n\t\
-    pos_index\x18\t\x20\x01(\rR\x08posIndexb\x06proto3\
+    \n\x1fMatchThreeSetBirdPosCsReq.proto\"O\n\x19MatchThreeSetBirdPosCsReq\
+    \x12\x10\n\x03pos\x18\x02\x20\x01(\rR\x03pos\x12\x20\n\x0bHBONKLEOEEI\
+    \x18\x0e\x20\x01(\rR\x0bHBONKLEOEEIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

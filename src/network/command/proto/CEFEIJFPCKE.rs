@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct CEFEIJFPCKE {
     // message fields
-    // @@protoc_insertion_point(field:CEFEIJFPCKE.switch_list)
-    pub switch_list: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:CEFEIJFPCKE.MNLAMKJIAOC)
     pub MNLAMKJIAOC: u32,
+    // @@protoc_insertion_point(field:CEFEIJFPCKE.switch_list)
+    pub switch_list: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:CEFEIJFPCKE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl CEFEIJFPCKE {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "switch_list",
-            |m: &CEFEIJFPCKE| { &m.switch_list },
-            |m: &mut CEFEIJFPCKE| { &mut m.switch_list },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MNLAMKJIAOC",
             |m: &CEFEIJFPCKE| { &m.MNLAMKJIAOC },
             |m: &mut CEFEIJFPCKE| { &mut m.MNLAMKJIAOC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "switch_list",
+            |m: &CEFEIJFPCKE| { &m.switch_list },
+            |m: &mut CEFEIJFPCKE| { &mut m.switch_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CEFEIJFPCKE>(
             "CEFEIJFPCKE",
@@ -79,14 +79,14 @@ impl ::protobuf::Message for CEFEIJFPCKE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                90 => {
+                40 => {
+                    self.MNLAMKJIAOC = is.read_uint32()?;
+                },
+                66 => {
                     is.read_repeated_packed_uint32_into(&mut self.switch_list)?;
                 },
-                88 => {
+                64 => {
                     self.switch_list.push(is.read_uint32()?);
-                },
-                96 => {
-                    self.MNLAMKJIAOC = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -100,20 +100,20 @@ impl ::protobuf::Message for CEFEIJFPCKE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.switch_list);
         if self.MNLAMKJIAOC != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.MNLAMKJIAOC);
+            my_size += ::protobuf::rt::uint32_size(5, self.MNLAMKJIAOC);
         }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.switch_list);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(11, &self.switch_list)?;
         if self.MNLAMKJIAOC != 0 {
-            os.write_uint32(12, self.MNLAMKJIAOC)?;
+            os.write_uint32(5, self.MNLAMKJIAOC)?;
         }
+        os.write_repeated_packed_uint32(8, &self.switch_list)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -131,15 +131,15 @@ impl ::protobuf::Message for CEFEIJFPCKE {
     }
 
     fn clear(&mut self) {
-        self.switch_list.clear();
         self.MNLAMKJIAOC = 0;
+        self.switch_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CEFEIJFPCKE {
         static instance: CEFEIJFPCKE = CEFEIJFPCKE {
-            switch_list: ::std::vec::Vec::new(),
             MNLAMKJIAOC: 0,
+            switch_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -164,9 +164,9 @@ impl ::protobuf::reflect::ProtobufValue for CEFEIJFPCKE {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CEFEIJFPCKE.proto\"P\n\x0bCEFEIJFPCKE\x12\x1f\n\x0bswitch_list\x18\
-    \x0b\x20\x03(\rR\nswitchList\x12\x20\n\x0bMNLAMKJIAOC\x18\x0c\x20\x01(\r\
-    R\x0bMNLAMKJIAOCb\x06proto3\
+    \n\x11CEFEIJFPCKE.proto\"P\n\x0bCEFEIJFPCKE\x12\x20\n\x0bMNLAMKJIAOC\x18\
+    \x05\x20\x01(\rR\x0bMNLAMKJIAOC\x12\x1f\n\x0bswitch_list\x18\x08\x20\x03\
+    (\rR\nswitchListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

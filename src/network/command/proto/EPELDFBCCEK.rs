@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EPELDFBCCEK {
     // message fields
-    // @@protoc_insertion_point(field:EPELDFBCCEK.NALMBOOCCIN)
-    pub NALMBOOCCIN: u32,
+    // @@protoc_insertion_point(field:EPELDFBCCEK.priority)
+    pub priority: u32,
     // @@protoc_insertion_point(field:EPELDFBCCEK.BGFFICLCKHE)
     pub BGFFICLCKHE: u32,
     // special fields
@@ -52,9 +52,9 @@ impl EPELDFBCCEK {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NALMBOOCCIN",
-            |m: &EPELDFBCCEK| { &m.NALMBOOCCIN },
-            |m: &mut EPELDFBCCEK| { &mut m.NALMBOOCCIN },
+            "priority",
+            |m: &EPELDFBCCEK| { &m.priority },
+            |m: &mut EPELDFBCCEK| { &mut m.priority },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BGFFICLCKHE",
@@ -79,10 +79,10 @@ impl ::protobuf::Message for EPELDFBCCEK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.NALMBOOCCIN = is.read_uint32()?;
+                56 => {
+                    self.priority = is.read_uint32()?;
                 },
-                32 => {
+                104 => {
                     self.BGFFICLCKHE = is.read_uint32()?;
                 },
                 tag => {
@@ -97,11 +97,11 @@ impl ::protobuf::Message for EPELDFBCCEK {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.NALMBOOCCIN != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.NALMBOOCCIN);
+        if self.priority != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.priority);
         }
         if self.BGFFICLCKHE != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.BGFFICLCKHE);
+            my_size += ::protobuf::rt::uint32_size(13, self.BGFFICLCKHE);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for EPELDFBCCEK {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.NALMBOOCCIN != 0 {
-            os.write_uint32(1, self.NALMBOOCCIN)?;
+        if self.priority != 0 {
+            os.write_uint32(7, self.priority)?;
         }
         if self.BGFFICLCKHE != 0 {
-            os.write_uint32(4, self.BGFFICLCKHE)?;
+            os.write_uint32(13, self.BGFFICLCKHE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,14 +132,14 @@ impl ::protobuf::Message for EPELDFBCCEK {
     }
 
     fn clear(&mut self) {
-        self.NALMBOOCCIN = 0;
+        self.priority = 0;
         self.BGFFICLCKHE = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EPELDFBCCEK {
         static instance: EPELDFBCCEK = EPELDFBCCEK {
-            NALMBOOCCIN: 0,
+            priority: 0,
             BGFFICLCKHE: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for EPELDFBCCEK {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11EPELDFBCCEK.proto\"Q\n\x0bEPELDFBCCEK\x12\x20\n\x0bNALMBOOCCIN\x18\
-    \x01\x20\x01(\rR\x0bNALMBOOCCIN\x12\x20\n\x0bBGFFICLCKHE\x18\x04\x20\x01\
-    (\rR\x0bBGFFICLCKHEb\x06proto3\
+    \n\x11EPELDFBCCEK.proto\"K\n\x0bEPELDFBCCEK\x12\x1a\n\x08priority\x18\
+    \x07\x20\x01(\rR\x08priority\x12\x20\n\x0bBGFFICLCKHE\x18\r\x20\x01(\rR\
+    \x0bBGFFICLCKHEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

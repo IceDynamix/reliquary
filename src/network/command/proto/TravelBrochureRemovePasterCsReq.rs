@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TravelBrochureRemovePasterCsReq {
     // message fields
+    // @@protoc_insertion_point(field:TravelBrochureRemovePasterCsReq.ONIAFLNBNPN)
+    pub ONIAFLNBNPN: u64,
     // @@protoc_insertion_point(field:TravelBrochureRemovePasterCsReq.item_id)
     pub item_id: u32,
-    // @@protoc_insertion_point(field:TravelBrochureRemovePasterCsReq.unique_id)
-    pub unique_id: u64,
     // @@protoc_insertion_point(field:TravelBrochureRemovePasterCsReq.DCIJEFMACME)
     pub DCIJEFMACME: u32,
     // special fields
@@ -54,14 +54,14 @@ impl TravelBrochureRemovePasterCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ONIAFLNBNPN",
+            |m: &TravelBrochureRemovePasterCsReq| { &m.ONIAFLNBNPN },
+            |m: &mut TravelBrochureRemovePasterCsReq| { &mut m.ONIAFLNBNPN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "item_id",
             |m: &TravelBrochureRemovePasterCsReq| { &m.item_id },
             |m: &mut TravelBrochureRemovePasterCsReq| { &mut m.item_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unique_id",
-            |m: &TravelBrochureRemovePasterCsReq| { &m.unique_id },
-            |m: &mut TravelBrochureRemovePasterCsReq| { &mut m.unique_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DCIJEFMACME",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for TravelBrochureRemovePasterCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                72 => {
+                    self.ONIAFLNBNPN = is.read_uint64()?;
+                },
+                88 => {
                     self.item_id = is.read_uint32()?;
                 },
-                96 => {
-                    self.unique_id = is.read_uint64()?;
-                },
-                112 => {
+                104 => {
                     self.DCIJEFMACME = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for TravelBrochureRemovePasterCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.item_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.item_id);
+        if self.ONIAFLNBNPN != 0 {
+            my_size += ::protobuf::rt::uint64_size(9, self.ONIAFLNBNPN);
         }
-        if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint64_size(12, self.unique_id);
+        if self.item_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.item_id);
         }
         if self.DCIJEFMACME != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.DCIJEFMACME);
+            my_size += ::protobuf::rt::uint32_size(13, self.DCIJEFMACME);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for TravelBrochureRemovePasterCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.item_id != 0 {
-            os.write_uint32(4, self.item_id)?;
+        if self.ONIAFLNBNPN != 0 {
+            os.write_uint64(9, self.ONIAFLNBNPN)?;
         }
-        if self.unique_id != 0 {
-            os.write_uint64(12, self.unique_id)?;
+        if self.item_id != 0 {
+            os.write_uint32(11, self.item_id)?;
         }
         if self.DCIJEFMACME != 0 {
-            os.write_uint32(14, self.DCIJEFMACME)?;
+            os.write_uint32(13, self.DCIJEFMACME)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for TravelBrochureRemovePasterCsReq {
     }
 
     fn clear(&mut self) {
+        self.ONIAFLNBNPN = 0;
         self.item_id = 0;
-        self.unique_id = 0;
         self.DCIJEFMACME = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TravelBrochureRemovePasterCsReq {
         static instance: TravelBrochureRemovePasterCsReq = TravelBrochureRemovePasterCsReq {
+            ONIAFLNBNPN: 0,
             item_id: 0,
-            unique_id: 0,
             DCIJEFMACME: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for TravelBrochureRemovePasterCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n%TravelBrochureRemovePasterCsReq.proto\"y\n\x1fTravelBrochureRemovePas\
-    terCsReq\x12\x17\n\x07item_id\x18\x04\x20\x01(\rR\x06itemId\x12\x1b\n\tu\
-    nique_id\x18\x0c\x20\x01(\x04R\x08uniqueId\x12\x20\n\x0bDCIJEFMACME\x18\
-    \x0e\x20\x01(\rR\x0bDCIJEFMACMEb\x06proto3\
+    \n%TravelBrochureRemovePasterCsReq.proto\"~\n\x1fTravelBrochureRemovePas\
+    terCsReq\x12\x20\n\x0bONIAFLNBNPN\x18\t\x20\x01(\x04R\x0bONIAFLNBNPN\x12\
+    \x17\n\x07item_id\x18\x0b\x20\x01(\rR\x06itemId\x12\x20\n\x0bDCIJEFMACME\
+    \x18\r\x20\x01(\rR\x0bDCIJEFMACMEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

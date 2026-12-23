@@ -30,10 +30,10 @@ pub struct CABIEDFJFBI {
     // message fields
     // @@protoc_insertion_point(field:CABIEDFJFBI.rank)
     pub rank: u32,
-    // @@protoc_insertion_point(field:CABIEDFJFBI.GMCCILGOMLI)
-    pub GMCCILGOMLI: ::protobuf::EnumOrUnknown<super::EJLGEOKIJKH::EJLGEOKIJKH>,
     // @@protoc_insertion_point(field:CABIEDFJFBI.FDKPCNBCGEG)
     pub FDKPCNBCGEG: u32,
+    // @@protoc_insertion_point(field:CABIEDFJFBI.GMCCILGOMLI)
+    pub GMCCILGOMLI: ::protobuf::EnumOrUnknown<super::EJLGEOKIJKH::EJLGEOKIJKH>,
     // @@protoc_insertion_point(field:CABIEDFJFBI.PMGEPADBKKK)
     pub PMGEPADBKKK: bool,
     // special fields
@@ -61,14 +61,14 @@ impl CABIEDFJFBI {
             |m: &mut CABIEDFJFBI| { &mut m.rank },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GMCCILGOMLI",
-            |m: &CABIEDFJFBI| { &m.GMCCILGOMLI },
-            |m: &mut CABIEDFJFBI| { &mut m.GMCCILGOMLI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FDKPCNBCGEG",
             |m: &CABIEDFJFBI| { &m.FDKPCNBCGEG },
             |m: &mut CABIEDFJFBI| { &mut m.FDKPCNBCGEG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GMCCILGOMLI",
+            |m: &CABIEDFJFBI| { &m.GMCCILGOMLI },
+            |m: &mut CABIEDFJFBI| { &mut m.GMCCILGOMLI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PMGEPADBKKK",
@@ -93,14 +93,14 @@ impl ::protobuf::Message for CABIEDFJFBI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                8 => {
                     self.rank = is.read_uint32()?;
                 },
-                40 => {
-                    self.GMCCILGOMLI = is.read_enum_or_unknown()?;
-                },
-                64 => {
+                56 => {
                     self.FDKPCNBCGEG = is.read_uint32()?;
+                },
+                104 => {
+                    self.GMCCILGOMLI = is.read_enum_or_unknown()?;
                 },
                 112 => {
                     self.PMGEPADBKKK = is.read_bool()?;
@@ -118,13 +118,13 @@ impl ::protobuf::Message for CABIEDFJFBI {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.rank != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.rank);
-        }
-        if self.GMCCILGOMLI != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
-            my_size += ::protobuf::rt::int32_size(5, self.GMCCILGOMLI.value());
+            my_size += ::protobuf::rt::uint32_size(1, self.rank);
         }
         if self.FDKPCNBCGEG != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.FDKPCNBCGEG);
+            my_size += ::protobuf::rt::uint32_size(7, self.FDKPCNBCGEG);
+        }
+        if self.GMCCILGOMLI != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
+            my_size += ::protobuf::rt::int32_size(13, self.GMCCILGOMLI.value());
         }
         if self.PMGEPADBKKK != false {
             my_size += 1 + 1;
@@ -136,13 +136,13 @@ impl ::protobuf::Message for CABIEDFJFBI {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.rank != 0 {
-            os.write_uint32(2, self.rank)?;
-        }
-        if self.GMCCILGOMLI != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
-            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.GMCCILGOMLI))?;
+            os.write_uint32(1, self.rank)?;
         }
         if self.FDKPCNBCGEG != 0 {
-            os.write_uint32(8, self.FDKPCNBCGEG)?;
+            os.write_uint32(7, self.FDKPCNBCGEG)?;
+        }
+        if self.GMCCILGOMLI != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.GMCCILGOMLI))?;
         }
         if self.PMGEPADBKKK != false {
             os.write_bool(14, self.PMGEPADBKKK)?;
@@ -165,8 +165,8 @@ impl ::protobuf::Message for CABIEDFJFBI {
 
     fn clear(&mut self) {
         self.rank = 0;
-        self.GMCCILGOMLI = ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL);
         self.FDKPCNBCGEG = 0;
+        self.GMCCILGOMLI = ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL);
         self.PMGEPADBKKK = false;
         self.special_fields.clear();
     }
@@ -174,8 +174,8 @@ impl ::protobuf::Message for CABIEDFJFBI {
     fn default_instance() -> &'static CABIEDFJFBI {
         static instance: CABIEDFJFBI = CABIEDFJFBI {
             rank: 0,
-            GMCCILGOMLI: ::protobuf::EnumOrUnknown::from_i32(0),
             FDKPCNBCGEG: 0,
+            GMCCILGOMLI: ::protobuf::EnumOrUnknown::from_i32(0),
             PMGEPADBKKK: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -202,9 +202,9 @@ impl ::protobuf::reflect::ProtobufValue for CABIEDFJFBI {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CABIEDFJFBI.proto\x1a\x11EJLGEOKIJKH.proto\"\x95\x01\n\x0bCABIEDFJ\
-    FBI\x12\x12\n\x04rank\x18\x02\x20\x01(\rR\x04rank\x12.\n\x0bGMCCILGOMLI\
-    \x18\x05\x20\x01(\x0e2\x0c.EJLGEOKIJKHR\x0bGMCCILGOMLI\x12\x20\n\x0bFDKP\
-    CNBCGEG\x18\x08\x20\x01(\rR\x0bFDKPCNBCGEG\x12\x20\n\x0bPMGEPADBKKK\x18\
+    FBI\x12\x12\n\x04rank\x18\x01\x20\x01(\rR\x04rank\x12\x20\n\x0bFDKPCNBCG\
+    EG\x18\x07\x20\x01(\rR\x0bFDKPCNBCGEG\x12.\n\x0bGMCCILGOMLI\x18\r\x20\
+    \x01(\x0e2\x0c.EJLGEOKIJKHR\x0bGMCCILGOMLI\x12\x20\n\x0bPMGEPADBKKK\x18\
     \x0e\x20\x01(\x08R\x0bPMGEPADBKKKb\x06proto3\
 ";
 

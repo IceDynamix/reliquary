@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChallengeBossInfo {
     // message fields
-    // @@protoc_insertion_point(field:ChallengeBossInfo.challenge_avatar_equipment_map)
-    pub challenge_avatar_equipment_map: ::std::collections::HashMap<u32, super::ChallengeBossEquipmentInfo::ChallengeBossEquipmentInfo>,
-    // @@protoc_insertion_point(field:ChallengeBossInfo.second_node)
-    pub second_node: ::protobuf::MessageField<super::ChallengeBossSingleNodeInfo::ChallengeBossSingleNodeInfo>,
-    // @@protoc_insertion_point(field:ChallengeBossInfo.challenge_avatar_relic_map)
-    pub challenge_avatar_relic_map: ::std::collections::HashMap<u32, super::ChallengeBossAvatarRelicInfo::ChallengeBossAvatarRelicInfo>,
     // @@protoc_insertion_point(field:ChallengeBossInfo.unk1)
     pub unk1: bool,
     // @@protoc_insertion_point(field:ChallengeBossInfo.avatar_lineup_second)
-    pub avatar_lineup_second: ::std::vec::Vec<super::AvatarLineup::AvatarLineup>,
-    // @@protoc_insertion_point(field:ChallengeBossInfo.avatar_lineup_first)
-    pub avatar_lineup_first: ::std::vec::Vec<super::AvatarLineup::AvatarLineup>,
+    pub avatar_lineup_second: ::std::vec::Vec<super::AvatarIdentifier::AvatarIdentifier>,
     // @@protoc_insertion_point(field:ChallengeBossInfo.first_node)
     pub first_node: ::protobuf::MessageField<super::ChallengeBossSingleNodeInfo::ChallengeBossSingleNodeInfo>,
+    // @@protoc_insertion_point(field:ChallengeBossInfo.challenge_avatar_relic_map)
+    pub challenge_avatar_relic_map: ::std::collections::HashMap<u32, super::ChallengeBossAvatarRelicInfo::ChallengeBossAvatarRelicInfo>,
+    // @@protoc_insertion_point(field:ChallengeBossInfo.challenge_avatar_equipment_map)
+    pub challenge_avatar_equipment_map: ::std::collections::HashMap<u32, super::ChallengeBossEquipmentInfo::ChallengeBossEquipmentInfo>,
+    // @@protoc_insertion_point(field:ChallengeBossInfo.avatar_lineup_first)
+    pub avatar_lineup_first: ::std::vec::Vec<super::AvatarIdentifier::AvatarIdentifier>,
+    // @@protoc_insertion_point(field:ChallengeBossInfo.second_node)
+    pub second_node: ::protobuf::MessageField<super::ChallengeBossSingleNodeInfo::ChallengeBossSingleNodeInfo>,
     // special fields
     // @@protoc_insertion_point(special_field:ChallengeBossInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,21 +61,6 @@ impl ChallengeBossInfo {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "challenge_avatar_equipment_map",
-            |m: &ChallengeBossInfo| { &m.challenge_avatar_equipment_map },
-            |m: &mut ChallengeBossInfo| { &mut m.challenge_avatar_equipment_map },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ChallengeBossSingleNodeInfo::ChallengeBossSingleNodeInfo>(
-            "second_node",
-            |m: &ChallengeBossInfo| { &m.second_node },
-            |m: &mut ChallengeBossInfo| { &mut m.second_node },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "challenge_avatar_relic_map",
-            |m: &ChallengeBossInfo| { &m.challenge_avatar_relic_map },
-            |m: &mut ChallengeBossInfo| { &mut m.challenge_avatar_relic_map },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "unk1",
             |m: &ChallengeBossInfo| { &m.unk1 },
@@ -86,15 +71,30 @@ impl ChallengeBossInfo {
             |m: &ChallengeBossInfo| { &m.avatar_lineup_second },
             |m: &mut ChallengeBossInfo| { &mut m.avatar_lineup_second },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ChallengeBossSingleNodeInfo::ChallengeBossSingleNodeInfo>(
+            "first_node",
+            |m: &ChallengeBossInfo| { &m.first_node },
+            |m: &mut ChallengeBossInfo| { &mut m.first_node },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "challenge_avatar_relic_map",
+            |m: &ChallengeBossInfo| { &m.challenge_avatar_relic_map },
+            |m: &mut ChallengeBossInfo| { &mut m.challenge_avatar_relic_map },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "challenge_avatar_equipment_map",
+            |m: &ChallengeBossInfo| { &m.challenge_avatar_equipment_map },
+            |m: &mut ChallengeBossInfo| { &mut m.challenge_avatar_equipment_map },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "avatar_lineup_first",
             |m: &ChallengeBossInfo| { &m.avatar_lineup_first },
             |m: &mut ChallengeBossInfo| { &mut m.avatar_lineup_first },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ChallengeBossSingleNodeInfo::ChallengeBossSingleNodeInfo>(
-            "first_node",
-            |m: &ChallengeBossInfo| { &m.first_node },
-            |m: &mut ChallengeBossInfo| { &mut m.first_node },
+            "second_node",
+            |m: &ChallengeBossInfo| { &m.second_node },
+            |m: &mut ChallengeBossInfo| { &mut m.second_node },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChallengeBossInfo>(
             "ChallengeBossInfo",
@@ -114,25 +114,16 @@ impl ::protobuf::Message for ChallengeBossInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    let len = is.read_raw_varint32()?;
-                    let old_limit = is.push_limit(len as u64)?;
-                    let mut key = ::std::default::Default::default();
-                    let mut value = ::std::default::Default::default();
-                    while let Some(tag) = is.read_raw_tag_or_eof()? {
-                        match tag {
-                            8 => key = is.read_uint32()?,
-                            18 => value = is.read_message()?,
-                            _ => ::protobuf::rt::skip_field_for_tag(tag, is)?,
-                        };
-                    }
-                    is.pop_limit(old_limit);
-                    self.challenge_avatar_equipment_map.insert(key, value);
+                8 => {
+                    self.unk1 = is.read_bool()?;
                 },
-                50 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.second_node)?;
+                18 => {
+                    self.avatar_lineup_second.push(is.read_message()?);
                 },
                 58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.first_node)?;
+                },
+                74 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -147,17 +138,26 @@ impl ::protobuf::Message for ChallengeBossInfo {
                     is.pop_limit(old_limit);
                     self.challenge_avatar_relic_map.insert(key, value);
                 },
-                64 => {
-                    self.unk1 = is.read_bool()?;
-                },
-                74 => {
-                    self.avatar_lineup_second.push(is.read_message()?);
-                },
                 90 => {
+                    let len = is.read_raw_varint32()?;
+                    let old_limit = is.push_limit(len as u64)?;
+                    let mut key = ::std::default::Default::default();
+                    let mut value = ::std::default::Default::default();
+                    while let Some(tag) = is.read_raw_tag_or_eof()? {
+                        match tag {
+                            8 => key = is.read_uint32()?,
+                            18 => value = is.read_message()?,
+                            _ => ::protobuf::rt::skip_field_for_tag(tag, is)?,
+                        };
+                    }
+                    is.pop_limit(old_limit);
+                    self.challenge_avatar_equipment_map.insert(key, value);
+                },
+                98 => {
                     self.avatar_lineup_first.push(is.read_message()?);
                 },
-                122 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.first_node)?;
+                106 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.second_node)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -171,14 +171,14 @@ impl ::protobuf::Message for ChallengeBossInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for (k, v) in &self.challenge_avatar_equipment_map {
-            let mut entry_size = 0;
-            entry_size += ::protobuf::rt::uint32_size(1, *k);
-            let len = v.compute_size();
-            entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
+        if self.unk1 != false {
+            my_size += 1 + 1;
+        }
+        for value in &self.avatar_lineup_second {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.second_node.as_ref() {
+        if let Some(v) = self.first_node.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -189,18 +189,18 @@ impl ::protobuf::Message for ChallengeBossInfo {
             entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
-        if self.unk1 != false {
-            my_size += 1 + 1;
-        }
-        for value in &self.avatar_lineup_second {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        for (k, v) in &self.challenge_avatar_equipment_map {
+            let mut entry_size = 0;
+            entry_size += ::protobuf::rt::uint32_size(1, *k);
+            let len = v.compute_size();
+            entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
         for value in &self.avatar_lineup_first {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.first_node.as_ref() {
+        if let Some(v) = self.second_node.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -210,40 +210,40 @@ impl ::protobuf::Message for ChallengeBossInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for (k, v) in &self.challenge_avatar_equipment_map {
-            let mut entry_size = 0;
-            entry_size += ::protobuf::rt::uint32_size(1, *k);
-            let len = v.cached_size() as u64;
-            entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-            os.write_raw_varint32(18)?; // Tag.
-            os.write_raw_varint32(entry_size as u32)?;
-            os.write_uint32(1, *k)?;
+        if self.unk1 != false {
+            os.write_bool(1, self.unk1)?;
+        }
+        for v in &self.avatar_lineup_second {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
-        if let Some(v) = self.second_node.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+        if let Some(v) = self.first_node.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         for (k, v) in &self.challenge_avatar_relic_map {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             let len = v.cached_size() as u64;
             entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-            os.write_raw_varint32(58)?; // Tag.
+            os.write_raw_varint32(74)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_uint32(1, *k)?;
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
-        if self.unk1 != false {
-            os.write_bool(8, self.unk1)?;
-        }
-        for v in &self.avatar_lineup_second {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+        for (k, v) in &self.challenge_avatar_equipment_map {
+            let mut entry_size = 0;
+            entry_size += ::protobuf::rt::uint32_size(1, *k);
+            let len = v.cached_size() as u64;
+            entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+            os.write_raw_varint32(90)?; // Tag.
+            os.write_raw_varint32(entry_size as u32)?;
+            os.write_uint32(1, *k)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
         for v in &self.avatar_lineup_first {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         };
-        if let Some(v) = self.first_node.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        if let Some(v) = self.second_node.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -262,13 +262,13 @@ impl ::protobuf::Message for ChallengeBossInfo {
     }
 
     fn clear(&mut self) {
-        self.challenge_avatar_equipment_map.clear();
-        self.second_node.clear();
-        self.challenge_avatar_relic_map.clear();
         self.unk1 = false;
         self.avatar_lineup_second.clear();
-        self.avatar_lineup_first.clear();
         self.first_node.clear();
+        self.challenge_avatar_relic_map.clear();
+        self.challenge_avatar_equipment_map.clear();
+        self.avatar_lineup_first.clear();
+        self.second_node.clear();
         self.special_fields.clear();
     }
 
@@ -296,24 +296,24 @@ impl ::protobuf::reflect::ProtobufValue for ChallengeBossInfo {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x17ChallengeBossInfo.proto\x1a\x12AvatarLineup.proto\x1a\"ChallengeBo\
-    ssAvatarRelicInfo.proto\x1a\x20ChallengeBossEquipmentInfo.proto\x1a!Chal\
-    lengeBossSingleNodeInfo.proto\"\xe3\x05\n\x11ChallengeBossInfo\x12x\n\
-    \x1echallenge_avatar_equipment_map\x18\x02\x20\x03(\x0b23.ChallengeBossI\
-    nfo.ChallengeAvatarEquipmentMapEntryR\x1bchallengeAvatarEquipmentMap\x12\
-    =\n\x0bsecond_node\x18\x06\x20\x01(\x0b2\x1c.ChallengeBossSingleNodeInfo\
-    R\nsecondNode\x12l\n\x1achallenge_avatar_relic_map\x18\x07\x20\x03(\x0b2\
-    /.ChallengeBossInfo.ChallengeAvatarRelicMapEntryR\x17challengeAvatarReli\
-    cMap\x12\x12\n\x04unk1\x18\x08\x20\x01(\x08R\x04unk1\x12?\n\x14avatar_li\
-    neup_second\x18\t\x20\x03(\x0b2\r.AvatarLineupR\x12avatarLineupSecond\
-    \x12=\n\x13avatar_lineup_first\x18\x0b\x20\x03(\x0b2\r.AvatarLineupR\x11\
-    avatarLineupFirst\x12;\n\nfirst_node\x18\x0f\x20\x01(\x0b2\x1c.Challenge\
-    BossSingleNodeInfoR\tfirstNode\x1ak\n\x20ChallengeAvatarEquipmentMapEntr\
-    y\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x121\n\x05value\x18\x02\
-    \x20\x01(\x0b2\x1b.ChallengeBossEquipmentInfoR\x05value:\x028\x01\x1ai\n\
-    \x1cChallengeAvatarRelicMapEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\
-    \x03key\x123\n\x05value\x18\x02\x20\x01(\x0b2\x1d.ChallengeBossAvatarRel\
-    icInfoR\x05value:\x028\x01b\x06proto3\
+    \n\x17ChallengeBossInfo.proto\x1a\x16AvatarIdentifier.proto\x1a\"Challen\
+    geBossAvatarRelicInfo.proto\x1a\x20ChallengeBossEquipmentInfo.proto\x1a!\
+    ChallengeBossSingleNodeInfo.proto\"\xeb\x05\n\x11ChallengeBossInfo\x12\
+    \x12\n\x04unk1\x18\x01\x20\x01(\x08R\x04unk1\x12C\n\x14avatar_lineup_sec\
+    ond\x18\x02\x20\x03(\x0b2\x11.AvatarIdentifierR\x12avatarLineupSecond\
+    \x12;\n\nfirst_node\x18\x07\x20\x01(\x0b2\x1c.ChallengeBossSingleNodeInf\
+    oR\tfirstNode\x12l\n\x1achallenge_avatar_relic_map\x18\t\x20\x03(\x0b2/.\
+    ChallengeBossInfo.ChallengeAvatarRelicMapEntryR\x17challengeAvatarRelicM\
+    ap\x12x\n\x1echallenge_avatar_equipment_map\x18\x0b\x20\x03(\x0b23.Chall\
+    engeBossInfo.ChallengeAvatarEquipmentMapEntryR\x1bchallengeAvatarEquipme\
+    ntMap\x12A\n\x13avatar_lineup_first\x18\x0c\x20\x03(\x0b2\x11.AvatarIden\
+    tifierR\x11avatarLineupFirst\x12=\n\x0bsecond_node\x18\r\x20\x01(\x0b2\
+    \x1c.ChallengeBossSingleNodeInfoR\nsecondNode\x1ai\n\x1cChallengeAvatarR\
+    elicMapEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x123\n\x05value\
+    \x18\x02\x20\x01(\x0b2\x1d.ChallengeBossAvatarRelicInfoR\x05value:\x028\
+    \x01\x1ak\n\x20ChallengeAvatarEquipmentMapEntry\x12\x10\n\x03key\x18\x01\
+    \x20\x01(\rR\x03key\x121\n\x05value\x18\x02\x20\x01(\x0b2\x1b.ChallengeB\
+    ossEquipmentInfoR\x05value:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -331,7 +331,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(4);
-            deps.push(super::AvatarLineup::file_descriptor().clone());
+            deps.push(super::AvatarIdentifier::file_descriptor().clone());
             deps.push(super::ChallengeBossAvatarRelicInfo::file_descriptor().clone());
             deps.push(super::ChallengeBossEquipmentInfo::file_descriptor().clone());
             deps.push(super::ChallengeBossSingleNodeInfo::file_descriptor().clone());

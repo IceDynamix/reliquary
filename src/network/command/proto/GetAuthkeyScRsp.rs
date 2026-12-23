@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetAuthkeyScRsp {
     // message fields
+    // @@protoc_insertion_point(field:GetAuthkeyScRsp.sign_type)
+    pub sign_type: u32,
     // @@protoc_insertion_point(field:GetAuthkeyScRsp.retcode)
     pub retcode: u32,
     // @@protoc_insertion_point(field:GetAuthkeyScRsp.authkey_ver)
     pub authkey_ver: u32,
-    // @@protoc_insertion_point(field:GetAuthkeyScRsp.sign_type)
-    pub sign_type: u32,
-    // @@protoc_insertion_point(field:GetAuthkeyScRsp.authkey)
-    pub authkey: ::std::string::String,
     // @@protoc_insertion_point(field:GetAuthkeyScRsp.auth_appid)
     pub auth_appid: ::std::string::String,
+    // @@protoc_insertion_point(field:GetAuthkeyScRsp.authkey)
+    pub authkey: ::std::string::String,
     // special fields
     // @@protoc_insertion_point(special_field:GetAuthkeyScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,6 +58,11 @@ impl GetAuthkeyScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "sign_type",
+            |m: &GetAuthkeyScRsp| { &m.sign_type },
+            |m: &mut GetAuthkeyScRsp| { &mut m.sign_type },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &GetAuthkeyScRsp| { &m.retcode },
             |m: &mut GetAuthkeyScRsp| { &mut m.retcode },
@@ -68,19 +73,14 @@ impl GetAuthkeyScRsp {
             |m: &mut GetAuthkeyScRsp| { &mut m.authkey_ver },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "sign_type",
-            |m: &GetAuthkeyScRsp| { &m.sign_type },
-            |m: &mut GetAuthkeyScRsp| { &mut m.sign_type },
+            "auth_appid",
+            |m: &GetAuthkeyScRsp| { &m.auth_appid },
+            |m: &mut GetAuthkeyScRsp| { &mut m.auth_appid },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "authkey",
             |m: &GetAuthkeyScRsp| { &m.authkey },
             |m: &mut GetAuthkeyScRsp| { &mut m.authkey },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "auth_appid",
-            |m: &GetAuthkeyScRsp| { &m.auth_appid },
-            |m: &mut GetAuthkeyScRsp| { &mut m.auth_appid },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetAuthkeyScRsp>(
             "GetAuthkeyScRsp",
@@ -101,19 +101,19 @@ impl ::protobuf::Message for GetAuthkeyScRsp {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 16 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                32 => {
-                    self.authkey_ver = is.read_uint32()?;
-                },
-                40 => {
                     self.sign_type = is.read_uint32()?;
                 },
-                82 => {
-                    self.authkey = is.read_string()?;
+                56 => {
+                    self.retcode = is.read_uint32()?;
                 },
-                98 => {
+                72 => {
+                    self.authkey_ver = is.read_uint32()?;
+                },
+                82 => {
                     self.auth_appid = is.read_string()?;
+                },
+                90 => {
+                    self.authkey = is.read_string()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,20 +127,20 @@ impl ::protobuf::Message for GetAuthkeyScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.sign_type != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.sign_type);
+        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
         }
         if self.authkey_ver != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.authkey_ver);
-        }
-        if self.sign_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.sign_type);
-        }
-        if !self.authkey.is_empty() {
-            my_size += ::protobuf::rt::string_size(10, &self.authkey);
+            my_size += ::protobuf::rt::uint32_size(9, self.authkey_ver);
         }
         if !self.auth_appid.is_empty() {
-            my_size += ::protobuf::rt::string_size(12, &self.auth_appid);
+            my_size += ::protobuf::rt::string_size(10, &self.auth_appid);
+        }
+        if !self.authkey.is_empty() {
+            my_size += ::protobuf::rt::string_size(11, &self.authkey);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -148,20 +148,20 @@ impl ::protobuf::Message for GetAuthkeyScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.sign_type != 0 {
+            os.write_uint32(2, self.sign_type)?;
+        }
         if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
+            os.write_uint32(7, self.retcode)?;
         }
         if self.authkey_ver != 0 {
-            os.write_uint32(4, self.authkey_ver)?;
-        }
-        if self.sign_type != 0 {
-            os.write_uint32(5, self.sign_type)?;
-        }
-        if !self.authkey.is_empty() {
-            os.write_string(10, &self.authkey)?;
+            os.write_uint32(9, self.authkey_ver)?;
         }
         if !self.auth_appid.is_empty() {
-            os.write_string(12, &self.auth_appid)?;
+            os.write_string(10, &self.auth_appid)?;
+        }
+        if !self.authkey.is_empty() {
+            os.write_string(11, &self.authkey)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -180,21 +180,21 @@ impl ::protobuf::Message for GetAuthkeyScRsp {
     }
 
     fn clear(&mut self) {
+        self.sign_type = 0;
         self.retcode = 0;
         self.authkey_ver = 0;
-        self.sign_type = 0;
-        self.authkey.clear();
         self.auth_appid.clear();
+        self.authkey.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetAuthkeyScRsp {
         static instance: GetAuthkeyScRsp = GetAuthkeyScRsp {
+            sign_type: 0,
             retcode: 0,
             authkey_ver: 0,
-            sign_type: 0,
-            authkey: ::std::string::String::new(),
             auth_appid: ::std::string::String::new(),
+            authkey: ::std::string::String::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -219,11 +219,11 @@ impl ::protobuf::reflect::ProtobufValue for GetAuthkeyScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x15GetAuthkeyScRsp.proto\"\xa2\x01\n\x0fGetAuthkeyScRsp\x12\x18\n\x07\
-    retcode\x18\x02\x20\x01(\rR\x07retcode\x12\x1f\n\x0bauthkey_ver\x18\x04\
-    \x20\x01(\rR\nauthkeyVer\x12\x1b\n\tsign_type\x18\x05\x20\x01(\rR\x08sig\
-    nType\x12\x18\n\x07authkey\x18\n\x20\x01(\tR\x07authkey\x12\x1d\n\nauth_\
-    appid\x18\x0c\x20\x01(\tR\tauthAppidb\x06proto3\
+    \n\x15GetAuthkeyScRsp.proto\"\xa2\x01\n\x0fGetAuthkeyScRsp\x12\x1b\n\tsi\
+    gn_type\x18\x02\x20\x01(\rR\x08signType\x12\x18\n\x07retcode\x18\x07\x20\
+    \x01(\rR\x07retcode\x12\x1f\n\x0bauthkey_ver\x18\t\x20\x01(\rR\nauthkeyV\
+    er\x12\x1d\n\nauth_appid\x18\n\x20\x01(\tR\tauthAppid\x12\x18\n\x07authk\
+    ey\x18\x0b\x20\x01(\tR\x07authkeyb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

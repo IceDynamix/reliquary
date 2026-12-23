@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DEDKIIFNECM {
     // message fields
-    // @@protoc_insertion_point(field:DEDKIIFNECM.NMELCPIOKNO)
-    pub NMELCPIOKNO: u32,
-    // @@protoc_insertion_point(field:DEDKIIFNECM.KNKFPENAPBF)
-    pub KNKFPENAPBF: i32,
     // @@protoc_insertion_point(field:DEDKIIFNECM.APHMBADNMPH)
     pub APHMBADNMPH: i32,
+    // @@protoc_insertion_point(field:DEDKIIFNECM.KNKFPENAPBF)
+    pub KNKFPENAPBF: i32,
+    // @@protoc_insertion_point(field:DEDKIIFNECM.rotation)
+    pub rotation: u32,
     // @@protoc_insertion_point(field:DEDKIIFNECM.EPLJKOLIPCI)
     pub EPLJKOLIPCI: u32,
     // @@protoc_insertion_point(field:DEDKIIFNECM.item_id)
@@ -58,9 +58,9 @@ impl DEDKIIFNECM {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NMELCPIOKNO",
-            |m: &DEDKIIFNECM| { &m.NMELCPIOKNO },
-            |m: &mut DEDKIIFNECM| { &mut m.NMELCPIOKNO },
+            "APHMBADNMPH",
+            |m: &DEDKIIFNECM| { &m.APHMBADNMPH },
+            |m: &mut DEDKIIFNECM| { &mut m.APHMBADNMPH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "KNKFPENAPBF",
@@ -68,9 +68,9 @@ impl DEDKIIFNECM {
             |m: &mut DEDKIIFNECM| { &mut m.KNKFPENAPBF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "APHMBADNMPH",
-            |m: &DEDKIIFNECM| { &m.APHMBADNMPH },
-            |m: &mut DEDKIIFNECM| { &mut m.APHMBADNMPH },
+            "rotation",
+            |m: &DEDKIIFNECM| { &m.rotation },
+            |m: &mut DEDKIIFNECM| { &mut m.rotation },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "EPLJKOLIPCI",
@@ -101,18 +101,18 @@ impl ::protobuf::Message for DEDKIIFNECM {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 16 => {
-                    self.NMELCPIOKNO = is.read_uint32()?;
+                    self.APHMBADNMPH = is.read_int32()?;
                 },
-                32 => {
+                40 => {
                     self.KNKFPENAPBF = is.read_int32()?;
                 },
-                48 => {
-                    self.APHMBADNMPH = is.read_int32()?;
+                56 => {
+                    self.rotation = is.read_uint32()?;
                 },
                 88 => {
                     self.EPLJKOLIPCI = is.read_uint32()?;
                 },
-                96 => {
+                112 => {
                     self.item_id = is.read_uint32()?;
                 },
                 tag => {
@@ -127,20 +127,20 @@ impl ::protobuf::Message for DEDKIIFNECM {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.NMELCPIOKNO != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.NMELCPIOKNO);
+        if self.APHMBADNMPH != 0 {
+            my_size += ::protobuf::rt::int32_size(2, self.APHMBADNMPH);
         }
         if self.KNKFPENAPBF != 0 {
-            my_size += ::protobuf::rt::int32_size(4, self.KNKFPENAPBF);
+            my_size += ::protobuf::rt::int32_size(5, self.KNKFPENAPBF);
         }
-        if self.APHMBADNMPH != 0 {
-            my_size += ::protobuf::rt::int32_size(6, self.APHMBADNMPH);
+        if self.rotation != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.rotation);
         }
         if self.EPLJKOLIPCI != 0 {
             my_size += ::protobuf::rt::uint32_size(11, self.EPLJKOLIPCI);
         }
         if self.item_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.item_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.item_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -148,20 +148,20 @@ impl ::protobuf::Message for DEDKIIFNECM {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.NMELCPIOKNO != 0 {
-            os.write_uint32(2, self.NMELCPIOKNO)?;
+        if self.APHMBADNMPH != 0 {
+            os.write_int32(2, self.APHMBADNMPH)?;
         }
         if self.KNKFPENAPBF != 0 {
-            os.write_int32(4, self.KNKFPENAPBF)?;
+            os.write_int32(5, self.KNKFPENAPBF)?;
         }
-        if self.APHMBADNMPH != 0 {
-            os.write_int32(6, self.APHMBADNMPH)?;
+        if self.rotation != 0 {
+            os.write_uint32(7, self.rotation)?;
         }
         if self.EPLJKOLIPCI != 0 {
             os.write_uint32(11, self.EPLJKOLIPCI)?;
         }
         if self.item_id != 0 {
-            os.write_uint32(12, self.item_id)?;
+            os.write_uint32(14, self.item_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -180,9 +180,9 @@ impl ::protobuf::Message for DEDKIIFNECM {
     }
 
     fn clear(&mut self) {
-        self.NMELCPIOKNO = 0;
-        self.KNKFPENAPBF = 0;
         self.APHMBADNMPH = 0;
+        self.KNKFPENAPBF = 0;
+        self.rotation = 0;
         self.EPLJKOLIPCI = 0;
         self.item_id = 0;
         self.special_fields.clear();
@@ -190,9 +190,9 @@ impl ::protobuf::Message for DEDKIIFNECM {
 
     fn default_instance() -> &'static DEDKIIFNECM {
         static instance: DEDKIIFNECM = DEDKIIFNECM {
-            NMELCPIOKNO: 0,
-            KNKFPENAPBF: 0,
             APHMBADNMPH: 0,
+            KNKFPENAPBF: 0,
+            rotation: 0,
             EPLJKOLIPCI: 0,
             item_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -219,11 +219,11 @@ impl ::protobuf::reflect::ProtobufValue for DEDKIIFNECM {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DEDKIIFNECM.proto\"\xae\x01\n\x0bDEDKIIFNECM\x12\x20\n\x0bNMELCPIO\
-    KNO\x18\x02\x20\x01(\rR\x0bNMELCPIOKNO\x12\x20\n\x0bKNKFPENAPBF\x18\x04\
-    \x20\x01(\x05R\x0bKNKFPENAPBF\x12\x20\n\x0bAPHMBADNMPH\x18\x06\x20\x01(\
-    \x05R\x0bAPHMBADNMPH\x12\x20\n\x0bEPLJKOLIPCI\x18\x0b\x20\x01(\rR\x0bEPL\
-    JKOLIPCI\x12\x17\n\x07item_id\x18\x0c\x20\x01(\rR\x06itemIdb\x06proto3\
+    \n\x11DEDKIIFNECM.proto\"\xa8\x01\n\x0bDEDKIIFNECM\x12\x20\n\x0bAPHMBADN\
+    MPH\x18\x02\x20\x01(\x05R\x0bAPHMBADNMPH\x12\x20\n\x0bKNKFPENAPBF\x18\
+    \x05\x20\x01(\x05R\x0bKNKFPENAPBF\x12\x1a\n\x08rotation\x18\x07\x20\x01(\
+    \rR\x08rotation\x12\x20\n\x0bEPLJKOLIPCI\x18\x0b\x20\x01(\rR\x0bEPLJKOLI\
+    PCI\x12\x17\n\x07item_id\x18\x0e\x20\x01(\rR\x06itemIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

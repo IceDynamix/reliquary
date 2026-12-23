@@ -70,7 +70,7 @@ impl FDLGMIIOACH {
         self.NNIHPHPEGIJ = ::std::option::Option::Some(fdlgmiioach::NNIHPHPEGIJ::NNDNCAEGDFI(v))
     }
 
-    // uint32 extra_id = 10;
+    // uint32 extra_id = 13;
 
     pub fn extra_id(&self) -> u32 {
         match self.NNIHPHPEGIJ {
@@ -132,7 +132,7 @@ impl ::protobuf::Message for FDLGMIIOACH {
                 8 => {
                     self.NNIHPHPEGIJ = ::std::option::Option::Some(fdlgmiioach::NNIHPHPEGIJ::NNDNCAEGDFI(is.read_uint32()?));
                 },
-                80 => {
+                104 => {
                     self.NNIHPHPEGIJ = ::std::option::Option::Some(fdlgmiioach::NNIHPHPEGIJ::ExtraId(is.read_uint32()?));
                 },
                 tag => {
@@ -153,7 +153,7 @@ impl ::protobuf::Message for FDLGMIIOACH {
                     my_size += ::protobuf::rt::uint32_size(1, v);
                 },
                 &fdlgmiioach::NNIHPHPEGIJ::ExtraId(v) => {
-                    my_size += ::protobuf::rt::uint32_size(10, v);
+                    my_size += ::protobuf::rt::uint32_size(13, v);
                 },
             };
         }
@@ -169,7 +169,7 @@ impl ::protobuf::Message for FDLGMIIOACH {
                     os.write_uint32(1, v)?;
                 },
                 &fdlgmiioach::NNIHPHPEGIJ::ExtraId(v) => {
-                    os.write_uint32(10, v)?;
+                    os.write_uint32(13, v)?;
                 },
             };
         }
@@ -253,7 +253,7 @@ pub mod fdlgmiioach {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FDLGMIIOACH.proto\"]\n\x0bFDLGMIIOACH\x12\"\n\x0bNNDNCAEGDFI\x18\
-    \x01\x20\x01(\rH\0R\x0bNNDNCAEGDFI\x12\x1b\n\x08extra_id\x18\n\x20\x01(\
+    \x01\x20\x01(\rH\0R\x0bNNDNCAEGDFI\x12\x1b\n\x08extra_id\x18\r\x20\x01(\
     \rH\0R\x07extraIdB\r\n\x0bNNIHPHPEGIJb\x06proto3\
 ";
 

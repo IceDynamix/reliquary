@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TravelBrochureSelectMessageCsReq {
     // message fields
-    // @@protoc_insertion_point(field:TravelBrochureSelectMessageCsReq.CFCICBNEOJB)
-    pub CFCICBNEOJB: u32,
     // @@protoc_insertion_point(field:TravelBrochureSelectMessageCsReq.DCIJEFMACME)
     pub DCIJEFMACME: u32,
+    // @@protoc_insertion_point(field:TravelBrochureSelectMessageCsReq.CFCICBNEOJB)
+    pub CFCICBNEOJB: u32,
     // special fields
     // @@protoc_insertion_point(special_field:TravelBrochureSelectMessageCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl TravelBrochureSelectMessageCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CFCICBNEOJB",
-            |m: &TravelBrochureSelectMessageCsReq| { &m.CFCICBNEOJB },
-            |m: &mut TravelBrochureSelectMessageCsReq| { &mut m.CFCICBNEOJB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DCIJEFMACME",
             |m: &TravelBrochureSelectMessageCsReq| { &m.DCIJEFMACME },
             |m: &mut TravelBrochureSelectMessageCsReq| { &mut m.DCIJEFMACME },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CFCICBNEOJB",
+            |m: &TravelBrochureSelectMessageCsReq| { &m.CFCICBNEOJB },
+            |m: &mut TravelBrochureSelectMessageCsReq| { &mut m.CFCICBNEOJB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TravelBrochureSelectMessageCsReq>(
             "TravelBrochureSelectMessageCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for TravelBrochureSelectMessageCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                96 => {
-                    self.CFCICBNEOJB = is.read_uint32()?;
-                },
-                104 => {
+                16 => {
                     self.DCIJEFMACME = is.read_uint32()?;
+                },
+                40 => {
+                    self.CFCICBNEOJB = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for TravelBrochureSelectMessageCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CFCICBNEOJB != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.CFCICBNEOJB);
-        }
         if self.DCIJEFMACME != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.DCIJEFMACME);
+            my_size += ::protobuf::rt::uint32_size(2, self.DCIJEFMACME);
+        }
+        if self.CFCICBNEOJB != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.CFCICBNEOJB);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for TravelBrochureSelectMessageCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CFCICBNEOJB != 0 {
-            os.write_uint32(12, self.CFCICBNEOJB)?;
-        }
         if self.DCIJEFMACME != 0 {
-            os.write_uint32(13, self.DCIJEFMACME)?;
+            os.write_uint32(2, self.DCIJEFMACME)?;
+        }
+        if self.CFCICBNEOJB != 0 {
+            os.write_uint32(5, self.CFCICBNEOJB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for TravelBrochureSelectMessageCsReq {
     }
 
     fn clear(&mut self) {
-        self.CFCICBNEOJB = 0;
         self.DCIJEFMACME = 0;
+        self.CFCICBNEOJB = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TravelBrochureSelectMessageCsReq {
         static instance: TravelBrochureSelectMessageCsReq = TravelBrochureSelectMessageCsReq {
-            CFCICBNEOJB: 0,
             DCIJEFMACME: 0,
+            CFCICBNEOJB: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for TravelBrochureSelectMessageCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n&TravelBrochureSelectMessageCsReq.proto\"f\n\x20TravelBrochureSelectMe\
-    ssageCsReq\x12\x20\n\x0bCFCICBNEOJB\x18\x0c\x20\x01(\rR\x0bCFCICBNEOJB\
-    \x12\x20\n\x0bDCIJEFMACME\x18\r\x20\x01(\rR\x0bDCIJEFMACMEb\x06proto3\
+    ssageCsReq\x12\x20\n\x0bDCIJEFMACME\x18\x02\x20\x01(\rR\x0bDCIJEFMACME\
+    \x12\x20\n\x0bCFCICBNEOJB\x18\x05\x20\x01(\rR\x0bCFCICBNEOJBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

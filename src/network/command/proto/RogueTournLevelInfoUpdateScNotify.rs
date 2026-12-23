@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RogueTournLevelInfoUpdateScNotify {
     // message fields
-    // @@protoc_insertion_point(field:RogueTournLevelInfoUpdateScNotify.status)
-    pub status: ::protobuf::EnumOrUnknown<super::RogueTournLevelStatus::RogueTournLevelStatus>,
     // @@protoc_insertion_point(field:RogueTournLevelInfoUpdateScNotify.BJHMFOAGMBF)
     pub BJHMFOAGMBF: u32,
     // @@protoc_insertion_point(field:RogueTournLevelInfoUpdateScNotify.reason)
     pub reason: ::protobuf::EnumOrUnknown<super::FKNGOGLNKIG::FKNGOGLNKIG>,
+    // @@protoc_insertion_point(field:RogueTournLevelInfoUpdateScNotify.status)
+    pub status: ::protobuf::EnumOrUnknown<super::RogueTournLevelStatus::RogueTournLevelStatus>,
     // @@protoc_insertion_point(field:RogueTournLevelInfoUpdateScNotify.NNFFPJOLDHK)
     pub NNFFPJOLDHK: ::std::vec::Vec<super::IJNFOHJGPBC::IJNFOHJGPBC>,
     // special fields
@@ -56,11 +56,6 @@ impl RogueTournLevelInfoUpdateScNotify {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "status",
-            |m: &RogueTournLevelInfoUpdateScNotify| { &m.status },
-            |m: &mut RogueTournLevelInfoUpdateScNotify| { &mut m.status },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BJHMFOAGMBF",
             |m: &RogueTournLevelInfoUpdateScNotify| { &m.BJHMFOAGMBF },
             |m: &mut RogueTournLevelInfoUpdateScNotify| { &mut m.BJHMFOAGMBF },
@@ -69,6 +64,11 @@ impl RogueTournLevelInfoUpdateScNotify {
             "reason",
             |m: &RogueTournLevelInfoUpdateScNotify| { &m.reason },
             |m: &mut RogueTournLevelInfoUpdateScNotify| { &mut m.reason },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "status",
+            |m: &RogueTournLevelInfoUpdateScNotify| { &m.status },
+            |m: &mut RogueTournLevelInfoUpdateScNotify| { &mut m.status },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "NNFFPJOLDHK",
@@ -94,15 +94,15 @@ impl ::protobuf::Message for RogueTournLevelInfoUpdateScNotify {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.status = is.read_enum_or_unknown()?;
-                },
-                16 => {
                     self.BJHMFOAGMBF = is.read_uint32()?;
                 },
-                72 => {
+                48 => {
                     self.reason = is.read_enum_or_unknown()?;
                 },
-                90 => {
+                88 => {
+                    self.status = is.read_enum_or_unknown()?;
+                },
+                114 => {
                     self.NNFFPJOLDHK.push(is.read_message()?);
                 },
                 tag => {
@@ -117,14 +117,14 @@ impl ::protobuf::Message for RogueTournLevelInfoUpdateScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
-            my_size += ::protobuf::rt::int32_size(1, self.status.value());
-        }
         if self.BJHMFOAGMBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.BJHMFOAGMBF);
+            my_size += ::protobuf::rt::uint32_size(1, self.BJHMFOAGMBF);
         }
         if self.reason != ::protobuf::EnumOrUnknown::new(super::FKNGOGLNKIG::FKNGOGLNKIG::FKNGOGLNKIG_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(9, self.reason.value());
+            my_size += ::protobuf::rt::int32_size(6, self.reason.value());
+        }
+        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
+            my_size += ::protobuf::rt::int32_size(11, self.status.value());
         }
         for value in &self.NNFFPJOLDHK {
             let len = value.compute_size();
@@ -136,17 +136,17 @@ impl ::protobuf::Message for RogueTournLevelInfoUpdateScNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
-            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.status))?;
-        }
         if self.BJHMFOAGMBF != 0 {
-            os.write_uint32(2, self.BJHMFOAGMBF)?;
+            os.write_uint32(1, self.BJHMFOAGMBF)?;
         }
         if self.reason != ::protobuf::EnumOrUnknown::new(super::FKNGOGLNKIG::FKNGOGLNKIG::FKNGOGLNKIG_NLCDGIPGFDJ) {
-            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.reason))?;
+            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.reason))?;
+        }
+        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
+            os.write_enum(11, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
         for v in &self.NNFFPJOLDHK {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for RogueTournLevelInfoUpdateScNotify {
     }
 
     fn clear(&mut self) {
-        self.status = ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None);
         self.BJHMFOAGMBF = 0;
         self.reason = ::protobuf::EnumOrUnknown::new(super::FKNGOGLNKIG::FKNGOGLNKIG::FKNGOGLNKIG_NLCDGIPGFDJ);
+        self.status = ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None);
         self.NNFFPJOLDHK.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RogueTournLevelInfoUpdateScNotify {
         static instance: RogueTournLevelInfoUpdateScNotify = RogueTournLevelInfoUpdateScNotify {
-            status: ::protobuf::EnumOrUnknown::from_i32(0),
             BJHMFOAGMBF: 0,
             reason: ::protobuf::EnumOrUnknown::from_i32(0),
+            status: ::protobuf::EnumOrUnknown::from_i32(0),
             NNFFPJOLDHK: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for RogueTournLevelInfoUpdateScNotify {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n'RogueTournLevelInfoUpdateScNotify.proto\x1a\x11FKNGOGLNKIG.proto\x1a\
     \x11IJNFOHJGPBC.proto\x1a\x1bRogueTournLevelStatus.proto\"\xcb\x01\n!Rog\
-    ueTournLevelInfoUpdateScNotify\x12.\n\x06status\x18\x01\x20\x01(\x0e2\
-    \x16.RogueTournLevelStatusR\x06status\x12\x20\n\x0bBJHMFOAGMBF\x18\x02\
-    \x20\x01(\rR\x0bBJHMFOAGMBF\x12$\n\x06reason\x18\t\x20\x01(\x0e2\x0c.FKN\
-    GOGLNKIGR\x06reason\x12.\n\x0bNNFFPJOLDHK\x18\x0b\x20\x03(\x0b2\x0c.IJNF\
-    OHJGPBCR\x0bNNFFPJOLDHKb\x06proto3\
+    ueTournLevelInfoUpdateScNotify\x12\x20\n\x0bBJHMFOAGMBF\x18\x01\x20\x01(\
+    \rR\x0bBJHMFOAGMBF\x12$\n\x06reason\x18\x06\x20\x01(\x0e2\x0c.FKNGOGLNKI\
+    GR\x06reason\x12.\n\x06status\x18\x0b\x20\x01(\x0e2\x16.RogueTournLevelS\
+    tatusR\x06status\x12.\n\x0bNNFFPJOLDHK\x18\x0e\x20\x03(\x0b2\x0c.IJNFOHJ\
+    GPBCR\x0bNNFFPJOLDHKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

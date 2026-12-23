@@ -30,10 +30,10 @@ pub struct HHJLCGGEHPB {
     // message fields
     // @@protoc_insertion_point(field:HHJLCGGEHPB.CILGIDDHODG)
     pub CILGIDDHODG: ::protobuf::MessageField<super::PlayerSimpleInfo::PlayerSimpleInfo>,
-    // @@protoc_insertion_point(field:HHJLCGGEHPB.PLPPPCEPBDO)
-    pub PLPPPCEPBDO: u32,
     // @@protoc_insertion_point(field:HHJLCGGEHPB.KFACPOBAAGM)
     pub KFACPOBAAGM: i64,
+    // @@protoc_insertion_point(field:HHJLCGGEHPB.PLPPPCEPBDO)
+    pub PLPPPCEPBDO: u32,
     // special fields
     // @@protoc_insertion_point(special_field:HHJLCGGEHPB.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl HHJLCGGEHPB {
             |m: &mut HHJLCGGEHPB| { &mut m.CILGIDDHODG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PLPPPCEPBDO",
-            |m: &HHJLCGGEHPB| { &m.PLPPPCEPBDO },
-            |m: &mut HHJLCGGEHPB| { &mut m.PLPPPCEPBDO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "KFACPOBAAGM",
             |m: &HHJLCGGEHPB| { &m.KFACPOBAAGM },
             |m: &mut HHJLCGGEHPB| { &mut m.KFACPOBAAGM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "PLPPPCEPBDO",
+            |m: &HHJLCGGEHPB| { &m.PLPPPCEPBDO },
+            |m: &mut HHJLCGGEHPB| { &mut m.PLPPPCEPBDO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HHJLCGGEHPB>(
             "HHJLCGGEHPB",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for HHJLCGGEHPB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                42 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CILGIDDHODG)?;
                 },
-                48 => {
-                    self.PLPPPCEPBDO = is.read_uint32()?;
+                88 => {
+                    self.KFACPOBAAGM = is.read_int64()?;
                 },
                 120 => {
-                    self.KFACPOBAAGM = is.read_int64()?;
+                    self.PLPPPCEPBDO = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -111,11 +111,11 @@ impl ::protobuf::Message for HHJLCGGEHPB {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.PLPPPCEPBDO != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.PLPPPCEPBDO);
-        }
         if self.KFACPOBAAGM != 0 {
-            my_size += ::protobuf::rt::int64_size(15, self.KFACPOBAAGM);
+            my_size += ::protobuf::rt::int64_size(11, self.KFACPOBAAGM);
+        }
+        if self.PLPPPCEPBDO != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.PLPPPCEPBDO);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for HHJLCGGEHPB {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.CILGIDDHODG.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-        }
-        if self.PLPPPCEPBDO != 0 {
-            os.write_uint32(6, self.PLPPPCEPBDO)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         }
         if self.KFACPOBAAGM != 0 {
-            os.write_int64(15, self.KFACPOBAAGM)?;
+            os.write_int64(11, self.KFACPOBAAGM)?;
+        }
+        if self.PLPPPCEPBDO != 0 {
+            os.write_uint32(15, self.PLPPPCEPBDO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,16 +150,16 @@ impl ::protobuf::Message for HHJLCGGEHPB {
 
     fn clear(&mut self) {
         self.CILGIDDHODG.clear();
-        self.PLPPPCEPBDO = 0;
         self.KFACPOBAAGM = 0;
+        self.PLPPPCEPBDO = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HHJLCGGEHPB {
         static instance: HHJLCGGEHPB = HHJLCGGEHPB {
             CILGIDDHODG: ::protobuf::MessageField::none(),
-            PLPPPCEPBDO: 0,
             KFACPOBAAGM: 0,
+            PLPPPCEPBDO: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for HHJLCGGEHPB {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11HHJLCGGEHPB.proto\x1a\x16PlayerSimpleInfo.proto\"\x86\x01\n\x0bHHJ\
-    LCGGEHPB\x123\n\x0bCILGIDDHODG\x18\x03\x20\x01(\x0b2\x11.PlayerSimpleInf\
-    oR\x0bCILGIDDHODG\x12\x20\n\x0bPLPPPCEPBDO\x18\x06\x20\x01(\rR\x0bPLPPPC\
-    EPBDO\x12\x20\n\x0bKFACPOBAAGM\x18\x0f\x20\x01(\x03R\x0bKFACPOBAAGMb\x06\
+    LCGGEHPB\x123\n\x0bCILGIDDHODG\x18\x05\x20\x01(\x0b2\x11.PlayerSimpleInf\
+    oR\x0bCILGIDDHODG\x12\x20\n\x0bKFACPOBAAGM\x18\x0b\x20\x01(\x03R\x0bKFAC\
+    POBAAGM\x12\x20\n\x0bPLPPPCEPBDO\x18\x0f\x20\x01(\rR\x0bPLPPPCEPBDOb\x06\
     proto3\
 ";
 

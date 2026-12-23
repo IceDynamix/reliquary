@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct StartFightFestScRsp {
     // message fields
-    // @@protoc_insertion_point(field:StartFightFestScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:StartFightFestScRsp.event_id)
-    pub event_id: u32,
     // @@protoc_insertion_point(field:StartFightFestScRsp.type)
     pub type_: ::protobuf::EnumOrUnknown<super::FightFestType::FightFestType>,
     // @@protoc_insertion_point(field:StartFightFestScRsp.battle_info)
     pub battle_info: ::protobuf::MessageField<super::SceneBattleInfo::SceneBattleInfo>,
+    // @@protoc_insertion_point(field:StartFightFestScRsp.event_id)
+    pub event_id: u32,
+    // @@protoc_insertion_point(field:StartFightFestScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:StartFightFestScRsp.id)
     pub id: u32,
     // special fields
@@ -58,16 +58,6 @@ impl StartFightFestScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &StartFightFestScRsp| { &m.retcode },
-            |m: &mut StartFightFestScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "event_id",
-            |m: &StartFightFestScRsp| { &m.event_id },
-            |m: &mut StartFightFestScRsp| { &mut m.event_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "type",
             |m: &StartFightFestScRsp| { &m.type_ },
             |m: &mut StartFightFestScRsp| { &mut m.type_ },
@@ -76,6 +66,16 @@ impl StartFightFestScRsp {
             "battle_info",
             |m: &StartFightFestScRsp| { &m.battle_info },
             |m: &mut StartFightFestScRsp| { &mut m.battle_info },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "event_id",
+            |m: &StartFightFestScRsp| { &m.event_id },
+            |m: &mut StartFightFestScRsp| { &mut m.event_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &StartFightFestScRsp| { &m.retcode },
+            |m: &mut StartFightFestScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "id",
@@ -100,19 +100,19 @@ impl ::protobuf::Message for StartFightFestScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.retcode = is.read_uint32()?;
-                },
                 32 => {
-                    self.event_id = is.read_uint32()?;
-                },
-                48 => {
                     self.type_ = is.read_enum_or_unknown()?;
                 },
-                74 => {
+                66 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_info)?;
                 },
-                104 => {
+                80 => {
+                    self.event_id = is.read_uint32()?;
+                },
+                96 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                120 => {
                     self.id = is.read_uint32()?;
                 },
                 tag => {
@@ -127,21 +127,21 @@ impl ::protobuf::Message for StartFightFestScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
-        }
-        if self.event_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.event_id);
-        }
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::FightFestType::FightFestType::FightFestType_None) {
-            my_size += ::protobuf::rt::int32_size(6, self.type_.value());
+            my_size += ::protobuf::rt::int32_size(4, self.type_.value());
         }
         if let Some(v) = self.battle_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if self.event_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.event_id);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+        }
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.id);
+            my_size += ::protobuf::rt::uint32_size(15, self.id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,20 +149,20 @@ impl ::protobuf::Message for StartFightFestScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
-        }
-        if self.event_id != 0 {
-            os.write_uint32(4, self.event_id)?;
-        }
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::FightFestType::FightFestType::FightFestType_None) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.type_))?;
+            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.type_))?;
         }
         if let Some(v) = self.battle_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+        }
+        if self.event_id != 0 {
+            os.write_uint32(10, self.event_id)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(12, self.retcode)?;
         }
         if self.id != 0 {
-            os.write_uint32(13, self.id)?;
+            os.write_uint32(15, self.id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,20 +181,20 @@ impl ::protobuf::Message for StartFightFestScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
-        self.event_id = 0;
         self.type_ = ::protobuf::EnumOrUnknown::new(super::FightFestType::FightFestType::FightFestType_None);
         self.battle_info.clear();
+        self.event_id = 0;
+        self.retcode = 0;
         self.id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static StartFightFestScRsp {
         static instance: StartFightFestScRsp = StartFightFestScRsp {
-            retcode: 0,
-            event_id: 0,
             type_: ::protobuf::EnumOrUnknown::from_i32(0),
             battle_info: ::protobuf::MessageField::none(),
+            event_id: 0,
+            retcode: 0,
             id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -221,11 +221,11 @@ impl ::protobuf::reflect::ProtobufValue for StartFightFestScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x19StartFightFestScRsp.proto\x1a\x13FightFestType.proto\x1a\x15SceneB\
-    attleInfo.proto\"\xb1\x01\n\x13StartFightFestScRsp\x12\x18\n\x07retcode\
-    \x18\x02\x20\x01(\rR\x07retcode\x12\x19\n\x08event_id\x18\x04\x20\x01(\r\
-    R\x07eventId\x12\"\n\x04type\x18\x06\x20\x01(\x0e2\x0e.FightFestTypeR\
-    \x04type\x121\n\x0bbattle_info\x18\t\x20\x01(\x0b2\x10.SceneBattleInfoR\
-    \nbattleInfo\x12\x0e\n\x02id\x18\r\x20\x01(\rR\x02idb\x06proto3\
+    attleInfo.proto\"\xb1\x01\n\x13StartFightFestScRsp\x12\"\n\x04type\x18\
+    \x04\x20\x01(\x0e2\x0e.FightFestTypeR\x04type\x121\n\x0bbattle_info\x18\
+    \x08\x20\x01(\x0b2\x10.SceneBattleInfoR\nbattleInfo\x12\x19\n\x08event_i\
+    d\x18\n\x20\x01(\rR\x07eventId\x12\x18\n\x07retcode\x18\x0c\x20\x01(\rR\
+    \x07retcode\x12\x0e\n\x02id\x18\x0f\x20\x01(\rR\x02idb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

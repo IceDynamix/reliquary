@@ -79,7 +79,7 @@ impl ::protobuf::Message for SwordTrainingStoryConfirmScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                24 => {
                     self.LNAHJENGELA = is.read_uint32()?;
                 },
                 64 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for SwordTrainingStoryConfirmScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LNAHJENGELA != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.LNAHJENGELA);
+            my_size += ::protobuf::rt::uint32_size(3, self.LNAHJENGELA);
         }
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(8, self.retcode);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for SwordTrainingStoryConfirmScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LNAHJENGELA != 0 {
-            os.write_uint32(5, self.LNAHJENGELA)?;
+            os.write_uint32(3, self.LNAHJENGELA)?;
         }
         if self.retcode != 0 {
             os.write_uint32(8, self.retcode)?;
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for SwordTrainingStoryConfirmScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$SwordTrainingStoryConfirmScRsp.proto\"\\\n\x1eSwordTrainingStoryConfi\
-    rmScRsp\x12\x20\n\x0bLNAHJENGELA\x18\x05\x20\x01(\rR\x0bLNAHJENGELA\x12\
+    rmScRsp\x12\x20\n\x0bLNAHJENGELA\x18\x03\x20\x01(\rR\x0bLNAHJENGELA\x12\
     \x18\n\x07retcode\x18\x08\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 

@@ -79,10 +79,10 @@ impl ::protobuf::Message for SetIsDisplayAvatarInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
+                72 => {
                     self.retcode = is.read_uint32()?;
                 },
-                120 => {
+                96 => {
                     self.is_display = is.read_bool()?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for SetIsDisplayAvatarInfoScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
         }
         if self.is_display != false {
             my_size += 1 + 1;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for SetIsDisplayAvatarInfoScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(7, self.retcode)?;
+            os.write_uint32(9, self.retcode)?;
         }
         if self.is_display != false {
-            os.write_bool(15, self.is_display)?;
+            os.write_bool(12, self.is_display)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for SetIsDisplayAvatarInfoScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!SetIsDisplayAvatarInfoScRsp.proto\"V\n\x1bSetIsDisplayAvatarInfoScRsp\
-    \x12\x18\n\x07retcode\x18\x07\x20\x01(\rR\x07retcode\x12\x1d\n\nis_displ\
-    ay\x18\x0f\x20\x01(\x08R\tisDisplayb\x06proto3\
+    \x12\x18\n\x07retcode\x18\t\x20\x01(\rR\x07retcode\x12\x1d\n\nis_display\
+    \x18\x0c\x20\x01(\x08R\tisDisplayb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

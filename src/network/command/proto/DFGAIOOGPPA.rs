@@ -79,7 +79,7 @@ impl ::protobuf::Message for DFGAIOOGPPA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                114 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.JCOBJAMPOAL)?;
                 },
                 120 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for DFGAIOOGPPA {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.JCOBJAMPOAL.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         if self.IMLHHAKIKCD != 0 {
             os.write_uint32(15, self.IMLHHAKIKCD)?;
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for DFGAIOOGPPA {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DFGAIOOGPPA.proto\x1a\x11FDBDLBAPDBE.proto\"_\n\x0bDFGAIOOGPPA\x12\
-    .\n\x0bJCOBJAMPOAL\x18\x02\x20\x01(\x0b2\x0c.FDBDLBAPDBER\x0bJCOBJAMPOAL\
+    .\n\x0bJCOBJAMPOAL\x18\x0e\x20\x01(\x0b2\x0c.FDBDLBAPDBER\x0bJCOBJAMPOAL\
     \x12\x20\n\x0bIMLHHAKIKCD\x18\x0f\x20\x01(\rR\x0bIMLHHAKIKCDb\x06proto3\
 ";
 

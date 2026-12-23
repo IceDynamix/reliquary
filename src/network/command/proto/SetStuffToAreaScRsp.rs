@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SetStuffToAreaScRsp {
     // message fields
+    // @@protoc_insertion_point(field:SetStuffToAreaScRsp.pos)
+    pub pos: ::protobuf::EnumOrUnknown<super::GBAEPOLFFMG::GBAEPOLFFMG>,
+    // @@protoc_insertion_point(field:SetStuffToAreaScRsp.PIKEPJNDJPE)
+    pub PIKEPJNDJPE: u32,
     // @@protoc_insertion_point(field:SetStuffToAreaScRsp.CEAMLKCMMGD)
     pub CEAMLKCMMGD: u32,
     // @@protoc_insertion_point(field:SetStuffToAreaScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:SetStuffToAreaScRsp.pos_index)
-    pub pos_index: ::protobuf::EnumOrUnknown<super::GBAEPOLFFMG::GBAEPOLFFMG>,
-    // @@protoc_insertion_point(field:SetStuffToAreaScRsp.PIKEPJNDJPE)
-    pub PIKEPJNDJPE: u32,
     // special fields
     // @@protoc_insertion_point(special_field:SetStuffToAreaScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,6 +56,16 @@ impl SetStuffToAreaScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "pos",
+            |m: &SetStuffToAreaScRsp| { &m.pos },
+            |m: &mut SetStuffToAreaScRsp| { &mut m.pos },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "PIKEPJNDJPE",
+            |m: &SetStuffToAreaScRsp| { &m.PIKEPJNDJPE },
+            |m: &mut SetStuffToAreaScRsp| { &mut m.PIKEPJNDJPE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CEAMLKCMMGD",
             |m: &SetStuffToAreaScRsp| { &m.CEAMLKCMMGD },
             |m: &mut SetStuffToAreaScRsp| { &mut m.CEAMLKCMMGD },
@@ -64,16 +74,6 @@ impl SetStuffToAreaScRsp {
             "retcode",
             |m: &SetStuffToAreaScRsp| { &m.retcode },
             |m: &mut SetStuffToAreaScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "pos_index",
-            |m: &SetStuffToAreaScRsp| { &m.pos_index },
-            |m: &mut SetStuffToAreaScRsp| { &mut m.pos_index },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PIKEPJNDJPE",
-            |m: &SetStuffToAreaScRsp| { &m.PIKEPJNDJPE },
-            |m: &mut SetStuffToAreaScRsp| { &mut m.PIKEPJNDJPE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SetStuffToAreaScRsp>(
             "SetStuffToAreaScRsp",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for SetStuffToAreaScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
+                    self.pos = is.read_enum_or_unknown()?;
+                },
+                56 => {
+                    self.PIKEPJNDJPE = is.read_uint32()?;
+                },
+                72 => {
                     self.CEAMLKCMMGD = is.read_uint32()?;
                 },
-                16 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                80 => {
-                    self.pos_index = is.read_enum_or_unknown()?;
-                },
                 120 => {
-                    self.PIKEPJNDJPE = is.read_uint32()?;
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,17 +117,17 @@ impl ::protobuf::Message for SetStuffToAreaScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CEAMLKCMMGD != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.CEAMLKCMMGD);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
-        }
-        if self.pos_index != ::protobuf::EnumOrUnknown::new(super::GBAEPOLFFMG::GBAEPOLFFMG::GBAEPOLFFMG_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(10, self.pos_index.value());
+        if self.pos != ::protobuf::EnumOrUnknown::new(super::GBAEPOLFFMG::GBAEPOLFFMG::GBAEPOLFFMG_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(2, self.pos.value());
         }
         if self.PIKEPJNDJPE != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.PIKEPJNDJPE);
+            my_size += ::protobuf::rt::uint32_size(7, self.PIKEPJNDJPE);
+        }
+        if self.CEAMLKCMMGD != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.CEAMLKCMMGD);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -135,17 +135,17 @@ impl ::protobuf::Message for SetStuffToAreaScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CEAMLKCMMGD != 0 {
-            os.write_uint32(1, self.CEAMLKCMMGD)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
-        }
-        if self.pos_index != ::protobuf::EnumOrUnknown::new(super::GBAEPOLFFMG::GBAEPOLFFMG::GBAEPOLFFMG_NLCDGIPGFDJ) {
-            os.write_enum(10, ::protobuf::EnumOrUnknown::value(&self.pos_index))?;
+        if self.pos != ::protobuf::EnumOrUnknown::new(super::GBAEPOLFFMG::GBAEPOLFFMG::GBAEPOLFFMG_NLCDGIPGFDJ) {
+            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.pos))?;
         }
         if self.PIKEPJNDJPE != 0 {
-            os.write_uint32(15, self.PIKEPJNDJPE)?;
+            os.write_uint32(7, self.PIKEPJNDJPE)?;
+        }
+        if self.CEAMLKCMMGD != 0 {
+            os.write_uint32(9, self.CEAMLKCMMGD)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(15, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,19 +164,19 @@ impl ::protobuf::Message for SetStuffToAreaScRsp {
     }
 
     fn clear(&mut self) {
+        self.pos = ::protobuf::EnumOrUnknown::new(super::GBAEPOLFFMG::GBAEPOLFFMG::GBAEPOLFFMG_NLCDGIPGFDJ);
+        self.PIKEPJNDJPE = 0;
         self.CEAMLKCMMGD = 0;
         self.retcode = 0;
-        self.pos_index = ::protobuf::EnumOrUnknown::new(super::GBAEPOLFFMG::GBAEPOLFFMG::GBAEPOLFFMG_NLCDGIPGFDJ);
-        self.PIKEPJNDJPE = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SetStuffToAreaScRsp {
         static instance: SetStuffToAreaScRsp = SetStuffToAreaScRsp {
+            pos: ::protobuf::EnumOrUnknown::from_i32(0),
+            PIKEPJNDJPE: 0,
             CEAMLKCMMGD: 0,
             retcode: 0,
-            pos_index: ::protobuf::EnumOrUnknown::from_i32(0),
-            PIKEPJNDJPE: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for SetStuffToAreaScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x19SetStuffToAreaScRsp.proto\x1a\x11GBAEPOLFFMG.proto\"\x9e\x01\n\x13\
-    SetStuffToAreaScRsp\x12\x20\n\x0bCEAMLKCMMGD\x18\x01\x20\x01(\rR\x0bCEAM\
-    LKCMMGD\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\x12)\n\tpos_\
-    index\x18\n\x20\x01(\x0e2\x0c.GBAEPOLFFMGR\x08posIndex\x12\x20\n\x0bPIKE\
-    PJNDJPE\x18\x0f\x20\x01(\rR\x0bPIKEPJNDJPEb\x06proto3\
+    \n\x19SetStuffToAreaScRsp.proto\x1a\x11GBAEPOLFFMG.proto\"\x93\x01\n\x13\
+    SetStuffToAreaScRsp\x12\x1e\n\x03pos\x18\x02\x20\x01(\x0e2\x0c.GBAEPOLFF\
+    MGR\x03pos\x12\x20\n\x0bPIKEPJNDJPE\x18\x07\x20\x01(\rR\x0bPIKEPJNDJPE\
+    \x12\x20\n\x0bCEAMLKCMMGD\x18\t\x20\x01(\rR\x0bCEAMLKCMMGD\x12\x18\n\x07\
+    retcode\x18\x0f\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

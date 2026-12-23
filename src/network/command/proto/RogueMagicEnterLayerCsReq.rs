@@ -79,7 +79,7 @@ impl ::protobuf::Message for RogueMagicEnterLayerCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                48 => {
                     self.KHBLMAOPLLN = is.read_uint32()?;
                 },
                 104 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for RogueMagicEnterLayerCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.KHBLMAOPLLN != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.KHBLMAOPLLN);
+            my_size += ::protobuf::rt::uint32_size(6, self.KHBLMAOPLLN);
         }
         if self.BJHMFOAGMBF != 0 {
             my_size += ::protobuf::rt::uint32_size(13, self.BJHMFOAGMBF);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for RogueMagicEnterLayerCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.KHBLMAOPLLN != 0 {
-            os.write_uint32(9, self.KHBLMAOPLLN)?;
+            os.write_uint32(6, self.KHBLMAOPLLN)?;
         }
         if self.BJHMFOAGMBF != 0 {
             os.write_uint32(13, self.BJHMFOAGMBF)?;
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for RogueMagicEnterLayerCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1fRogueMagicEnterLayerCsReq.proto\"_\n\x19RogueMagicEnterLayerCsReq\
-    \x12\x20\n\x0bKHBLMAOPLLN\x18\t\x20\x01(\rR\x0bKHBLMAOPLLN\x12\x20\n\x0b\
-    BJHMFOAGMBF\x18\r\x20\x01(\rR\x0bBJHMFOAGMBFb\x06proto3\
+    \x12\x20\n\x0bKHBLMAOPLLN\x18\x06\x20\x01(\rR\x0bKHBLMAOPLLN\x12\x20\n\
+    \x0bBJHMFOAGMBF\x18\r\x20\x01(\rR\x0bBJHMFOAGMBFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

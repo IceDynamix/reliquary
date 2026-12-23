@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DiscardRelicCsReq {
     // message fields
+    // @@protoc_insertion_point(field:DiscardRelicCsReq.IFEEJKMACHF)
+    pub IFEEJKMACHF: ::protobuf::EnumOrUnknown<super::RelicDiscardType::RelicDiscardType>,
+    // @@protoc_insertion_point(field:DiscardRelicCsReq.KDGCPMGOPPJ)
+    pub KDGCPMGOPPJ: u64,
     // @@protoc_insertion_point(field:DiscardRelicCsReq.relic_ids)
     pub relic_ids: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:DiscardRelicCsReq.DKPCAIGPHNO)
     pub DKPCAIGPHNO: bool,
-    // @@protoc_insertion_point(field:DiscardRelicCsReq.KDGCPMGOPPJ)
-    pub KDGCPMGOPPJ: u64,
-    // @@protoc_insertion_point(field:DiscardRelicCsReq.IFEEJKMACHF)
-    pub IFEEJKMACHF: ::protobuf::EnumOrUnknown<super::RelicDiscardType::RelicDiscardType>,
     // special fields
     // @@protoc_insertion_point(special_field:DiscardRelicCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,6 +55,16 @@ impl DiscardRelicCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IFEEJKMACHF",
+            |m: &DiscardRelicCsReq| { &m.IFEEJKMACHF },
+            |m: &mut DiscardRelicCsReq| { &mut m.IFEEJKMACHF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "KDGCPMGOPPJ",
+            |m: &DiscardRelicCsReq| { &m.KDGCPMGOPPJ },
+            |m: &mut DiscardRelicCsReq| { &mut m.KDGCPMGOPPJ },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "relic_ids",
             |m: &DiscardRelicCsReq| { &m.relic_ids },
@@ -64,16 +74,6 @@ impl DiscardRelicCsReq {
             "DKPCAIGPHNO",
             |m: &DiscardRelicCsReq| { &m.DKPCAIGPHNO },
             |m: &mut DiscardRelicCsReq| { &mut m.DKPCAIGPHNO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KDGCPMGOPPJ",
-            |m: &DiscardRelicCsReq| { &m.KDGCPMGOPPJ },
-            |m: &mut DiscardRelicCsReq| { &mut m.KDGCPMGOPPJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IFEEJKMACHF",
-            |m: &DiscardRelicCsReq| { &m.IFEEJKMACHF },
-            |m: &mut DiscardRelicCsReq| { &mut m.IFEEJKMACHF },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DiscardRelicCsReq>(
             "DiscardRelicCsReq",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for DiscardRelicCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
-                    is.read_repeated_packed_uint32_into(&mut self.relic_ids)?;
+                8 => {
+                    self.IFEEJKMACHF = is.read_enum_or_unknown()?;
                 },
-                40 => {
-                    self.relic_ids.push(is.read_uint32()?);
-                },
-                48 => {
-                    self.DKPCAIGPHNO = is.read_bool()?;
-                },
-                64 => {
+                96 => {
                     self.KDGCPMGOPPJ = is.read_uint64()?;
                 },
+                106 => {
+                    is.read_repeated_packed_uint32_into(&mut self.relic_ids)?;
+                },
+                104 => {
+                    self.relic_ids.push(is.read_uint32()?);
+                },
                 112 => {
-                    self.IFEEJKMACHF = is.read_enum_or_unknown()?;
+                    self.DKPCAIGPHNO = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,15 +120,15 @@ impl ::protobuf::Message for DiscardRelicCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.relic_ids);
-        if self.DKPCAIGPHNO != false {
-            my_size += 1 + 1;
+        if self.IFEEJKMACHF != ::protobuf::EnumOrUnknown::new(super::RelicDiscardType::RelicDiscardType::RelicDiscardType_Single) {
+            my_size += ::protobuf::rt::int32_size(1, self.IFEEJKMACHF.value());
         }
         if self.KDGCPMGOPPJ != 0 {
-            my_size += ::protobuf::rt::uint64_size(8, self.KDGCPMGOPPJ);
+            my_size += ::protobuf::rt::uint64_size(12, self.KDGCPMGOPPJ);
         }
-        if self.IFEEJKMACHF != ::protobuf::EnumOrUnknown::new(super::RelicDiscardType::RelicDiscardType::RelicDiscardType_Single) {
-            my_size += ::protobuf::rt::int32_size(14, self.IFEEJKMACHF.value());
+        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.relic_ids);
+        if self.DKPCAIGPHNO != false {
+            my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,15 +136,15 @@ impl ::protobuf::Message for DiscardRelicCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(5, &self.relic_ids)?;
-        if self.DKPCAIGPHNO != false {
-            os.write_bool(6, self.DKPCAIGPHNO)?;
+        if self.IFEEJKMACHF != ::protobuf::EnumOrUnknown::new(super::RelicDiscardType::RelicDiscardType::RelicDiscardType_Single) {
+            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.IFEEJKMACHF))?;
         }
         if self.KDGCPMGOPPJ != 0 {
-            os.write_uint64(8, self.KDGCPMGOPPJ)?;
+            os.write_uint64(12, self.KDGCPMGOPPJ)?;
         }
-        if self.IFEEJKMACHF != ::protobuf::EnumOrUnknown::new(super::RelicDiscardType::RelicDiscardType::RelicDiscardType_Single) {
-            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.IFEEJKMACHF))?;
+        os.write_repeated_packed_uint32(13, &self.relic_ids)?;
+        if self.DKPCAIGPHNO != false {
+            os.write_bool(14, self.DKPCAIGPHNO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -163,19 +163,19 @@ impl ::protobuf::Message for DiscardRelicCsReq {
     }
 
     fn clear(&mut self) {
+        self.IFEEJKMACHF = ::protobuf::EnumOrUnknown::new(super::RelicDiscardType::RelicDiscardType::RelicDiscardType_Single);
+        self.KDGCPMGOPPJ = 0;
         self.relic_ids.clear();
         self.DKPCAIGPHNO = false;
-        self.KDGCPMGOPPJ = 0;
-        self.IFEEJKMACHF = ::protobuf::EnumOrUnknown::new(super::RelicDiscardType::RelicDiscardType::RelicDiscardType_Single);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DiscardRelicCsReq {
         static instance: DiscardRelicCsReq = DiscardRelicCsReq {
+            IFEEJKMACHF: ::protobuf::EnumOrUnknown::from_i32(0),
+            KDGCPMGOPPJ: 0,
             relic_ids: ::std::vec::Vec::new(),
             DKPCAIGPHNO: false,
-            KDGCPMGOPPJ: 0,
-            IFEEJKMACHF: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for DiscardRelicCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x17DiscardRelicCsReq.proto\x1a\x16RelicDiscardType.proto\"\xa9\x01\n\
-    \x11DiscardRelicCsReq\x12\x1b\n\trelic_ids\x18\x05\x20\x03(\rR\x08relicI\
-    ds\x12\x20\n\x0bDKPCAIGPHNO\x18\x06\x20\x01(\x08R\x0bDKPCAIGPHNO\x12\x20\
-    \n\x0bKDGCPMGOPPJ\x18\x08\x20\x01(\x04R\x0bKDGCPMGOPPJ\x123\n\x0bIFEEJKM\
-    ACHF\x18\x0e\x20\x01(\x0e2\x11.RelicDiscardTypeR\x0bIFEEJKMACHFb\x06prot\
-    o3\
+    \x11DiscardRelicCsReq\x123\n\x0bIFEEJKMACHF\x18\x01\x20\x01(\x0e2\x11.Re\
+    licDiscardTypeR\x0bIFEEJKMACHF\x12\x20\n\x0bKDGCPMGOPPJ\x18\x0c\x20\x01(\
+    \x04R\x0bKDGCPMGOPPJ\x12\x1b\n\trelic_ids\x18\r\x20\x03(\rR\x08relicIds\
+    \x12\x20\n\x0bDKPCAIGPHNO\x18\x0e\x20\x01(\x08R\x0bDKPCAIGPHNOb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

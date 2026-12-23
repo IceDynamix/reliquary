@@ -85,7 +85,7 @@ impl ::protobuf::Message for LFKOLKFKOAP {
                 8 => {
                     self.CLEJHGMAFOD.push(is.read_uint32()?);
                 },
-                104 => {
+                32 => {
                     self.LGIPILAKIKB = is.read_uint32()?;
                 },
                 tag => {
@@ -102,7 +102,7 @@ impl ::protobuf::Message for LFKOLKFKOAP {
         let mut my_size = 0;
         my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.CLEJHGMAFOD);
         if self.LGIPILAKIKB != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.LGIPILAKIKB);
+            my_size += ::protobuf::rt::uint32_size(4, self.LGIPILAKIKB);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -112,7 +112,7 @@ impl ::protobuf::Message for LFKOLKFKOAP {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         os.write_repeated_packed_uint32(1, &self.CLEJHGMAFOD)?;
         if self.LGIPILAKIKB != 0 {
-            os.write_uint32(13, self.LGIPILAKIKB)?;
+            os.write_uint32(4, self.LGIPILAKIKB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,8 +165,8 @@ impl ::protobuf::reflect::ProtobufValue for LFKOLKFKOAP {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LFKOLKFKOAP.proto\"Q\n\x0bLFKOLKFKOAP\x12\x20\n\x0bCLEJHGMAFOD\x18\
-    \x01\x20\x03(\rR\x0bCLEJHGMAFOD\x12\x20\n\x0bLGIPILAKIKB\x18\r\x20\x01(\
-    \rR\x0bLGIPILAKIKBb\x06proto3\
+    \x01\x20\x03(\rR\x0bCLEJHGMAFOD\x12\x20\n\x0bLGIPILAKIKB\x18\x04\x20\x01\
+    (\rR\x0bLGIPILAKIKBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

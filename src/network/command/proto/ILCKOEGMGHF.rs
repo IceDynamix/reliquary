@@ -79,10 +79,10 @@ impl ::protobuf::Message for ILCKOEGMGHF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                16 => {
                     self.FBDENECLHIH = is.read_uint32()?;
                 },
-                56 => {
+                88 => {
                     self.HEMOHFJJMJG = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for ILCKOEGMGHF {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.FBDENECLHIH != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.FBDENECLHIH);
+            my_size += ::protobuf::rt::uint32_size(2, self.FBDENECLHIH);
         }
         if self.HEMOHFJJMJG != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.HEMOHFJJMJG);
+            my_size += ::protobuf::rt::uint32_size(11, self.HEMOHFJJMJG);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for ILCKOEGMGHF {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.FBDENECLHIH != 0 {
-            os.write_uint32(3, self.FBDENECLHIH)?;
+            os.write_uint32(2, self.FBDENECLHIH)?;
         }
         if self.HEMOHFJJMJG != 0 {
-            os.write_uint32(7, self.HEMOHFJJMJG)?;
+            os.write_uint32(11, self.HEMOHFJJMJG)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for ILCKOEGMGHF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11ILCKOEGMGHF.proto\"Q\n\x0bILCKOEGMGHF\x12\x20\n\x0bFBDENECLHIH\x18\
-    \x03\x20\x01(\rR\x0bFBDENECLHIH\x12\x20\n\x0bHEMOHFJJMJG\x18\x07\x20\x01\
+    \x02\x20\x01(\rR\x0bFBDENECLHIH\x12\x20\n\x0bHEMOHFJJMJG\x18\x0b\x20\x01\
     (\rR\x0bHEMOHFJJMJGb\x06proto3\
 ";
 

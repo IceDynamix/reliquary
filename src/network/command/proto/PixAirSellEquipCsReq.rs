@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PixAirSellEquipCsReq {
     // message fields
-    // @@protoc_insertion_point(field:PixAirSellEquipCsReq.unique_id)
-    pub unique_id: u32,
+    // @@protoc_insertion_point(field:PixAirSellEquipCsReq.ONIAFLNBNPN)
+    pub ONIAFLNBNPN: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PixAirSellEquipCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl PixAirSellEquipCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unique_id",
-            |m: &PixAirSellEquipCsReq| { &m.unique_id },
-            |m: &mut PixAirSellEquipCsReq| { &mut m.unique_id },
+            "ONIAFLNBNPN",
+            |m: &PixAirSellEquipCsReq| { &m.ONIAFLNBNPN },
+            |m: &mut PixAirSellEquipCsReq| { &mut m.ONIAFLNBNPN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PixAirSellEquipCsReq>(
             "PixAirSellEquipCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for PixAirSellEquipCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.unique_id = is.read_uint32()?;
+                56 => {
+                    self.ONIAFLNBNPN = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for PixAirSellEquipCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.unique_id);
+        if self.ONIAFLNBNPN != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.ONIAFLNBNPN);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for PixAirSellEquipCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.unique_id != 0 {
-            os.write_uint32(6, self.unique_id)?;
+        if self.ONIAFLNBNPN != 0 {
+            os.write_uint32(7, self.ONIAFLNBNPN)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for PixAirSellEquipCsReq {
     }
 
     fn clear(&mut self) {
-        self.unique_id = 0;
+        self.ONIAFLNBNPN = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PixAirSellEquipCsReq {
         static instance: PixAirSellEquipCsReq = PixAirSellEquipCsReq {
-            unique_id: 0,
+            ONIAFLNBNPN: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for PixAirSellEquipCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1aPixAirSellEquipCsReq.proto\"3\n\x14PixAirSellEquipCsReq\x12\x1b\n\
-    \tunique_id\x18\x06\x20\x01(\rR\x08uniqueIdb\x06proto3\
+    \n\x1aPixAirSellEquipCsReq.proto\"8\n\x14PixAirSellEquipCsReq\x12\x20\n\
+    \x0bONIAFLNBNPN\x18\x07\x20\x01(\rR\x0bONIAFLNBNPNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

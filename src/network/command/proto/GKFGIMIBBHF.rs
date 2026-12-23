@@ -32,8 +32,8 @@ pub struct GKFGIMIBBHF {
     pub progress: u32,
     // @@protoc_insertion_point(field:GKFGIMIBBHF.MMFGAJNCAOA)
     pub MMFGAJNCAOA: u32,
-    // @@protoc_insertion_point(field:GKFGIMIBBHF.CIHFGJDCHIA)
-    pub CIHFGJDCHIA: bool,
+    // @@protoc_insertion_point(field:GKFGIMIBBHF.finish)
+    pub finish: bool,
     // special fields
     // @@protoc_insertion_point(special_field:GKFGIMIBBHF.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,9 +64,9 @@ impl GKFGIMIBBHF {
             |m: &mut GKFGIMIBBHF| { &mut m.MMFGAJNCAOA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CIHFGJDCHIA",
-            |m: &GKFGIMIBBHF| { &m.CIHFGJDCHIA },
-            |m: &mut GKFGIMIBBHF| { &mut m.CIHFGJDCHIA },
+            "finish",
+            |m: &GKFGIMIBBHF| { &m.finish },
+            |m: &mut GKFGIMIBBHF| { &mut m.finish },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GKFGIMIBBHF>(
             "GKFGIMIBBHF",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for GKFGIMIBBHF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                48 => {
                     self.progress = is.read_uint32()?;
                 },
-                40 => {
+                72 => {
                     self.MMFGAJNCAOA = is.read_uint32()?;
                 },
-                72 => {
-                    self.CIHFGJDCHIA = is.read_bool()?;
+                112 => {
+                    self.finish = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,12 +108,12 @@ impl ::protobuf::Message for GKFGIMIBBHF {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.progress != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.progress);
+            my_size += ::protobuf::rt::uint32_size(6, self.progress);
         }
         if self.MMFGAJNCAOA != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.MMFGAJNCAOA);
+            my_size += ::protobuf::rt::uint32_size(9, self.MMFGAJNCAOA);
         }
-        if self.CIHFGJDCHIA != false {
+        if self.finish != false {
             my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -123,13 +123,13 @@ impl ::protobuf::Message for GKFGIMIBBHF {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.progress != 0 {
-            os.write_uint32(3, self.progress)?;
+            os.write_uint32(6, self.progress)?;
         }
         if self.MMFGAJNCAOA != 0 {
-            os.write_uint32(5, self.MMFGAJNCAOA)?;
+            os.write_uint32(9, self.MMFGAJNCAOA)?;
         }
-        if self.CIHFGJDCHIA != false {
-            os.write_bool(9, self.CIHFGJDCHIA)?;
+        if self.finish != false {
+            os.write_bool(14, self.finish)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,7 +150,7 @@ impl ::protobuf::Message for GKFGIMIBBHF {
     fn clear(&mut self) {
         self.progress = 0;
         self.MMFGAJNCAOA = 0;
-        self.CIHFGJDCHIA = false;
+        self.finish = false;
         self.special_fields.clear();
     }
 
@@ -158,7 +158,7 @@ impl ::protobuf::Message for GKFGIMIBBHF {
         static instance: GKFGIMIBBHF = GKFGIMIBBHF {
             progress: 0,
             MMFGAJNCAOA: 0,
-            CIHFGJDCHIA: false,
+            finish: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for GKFGIMIBBHF {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GKFGIMIBBHF.proto\"m\n\x0bGKFGIMIBBHF\x12\x1a\n\x08progress\x18\
-    \x03\x20\x01(\rR\x08progress\x12\x20\n\x0bMMFGAJNCAOA\x18\x05\x20\x01(\r\
-    R\x0bMMFGAJNCAOA\x12\x20\n\x0bCIHFGJDCHIA\x18\t\x20\x01(\x08R\x0bCIHFGJD\
-    CHIAb\x06proto3\
+    \n\x11GKFGIMIBBHF.proto\"c\n\x0bGKFGIMIBBHF\x12\x1a\n\x08progress\x18\
+    \x06\x20\x01(\rR\x08progress\x12\x20\n\x0bMMFGAJNCAOA\x18\t\x20\x01(\rR\
+    \x0bMMFGAJNCAOA\x12\x16\n\x06finish\x18\x0e\x20\x01(\x08R\x06finishb\x06\
+    proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

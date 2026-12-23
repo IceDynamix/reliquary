@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SceneNpcMonsterInfo {
     // message fields
-    // @@protoc_insertion_point(field:SceneNpcMonsterInfo.world_level)
-    pub world_level: u32,
-    // @@protoc_insertion_point(field:SceneNpcMonsterInfo.monster_id)
-    pub monster_id: u32,
     // @@protoc_insertion_point(field:SceneNpcMonsterInfo.NHKJKNJAGMF)
     pub NHKJKNJAGMF: bool,
-    // @@protoc_insertion_point(field:SceneNpcMonsterInfo.event_id)
-    pub event_id: u32,
+    // @@protoc_insertion_point(field:SceneNpcMonsterInfo.monster_id)
+    pub monster_id: u32,
     // @@protoc_insertion_point(field:SceneNpcMonsterInfo.extra_info)
     pub extra_info: ::protobuf::MessageField<super::NpcMonsterExtraInfo::NpcMonsterExtraInfo>,
+    // @@protoc_insertion_point(field:SceneNpcMonsterInfo.world_level)
+    pub world_level: u32,
     // @@protoc_insertion_point(field:SceneNpcMonsterInfo.NMPEOMMHMPP)
     pub NMPEOMMHMPP: bool,
+    // @@protoc_insertion_point(field:SceneNpcMonsterInfo.event_id)
+    pub event_id: u32,
     // @@protoc_insertion_point(field:SceneNpcMonsterInfo.BMIJGBFJMCF)
     pub BMIJGBFJMCF: ::protobuf::MessageField<super::GILBMELHGCB::GILBMELHGCB>,
     // special fields
@@ -62,24 +62,14 @@ impl SceneNpcMonsterInfo {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "world_level",
-            |m: &SceneNpcMonsterInfo| { &m.world_level },
-            |m: &mut SceneNpcMonsterInfo| { &mut m.world_level },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "monster_id",
-            |m: &SceneNpcMonsterInfo| { &m.monster_id },
-            |m: &mut SceneNpcMonsterInfo| { &mut m.monster_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NHKJKNJAGMF",
             |m: &SceneNpcMonsterInfo| { &m.NHKJKNJAGMF },
             |m: &mut SceneNpcMonsterInfo| { &mut m.NHKJKNJAGMF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "event_id",
-            |m: &SceneNpcMonsterInfo| { &m.event_id },
-            |m: &mut SceneNpcMonsterInfo| { &mut m.event_id },
+            "monster_id",
+            |m: &SceneNpcMonsterInfo| { &m.monster_id },
+            |m: &mut SceneNpcMonsterInfo| { &mut m.monster_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NpcMonsterExtraInfo::NpcMonsterExtraInfo>(
             "extra_info",
@@ -87,9 +77,19 @@ impl SceneNpcMonsterInfo {
             |m: &mut SceneNpcMonsterInfo| { &mut m.extra_info },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "world_level",
+            |m: &SceneNpcMonsterInfo| { &m.world_level },
+            |m: &mut SceneNpcMonsterInfo| { &mut m.world_level },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NMPEOMMHMPP",
             |m: &SceneNpcMonsterInfo| { &m.NMPEOMMHMPP },
             |m: &mut SceneNpcMonsterInfo| { &mut m.NMPEOMMHMPP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "event_id",
+            |m: &SceneNpcMonsterInfo| { &m.event_id },
+            |m: &mut SceneNpcMonsterInfo| { &mut m.event_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GILBMELHGCB::GILBMELHGCB>(
             "BMIJGBFJMCF",
@@ -115,22 +115,22 @@ impl ::protobuf::Message for SceneNpcMonsterInfo {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.world_level = is.read_uint32()?;
-                },
-                16 => {
-                    self.monster_id = is.read_uint32()?;
-                },
-                24 => {
                     self.NHKJKNJAGMF = is.read_bool()?;
                 },
                 32 => {
-                    self.event_id = is.read_uint32()?;
+                    self.monster_id = is.read_uint32()?;
                 },
-                42 => {
+                58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.extra_info)?;
                 },
-                88 => {
+                64 => {
+                    self.world_level = is.read_uint32()?;
+                },
+                80 => {
                     self.NMPEOMMHMPP = is.read_bool()?;
+                },
+                96 => {
+                    self.event_id = is.read_uint32()?;
                 },
                 122 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.BMIJGBFJMCF)?;
@@ -147,24 +147,24 @@ impl ::protobuf::Message for SceneNpcMonsterInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.world_level != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.world_level);
-        }
-        if self.monster_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.monster_id);
-        }
         if self.NHKJKNJAGMF != false {
             my_size += 1 + 1;
         }
-        if self.event_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.event_id);
+        if self.monster_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.monster_id);
         }
         if let Some(v) = self.extra_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if self.world_level != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.world_level);
+        }
         if self.NMPEOMMHMPP != false {
             my_size += 1 + 1;
+        }
+        if self.event_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.event_id);
         }
         if let Some(v) = self.BMIJGBFJMCF.as_ref() {
             let len = v.compute_size();
@@ -176,23 +176,23 @@ impl ::protobuf::Message for SceneNpcMonsterInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.world_level != 0 {
-            os.write_uint32(1, self.world_level)?;
+        if self.NHKJKNJAGMF != false {
+            os.write_bool(1, self.NHKJKNJAGMF)?;
         }
         if self.monster_id != 0 {
-            os.write_uint32(2, self.monster_id)?;
-        }
-        if self.NHKJKNJAGMF != false {
-            os.write_bool(3, self.NHKJKNJAGMF)?;
-        }
-        if self.event_id != 0 {
-            os.write_uint32(4, self.event_id)?;
+            os.write_uint32(4, self.monster_id)?;
         }
         if let Some(v) = self.extra_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        }
+        if self.world_level != 0 {
+            os.write_uint32(8, self.world_level)?;
         }
         if self.NMPEOMMHMPP != false {
-            os.write_bool(11, self.NMPEOMMHMPP)?;
+            os.write_bool(10, self.NMPEOMMHMPP)?;
+        }
+        if self.event_id != 0 {
+            os.write_uint32(12, self.event_id)?;
         }
         if let Some(v) = self.BMIJGBFJMCF.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
@@ -214,24 +214,24 @@ impl ::protobuf::Message for SceneNpcMonsterInfo {
     }
 
     fn clear(&mut self) {
-        self.world_level = 0;
-        self.monster_id = 0;
         self.NHKJKNJAGMF = false;
-        self.event_id = 0;
+        self.monster_id = 0;
         self.extra_info.clear();
+        self.world_level = 0;
         self.NMPEOMMHMPP = false;
+        self.event_id = 0;
         self.BMIJGBFJMCF.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SceneNpcMonsterInfo {
         static instance: SceneNpcMonsterInfo = SceneNpcMonsterInfo {
-            world_level: 0,
-            monster_id: 0,
             NHKJKNJAGMF: false,
-            event_id: 0,
+            monster_id: 0,
             extra_info: ::protobuf::MessageField::none(),
+            world_level: 0,
             NMPEOMMHMPP: false,
+            event_id: 0,
             BMIJGBFJMCF: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -258,14 +258,13 @@ impl ::protobuf::reflect::ProtobufValue for SceneNpcMonsterInfo {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x19SceneNpcMonsterInfo.proto\x1a\x11GILBMELHGCB.proto\x1a\x19NpcMonst\
-    erExtraInfo.proto\"\x99\x02\n\x13SceneNpcMonsterInfo\x12\x1f\n\x0bworld_\
-    level\x18\x01\x20\x01(\rR\nworldLevel\x12\x1d\n\nmonster_id\x18\x02\x20\
-    \x01(\rR\tmonsterId\x12\x20\n\x0bNHKJKNJAGMF\x18\x03\x20\x01(\x08R\x0bNH\
-    KJKNJAGMF\x12\x19\n\x08event_id\x18\x04\x20\x01(\rR\x07eventId\x123\n\ne\
-    xtra_info\x18\x05\x20\x01(\x0b2\x14.NpcMonsterExtraInfoR\textraInfo\x12\
-    \x20\n\x0bNMPEOMMHMPP\x18\x0b\x20\x01(\x08R\x0bNMPEOMMHMPP\x12.\n\x0bBMI\
-    JGBFJMCF\x18\x0f\x20\x01(\x0b2\x0c.GILBMELHGCBR\x0bBMIJGBFJMCFb\x06proto\
-    3\
+    erExtraInfo.proto\"\x99\x02\n\x13SceneNpcMonsterInfo\x12\x20\n\x0bNHKJKN\
+    JAGMF\x18\x01\x20\x01(\x08R\x0bNHKJKNJAGMF\x12\x1d\n\nmonster_id\x18\x04\
+    \x20\x01(\rR\tmonsterId\x123\n\nextra_info\x18\x07\x20\x01(\x0b2\x14.Npc\
+    MonsterExtraInfoR\textraInfo\x12\x1f\n\x0bworld_level\x18\x08\x20\x01(\r\
+    R\nworldLevel\x12\x20\n\x0bNMPEOMMHMPP\x18\n\x20\x01(\x08R\x0bNMPEOMMHMP\
+    P\x12\x19\n\x08event_id\x18\x0c\x20\x01(\rR\x07eventId\x12.\n\x0bBMIJGBF\
+    JMCF\x18\x0f\x20\x01(\x0b2\x0c.GILBMELHGCBR\x0bBMIJGBFJMCFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -27,12 +27,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
 // @@protoc_insertion_point(enum:ChessRogueNousDicePhase)
 pub enum ChessRogueNousDicePhase {
-    // @@protoc_insertion_point(enum_value:ChessRogueNousDicePhase.ChessRogueNousDicePhase_None)
-    ChessRogueNousDicePhase_None = 0,
-    // @@protoc_insertion_point(enum_value:ChessRogueNousDicePhase.ChessRogueNousDicePhase_PhaseOne)
-    ChessRogueNousDicePhase_PhaseOne = 1,
-    // @@protoc_insertion_point(enum_value:ChessRogueNousDicePhase.ChessRogueNousDicePhase_PhaseTwo)
-    ChessRogueNousDicePhase_PhaseTwo = 2,
+    // @@protoc_insertion_point(enum_value:ChessRogueNousDicePhase.ChessRogueNousDicePhase_NLCDGIPGFDJ)
+    ChessRogueNousDicePhase_NLCDGIPGFDJ = 0,
+    // @@protoc_insertion_point(enum_value:ChessRogueNousDicePhase.ChessRogueNousDicePhase_HJBHKCJEEEE)
+    ChessRogueNousDicePhase_HJBHKCJEEEE = 1,
+    // @@protoc_insertion_point(enum_value:ChessRogueNousDicePhase.ChessRogueNousDicePhase_GAIALIOPEPC)
+    ChessRogueNousDicePhase_GAIALIOPEPC = 2,
 }
 
 impl ::protobuf::Enum for ChessRogueNousDicePhase {
@@ -44,26 +44,26 @@ impl ::protobuf::Enum for ChessRogueNousDicePhase {
 
     fn from_i32(value: i32) -> ::std::option::Option<ChessRogueNousDicePhase> {
         match value {
-            0 => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_None),
-            1 => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_PhaseOne),
-            2 => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_PhaseTwo),
+            0 => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_NLCDGIPGFDJ),
+            1 => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_HJBHKCJEEEE),
+            2 => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_GAIALIOPEPC),
             _ => ::std::option::Option::None
         }
     }
 
     fn from_str(str: &str) -> ::std::option::Option<ChessRogueNousDicePhase> {
         match str {
-            "ChessRogueNousDicePhase_None" => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_None),
-            "ChessRogueNousDicePhase_PhaseOne" => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_PhaseOne),
-            "ChessRogueNousDicePhase_PhaseTwo" => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_PhaseTwo),
+            "ChessRogueNousDicePhase_NLCDGIPGFDJ" => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_NLCDGIPGFDJ),
+            "ChessRogueNousDicePhase_HJBHKCJEEEE" => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_HJBHKCJEEEE),
+            "ChessRogueNousDicePhase_GAIALIOPEPC" => ::std::option::Option::Some(ChessRogueNousDicePhase::ChessRogueNousDicePhase_GAIALIOPEPC),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [ChessRogueNousDicePhase] = &[
-        ChessRogueNousDicePhase::ChessRogueNousDicePhase_None,
-        ChessRogueNousDicePhase::ChessRogueNousDicePhase_PhaseOne,
-        ChessRogueNousDicePhase::ChessRogueNousDicePhase_PhaseTwo,
+        ChessRogueNousDicePhase::ChessRogueNousDicePhase_NLCDGIPGFDJ,
+        ChessRogueNousDicePhase::ChessRogueNousDicePhase_HJBHKCJEEEE,
+        ChessRogueNousDicePhase::ChessRogueNousDicePhase_GAIALIOPEPC,
     ];
 }
 
@@ -81,7 +81,7 @@ impl ::protobuf::EnumFull for ChessRogueNousDicePhase {
 
 impl ::std::default::Default for ChessRogueNousDicePhase {
     fn default() -> Self {
-        ChessRogueNousDicePhase::ChessRogueNousDicePhase_None
+        ChessRogueNousDicePhase::ChessRogueNousDicePhase_NLCDGIPGFDJ
     }
 }
 
@@ -92,9 +92,9 @@ impl ChessRogueNousDicePhase {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1dChessRogueNousDicePhase.proto*\x87\x01\n\x17ChessRogueNousDicePhas\
-    e\x12\x20\n\x1cChessRogueNousDicePhase_None\x10\0\x12$\n\x20ChessRogueNo\
-    usDicePhase_PhaseOne\x10\x01\x12$\n\x20ChessRogueNousDicePhase_PhaseTwo\
+    \n\x1dChessRogueNousDicePhase.proto*\x94\x01\n\x17ChessRogueNousDicePhas\
+    e\x12'\n#ChessRogueNousDicePhase_NLCDGIPGFDJ\x10\0\x12'\n#ChessRogueNous\
+    DicePhase_HJBHKCJEEEE\x10\x01\x12'\n#ChessRogueNousDicePhase_GAIALIOPEPC\
     \x10\x02b\x06proto3\
 ";
 

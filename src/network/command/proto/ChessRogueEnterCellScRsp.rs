@@ -30,10 +30,10 @@ pub struct ChessRogueEnterCellScRsp {
     // message fields
     // @@protoc_insertion_point(field:ChessRogueEnterCellScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:ChessRogueEnterCellScRsp.info)
+    pub info: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
     // @@protoc_insertion_point(field:ChessRogueEnterCellScRsp.stage_info)
     pub stage_info: ::protobuf::MessageField<super::MANINNKMFHG::MANINNKMFHG>,
-    // @@protoc_insertion_point(field:ChessRogueEnterCellScRsp.CIKPBGDIABO)
-    pub CIKPBGDIABO: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
     // special fields
     // @@protoc_insertion_point(special_field:ChessRogueEnterCellScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,15 +58,15 @@ impl ChessRogueEnterCellScRsp {
             |m: &ChessRogueEnterCellScRsp| { &m.retcode },
             |m: &mut ChessRogueEnterCellScRsp| { &mut m.retcode },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
+            "info",
+            |m: &ChessRogueEnterCellScRsp| { &m.info },
+            |m: &mut ChessRogueEnterCellScRsp| { &mut m.info },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MANINNKMFHG::MANINNKMFHG>(
             "stage_info",
             |m: &ChessRogueEnterCellScRsp| { &m.stage_info },
             |m: &mut ChessRogueEnterCellScRsp| { &mut m.stage_info },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
-            "CIKPBGDIABO",
-            |m: &ChessRogueEnterCellScRsp| { &m.CIKPBGDIABO },
-            |m: &mut ChessRogueEnterCellScRsp| { &mut m.CIKPBGDIABO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChessRogueEnterCellScRsp>(
             "ChessRogueEnterCellScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for ChessRogueEnterCellScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                8 => {
                     self.retcode = is.read_uint32()?;
                 },
-                74 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stage_info)?;
+                26 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.info)?;
                 },
-                122 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CIKPBGDIABO)?;
+                50 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stage_info)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for ChessRogueEnterCellScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
         }
-        if let Some(v) = self.stage_info.as_ref() {
+        if let Some(v) = self.info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
+        if let Some(v) = self.stage_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -125,13 +125,13 @@ impl ::protobuf::Message for ChessRogueEnterCellScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
+            os.write_uint32(1, self.retcode)?;
+        }
+        if let Some(v) = self.info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
         if let Some(v) = self.stage_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        }
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -151,16 +151,16 @@ impl ::protobuf::Message for ChessRogueEnterCellScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
+        self.info.clear();
         self.stage_info.clear();
-        self.CIKPBGDIABO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChessRogueEnterCellScRsp {
         static instance: ChessRogueEnterCellScRsp = ChessRogueEnterCellScRsp {
             retcode: 0,
+            info: ::protobuf::MessageField::none(),
             stage_info: ::protobuf::MessageField::none(),
-            CIKPBGDIABO: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -186,10 +186,10 @@ impl ::protobuf::reflect::ProtobufValue for ChessRogueEnterCellScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1eChessRogueEnterCellScRsp.proto\x1a\x11DJEKEGMEHLK.proto\x1a\x11MAN\
-    INNKMFHG.proto\"\x91\x01\n\x18ChessRogueEnterCellScRsp\x12\x18\n\x07retc\
-    ode\x18\x03\x20\x01(\rR\x07retcode\x12+\n\nstage_info\x18\t\x20\x01(\x0b\
-    2\x0c.MANINNKMFHGR\tstageInfo\x12.\n\x0bCIKPBGDIABO\x18\x0f\x20\x01(\x0b\
-    2\x0c.DJEKEGMEHLKR\x0bCIKPBGDIABOb\x06proto3\
+    INNKMFHG.proto\"\x83\x01\n\x18ChessRogueEnterCellScRsp\x12\x18\n\x07retc\
+    ode\x18\x01\x20\x01(\rR\x07retcode\x12\x20\n\x04info\x18\x03\x20\x01(\
+    \x0b2\x0c.DJEKEGMEHLKR\x04info\x12+\n\nstage_info\x18\x06\x20\x01(\x0b2\
+    \x0c.MANINNKMFHGR\tstageInfob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

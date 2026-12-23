@@ -30,10 +30,10 @@ pub struct GetRogueShopMiracleInfoScRsp {
     // message fields
     // @@protoc_insertion_point(field:GetRogueShopMiracleInfoScRsp.DNPCCFFFBHN)
     pub DNPCCFFFBHN: ::protobuf::MessageField<super::AGKONMPOJKP::AGKONMPOJKP>,
-    // @@protoc_insertion_point(field:GetRogueShopMiracleInfoScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:GetRogueShopMiracleInfoScRsp.JOMDKGINNEK)
     pub JOMDKGINNEK: ::protobuf::MessageField<super::ItemCostData::ItemCostData>,
+    // @@protoc_insertion_point(field:GetRogueShopMiracleInfoScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GetRogueShopMiracleInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,15 +58,15 @@ impl GetRogueShopMiracleInfoScRsp {
             |m: &GetRogueShopMiracleInfoScRsp| { &m.DNPCCFFFBHN },
             |m: &mut GetRogueShopMiracleInfoScRsp| { &mut m.DNPCCFFFBHN },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetRogueShopMiracleInfoScRsp| { &m.retcode },
-            |m: &mut GetRogueShopMiracleInfoScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemCostData::ItemCostData>(
             "JOMDKGINNEK",
             |m: &GetRogueShopMiracleInfoScRsp| { &m.JOMDKGINNEK },
             |m: &mut GetRogueShopMiracleInfoScRsp| { &mut m.JOMDKGINNEK },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetRogueShopMiracleInfoScRsp| { &m.retcode },
+            |m: &mut GetRogueShopMiracleInfoScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetRogueShopMiracleInfoScRsp>(
             "GetRogueShopMiracleInfoScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for GetRogueShopMiracleInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                10 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.DNPCCFFFBHN)?;
                 },
-                48 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                98 => {
+                18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.JOMDKGINNEK)?;
+                },
+                112 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -111,12 +111,12 @@ impl ::protobuf::Message for GetRogueShopMiracleInfoScRsp {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
-        }
         if let Some(v) = self.JOMDKGINNEK.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -125,13 +125,13 @@ impl ::protobuf::Message for GetRogueShopMiracleInfoScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.DNPCCFFFBHN.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+        }
+        if let Some(v) = self.JOMDKGINNEK.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(6, self.retcode)?;
-        }
-        if let Some(v) = self.JOMDKGINNEK.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            os.write_uint32(14, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -151,16 +151,16 @@ impl ::protobuf::Message for GetRogueShopMiracleInfoScRsp {
 
     fn clear(&mut self) {
         self.DNPCCFFFBHN.clear();
-        self.retcode = 0;
         self.JOMDKGINNEK.clear();
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetRogueShopMiracleInfoScRsp {
         static instance: GetRogueShopMiracleInfoScRsp = GetRogueShopMiracleInfoScRsp {
             DNPCCFFFBHN: ::protobuf::MessageField::none(),
-            retcode: 0,
             JOMDKGINNEK: ::protobuf::MessageField::none(),
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -187,9 +187,9 @@ impl ::protobuf::reflect::ProtobufValue for GetRogueShopMiracleInfoScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\"GetRogueShopMiracleInfoScRsp.proto\x1a\x11AGKONMPOJKP.proto\x1a\x12I\
     temCostData.proto\"\x99\x01\n\x1cGetRogueShopMiracleInfoScRsp\x12.\n\x0b\
-    DNPCCFFFBHN\x18\x02\x20\x01(\x0b2\x0c.AGKONMPOJKPR\x0bDNPCCFFFBHN\x12\
-    \x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12/\n\x0bJOMDKGINNEK\
-    \x18\x0c\x20\x01(\x0b2\r.ItemCostDataR\x0bJOMDKGINNEKb\x06proto3\
+    DNPCCFFFBHN\x18\x01\x20\x01(\x0b2\x0c.AGKONMPOJKPR\x0bDNPCCFFFBHN\x12/\n\
+    \x0bJOMDKGINNEK\x18\x02\x20\x01(\x0b2\r.ItemCostDataR\x0bJOMDKGINNEK\x12\
+    \x18\n\x07retcode\x18\x0e\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

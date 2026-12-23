@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ONPOFJPEBMJ {
     // message fields
+    // @@protoc_insertion_point(field:ONPOFJPEBMJ.NNFFPJOLDHK)
+    pub NNFFPJOLDHK: ::std::vec::Vec<super::IJNFOHJGPBC::IJNFOHJGPBC>,
+    // @@protoc_insertion_point(field:ONPOFJPEBMJ.EJDMOENBHDP)
+    pub EJDMOENBHDP: bool,
     // @@protoc_insertion_point(field:ONPOFJPEBMJ.BJHMFOAGMBF)
     pub BJHMFOAGMBF: u32,
     // @@protoc_insertion_point(field:ONPOFJPEBMJ.KENPENNAGLG)
     pub KENPENNAGLG: bool,
-    // @@protoc_insertion_point(field:ONPOFJPEBMJ.status)
-    pub status: ::protobuf::EnumOrUnknown<super::RogueTournLevelStatus::RogueTournLevelStatus>,
-    // @@protoc_insertion_point(field:ONPOFJPEBMJ.EJDMOENBHDP)
-    pub EJDMOENBHDP: bool,
     // @@protoc_insertion_point(field:ONPOFJPEBMJ.reason)
     pub reason: ::protobuf::EnumOrUnknown<super::FKNGOGLNKIG::FKNGOGLNKIG>,
-    // @@protoc_insertion_point(field:ONPOFJPEBMJ.NNFFPJOLDHK)
-    pub NNFFPJOLDHK: ::std::vec::Vec<super::IJNFOHJGPBC::IJNFOHJGPBC>,
+    // @@protoc_insertion_point(field:ONPOFJPEBMJ.status)
+    pub status: ::protobuf::EnumOrUnknown<super::RogueTournLevelStatus::RogueTournLevelStatus>,
     // message oneof groups
     pub BHGKHELCPGO: ::std::option::Option<onpofjpebmj::BHGKHELCPGO>,
     // special fields
@@ -58,7 +58,7 @@ impl ONPOFJPEBMJ {
         ::std::default::Default::default()
     }
 
-    // .CFOIFHEBCJC FIADMEPDAOG = 12;
+    // .CFOIFHEBCJC FIADMEPDAOG = 11;
 
     pub fn FIADMEPDAOG(&self) -> &super::CFOIFHEBCJC::CFOIFHEBCJC {
         match self.BHGKHELCPGO {
@@ -110,6 +110,16 @@ impl ONPOFJPEBMJ {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "NNFFPJOLDHK",
+            |m: &ONPOFJPEBMJ| { &m.NNFFPJOLDHK },
+            |m: &mut ONPOFJPEBMJ| { &mut m.NNFFPJOLDHK },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EJDMOENBHDP",
+            |m: &ONPOFJPEBMJ| { &m.EJDMOENBHDP },
+            |m: &mut ONPOFJPEBMJ| { &mut m.EJDMOENBHDP },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BJHMFOAGMBF",
             |m: &ONPOFJPEBMJ| { &m.BJHMFOAGMBF },
@@ -121,24 +131,9 @@ impl ONPOFJPEBMJ {
             |m: &mut ONPOFJPEBMJ| { &mut m.KENPENNAGLG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "status",
-            |m: &ONPOFJPEBMJ| { &m.status },
-            |m: &mut ONPOFJPEBMJ| { &mut m.status },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EJDMOENBHDP",
-            |m: &ONPOFJPEBMJ| { &m.EJDMOENBHDP },
-            |m: &mut ONPOFJPEBMJ| { &mut m.EJDMOENBHDP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "reason",
             |m: &ONPOFJPEBMJ| { &m.reason },
             |m: &mut ONPOFJPEBMJ| { &mut m.reason },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "NNFFPJOLDHK",
-            |m: &ONPOFJPEBMJ| { &m.NNFFPJOLDHK },
-            |m: &mut ONPOFJPEBMJ| { &mut m.NNFFPJOLDHK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::CFOIFHEBCJC::CFOIFHEBCJC>(
             "FIADMEPDAOG",
@@ -146,6 +141,11 @@ impl ONPOFJPEBMJ {
             ONPOFJPEBMJ::FIADMEPDAOG,
             ONPOFJPEBMJ::mut_FIADMEPDAOG,
             ONPOFJPEBMJ::set_FIADMEPDAOG,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "status",
+            |m: &ONPOFJPEBMJ| { &m.status },
+            |m: &mut ONPOFJPEBMJ| { &mut m.status },
         ));
         oneofs.push(onpofjpebmj::BHGKHELCPGO::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ONPOFJPEBMJ>(
@@ -166,26 +166,26 @@ impl ::protobuf::Message for ONPOFJPEBMJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.BJHMFOAGMBF = is.read_uint32()?;
-                },
-                64 => {
-                    self.KENPENNAGLG = is.read_bool()?;
-                },
-                72 => {
-                    self.status = is.read_enum_or_unknown()?;
-                },
-                80 => {
-                    self.EJDMOENBHDP = is.read_bool()?;
-                },
-                104 => {
-                    self.reason = is.read_enum_or_unknown()?;
-                },
-                114 => {
+                10 => {
                     self.NNFFPJOLDHK.push(is.read_message()?);
                 },
-                98 => {
+                16 => {
+                    self.EJDMOENBHDP = is.read_bool()?;
+                },
+                48 => {
+                    self.BJHMFOAGMBF = is.read_uint32()?;
+                },
+                56 => {
+                    self.KENPENNAGLG = is.read_bool()?;
+                },
+                64 => {
+                    self.reason = is.read_enum_or_unknown()?;
+                },
+                90 => {
                     self.BHGKHELCPGO = ::std::option::Option::Some(onpofjpebmj::BHGKHELCPGO::FIADMEPDAOG(is.read_message()?));
+                },
+                112 => {
+                    self.status = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -199,25 +199,25 @@ impl ::protobuf::Message for ONPOFJPEBMJ {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BJHMFOAGMBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.BJHMFOAGMBF);
-        }
-        if self.KENPENNAGLG != false {
-            my_size += 1 + 1;
-        }
-        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
-            my_size += ::protobuf::rt::int32_size(9, self.status.value());
-        }
-        if self.EJDMOENBHDP != false {
-            my_size += 1 + 1;
-        }
-        if self.reason != ::protobuf::EnumOrUnknown::new(super::FKNGOGLNKIG::FKNGOGLNKIG::FKNGOGLNKIG_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(13, self.reason.value());
-        }
         for value in &self.NNFFPJOLDHK {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.EJDMOENBHDP != false {
+            my_size += 1 + 1;
+        }
+        if self.BJHMFOAGMBF != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.BJHMFOAGMBF);
+        }
+        if self.KENPENNAGLG != false {
+            my_size += 1 + 1;
+        }
+        if self.reason != ::protobuf::EnumOrUnknown::new(super::FKNGOGLNKIG::FKNGOGLNKIG::FKNGOGLNKIG_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(8, self.reason.value());
+        }
+        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
+            my_size += ::protobuf::rt::int32_size(14, self.status.value());
+        }
         if let ::std::option::Option::Some(ref v) = self.BHGKHELCPGO {
             match v {
                 &onpofjpebmj::BHGKHELCPGO::FIADMEPDAOG(ref v) => {
@@ -232,28 +232,28 @@ impl ::protobuf::Message for ONPOFJPEBMJ {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        for v in &self.NNFFPJOLDHK {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+        };
+        if self.EJDMOENBHDP != false {
+            os.write_bool(2, self.EJDMOENBHDP)?;
+        }
         if self.BJHMFOAGMBF != 0 {
-            os.write_uint32(5, self.BJHMFOAGMBF)?;
+            os.write_uint32(6, self.BJHMFOAGMBF)?;
         }
         if self.KENPENNAGLG != false {
-            os.write_bool(8, self.KENPENNAGLG)?;
-        }
-        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
-            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.status))?;
-        }
-        if self.EJDMOENBHDP != false {
-            os.write_bool(10, self.EJDMOENBHDP)?;
+            os.write_bool(7, self.KENPENNAGLG)?;
         }
         if self.reason != ::protobuf::EnumOrUnknown::new(super::FKNGOGLNKIG::FKNGOGLNKIG::FKNGOGLNKIG_NLCDGIPGFDJ) {
-            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.reason))?;
+            os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.reason))?;
         }
-        for v in &self.NNFFPJOLDHK {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
-        };
+        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None) {
+            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.status))?;
+        }
         if let ::std::option::Option::Some(ref v) = self.BHGKHELCPGO {
             match v {
                 &onpofjpebmj::BHGKHELCPGO::FIADMEPDAOG(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
                 },
             };
         }
@@ -274,24 +274,24 @@ impl ::protobuf::Message for ONPOFJPEBMJ {
     }
 
     fn clear(&mut self) {
+        self.NNFFPJOLDHK.clear();
+        self.EJDMOENBHDP = false;
         self.BJHMFOAGMBF = 0;
         self.KENPENNAGLG = false;
-        self.status = ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None);
-        self.EJDMOENBHDP = false;
         self.reason = ::protobuf::EnumOrUnknown::new(super::FKNGOGLNKIG::FKNGOGLNKIG::FKNGOGLNKIG_NLCDGIPGFDJ);
-        self.NNFFPJOLDHK.clear();
         self.BHGKHELCPGO = ::std::option::Option::None;
+        self.status = ::protobuf::EnumOrUnknown::new(super::RogueTournLevelStatus::RogueTournLevelStatus::RogueTournLevelStatus_None);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ONPOFJPEBMJ {
         static instance: ONPOFJPEBMJ = ONPOFJPEBMJ {
+            NNFFPJOLDHK: ::std::vec::Vec::new(),
+            EJDMOENBHDP: false,
             BJHMFOAGMBF: 0,
             KENPENNAGLG: false,
-            status: ::protobuf::EnumOrUnknown::from_i32(0),
-            EJDMOENBHDP: false,
             reason: ::protobuf::EnumOrUnknown::from_i32(0),
-            NNFFPJOLDHK: ::std::vec::Vec::new(),
+            status: ::protobuf::EnumOrUnknown::from_i32(0),
             BHGKHELCPGO: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -347,14 +347,14 @@ pub mod onpofjpebmj {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11ONPOFJPEBMJ.proto\x1a\x11CFOIFHEBCJC.proto\x1a\x11FKNGOGLNKIG.prot\
     o\x1a\x11IJNFOHJGPBC.proto\x1a\x1bRogueTournLevelStatus.proto\"\xba\x02\
-    \n\x0bONPOFJPEBMJ\x12\x20\n\x0bBJHMFOAGMBF\x18\x05\x20\x01(\rR\x0bBJHMFO\
-    AGMBF\x12\x20\n\x0bKENPENNAGLG\x18\x08\x20\x01(\x08R\x0bKENPENNAGLG\x12.\
-    \n\x06status\x18\t\x20\x01(\x0e2\x16.RogueTournLevelStatusR\x06status\
-    \x12\x20\n\x0bEJDMOENBHDP\x18\n\x20\x01(\x08R\x0bEJDMOENBHDP\x12$\n\x06r\
-    eason\x18\r\x20\x01(\x0e2\x0c.FKNGOGLNKIGR\x06reason\x12.\n\x0bNNFFPJOLD\
-    HK\x18\x0e\x20\x03(\x0b2\x0c.IJNFOHJGPBCR\x0bNNFFPJOLDHK\x120\n\x0bFIADM\
-    EPDAOG\x18\x0c\x20\x01(\x0b2\x0c.CFOIFHEBCJCH\0R\x0bFIADMEPDAOGB\r\n\x0b\
-    BHGKHELCPGOb\x06proto3\
+    \n\x0bONPOFJPEBMJ\x12.\n\x0bNNFFPJOLDHK\x18\x01\x20\x03(\x0b2\x0c.IJNFOH\
+    JGPBCR\x0bNNFFPJOLDHK\x12\x20\n\x0bEJDMOENBHDP\x18\x02\x20\x01(\x08R\x0b\
+    EJDMOENBHDP\x12\x20\n\x0bBJHMFOAGMBF\x18\x06\x20\x01(\rR\x0bBJHMFOAGMBF\
+    \x12\x20\n\x0bKENPENNAGLG\x18\x07\x20\x01(\x08R\x0bKENPENNAGLG\x12$\n\
+    \x06reason\x18\x08\x20\x01(\x0e2\x0c.FKNGOGLNKIGR\x06reason\x120\n\x0bFI\
+    ADMEPDAOG\x18\x0b\x20\x01(\x0b2\x0c.CFOIFHEBCJCH\0R\x0bFIADMEPDAOG\x12.\
+    \n\x06status\x18\x0e\x20\x01(\x0e2\x16.RogueTournLevelStatusR\x06statusB\
+    \r\n\x0bBHGKHELCPGOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

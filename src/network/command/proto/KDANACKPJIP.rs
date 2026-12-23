@@ -86,10 +86,10 @@ impl ::protobuf::Message for KDANACKPJIP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                40 => {
                     self.JBGENFIKGGF = is.read_uint32()?;
                 },
-                96 => {
+                64 => {
                     self.JHMNIGAGOCK = is.read_uint32()?;
                 },
                 120 => {
@@ -108,10 +108,10 @@ impl ::protobuf::Message for KDANACKPJIP {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.JBGENFIKGGF != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.JBGENFIKGGF);
+            my_size += ::protobuf::rt::uint32_size(5, self.JBGENFIKGGF);
         }
         if self.JHMNIGAGOCK != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.JHMNIGAGOCK);
+            my_size += ::protobuf::rt::uint32_size(8, self.JHMNIGAGOCK);
         }
         if self.CCOOCEEAKFI != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.CCOOCEEAKFI);
@@ -123,10 +123,10 @@ impl ::protobuf::Message for KDANACKPJIP {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.JBGENFIKGGF != 0 {
-            os.write_uint32(6, self.JBGENFIKGGF)?;
+            os.write_uint32(5, self.JBGENFIKGGF)?;
         }
         if self.JHMNIGAGOCK != 0 {
-            os.write_uint32(12, self.JHMNIGAGOCK)?;
+            os.write_uint32(8, self.JHMNIGAGOCK)?;
         }
         if self.CCOOCEEAKFI != 0 {
             os.write_uint32(15, self.CCOOCEEAKFI)?;
@@ -184,7 +184,7 @@ impl ::protobuf::reflect::ProtobufValue for KDANACKPJIP {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KDANACKPJIP.proto\"s\n\x0bKDANACKPJIP\x12\x20\n\x0bJBGENFIKGGF\x18\
-    \x06\x20\x01(\rR\x0bJBGENFIKGGF\x12\x20\n\x0bJHMNIGAGOCK\x18\x0c\x20\x01\
+    \x05\x20\x01(\rR\x0bJBGENFIKGGF\x12\x20\n\x0bJHMNIGAGOCK\x18\x08\x20\x01\
     (\rR\x0bJHMNIGAGOCK\x12\x20\n\x0bCCOOCEEAKFI\x18\x0f\x20\x01(\rR\x0bCCOO\
     CEEAKFIb\x06proto3\
 ";

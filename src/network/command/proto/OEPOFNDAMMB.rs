@@ -45,7 +45,7 @@ impl OEPOFNDAMMB {
         ::std::default::Default::default()
     }
 
-    // uint32 EAKAGIKFENM = 10;
+    // uint32 EAKAGIKFENM = 8;
 
     pub fn EAKAGIKFENM(&self) -> u32 {
         match self.FFBBOFAGGDI {
@@ -70,7 +70,7 @@ impl OEPOFNDAMMB {
         self.FFBBOFAGGDI = ::std::option::Option::Some(oepofndammb::FFBBOFAGGDI::EAKAGIKFENM(v))
     }
 
-    // bool AHAIBDAJAIB = 12;
+    // bool AHAIBDAJAIB = 13;
 
     pub fn AHAIBDAJAIB(&self) -> bool {
         match self.FFBBOFAGGDI {
@@ -129,10 +129,10 @@ impl ::protobuf::Message for OEPOFNDAMMB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
+                64 => {
                     self.FFBBOFAGGDI = ::std::option::Option::Some(oepofndammb::FFBBOFAGGDI::EAKAGIKFENM(is.read_uint32()?));
                 },
-                96 => {
+                104 => {
                     self.FFBBOFAGGDI = ::std::option::Option::Some(oepofndammb::FFBBOFAGGDI::AHAIBDAJAIB(is.read_bool()?));
                 },
                 tag => {
@@ -150,7 +150,7 @@ impl ::protobuf::Message for OEPOFNDAMMB {
         if let ::std::option::Option::Some(ref v) = self.FFBBOFAGGDI {
             match v {
                 &oepofndammb::FFBBOFAGGDI::EAKAGIKFENM(v) => {
-                    my_size += ::protobuf::rt::uint32_size(10, v);
+                    my_size += ::protobuf::rt::uint32_size(8, v);
                 },
                 &oepofndammb::FFBBOFAGGDI::AHAIBDAJAIB(v) => {
                     my_size += 1 + 1;
@@ -166,10 +166,10 @@ impl ::protobuf::Message for OEPOFNDAMMB {
         if let ::std::option::Option::Some(ref v) = self.FFBBOFAGGDI {
             match v {
                 &oepofndammb::FFBBOFAGGDI::EAKAGIKFENM(v) => {
-                    os.write_uint32(10, v)?;
+                    os.write_uint32(8, v)?;
                 },
                 &oepofndammb::FFBBOFAGGDI::AHAIBDAJAIB(v) => {
-                    os.write_bool(12, v)?;
+                    os.write_bool(13, v)?;
                 },
             };
         }
@@ -252,8 +252,8 @@ pub mod oepofndammb {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OEPOFNDAMMB.proto\"d\n\x0bOEPOFNDAMMB\x12\"\n\x0bEAKAGIKFENM\x18\n\
-    \x20\x01(\rH\0R\x0bEAKAGIKFENM\x12\"\n\x0bAHAIBDAJAIB\x18\x0c\x20\x01(\
+    \n\x11OEPOFNDAMMB.proto\"d\n\x0bOEPOFNDAMMB\x12\"\n\x0bEAKAGIKFENM\x18\
+    \x08\x20\x01(\rH\0R\x0bEAKAGIKFENM\x12\"\n\x0bAHAIBDAJAIB\x18\r\x20\x01(\
     \x08H\0R\x0bAHAIBDAJAIBB\r\n\x0bFFBBOFAGGDIb\x06proto3\
 ";
 

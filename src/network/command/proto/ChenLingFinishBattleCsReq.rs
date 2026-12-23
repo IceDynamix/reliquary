@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingFinishBattleCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.is_win)
-    pub is_win: bool,
-    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.IGEHHFIGBAI)
-    pub IGEHHFIGBAI: u32,
-    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.GDIMKFNECOK)
-    pub GDIMKFNECOK: u32,
     // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.PPCKLBHFCCA)
     pub PPCKLBHFCCA: ::std::vec::Vec<super::OGGELMMFPKP::OGGELMMFPKP>,
-    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.DDCLCNPONOH)
-    pub DDCLCNPONOH: u32,
+    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.soldier_dead_cnt)
+    pub soldier_dead_cnt: u32,
+    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.GDIMKFNECOK)
+    pub GDIMKFNECOK: u32,
+    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.is_win)
+    pub is_win: bool,
+    // @@protoc_insertion_point(field:ChenLingFinishBattleCsReq.add_coin)
+    pub add_coin: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ChenLingFinishBattleCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,30 +57,30 @@ impl ChenLingFinishBattleCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_win",
-            |m: &ChenLingFinishBattleCsReq| { &m.is_win },
-            |m: &mut ChenLingFinishBattleCsReq| { &mut m.is_win },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IGEHHFIGBAI",
-            |m: &ChenLingFinishBattleCsReq| { &m.IGEHHFIGBAI },
-            |m: &mut ChenLingFinishBattleCsReq| { &mut m.IGEHHFIGBAI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GDIMKFNECOK",
-            |m: &ChenLingFinishBattleCsReq| { &m.GDIMKFNECOK },
-            |m: &mut ChenLingFinishBattleCsReq| { &mut m.GDIMKFNECOK },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "PPCKLBHFCCA",
             |m: &ChenLingFinishBattleCsReq| { &m.PPCKLBHFCCA },
             |m: &mut ChenLingFinishBattleCsReq| { &mut m.PPCKLBHFCCA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DDCLCNPONOH",
-            |m: &ChenLingFinishBattleCsReq| { &m.DDCLCNPONOH },
-            |m: &mut ChenLingFinishBattleCsReq| { &mut m.DDCLCNPONOH },
+            "soldier_dead_cnt",
+            |m: &ChenLingFinishBattleCsReq| { &m.soldier_dead_cnt },
+            |m: &mut ChenLingFinishBattleCsReq| { &mut m.soldier_dead_cnt },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GDIMKFNECOK",
+            |m: &ChenLingFinishBattleCsReq| { &m.GDIMKFNECOK },
+            |m: &mut ChenLingFinishBattleCsReq| { &mut m.GDIMKFNECOK },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_win",
+            |m: &ChenLingFinishBattleCsReq| { &m.is_win },
+            |m: &mut ChenLingFinishBattleCsReq| { &mut m.is_win },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "add_coin",
+            |m: &ChenLingFinishBattleCsReq| { &m.add_coin },
+            |m: &mut ChenLingFinishBattleCsReq| { &mut m.add_coin },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingFinishBattleCsReq>(
             "ChenLingFinishBattleCsReq",
@@ -100,20 +100,20 @@ impl ::protobuf::Message for ChenLingFinishBattleCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.is_win = is.read_bool()?;
-                },
-                24 => {
-                    self.IGEHHFIGBAI = is.read_uint32()?;
-                },
-                40 => {
-                    self.GDIMKFNECOK = is.read_uint32()?;
-                },
-                74 => {
+                10 => {
                     self.PPCKLBHFCCA.push(is.read_message()?);
                 },
-                104 => {
-                    self.DDCLCNPONOH = is.read_uint32()?;
+                24 => {
+                    self.soldier_dead_cnt = is.read_uint32()?;
+                },
+                48 => {
+                    self.GDIMKFNECOK = is.read_uint32()?;
+                },
+                64 => {
+                    self.is_win = is.read_bool()?;
+                },
+                112 => {
+                    self.add_coin = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,21 +127,21 @@ impl ::protobuf::Message for ChenLingFinishBattleCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.is_win != false {
-            my_size += 1 + 1;
-        }
-        if self.IGEHHFIGBAI != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.IGEHHFIGBAI);
-        }
-        if self.GDIMKFNECOK != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.GDIMKFNECOK);
-        }
         for value in &self.PPCKLBHFCCA {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.DDCLCNPONOH != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.DDCLCNPONOH);
+        if self.soldier_dead_cnt != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.soldier_dead_cnt);
+        }
+        if self.GDIMKFNECOK != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.GDIMKFNECOK);
+        }
+        if self.is_win != false {
+            my_size += 1 + 1;
+        }
+        if self.add_coin != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.add_coin);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,20 +149,20 @@ impl ::protobuf::Message for ChenLingFinishBattleCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.is_win != false {
-            os.write_bool(2, self.is_win)?;
-        }
-        if self.IGEHHFIGBAI != 0 {
-            os.write_uint32(3, self.IGEHHFIGBAI)?;
+        for v in &self.PPCKLBHFCCA {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+        };
+        if self.soldier_dead_cnt != 0 {
+            os.write_uint32(3, self.soldier_dead_cnt)?;
         }
         if self.GDIMKFNECOK != 0 {
-            os.write_uint32(5, self.GDIMKFNECOK)?;
+            os.write_uint32(6, self.GDIMKFNECOK)?;
         }
-        for v in &self.PPCKLBHFCCA {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        };
-        if self.DDCLCNPONOH != 0 {
-            os.write_uint32(13, self.DDCLCNPONOH)?;
+        if self.is_win != false {
+            os.write_bool(8, self.is_win)?;
+        }
+        if self.add_coin != 0 {
+            os.write_uint32(14, self.add_coin)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,21 +181,21 @@ impl ::protobuf::Message for ChenLingFinishBattleCsReq {
     }
 
     fn clear(&mut self) {
-        self.is_win = false;
-        self.IGEHHFIGBAI = 0;
-        self.GDIMKFNECOK = 0;
         self.PPCKLBHFCCA.clear();
-        self.DDCLCNPONOH = 0;
+        self.soldier_dead_cnt = 0;
+        self.GDIMKFNECOK = 0;
+        self.is_win = false;
+        self.add_coin = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingFinishBattleCsReq {
         static instance: ChenLingFinishBattleCsReq = ChenLingFinishBattleCsReq {
-            is_win: false,
-            IGEHHFIGBAI: 0,
-            GDIMKFNECOK: 0,
             PPCKLBHFCCA: ::std::vec::Vec::new(),
-            DDCLCNPONOH: 0,
+            soldier_dead_cnt: 0,
+            GDIMKFNECOK: 0,
+            is_win: false,
+            add_coin: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -220,12 +220,12 @@ impl ::protobuf::reflect::ProtobufValue for ChenLingFinishBattleCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1fChenLingFinishBattleCsReq.proto\x1a\x11OGGELMMFPKP.proto\"\xc8\x01\
-    \n\x19ChenLingFinishBattleCsReq\x12\x15\n\x06is_win\x18\x02\x20\x01(\x08\
-    R\x05isWin\x12\x20\n\x0bIGEHHFIGBAI\x18\x03\x20\x01(\rR\x0bIGEHHFIGBAI\
-    \x12\x20\n\x0bGDIMKFNECOK\x18\x05\x20\x01(\rR\x0bGDIMKFNECOK\x12.\n\x0bP\
-    PCKLBHFCCA\x18\t\x20\x03(\x0b2\x0c.OGGELMMFPKPR\x0bPPCKLBHFCCA\x12\x20\n\
-    \x0bDDCLCNPONOH\x18\r\x20\x01(\rR\x0bDDCLCNPONOHb\x06proto3\
+    \n\x1fChenLingFinishBattleCsReq.proto\x1a\x11OGGELMMFPKP.proto\"\xc9\x01\
+    \n\x19ChenLingFinishBattleCsReq\x12.\n\x0bPPCKLBHFCCA\x18\x01\x20\x03(\
+    \x0b2\x0c.OGGELMMFPKPR\x0bPPCKLBHFCCA\x12(\n\x10soldier_dead_cnt\x18\x03\
+    \x20\x01(\rR\x0esoldierDeadCnt\x12\x20\n\x0bGDIMKFNECOK\x18\x06\x20\x01(\
+    \rR\x0bGDIMKFNECOK\x12\x15\n\x06is_win\x18\x08\x20\x01(\x08R\x05isWin\
+    \x12\x19\n\x08add_coin\x18\x0e\x20\x01(\rR\x07addCoinb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MarkPresetLineupCsReq {
     // message fields
-    // @@protoc_insertion_point(field:MarkPresetLineupCsReq.IECKKCHJMLP)
-    pub IECKKCHJMLP: bool,
     // @@protoc_insertion_point(field:MarkPresetLineupCsReq.index)
     pub index: u32,
+    // @@protoc_insertion_point(field:MarkPresetLineupCsReq._is_favourite)
+    pub _is_favourite: bool,
     // special fields
     // @@protoc_insertion_point(special_field:MarkPresetLineupCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl MarkPresetLineupCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IECKKCHJMLP",
-            |m: &MarkPresetLineupCsReq| { &m.IECKKCHJMLP },
-            |m: &mut MarkPresetLineupCsReq| { &mut m.IECKKCHJMLP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "index",
             |m: &MarkPresetLineupCsReq| { &m.index },
             |m: &mut MarkPresetLineupCsReq| { &mut m.index },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "_is_favourite",
+            |m: &MarkPresetLineupCsReq| { &m._is_favourite },
+            |m: &mut MarkPresetLineupCsReq| { &mut m._is_favourite },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MarkPresetLineupCsReq>(
             "MarkPresetLineupCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for MarkPresetLineupCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
-                    self.IECKKCHJMLP = is.read_bool()?;
-                },
-                80 => {
+                32 => {
                     self.index = is.read_uint32()?;
+                },
+                48 => {
+                    self._is_favourite = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for MarkPresetLineupCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IECKKCHJMLP != false {
-            my_size += 1 + 1;
-        }
         if self.index != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.index);
+            my_size += ::protobuf::rt::uint32_size(4, self.index);
+        }
+        if self._is_favourite != false {
+            my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for MarkPresetLineupCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IECKKCHJMLP != false {
-            os.write_bool(8, self.IECKKCHJMLP)?;
-        }
         if self.index != 0 {
-            os.write_uint32(10, self.index)?;
+            os.write_uint32(4, self.index)?;
+        }
+        if self._is_favourite != false {
+            os.write_bool(6, self._is_favourite)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for MarkPresetLineupCsReq {
     }
 
     fn clear(&mut self) {
-        self.IECKKCHJMLP = false;
         self.index = 0;
+        self._is_favourite = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MarkPresetLineupCsReq {
         static instance: MarkPresetLineupCsReq = MarkPresetLineupCsReq {
-            IECKKCHJMLP: false,
             index: 0,
+            _is_favourite: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for MarkPresetLineupCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1bMarkPresetLineupCsReq.proto\"O\n\x15MarkPresetLineupCsReq\x12\x20\
-    \n\x0bIECKKCHJMLP\x18\x08\x20\x01(\x08R\x0bIECKKCHJMLP\x12\x14\n\x05inde\
-    x\x18\n\x20\x01(\rR\x05indexb\x06proto3\
+    \n\x1bMarkPresetLineupCsReq.proto\"Q\n\x15MarkPresetLineupCsReq\x12\x14\
+    \n\x05index\x18\x04\x20\x01(\rR\x05index\x12\"\n\r_is_favourite\x18\x06\
+    \x20\x01(\x08R\x0bIsFavouriteb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

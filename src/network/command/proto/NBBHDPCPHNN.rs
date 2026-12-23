@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct NBBHDPCPHNN {
     // message fields
-    // @@protoc_insertion_point(field:NBBHDPCPHNN.NGOMJIFBBBP)
-    pub NGOMJIFBBBP: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:NBBHDPCPHNN.ICCMJHJLPCD)
-    pub ICCMJHJLPCD: ::std::vec::Vec<super::AGPKFBLGDIH::AGPKFBLGDIH>,
-    // @@protoc_insertion_point(field:NBBHDPCPHNN.MHLNGFBOIDP)
-    pub MHLNGFBOIDP: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:NBBHDPCPHNN.EHNHILFAHGP)
-    pub EHNHILFAHGP: ::std::collections::HashMap<u32, u32>,
+    // @@protoc_insertion_point(field:NBBHDPCPHNN.buff_list)
+    pub buff_list: ::std::vec::Vec<super::FateBuffData::FateBuffData>,
     // @@protoc_insertion_point(field:NBBHDPCPHNN.JIMBJHLMHLO)
     pub JIMBJHLMHLO: u32,
-    // @@protoc_insertion_point(field:NBBHDPCPHNN.buff_list)
-    pub buff_list: ::std::vec::Vec<super::KOLCCDIJBGO::KOLCCDIJBGO>,
+    // @@protoc_insertion_point(field:NBBHDPCPHNN.MHLNGFBOIDP)
+    pub MHLNGFBOIDP: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:NBBHDPCPHNN.ICCMJHJLPCD)
+    pub ICCMJHJLPCD: ::std::vec::Vec<super::AGPKFBLGDIH::AGPKFBLGDIH>,
+    // @@protoc_insertion_point(field:NBBHDPCPHNN.buff_amplification_map)
+    pub buff_amplification_map: ::std::collections::HashMap<u32, u32>,
+    // @@protoc_insertion_point(field:NBBHDPCPHNN.NGOMJIFBBBP)
+    pub NGOMJIFBBBP: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:NBBHDPCPHNN.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -60,24 +60,9 @@ impl NBBHDPCPHNN {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "NGOMJIFBBBP",
-            |m: &NBBHDPCPHNN| { &m.NGOMJIFBBBP },
-            |m: &mut NBBHDPCPHNN| { &mut m.NGOMJIFBBBP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "ICCMJHJLPCD",
-            |m: &NBBHDPCPHNN| { &m.ICCMJHJLPCD },
-            |m: &mut NBBHDPCPHNN| { &mut m.ICCMJHJLPCD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "MHLNGFBOIDP",
-            |m: &NBBHDPCPHNN| { &m.MHLNGFBOIDP },
-            |m: &mut NBBHDPCPHNN| { &mut m.MHLNGFBOIDP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "EHNHILFAHGP",
-            |m: &NBBHDPCPHNN| { &m.EHNHILFAHGP },
-            |m: &mut NBBHDPCPHNN| { &mut m.EHNHILFAHGP },
+            "buff_list",
+            |m: &NBBHDPCPHNN| { &m.buff_list },
+            |m: &mut NBBHDPCPHNN| { &mut m.buff_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JIMBJHLMHLO",
@@ -85,9 +70,24 @@ impl NBBHDPCPHNN {
             |m: &mut NBBHDPCPHNN| { &mut m.JIMBJHLMHLO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "buff_list",
-            |m: &NBBHDPCPHNN| { &m.buff_list },
-            |m: &mut NBBHDPCPHNN| { &mut m.buff_list },
+            "MHLNGFBOIDP",
+            |m: &NBBHDPCPHNN| { &m.MHLNGFBOIDP },
+            |m: &mut NBBHDPCPHNN| { &mut m.MHLNGFBOIDP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "ICCMJHJLPCD",
+            |m: &NBBHDPCPHNN| { &m.ICCMJHJLPCD },
+            |m: &mut NBBHDPCPHNN| { &mut m.ICCMJHJLPCD },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "buff_amplification_map",
+            |m: &NBBHDPCPHNN| { &m.buff_amplification_map },
+            |m: &mut NBBHDPCPHNN| { &mut m.buff_amplification_map },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "NGOMJIFBBBP",
+            |m: &NBBHDPCPHNN| { &m.NGOMJIFBBBP },
+            |m: &mut NBBHDPCPHNN| { &mut m.NGOMJIFBBBP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<NBBHDPCPHNN>(
             "NBBHDPCPHNN",
@@ -108,19 +108,19 @@ impl ::protobuf::Message for NBBHDPCPHNN {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 10 => {
-                    is.read_repeated_packed_uint32_into(&mut self.NGOMJIFBBBP)?;
+                    self.buff_list.push(is.read_message()?);
                 },
-                8 => {
-                    self.NGOMJIFBBBP.push(is.read_uint32()?);
+                16 => {
+                    self.JIMBJHLMHLO = is.read_uint32()?;
                 },
-                42 => {
-                    self.ICCMJHJLPCD.push(is.read_message()?);
-                },
-                50 => {
+                26 => {
                     is.read_repeated_packed_uint32_into(&mut self.MHLNGFBOIDP)?;
                 },
-                48 => {
+                24 => {
                     self.MHLNGFBOIDP.push(is.read_uint32()?);
+                },
+                58 => {
+                    self.ICCMJHJLPCD.push(is.read_message()?);
                 },
                 66 => {
                     let len = is.read_raw_varint32()?;
@@ -135,13 +135,13 @@ impl ::protobuf::Message for NBBHDPCPHNN {
                         };
                     }
                     is.pop_limit(old_limit);
-                    self.EHNHILFAHGP.insert(key, value);
+                    self.buff_amplification_map.insert(key, value);
                 },
-                96 => {
-                    self.JIMBJHLMHLO = is.read_uint32()?;
+                114 => {
+                    is.read_repeated_packed_uint32_into(&mut self.NGOMJIFBBBP)?;
                 },
-                122 => {
-                    self.buff_list.push(is.read_message()?);
+                112 => {
+                    self.NGOMJIFBBBP.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -155,37 +155,42 @@ impl ::protobuf::Message for NBBHDPCPHNN {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.NGOMJIFBBBP);
+        for value in &self.buff_list {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        if self.JIMBJHLMHLO != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.JIMBJHLMHLO);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.MHLNGFBOIDP);
         for value in &self.ICCMJHJLPCD {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.MHLNGFBOIDP);
-        for (k, v) in &self.EHNHILFAHGP {
+        for (k, v) in &self.buff_amplification_map {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
-        if self.JIMBJHLMHLO != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.JIMBJHLMHLO);
-        }
-        for value in &self.buff_list {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
+        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.NGOMJIFBBBP);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(1, &self.NGOMJIFBBBP)?;
-        for v in &self.ICCMJHJLPCD {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+        for v in &self.buff_list {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
-        os.write_repeated_packed_uint32(6, &self.MHLNGFBOIDP)?;
-        for (k, v) in &self.EHNHILFAHGP {
+        if self.JIMBJHLMHLO != 0 {
+            os.write_uint32(2, self.JIMBJHLMHLO)?;
+        }
+        os.write_repeated_packed_uint32(3, &self.MHLNGFBOIDP)?;
+        for v in &self.ICCMJHJLPCD {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        };
+        for (k, v) in &self.buff_amplification_map {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
@@ -194,12 +199,7 @@ impl ::protobuf::Message for NBBHDPCPHNN {
             os.write_uint32(1, *k)?;
             os.write_uint32(2, *v)?;
         };
-        if self.JIMBJHLMHLO != 0 {
-            os.write_uint32(12, self.JIMBJHLMHLO)?;
-        }
-        for v in &self.buff_list {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
-        };
+        os.write_repeated_packed_uint32(14, &self.NGOMJIFBBBP)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -217,12 +217,12 @@ impl ::protobuf::Message for NBBHDPCPHNN {
     }
 
     fn clear(&mut self) {
-        self.NGOMJIFBBBP.clear();
-        self.ICCMJHJLPCD.clear();
-        self.MHLNGFBOIDP.clear();
-        self.EHNHILFAHGP.clear();
-        self.JIMBJHLMHLO = 0;
         self.buff_list.clear();
+        self.JIMBJHLMHLO = 0;
+        self.MHLNGFBOIDP.clear();
+        self.ICCMJHJLPCD.clear();
+        self.buff_amplification_map.clear();
+        self.NGOMJIFBBBP.clear();
         self.special_fields.clear();
     }
 
@@ -250,16 +250,16 @@ impl ::protobuf::reflect::ProtobufValue for NBBHDPCPHNN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11NBBHDPCPHNN.proto\x1a\x11AGPKFBLGDIH.proto\x1a\x11KOLCCDIJBGO.prot\
-    o\"\xcf\x02\n\x0bNBBHDPCPHNN\x12\x20\n\x0bNGOMJIFBBBP\x18\x01\x20\x03(\r\
-    R\x0bNGOMJIFBBBP\x12.\n\x0bICCMJHJLPCD\x18\x05\x20\x03(\x0b2\x0c.AGPKFBL\
-    GDIHR\x0bICCMJHJLPCD\x12\x20\n\x0bMHLNGFBOIDP\x18\x06\x20\x03(\rR\x0bMHL\
-    NGFBOIDP\x12?\n\x0bEHNHILFAHGP\x18\x08\x20\x03(\x0b2\x1d.NBBHDPCPHNN.EHN\
-    HILFAHGPEntryR\x0bEHNHILFAHGP\x12\x20\n\x0bJIMBJHLMHLO\x18\x0c\x20\x01(\
-    \rR\x0bJIMBJHLMHLO\x12)\n\tbuff_list\x18\x0f\x20\x03(\x0b2\x0c.KOLCCDIJB\
-    GOR\x08buffList\x1a>\n\x10EHNHILFAHGPEntry\x12\x10\n\x03key\x18\x01\x20\
-    \x01(\rR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\rR\x05value:\x028\
-    \x01b\x06proto3\
+    \n\x11NBBHDPCPHNN.proto\x1a\x11AGPKFBLGDIH.proto\x1a\x12FateBuffData.pro\
+    to\"\xf6\x02\n\x0bNBBHDPCPHNN\x12*\n\tbuff_list\x18\x01\x20\x03(\x0b2\r.\
+    FateBuffDataR\x08buffList\x12\x20\n\x0bJIMBJHLMHLO\x18\x02\x20\x01(\rR\
+    \x0bJIMBJHLMHLO\x12\x20\n\x0bMHLNGFBOIDP\x18\x03\x20\x03(\rR\x0bMHLNGFBO\
+    IDP\x12.\n\x0bICCMJHJLPCD\x18\x07\x20\x03(\x0b2\x0c.AGPKFBLGDIHR\x0bICCM\
+    JHJLPCD\x12\\\n\x16buff_amplification_map\x18\x08\x20\x03(\x0b2&.NBBHDPC\
+    PHNN.BuffAmplificationMapEntryR\x14buffAmplificationMap\x12\x20\n\x0bNGO\
+    MJIFBBBP\x18\x0e\x20\x03(\rR\x0bNGOMJIFBBBP\x1aG\n\x19BuffAmplificationM\
+    apEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12\x14\n\x05value\
+    \x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -278,7 +278,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(2);
             deps.push(super::AGPKFBLGDIH::file_descriptor().clone());
-            deps.push(super::KOLCCDIJBGO::file_descriptor().clone());
+            deps.push(super::FateBuffData::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(NBBHDPCPHNN::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

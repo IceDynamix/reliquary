@@ -27,6 +27,7 @@ macro_rules! proto_rqa {
         pub mod AvatarPathData;
         pub mod AvatarPathSkillTree;
         pub mod AvatarSync;
+        pub mod BasicModuleSync;
         pub mod BoxRelic;
         pub mod ConfirmRelicBoxScRsp;
         pub mod DoGachaScRsp;
@@ -56,6 +57,7 @@ macro_rules! proto_rqa {
         pub mod OpenRelicBoxScRsp;
         pub mod PileItem;
         pub mod PlayerBasicInfo;
+        pub mod PlayerBoardModuleSync;
         pub mod PlayerLoginScRsp;
         pub mod PlayerSyncScNotify;
         pub mod Quest;
@@ -77,13 +79,11 @@ macro_rules! proto_rqa {
         pub mod CJLCPMDGIBO;
         pub mod DPJCBHKGFOK;
         pub mod HGABLJFOKDG;
-        pub mod IAIDGGGMBPJ;
         pub mod JBOAAPIDOIC;
         pub mod JFIIIHFBLPA;
         pub mod LHCBKDNHGCG;
         pub mod MJBANFPPEFH;
         pub mod NEIMLKNMDBM;
-        pub mod NHGJGMAEBCI;
         pub mod NKDNFDCFNCP;
         pub mod NLLLAAEJOBP;
         pub mod OCKCHBDFGNL;

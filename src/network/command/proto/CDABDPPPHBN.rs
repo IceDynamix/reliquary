@@ -30,12 +30,12 @@ pub struct CDABDPPPHBN {
     // message fields
     // @@protoc_insertion_point(field:CDABDPPPHBN.LINOMGEDMHC)
     pub LINOMGEDMHC: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:CDABDPPPHBN.group_id)
-    pub group_id: u32,
     // @@protoc_insertion_point(field:CDABDPPPHBN.CJPDGBPLFIG)
     pub CJPDGBPLFIG: u32,
     // @@protoc_insertion_point(field:CDABDPPPHBN.ALALEBDJGHA)
     pub ALALEBDJGHA: u32,
+    // @@protoc_insertion_point(field:CDABDPPPHBN.group_id)
+    pub group_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:CDABDPPPHBN.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,11 +61,6 @@ impl CDABDPPPHBN {
             |m: &mut CDABDPPPHBN| { &mut m.LINOMGEDMHC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "group_id",
-            |m: &CDABDPPPHBN| { &m.group_id },
-            |m: &mut CDABDPPPHBN| { &mut m.group_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CJPDGBPLFIG",
             |m: &CDABDPPPHBN| { &m.CJPDGBPLFIG },
             |m: &mut CDABDPPPHBN| { &mut m.CJPDGBPLFIG },
@@ -74,6 +69,11 @@ impl CDABDPPPHBN {
             "ALALEBDJGHA",
             |m: &CDABDPPPHBN| { &m.ALALEBDJGHA },
             |m: &mut CDABDPPPHBN| { &mut m.ALALEBDJGHA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "group_id",
+            |m: &CDABDPPPHBN| { &m.group_id },
+            |m: &mut CDABDPPPHBN| { &mut m.group_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CDABDPPPHBN>(
             "CDABDPPPHBN",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for CDABDPPPHBN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                18 => {
                     is.read_repeated_packed_uint32_into(&mut self.LINOMGEDMHC)?;
                 },
-                24 => {
+                16 => {
                     self.LINOMGEDMHC.push(is.read_uint32()?);
                 },
                 40 => {
-                    self.group_id = is.read_uint32()?;
-                },
-                48 => {
                     self.CJPDGBPLFIG = is.read_uint32()?;
                 },
-                120 => {
+                64 => {
                     self.ALALEBDJGHA = is.read_uint32()?;
+                },
+                72 => {
+                    self.group_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,15 +120,15 @@ impl ::protobuf::Message for CDABDPPPHBN {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.LINOMGEDMHC);
-        if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.group_id);
-        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.LINOMGEDMHC);
         if self.CJPDGBPLFIG != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.CJPDGBPLFIG);
+            my_size += ::protobuf::rt::uint32_size(5, self.CJPDGBPLFIG);
         }
         if self.ALALEBDJGHA != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.ALALEBDJGHA);
+            my_size += ::protobuf::rt::uint32_size(8, self.ALALEBDJGHA);
+        }
+        if self.group_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.group_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,15 +136,15 @@ impl ::protobuf::Message for CDABDPPPHBN {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(3, &self.LINOMGEDMHC)?;
-        if self.group_id != 0 {
-            os.write_uint32(5, self.group_id)?;
-        }
+        os.write_repeated_packed_uint32(2, &self.LINOMGEDMHC)?;
         if self.CJPDGBPLFIG != 0 {
-            os.write_uint32(6, self.CJPDGBPLFIG)?;
+            os.write_uint32(5, self.CJPDGBPLFIG)?;
         }
         if self.ALALEBDJGHA != 0 {
-            os.write_uint32(15, self.ALALEBDJGHA)?;
+            os.write_uint32(8, self.ALALEBDJGHA)?;
+        }
+        if self.group_id != 0 {
+            os.write_uint32(9, self.group_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,18 +164,18 @@ impl ::protobuf::Message for CDABDPPPHBN {
 
     fn clear(&mut self) {
         self.LINOMGEDMHC.clear();
-        self.group_id = 0;
         self.CJPDGBPLFIG = 0;
         self.ALALEBDJGHA = 0;
+        self.group_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CDABDPPPHBN {
         static instance: CDABDPPPHBN = CDABDPPPHBN {
             LINOMGEDMHC: ::std::vec::Vec::new(),
-            group_id: 0,
             CJPDGBPLFIG: 0,
             ALALEBDJGHA: 0,
+            group_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,10 +201,10 @@ impl ::protobuf::reflect::ProtobufValue for CDABDPPPHBN {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CDABDPPPHBN.proto\"\x8e\x01\n\x0bCDABDPPPHBN\x12\x20\n\x0bLINOMGED\
-    MHC\x18\x03\x20\x03(\rR\x0bLINOMGEDMHC\x12\x19\n\x08group_id\x18\x05\x20\
-    \x01(\rR\x07groupId\x12\x20\n\x0bCJPDGBPLFIG\x18\x06\x20\x01(\rR\x0bCJPD\
-    GBPLFIG\x12\x20\n\x0bALALEBDJGHA\x18\x0f\x20\x01(\rR\x0bALALEBDJGHAb\x06\
-    proto3\
+    MHC\x18\x02\x20\x03(\rR\x0bLINOMGEDMHC\x12\x20\n\x0bCJPDGBPLFIG\x18\x05\
+    \x20\x01(\rR\x0bCJPDGBPLFIG\x12\x20\n\x0bALALEBDJGHA\x18\x08\x20\x01(\rR\
+    \x0bALALEBDJGHA\x12\x19\n\x08group_id\x18\t\x20\x01(\rR\x07groupIdb\x06p\
+    roto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

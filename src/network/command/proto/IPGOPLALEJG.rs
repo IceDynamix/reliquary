@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct IPGOPLALEJG {
     // message fields
-    // @@protoc_insertion_point(field:IPGOPLALEJG.FKDNAMOIODL)
-    pub FKDNAMOIODL: u32,
     // @@protoc_insertion_point(field:IPGOPLALEJG.OHNELAIOCMP)
     pub OHNELAIOCMP: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:IPGOPLALEJG.trait_id)
-    pub trait_id: u32,
     // @@protoc_insertion_point(field:IPGOPLALEJG.effect_id)
     pub effect_id: u32,
+    // @@protoc_insertion_point(field:IPGOPLALEJG.trait_id)
+    pub trait_id: u32,
+    // @@protoc_insertion_point(field:IPGOPLALEJG.FKDNAMOIODL)
+    pub FKDNAMOIODL: u32,
     // special fields
     // @@protoc_insertion_point(special_field:IPGOPLALEJG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,15 +55,15 @@ impl IPGOPLALEJG {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FKDNAMOIODL",
-            |m: &IPGOPLALEJG| { &m.FKDNAMOIODL },
-            |m: &mut IPGOPLALEJG| { &mut m.FKDNAMOIODL },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "OHNELAIOCMP",
             |m: &IPGOPLALEJG| { &m.OHNELAIOCMP },
             |m: &mut IPGOPLALEJG| { &mut m.OHNELAIOCMP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "effect_id",
+            |m: &IPGOPLALEJG| { &m.effect_id },
+            |m: &mut IPGOPLALEJG| { &mut m.effect_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "trait_id",
@@ -71,9 +71,9 @@ impl IPGOPLALEJG {
             |m: &mut IPGOPLALEJG| { &mut m.trait_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "effect_id",
-            |m: &IPGOPLALEJG| { &m.effect_id },
-            |m: &mut IPGOPLALEJG| { &mut m.effect_id },
+            "FKDNAMOIODL",
+            |m: &IPGOPLALEJG| { &m.FKDNAMOIODL },
+            |m: &mut IPGOPLALEJG| { &mut m.FKDNAMOIODL },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<IPGOPLALEJG>(
             "IPGOPLALEJG",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for IPGOPLALEJG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.FKDNAMOIODL = is.read_uint32()?;
-                },
-                50 => {
+                10 => {
                     is.read_repeated_packed_uint32_into(&mut self.OHNELAIOCMP)?;
                 },
-                48 => {
+                8 => {
                     self.OHNELAIOCMP.push(is.read_uint32()?);
                 },
-                64 => {
+                16 => {
+                    self.effect_id = is.read_uint32()?;
+                },
+                24 => {
                     self.trait_id = is.read_uint32()?;
                 },
-                120 => {
-                    self.effect_id = is.read_uint32()?;
+                80 => {
+                    self.FKDNAMOIODL = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,15 +120,15 @@ impl ::protobuf::Message for IPGOPLALEJG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.FKDNAMOIODL != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.FKDNAMOIODL);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.OHNELAIOCMP);
-        if self.trait_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.trait_id);
-        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.OHNELAIOCMP);
         if self.effect_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.effect_id);
+            my_size += ::protobuf::rt::uint32_size(2, self.effect_id);
+        }
+        if self.trait_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.trait_id);
+        }
+        if self.FKDNAMOIODL != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.FKDNAMOIODL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,15 +136,15 @@ impl ::protobuf::Message for IPGOPLALEJG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.FKDNAMOIODL != 0 {
-            os.write_uint32(4, self.FKDNAMOIODL)?;
-        }
-        os.write_repeated_packed_uint32(6, &self.OHNELAIOCMP)?;
-        if self.trait_id != 0 {
-            os.write_uint32(8, self.trait_id)?;
-        }
+        os.write_repeated_packed_uint32(1, &self.OHNELAIOCMP)?;
         if self.effect_id != 0 {
-            os.write_uint32(15, self.effect_id)?;
+            os.write_uint32(2, self.effect_id)?;
+        }
+        if self.trait_id != 0 {
+            os.write_uint32(3, self.trait_id)?;
+        }
+        if self.FKDNAMOIODL != 0 {
+            os.write_uint32(10, self.FKDNAMOIODL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -163,19 +163,19 @@ impl ::protobuf::Message for IPGOPLALEJG {
     }
 
     fn clear(&mut self) {
-        self.FKDNAMOIODL = 0;
         self.OHNELAIOCMP.clear();
-        self.trait_id = 0;
         self.effect_id = 0;
+        self.trait_id = 0;
+        self.FKDNAMOIODL = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static IPGOPLALEJG {
         static instance: IPGOPLALEJG = IPGOPLALEJG {
-            FKDNAMOIODL: 0,
             OHNELAIOCMP: ::std::vec::Vec::new(),
-            trait_id: 0,
             effect_id: 0,
+            trait_id: 0,
+            FKDNAMOIODL: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -200,11 +200,10 @@ impl ::protobuf::reflect::ProtobufValue for IPGOPLALEJG {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11IPGOPLALEJG.proto\"\x89\x01\n\x0bIPGOPLALEJG\x12\x20\n\x0bFKDNAMOI\
-    ODL\x18\x04\x20\x01(\rR\x0bFKDNAMOIODL\x12\x20\n\x0bOHNELAIOCMP\x18\x06\
-    \x20\x03(\rR\x0bOHNELAIOCMP\x12\x19\n\x08trait_id\x18\x08\x20\x01(\rR\
-    \x07traitId\x12\x1b\n\teffect_id\x18\x0f\x20\x01(\rR\x08effectIdb\x06pro\
-    to3\
+    \n\x11IPGOPLALEJG.proto\"\x89\x01\n\x0bIPGOPLALEJG\x12\x20\n\x0bOHNELAIO\
+    CMP\x18\x01\x20\x03(\rR\x0bOHNELAIOCMP\x12\x1b\n\teffect_id\x18\x02\x20\
+    \x01(\rR\x08effectId\x12\x19\n\x08trait_id\x18\x03\x20\x01(\rR\x07traitI\
+    d\x12\x20\n\x0bFKDNAMOIODL\x18\n\x20\x01(\rR\x0bFKDNAMOIODLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

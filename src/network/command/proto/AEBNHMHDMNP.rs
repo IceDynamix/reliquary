@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct AEBNHMHDMNP {
     // message fields
-    // @@protoc_insertion_point(field:AEBNHMHDMNP.MAKNHDAOFIA)
-    pub MAKNHDAOFIA: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:AEBNHMHDMNP.BNKNMJHHMDN)
-    pub BNKNMJHHMDN: u32,
-    // @@protoc_insertion_point(field:AEBNHMHDMNP.EDEDHAEIOBH)
-    pub EDEDHAEIOBH: u32,
-    // @@protoc_insertion_point(field:AEBNHMHDMNP.GOAOPDMAFFG)
-    pub GOAOPDMAFFG: u32,
+    // @@protoc_insertion_point(field:AEBNHMHDMNP.coin_count)
+    pub coin_count: u32,
+    // @@protoc_insertion_point(field:AEBNHMHDMNP.DAMFHOOMJDK)
+    pub DAMFHOOMJDK: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:AEBNHMHDMNP.total_buy_cost)
+    pub total_buy_cost: u32,
+    // @@protoc_insertion_point(field:AEBNHMHDMNP.total_sell_revenue)
+    pub total_sell_revenue: u32,
     // special fields
     // @@protoc_insertion_point(special_field:AEBNHMHDMNP.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,25 +55,25 @@ impl AEBNHMHDMNP {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "coin_count",
+            |m: &AEBNHMHDMNP| { &m.coin_count },
+            |m: &mut AEBNHMHDMNP| { &mut m.coin_count },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "MAKNHDAOFIA",
-            |m: &AEBNHMHDMNP| { &m.MAKNHDAOFIA },
-            |m: &mut AEBNHMHDMNP| { &mut m.MAKNHDAOFIA },
+            "DAMFHOOMJDK",
+            |m: &AEBNHMHDMNP| { &m.DAMFHOOMJDK },
+            |m: &mut AEBNHMHDMNP| { &mut m.DAMFHOOMJDK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BNKNMJHHMDN",
-            |m: &AEBNHMHDMNP| { &m.BNKNMJHHMDN },
-            |m: &mut AEBNHMHDMNP| { &mut m.BNKNMJHHMDN },
+            "total_buy_cost",
+            |m: &AEBNHMHDMNP| { &m.total_buy_cost },
+            |m: &mut AEBNHMHDMNP| { &mut m.total_buy_cost },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EDEDHAEIOBH",
-            |m: &AEBNHMHDMNP| { &m.EDEDHAEIOBH },
-            |m: &mut AEBNHMHDMNP| { &mut m.EDEDHAEIOBH },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GOAOPDMAFFG",
-            |m: &AEBNHMHDMNP| { &m.GOAOPDMAFFG },
-            |m: &mut AEBNHMHDMNP| { &mut m.GOAOPDMAFFG },
+            "total_sell_revenue",
+            |m: &AEBNHMHDMNP| { &m.total_sell_revenue },
+            |m: &mut AEBNHMHDMNP| { &mut m.total_sell_revenue },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<AEBNHMHDMNP>(
             "AEBNHMHDMNP",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for AEBNHMHDMNP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    is.read_repeated_packed_uint32_into(&mut self.MAKNHDAOFIA)?;
+                24 => {
+                    self.coin_count = is.read_uint32()?;
                 },
-                16 => {
-                    self.MAKNHDAOFIA.push(is.read_uint32()?);
+                34 => {
+                    is.read_repeated_packed_uint32_into(&mut self.DAMFHOOMJDK)?;
                 },
-                80 => {
-                    self.BNKNMJHHMDN = is.read_uint32()?;
+                32 => {
+                    self.DAMFHOOMJDK.push(is.read_uint32()?);
                 },
-                96 => {
-                    self.EDEDHAEIOBH = is.read_uint32()?;
+                64 => {
+                    self.total_buy_cost = is.read_uint32()?;
                 },
-                112 => {
-                    self.GOAOPDMAFFG = is.read_uint32()?;
+                120 => {
+                    self.total_sell_revenue = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,15 +120,15 @@ impl ::protobuf::Message for AEBNHMHDMNP {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.MAKNHDAOFIA);
-        if self.BNKNMJHHMDN != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.BNKNMJHHMDN);
+        if self.coin_count != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.coin_count);
         }
-        if self.EDEDHAEIOBH != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.EDEDHAEIOBH);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.DAMFHOOMJDK);
+        if self.total_buy_cost != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.total_buy_cost);
         }
-        if self.GOAOPDMAFFG != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.GOAOPDMAFFG);
+        if self.total_sell_revenue != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.total_sell_revenue);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,15 +136,15 @@ impl ::protobuf::Message for AEBNHMHDMNP {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(2, &self.MAKNHDAOFIA)?;
-        if self.BNKNMJHHMDN != 0 {
-            os.write_uint32(10, self.BNKNMJHHMDN)?;
+        if self.coin_count != 0 {
+            os.write_uint32(3, self.coin_count)?;
         }
-        if self.EDEDHAEIOBH != 0 {
-            os.write_uint32(12, self.EDEDHAEIOBH)?;
+        os.write_repeated_packed_uint32(4, &self.DAMFHOOMJDK)?;
+        if self.total_buy_cost != 0 {
+            os.write_uint32(8, self.total_buy_cost)?;
         }
-        if self.GOAOPDMAFFG != 0 {
-            os.write_uint32(14, self.GOAOPDMAFFG)?;
+        if self.total_sell_revenue != 0 {
+            os.write_uint32(15, self.total_sell_revenue)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -163,19 +163,19 @@ impl ::protobuf::Message for AEBNHMHDMNP {
     }
 
     fn clear(&mut self) {
-        self.MAKNHDAOFIA.clear();
-        self.BNKNMJHHMDN = 0;
-        self.EDEDHAEIOBH = 0;
-        self.GOAOPDMAFFG = 0;
+        self.coin_count = 0;
+        self.DAMFHOOMJDK.clear();
+        self.total_buy_cost = 0;
+        self.total_sell_revenue = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static AEBNHMHDMNP {
         static instance: AEBNHMHDMNP = AEBNHMHDMNP {
-            MAKNHDAOFIA: ::std::vec::Vec::new(),
-            BNKNMJHHMDN: 0,
-            EDEDHAEIOBH: 0,
-            GOAOPDMAFFG: 0,
+            coin_count: 0,
+            DAMFHOOMJDK: ::std::vec::Vec::new(),
+            total_buy_cost: 0,
+            total_sell_revenue: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -200,11 +200,11 @@ impl ::protobuf::reflect::ProtobufValue for AEBNHMHDMNP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11AEBNHMHDMNP.proto\"\x95\x01\n\x0bAEBNHMHDMNP\x12\x20\n\x0bMAKNHDAO\
-    FIA\x18\x02\x20\x03(\rR\x0bMAKNHDAOFIA\x12\x20\n\x0bBNKNMJHHMDN\x18\n\
-    \x20\x01(\rR\x0bBNKNMJHHMDN\x12\x20\n\x0bEDEDHAEIOBH\x18\x0c\x20\x01(\rR\
-    \x0bEDEDHAEIOBH\x12\x20\n\x0bGOAOPDMAFFG\x18\x0e\x20\x01(\rR\x0bGOAOPDMA\
-    FFGb\x06proto3\
+    \n\x11AEBNHMHDMNP.proto\"\xa2\x01\n\x0bAEBNHMHDMNP\x12\x1d\n\ncoin_count\
+    \x18\x03\x20\x01(\rR\tcoinCount\x12\x20\n\x0bDAMFHOOMJDK\x18\x04\x20\x03\
+    (\rR\x0bDAMFHOOMJDK\x12$\n\x0etotal_buy_cost\x18\x08\x20\x01(\rR\x0ctota\
+    lBuyCost\x12,\n\x12total_sell_revenue\x18\x0f\x20\x01(\rR\x10totalSellRe\
+    venueb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

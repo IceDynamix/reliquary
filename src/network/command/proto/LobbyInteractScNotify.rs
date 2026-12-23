@@ -79,10 +79,10 @@ impl ::protobuf::Message for LobbyInteractScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
+                8 => {
                     self.DNBKKDBFFAJ = is.read_enum_or_unknown()?;
                 },
-                72 => {
+                56 => {
                     self.CPOCELOLNHL = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for LobbyInteractScNotify {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.DNBKKDBFFAJ != ::protobuf::EnumOrUnknown::new(super::LobbyInteractType::LobbyInteractType::LobbyInteractType_None) {
-            my_size += ::protobuf::rt::int32_size(8, self.DNBKKDBFFAJ.value());
+            my_size += ::protobuf::rt::int32_size(1, self.DNBKKDBFFAJ.value());
         }
         if self.CPOCELOLNHL != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.CPOCELOLNHL);
+            my_size += ::protobuf::rt::uint32_size(7, self.CPOCELOLNHL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for LobbyInteractScNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.DNBKKDBFFAJ != ::protobuf::EnumOrUnknown::new(super::LobbyInteractType::LobbyInteractType::LobbyInteractType_None) {
-            os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.DNBKKDBFFAJ))?;
+            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.DNBKKDBFFAJ))?;
         }
         if self.CPOCELOLNHL != 0 {
-            os.write_uint32(9, self.CPOCELOLNHL)?;
+            os.write_uint32(7, self.CPOCELOLNHL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for LobbyInteractScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bLobbyInteractScNotify.proto\x1a\x17LobbyInteractType.proto\"o\n\
-    \x15LobbyInteractScNotify\x124\n\x0bDNBKKDBFFAJ\x18\x08\x20\x01(\x0e2\
-    \x12.LobbyInteractTypeR\x0bDNBKKDBFFAJ\x12\x20\n\x0bCPOCELOLNHL\x18\t\
+    \x15LobbyInteractScNotify\x124\n\x0bDNBKKDBFFAJ\x18\x01\x20\x01(\x0e2\
+    \x12.LobbyInteractTypeR\x0bDNBKKDBFFAJ\x12\x20\n\x0bCPOCELOLNHL\x18\x07\
     \x20\x01(\rR\x0bCPOCELOLNHLb\x06proto3\
 ";
 

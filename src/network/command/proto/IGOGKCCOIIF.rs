@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct IGOGKCCOIIF {
     // message fields
-    // @@protoc_insertion_point(field:IGOGKCCOIIF.FKIIFFFJKJH)
-    pub FKIIFFFJKJH: u32,
     // @@protoc_insertion_point(field:IGOGKCCOIIF.title)
     pub title: ::std::string::String,
+    // @@protoc_insertion_point(field:IGOGKCCOIIF.FKIIFFFJKJH)
+    pub FKIIFFFJKJH: u32,
     // @@protoc_insertion_point(field:IGOGKCCOIIF.AJIMPLLIFIE)
     pub AJIMPLLIFIE: u32,
     // special fields
@@ -54,14 +54,14 @@ impl IGOGKCCOIIF {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FKIIFFFJKJH",
-            |m: &IGOGKCCOIIF| { &m.FKIIFFFJKJH },
-            |m: &mut IGOGKCCOIIF| { &mut m.FKIIFFFJKJH },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "title",
             |m: &IGOGKCCOIIF| { &m.title },
             |m: &mut IGOGKCCOIIF| { &mut m.title },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FKIIFFFJKJH",
+            |m: &IGOGKCCOIIF| { &m.FKIIFFFJKJH },
+            |m: &mut IGOGKCCOIIF| { &mut m.FKIIFFFJKJH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "AJIMPLLIFIE",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for IGOGKCCOIIF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.FKIIFFFJKJH = is.read_uint32()?;
-                },
-                58 => {
+                18 => {
                     self.title = is.read_string()?;
                 },
                 80 => {
+                    self.FKIIFFFJKJH = is.read_uint32()?;
+                },
+                96 => {
                     self.AJIMPLLIFIE = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for IGOGKCCOIIF {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.FKIIFFFJKJH != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.FKIIFFFJKJH);
-        }
         if !self.title.is_empty() {
-            my_size += ::protobuf::rt::string_size(7, &self.title);
+            my_size += ::protobuf::rt::string_size(2, &self.title);
+        }
+        if self.FKIIFFFJKJH != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.FKIIFFFJKJH);
         }
         if self.AJIMPLLIFIE != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.AJIMPLLIFIE);
+            my_size += ::protobuf::rt::uint32_size(12, self.AJIMPLLIFIE);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for IGOGKCCOIIF {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.FKIIFFFJKJH != 0 {
-            os.write_uint32(1, self.FKIIFFFJKJH)?;
-        }
         if !self.title.is_empty() {
-            os.write_string(7, &self.title)?;
+            os.write_string(2, &self.title)?;
+        }
+        if self.FKIIFFFJKJH != 0 {
+            os.write_uint32(10, self.FKIIFFFJKJH)?;
         }
         if self.AJIMPLLIFIE != 0 {
-            os.write_uint32(10, self.AJIMPLLIFIE)?;
+            os.write_uint32(12, self.AJIMPLLIFIE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for IGOGKCCOIIF {
     }
 
     fn clear(&mut self) {
-        self.FKIIFFFJKJH = 0;
         self.title.clear();
+        self.FKIIFFFJKJH = 0;
         self.AJIMPLLIFIE = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static IGOGKCCOIIF {
         static instance: IGOGKCCOIIF = IGOGKCCOIIF {
-            FKIIFFFJKJH: 0,
             title: ::std::string::String::new(),
+            FKIIFFFJKJH: 0,
             AJIMPLLIFIE: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for IGOGKCCOIIF {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11IGOGKCCOIIF.proto\"g\n\x0bIGOGKCCOIIF\x12\x20\n\x0bFKIIFFFJKJH\x18\
-    \x01\x20\x01(\rR\x0bFKIIFFFJKJH\x12\x14\n\x05title\x18\x07\x20\x01(\tR\
-    \x05title\x12\x20\n\x0bAJIMPLLIFIE\x18\n\x20\x01(\rR\x0bAJIMPLLIFIEb\x06\
+    \n\x11IGOGKCCOIIF.proto\"g\n\x0bIGOGKCCOIIF\x12\x14\n\x05title\x18\x02\
+    \x20\x01(\tR\x05title\x12\x20\n\x0bFKIIFFFJKJH\x18\n\x20\x01(\rR\x0bFKII\
+    FFFJKJH\x12\x20\n\x0bAJIMPLLIFIE\x18\x0c\x20\x01(\rR\x0bAJIMPLLIFIEb\x06\
     proto3\
 ";
 

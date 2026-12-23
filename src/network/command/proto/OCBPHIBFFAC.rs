@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OCBPHIBFFAC {
     // message fields
-    // @@protoc_insertion_point(field:OCBPHIBFFAC.LNGEAIJIODK)
-    pub LNGEAIJIODK: u32,
     // @@protoc_insertion_point(field:OCBPHIBFFAC.uid)
     pub uid: u32,
-    // @@protoc_insertion_point(field:OCBPHIBFFAC.FANDKFADKKM)
-    pub FANDKFADKKM: u32,
+    // @@protoc_insertion_point(field:OCBPHIBFFAC.LNGEAIJIODK)
+    pub LNGEAIJIODK: u32,
     // @@protoc_insertion_point(field:OCBPHIBFFAC.CJDOEPKKJGC)
     pub CJDOEPKKJGC: ::std::vec::Vec<super::KVP::KVP>,
+    // @@protoc_insertion_point(field:OCBPHIBFFAC.FANDKFADKKM)
+    pub FANDKFADKKM: u32,
     // special fields
     // @@protoc_insertion_point(special_field:OCBPHIBFFAC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,24 +56,24 @@ impl OCBPHIBFFAC {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LNGEAIJIODK",
-            |m: &OCBPHIBFFAC| { &m.LNGEAIJIODK },
-            |m: &mut OCBPHIBFFAC| { &mut m.LNGEAIJIODK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "uid",
             |m: &OCBPHIBFFAC| { &m.uid },
             |m: &mut OCBPHIBFFAC| { &mut m.uid },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FANDKFADKKM",
-            |m: &OCBPHIBFFAC| { &m.FANDKFADKKM },
-            |m: &mut OCBPHIBFFAC| { &mut m.FANDKFADKKM },
+            "LNGEAIJIODK",
+            |m: &OCBPHIBFFAC| { &m.LNGEAIJIODK },
+            |m: &mut OCBPHIBFFAC| { &mut m.LNGEAIJIODK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "CJDOEPKKJGC",
             |m: &OCBPHIBFFAC| { &m.CJDOEPKKJGC },
             |m: &mut OCBPHIBFFAC| { &mut m.CJDOEPKKJGC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FANDKFADKKM",
+            |m: &OCBPHIBFFAC| { &m.FANDKFADKKM },
+            |m: &mut OCBPHIBFFAC| { &mut m.FANDKFADKKM },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<OCBPHIBFFAC>(
             "OCBPHIBFFAC",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for OCBPHIBFFAC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.LNGEAIJIODK = is.read_uint32()?;
-                },
                 32 => {
                     self.uid = is.read_uint32()?;
                 },
-                80 => {
-                    self.FANDKFADKKM = is.read_uint32()?;
+                48 => {
+                    self.LNGEAIJIODK = is.read_uint32()?;
                 },
-                114 => {
+                58 => {
                     self.CJDOEPKKJGC.push(is.read_message()?);
+                },
+                64 => {
+                    self.FANDKFADKKM = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,37 +117,37 @@ impl ::protobuf::Message for OCBPHIBFFAC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.LNGEAIJIODK != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.LNGEAIJIODK);
-        }
         if self.uid != 0 {
             my_size += ::protobuf::rt::uint32_size(4, self.uid);
         }
-        if self.FANDKFADKKM != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.FANDKFADKKM);
+        if self.LNGEAIJIODK != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.LNGEAIJIODK);
         }
         for value in &self.CJDOEPKKJGC {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.FANDKFADKKM != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.FANDKFADKKM);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.LNGEAIJIODK != 0 {
-            os.write_uint32(3, self.LNGEAIJIODK)?;
-        }
         if self.uid != 0 {
             os.write_uint32(4, self.uid)?;
         }
-        if self.FANDKFADKKM != 0 {
-            os.write_uint32(10, self.FANDKFADKKM)?;
+        if self.LNGEAIJIODK != 0 {
+            os.write_uint32(6, self.LNGEAIJIODK)?;
         }
         for v in &self.CJDOEPKKJGC {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         };
+        if self.FANDKFADKKM != 0 {
+            os.write_uint32(8, self.FANDKFADKKM)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -165,19 +165,19 @@ impl ::protobuf::Message for OCBPHIBFFAC {
     }
 
     fn clear(&mut self) {
-        self.LNGEAIJIODK = 0;
         self.uid = 0;
-        self.FANDKFADKKM = 0;
+        self.LNGEAIJIODK = 0;
         self.CJDOEPKKJGC.clear();
+        self.FANDKFADKKM = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static OCBPHIBFFAC {
         static instance: OCBPHIBFFAC = OCBPHIBFFAC {
-            LNGEAIJIODK: 0,
             uid: 0,
-            FANDKFADKKM: 0,
+            LNGEAIJIODK: 0,
             CJDOEPKKJGC: ::std::vec::Vec::new(),
+            FANDKFADKKM: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for OCBPHIBFFAC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OCBPHIBFFAC.proto\x1a\tKVP.proto\"\x8b\x01\n\x0bOCBPHIBFFAC\x12\
-    \x20\n\x0bLNGEAIJIODK\x18\x03\x20\x01(\rR\x0bLNGEAIJIODK\x12\x10\n\x03ui\
-    d\x18\x04\x20\x01(\rR\x03uid\x12\x20\n\x0bFANDKFADKKM\x18\n\x20\x01(\rR\
-    \x0bFANDKFADKKM\x12&\n\x0bCJDOEPKKJGC\x18\x0e\x20\x03(\x0b2\x04.KVPR\x0b\
-    CJDOEPKKJGCb\x06proto3\
+    \x10\n\x03uid\x18\x04\x20\x01(\rR\x03uid\x12\x20\n\x0bLNGEAIJIODK\x18\
+    \x06\x20\x01(\rR\x0bLNGEAIJIODK\x12&\n\x0bCJDOEPKKJGC\x18\x07\x20\x03(\
+    \x0b2\x04.KVPR\x0bCJDOEPKKJGC\x12\x20\n\x0bFANDKFADKKM\x18\x08\x20\x01(\
+    \rR\x0bFANDKFADKKMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

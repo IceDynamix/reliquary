@@ -82,7 +82,7 @@ impl ::protobuf::Message for HGNBPANECAL {
                 42 => {
                     self.buff_list.push(is.read_message()?);
                 },
-                104 => {
+                112 => {
                     self.entity_id = is.read_uint32()?;
                 },
                 tag => {
@@ -102,7 +102,7 @@ impl ::protobuf::Message for HGNBPANECAL {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.entity_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.entity_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.entity_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -114,7 +114,7 @@ impl ::protobuf::Message for HGNBPANECAL {
             ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         };
         if self.entity_id != 0 {
-            os.write_uint32(13, self.entity_id)?;
+            os.write_uint32(14, self.entity_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -168,7 +168,7 @@ impl ::protobuf::reflect::ProtobufValue for HGNBPANECAL {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11HGNBPANECAL.proto\x1a\x0eBuffInfo.proto\"R\n\x0bHGNBPANECAL\x12&\n\
     \tbuff_list\x18\x05\x20\x03(\x0b2\t.BuffInfoR\x08buffList\x12\x1b\n\tent\
-    ity_id\x18\r\x20\x01(\rR\x08entityIdb\x06proto3\
+    ity_id\x18\x0e\x20\x01(\rR\x08entityIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

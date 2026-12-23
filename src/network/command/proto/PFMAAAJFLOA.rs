@@ -50,7 +50,7 @@ impl PFMAAAJFLOA {
         ::std::default::Default::default()
     }
 
-    // .NKGAIPKINJE EBEMKMGCCGJ = 8;
+    // .NKGAIPKINJE EBEMKMGCCGJ = 9;
 
     pub fn EBEMKMGCCGJ(&self) -> &super::NKGAIPKINJE::NKGAIPKINJE {
         match self.HGEOKHHJAIE {
@@ -99,7 +99,7 @@ impl PFMAAAJFLOA {
         }
     }
 
-    // uint32 FJLCMPAPIGA = 12;
+    // uint32 FJLCMPAPIGA = 15;
 
     pub fn FJLCMPAPIGA(&self) -> u32 {
         match self.HGEOKHHJAIE {
@@ -132,11 +132,6 @@ impl PFMAAAJFLOA {
             |m: &PFMAAAJFLOA| { &m.LHHJFMMCBAF },
             |m: &mut PFMAAAJFLOA| { &mut m.LHHJFMMCBAF },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LOGLBCPNAEL",
-            |m: &PFMAAAJFLOA| { &m.LOGLBCPNAEL },
-            |m: &mut PFMAAAJFLOA| { &mut m.LOGLBCPNAEL },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::NKGAIPKINJE::NKGAIPKINJE>(
             "EBEMKMGCCGJ",
             PFMAAAJFLOA::has_EBEMKMGCCGJ,
@@ -149,6 +144,11 @@ impl PFMAAAJFLOA {
             PFMAAAJFLOA::has_FJLCMPAPIGA,
             PFMAAAJFLOA::FJLCMPAPIGA,
             PFMAAAJFLOA::set_FJLCMPAPIGA,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LOGLBCPNAEL",
+            |m: &PFMAAAJFLOA| { &m.LOGLBCPNAEL },
+            |m: &mut PFMAAAJFLOA| { &mut m.LOGLBCPNAEL },
         ));
         oneofs.push(pfmaaajfloa::HGEOKHHJAIE::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PFMAAAJFLOA>(
@@ -169,17 +169,17 @@ impl ::protobuf::Message for PFMAAAJFLOA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                56 => {
                     self.LHHJFMMCBAF = is.read_uint32()?;
                 },
-                104 => {
-                    self.LOGLBCPNAEL = is.read_uint32()?;
-                },
-                66 => {
+                74 => {
                     self.HGEOKHHJAIE = ::std::option::Option::Some(pfmaaajfloa::HGEOKHHJAIE::EBEMKMGCCGJ(is.read_message()?));
                 },
-                96 => {
+                120 => {
                     self.HGEOKHHJAIE = ::std::option::Option::Some(pfmaaajfloa::HGEOKHHJAIE::FJLCMPAPIGA(is.read_uint32()?));
+                },
+                88 => {
+                    self.LOGLBCPNAEL = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -194,10 +194,10 @@ impl ::protobuf::Message for PFMAAAJFLOA {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LHHJFMMCBAF != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.LHHJFMMCBAF);
+            my_size += ::protobuf::rt::uint32_size(7, self.LHHJFMMCBAF);
         }
         if self.LOGLBCPNAEL != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.LOGLBCPNAEL);
+            my_size += ::protobuf::rt::uint32_size(11, self.LOGLBCPNAEL);
         }
         if let ::std::option::Option::Some(ref v) = self.HGEOKHHJAIE {
             match v {
@@ -206,7 +206,7 @@ impl ::protobuf::Message for PFMAAAJFLOA {
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &pfmaaajfloa::HGEOKHHJAIE::FJLCMPAPIGA(v) => {
-                    my_size += ::protobuf::rt::uint32_size(12, v);
+                    my_size += ::protobuf::rt::uint32_size(15, v);
                 },
             };
         }
@@ -217,18 +217,18 @@ impl ::protobuf::Message for PFMAAAJFLOA {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LHHJFMMCBAF != 0 {
-            os.write_uint32(2, self.LHHJFMMCBAF)?;
+            os.write_uint32(7, self.LHHJFMMCBAF)?;
         }
         if self.LOGLBCPNAEL != 0 {
-            os.write_uint32(13, self.LOGLBCPNAEL)?;
+            os.write_uint32(11, self.LOGLBCPNAEL)?;
         }
         if let ::std::option::Option::Some(ref v) = self.HGEOKHHJAIE {
             match v {
                 &pfmaaajfloa::HGEOKHHJAIE::EBEMKMGCCGJ(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
                 },
                 &pfmaaajfloa::HGEOKHHJAIE::FJLCMPAPIGA(v) => {
-                    os.write_uint32(12, v)?;
+                    os.write_uint32(15, v)?;
                 },
             };
         }
@@ -250,9 +250,9 @@ impl ::protobuf::Message for PFMAAAJFLOA {
 
     fn clear(&mut self) {
         self.LHHJFMMCBAF = 0;
+        self.HGEOKHHJAIE = ::std::option::Option::None;
+        self.HGEOKHHJAIE = ::std::option::Option::None;
         self.LOGLBCPNAEL = 0;
-        self.HGEOKHHJAIE = ::std::option::Option::None;
-        self.HGEOKHHJAIE = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
@@ -316,11 +316,11 @@ pub mod pfmaaajfloa {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PFMAAAJFLOA.proto\x1a\x11NKGAIPKINJE.proto\"\xb6\x01\n\x0bPFMAAAJF\
-    LOA\x12\x20\n\x0bLHHJFMMCBAF\x18\x02\x20\x01(\rR\x0bLHHJFMMCBAF\x12\x20\
-    \n\x0bLOGLBCPNAEL\x18\r\x20\x01(\rR\x0bLOGLBCPNAEL\x120\n\x0bEBEMKMGCCGJ\
-    \x18\x08\x20\x01(\x0b2\x0c.NKGAIPKINJEH\0R\x0bEBEMKMGCCGJ\x12\"\n\x0bFJL\
-    CMPAPIGA\x18\x0c\x20\x01(\rH\0R\x0bFJLCMPAPIGAB\r\n\x0bHGEOKHHJAIEb\x06p\
-    roto3\
+    LOA\x12\x20\n\x0bLHHJFMMCBAF\x18\x07\x20\x01(\rR\x0bLHHJFMMCBAF\x120\n\
+    \x0bEBEMKMGCCGJ\x18\t\x20\x01(\x0b2\x0c.NKGAIPKINJEH\0R\x0bEBEMKMGCCGJ\
+    \x12\"\n\x0bFJLCMPAPIGA\x18\x0f\x20\x01(\rH\0R\x0bFJLCMPAPIGA\x12\x20\n\
+    \x0bLOGLBCPNAEL\x18\x0b\x20\x01(\rR\x0bLOGLBCPNAELB\r\n\x0bHGEOKHHJAIEb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

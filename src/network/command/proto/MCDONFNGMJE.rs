@@ -45,7 +45,7 @@ impl MCDONFNGMJE {
         ::std::default::Default::default()
     }
 
-    // .JKLCLLAFHOC LPAAMNFFAIB = 7;
+    // .JKLCLLAFHOC LPAAMNFFAIB = 1;
 
     pub fn LPAAMNFFAIB(&self) -> &super::JKLCLLAFHOC::JKLCLLAFHOC {
         match self.CGIFMOFGECO {
@@ -94,7 +94,7 @@ impl MCDONFNGMJE {
         }
     }
 
-    // .JECIOGKPHFN MKMLKGOOAMK = 11;
+    // .JECIOGKPHFN MKMLKGOOAMK = 5;
 
     pub fn MKMLKGOOAMK(&self) -> &super::JECIOGKPHFN::JECIOGKPHFN {
         match self.CGIFMOFGECO {
@@ -235,10 +235,10 @@ impl ::protobuf::Message for MCDONFNGMJE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                58 => {
+                10 => {
                     self.CGIFMOFGECO = ::std::option::Option::Some(mcdonfngmje::CGIFMOFGECO::LPAAMNFFAIB(is.read_message()?));
                 },
-                90 => {
+                42 => {
                     self.CGIFMOFGECO = ::std::option::Option::Some(mcdonfngmje::CGIFMOFGECO::MKMLKGOOAMK(is.read_message()?));
                 },
                 98 => {
@@ -281,10 +281,10 @@ impl ::protobuf::Message for MCDONFNGMJE {
         if let ::std::option::Option::Some(ref v) = self.CGIFMOFGECO {
             match v {
                 &mcdonfngmje::CGIFMOFGECO::LPAAMNFFAIB(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
                 },
                 &mcdonfngmje::CGIFMOFGECO::MKMLKGOOAMK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
                 },
                 &mcdonfngmje::CGIFMOFGECO::MGACFLNJLCK(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
@@ -375,8 +375,8 @@ pub mod mcdonfngmje {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11MCDONFNGMJE.proto\x1a\x11DFKMNLIJMFB.proto\x1a\x11JECIOGKPHFN.prot\
     o\x1a\x11JKLCLLAFHOC.proto\"\xb2\x01\n\x0bMCDONFNGMJE\x120\n\x0bLPAAMNFF\
-    AIB\x18\x07\x20\x01(\x0b2\x0c.JKLCLLAFHOCH\0R\x0bLPAAMNFFAIB\x120\n\x0bM\
-    KMLKGOOAMK\x18\x0b\x20\x01(\x0b2\x0c.JECIOGKPHFNH\0R\x0bMKMLKGOOAMK\x120\
+    AIB\x18\x01\x20\x01(\x0b2\x0c.JKLCLLAFHOCH\0R\x0bLPAAMNFFAIB\x120\n\x0bM\
+    KMLKGOOAMK\x18\x05\x20\x01(\x0b2\x0c.JECIOGKPHFNH\0R\x0bMKMLKGOOAMK\x120\
     \n\x0bMGACFLNJLCK\x18\x0c\x20\x01(\x0b2\x0c.DFKMNLIJMFBH\0R\x0bMGACFLNJL\
     CKB\r\n\x0bCGIFMOFGECOb\x06proto3\
 ";

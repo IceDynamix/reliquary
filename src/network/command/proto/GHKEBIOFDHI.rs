@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GHKEBIOFDHI {
     // message fields
-    // @@protoc_insertion_point(field:GHKEBIOFDHI.MCLLALGABAB)
-    pub MCLLALGABAB: u32,
     // @@protoc_insertion_point(field:GHKEBIOFDHI.progress)
     pub progress: u32,
+    // @@protoc_insertion_point(field:GHKEBIOFDHI.target)
+    pub target: u32,
     // @@protoc_insertion_point(field:GHKEBIOFDHI.trait_id)
     pub trait_id: u32,
     // special fields
@@ -54,14 +54,14 @@ impl GHKEBIOFDHI {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MCLLALGABAB",
-            |m: &GHKEBIOFDHI| { &m.MCLLALGABAB },
-            |m: &mut GHKEBIOFDHI| { &mut m.MCLLALGABAB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "progress",
             |m: &GHKEBIOFDHI| { &m.progress },
             |m: &mut GHKEBIOFDHI| { &mut m.progress },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "target",
+            |m: &GHKEBIOFDHI| { &m.target },
+            |m: &mut GHKEBIOFDHI| { &mut m.target },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "trait_id",
@@ -86,11 +86,11 @@ impl ::protobuf::Message for GHKEBIOFDHI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.MCLLALGABAB = is.read_uint32()?;
-                },
-                80 => {
+                40 => {
                     self.progress = is.read_uint32()?;
+                },
+                48 => {
+                    self.target = is.read_uint32()?;
                 },
                 96 => {
                     self.trait_id = is.read_uint32()?;
@@ -107,11 +107,11 @@ impl ::protobuf::Message for GHKEBIOFDHI {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.MCLLALGABAB != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.MCLLALGABAB);
-        }
         if self.progress != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.progress);
+            my_size += ::protobuf::rt::uint32_size(5, self.progress);
+        }
+        if self.target != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.target);
         }
         if self.trait_id != 0 {
             my_size += ::protobuf::rt::uint32_size(12, self.trait_id);
@@ -122,11 +122,11 @@ impl ::protobuf::Message for GHKEBIOFDHI {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.MCLLALGABAB != 0 {
-            os.write_uint32(7, self.MCLLALGABAB)?;
-        }
         if self.progress != 0 {
-            os.write_uint32(10, self.progress)?;
+            os.write_uint32(5, self.progress)?;
+        }
+        if self.target != 0 {
+            os.write_uint32(6, self.target)?;
         }
         if self.trait_id != 0 {
             os.write_uint32(12, self.trait_id)?;
@@ -148,16 +148,16 @@ impl ::protobuf::Message for GHKEBIOFDHI {
     }
 
     fn clear(&mut self) {
-        self.MCLLALGABAB = 0;
         self.progress = 0;
+        self.target = 0;
         self.trait_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GHKEBIOFDHI {
         static instance: GHKEBIOFDHI = GHKEBIOFDHI {
-            MCLLALGABAB: 0,
             progress: 0,
+            target: 0,
             trait_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,10 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for GHKEBIOFDHI {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GHKEBIOFDHI.proto\"f\n\x0bGHKEBIOFDHI\x12\x20\n\x0bMCLLALGABAB\x18\
-    \x07\x20\x01(\rR\x0bMCLLALGABAB\x12\x1a\n\x08progress\x18\n\x20\x01(\rR\
-    \x08progress\x12\x19\n\x08trait_id\x18\x0c\x20\x01(\rR\x07traitIdb\x06pr\
-    oto3\
+    \n\x11GHKEBIOFDHI.proto\"\\\n\x0bGHKEBIOFDHI\x12\x1a\n\x08progress\x18\
+    \x05\x20\x01(\rR\x08progress\x12\x16\n\x06target\x18\x06\x20\x01(\rR\x06\
+    target\x12\x19\n\x08trait_id\x18\x0c\x20\x01(\rR\x07traitIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

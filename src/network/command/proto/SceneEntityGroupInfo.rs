@@ -30,10 +30,10 @@ pub struct SceneEntityGroupInfo {
     // message fields
     // @@protoc_insertion_point(field:SceneEntityGroupInfo.group_id)
     pub group_id: u32,
-    // @@protoc_insertion_point(field:SceneEntityGroupInfo.BANBECDCDHG)
-    pub BANBECDCDHG: ::std::collections::HashMap<::std::string::String, i32>,
     // @@protoc_insertion_point(field:SceneEntityGroupInfo.state)
     pub state: u32,
+    // @@protoc_insertion_point(field:SceneEntityGroupInfo.BANBECDCDHG)
+    pub BANBECDCDHG: ::std::collections::HashMap<::std::string::String, i32>,
     // @@protoc_insertion_point(field:SceneEntityGroupInfo.entity_list)
     pub entity_list: ::std::vec::Vec<super::SceneEntityInfo::SceneEntityInfo>,
     // special fields
@@ -60,15 +60,15 @@ impl SceneEntityGroupInfo {
             |m: &SceneEntityGroupInfo| { &m.group_id },
             |m: &mut SceneEntityGroupInfo| { &mut m.group_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "BANBECDCDHG",
-            |m: &SceneEntityGroupInfo| { &m.BANBECDCDHG },
-            |m: &mut SceneEntityGroupInfo| { &mut m.BANBECDCDHG },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "state",
             |m: &SceneEntityGroupInfo| { &m.state },
             |m: &mut SceneEntityGroupInfo| { &mut m.state },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "BANBECDCDHG",
+            |m: &SceneEntityGroupInfo| { &m.BANBECDCDHG },
+            |m: &mut SceneEntityGroupInfo| { &mut m.BANBECDCDHG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "entity_list",
@@ -96,7 +96,10 @@ impl ::protobuf::Message for SceneEntityGroupInfo {
                 8 => {
                     self.group_id = is.read_uint32()?;
                 },
-                18 => {
+                48 => {
+                    self.state = is.read_uint32()?;
+                },
+                90 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -111,10 +114,7 @@ impl ::protobuf::Message for SceneEntityGroupInfo {
                     is.pop_limit(old_limit);
                     self.BANBECDCDHG.insert(key, value);
                 },
-                48 => {
-                    self.state = is.read_uint32()?;
-                },
-                122 => {
+                106 => {
                     self.entity_list.push(is.read_message()?);
                 },
                 tag => {
@@ -132,15 +132,15 @@ impl ::protobuf::Message for SceneEntityGroupInfo {
         if self.group_id != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.group_id);
         }
+        if self.state != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.state);
+        }
         for (k, v) in &self.BANBECDCDHG {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::string_size(1, &k);
             entry_size += ::protobuf::rt::int32_size(2, *v);
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
-        if self.state != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.state);
-        }
         for value in &self.entity_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -154,20 +154,20 @@ impl ::protobuf::Message for SceneEntityGroupInfo {
         if self.group_id != 0 {
             os.write_uint32(1, self.group_id)?;
         }
+        if self.state != 0 {
+            os.write_uint32(6, self.state)?;
+        }
         for (k, v) in &self.BANBECDCDHG {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::string_size(1, &k);
             entry_size += ::protobuf::rt::int32_size(2, *v);
-            os.write_raw_varint32(18)?; // Tag.
+            os.write_raw_varint32(90)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_string(1, &k)?;
             os.write_int32(2, *v)?;
         };
-        if self.state != 0 {
-            os.write_uint32(6, self.state)?;
-        }
         for v in &self.entity_list {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -187,8 +187,8 @@ impl ::protobuf::Message for SceneEntityGroupInfo {
 
     fn clear(&mut self) {
         self.group_id = 0;
-        self.BANBECDCDHG.clear();
         self.state = 0;
+        self.BANBECDCDHG.clear();
         self.entity_list.clear();
         self.special_fields.clear();
     }
@@ -219,10 +219,10 @@ impl ::protobuf::reflect::ProtobufValue for SceneEntityGroupInfo {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aSceneEntityGroupInfo.proto\x1a\x15SceneEntityInfo.proto\"\x84\x02\
     \n\x14SceneEntityGroupInfo\x12\x19\n\x08group_id\x18\x01\x20\x01(\rR\x07\
-    groupId\x12H\n\x0bBANBECDCDHG\x18\x02\x20\x03(\x0b2&.SceneEntityGroupInf\
-    o.BANBECDCDHGEntryR\x0bBANBECDCDHG\x12\x14\n\x05state\x18\x06\x20\x01(\r\
-    R\x05state\x121\n\x0bentity_list\x18\x0f\x20\x03(\x0b2\x10.SceneEntityIn\
-    foR\nentityList\x1a>\n\x10BANBECDCDHGEntry\x12\x10\n\x03key\x18\x01\x20\
+    groupId\x12\x14\n\x05state\x18\x06\x20\x01(\rR\x05state\x12H\n\x0bBANBEC\
+    DCDHG\x18\x0b\x20\x03(\x0b2&.SceneEntityGroupInfo.BANBECDCDHGEntryR\x0bB\
+    ANBECDCDHG\x121\n\x0bentity_list\x18\r\x20\x03(\x0b2\x10.SceneEntityInfo\
+    R\nentityList\x1a>\n\x10BANBECDCDHGEntry\x12\x10\n\x03key\x18\x01\x20\
     \x01(\tR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\x05R\x05value:\x028\
     \x01b\x06proto3\
 ";

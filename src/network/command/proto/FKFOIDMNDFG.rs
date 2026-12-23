@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FKFOIDMNDFG {
     // message fields
-    // @@protoc_insertion_point(field:FKFOIDMNDFG.KDDGKLNGNEA)
-    pub KDDGKLNGNEA: ::protobuf::MessageField<super::EJHDAJAGFIJ::EJHDAJAGFIJ>,
     // @@protoc_insertion_point(field:FKFOIDMNDFG.BNLLEJPCIGD)
     pub BNLLEJPCIGD: ::protobuf::MessageField<super::NOAKCDKAAFB::NOAKCDKAAFB>,
     // @@protoc_insertion_point(field:FKFOIDMNDFG.PHGJIJELKDB)
     pub PHGJIJELKDB: ::protobuf::MessageField<super::GCBCKOKEAJH::GCBCKOKEAJH>,
+    // @@protoc_insertion_point(field:FKFOIDMNDFG.KDDGKLNGNEA)
+    pub KDDGKLNGNEA: ::protobuf::MessageField<super::EJHDAJAGFIJ::EJHDAJAGFIJ>,
     // special fields
     // @@protoc_insertion_point(special_field:FKFOIDMNDFG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,11 +53,6 @@ impl FKFOIDMNDFG {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::EJHDAJAGFIJ::EJHDAJAGFIJ>(
-            "KDDGKLNGNEA",
-            |m: &FKFOIDMNDFG| { &m.KDDGKLNGNEA },
-            |m: &mut FKFOIDMNDFG| { &mut m.KDDGKLNGNEA },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NOAKCDKAAFB::NOAKCDKAAFB>(
             "BNLLEJPCIGD",
             |m: &FKFOIDMNDFG| { &m.BNLLEJPCIGD },
@@ -67,6 +62,11 @@ impl FKFOIDMNDFG {
             "PHGJIJELKDB",
             |m: &FKFOIDMNDFG| { &m.PHGJIJELKDB },
             |m: &mut FKFOIDMNDFG| { &mut m.PHGJIJELKDB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::EJHDAJAGFIJ::EJHDAJAGFIJ>(
+            "KDDGKLNGNEA",
+            |m: &FKFOIDMNDFG| { &m.KDDGKLNGNEA },
+            |m: &mut FKFOIDMNDFG| { &mut m.KDDGKLNGNEA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FKFOIDMNDFG>(
             "FKFOIDMNDFG",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for FKFOIDMNDFG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KDDGKLNGNEA)?;
-                },
-                26 => {
+                50 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.BNLLEJPCIGD)?;
                 },
-                90 => {
+                58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.PHGJIJELKDB)?;
+                },
+                114 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KDDGKLNGNEA)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,15 +107,15 @@ impl ::protobuf::Message for FKFOIDMNDFG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.KDDGKLNGNEA.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
         if let Some(v) = self.BNLLEJPCIGD.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if let Some(v) = self.PHGJIJELKDB.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.KDDGKLNGNEA.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -125,14 +125,14 @@ impl ::protobuf::Message for FKFOIDMNDFG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.KDDGKLNGNEA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        }
         if let Some(v) = self.BNLLEJPCIGD.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         if let Some(v) = self.PHGJIJELKDB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        }
+        if let Some(v) = self.KDDGKLNGNEA.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -151,17 +151,17 @@ impl ::protobuf::Message for FKFOIDMNDFG {
     }
 
     fn clear(&mut self) {
-        self.KDDGKLNGNEA.clear();
         self.BNLLEJPCIGD.clear();
         self.PHGJIJELKDB.clear();
+        self.KDDGKLNGNEA.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FKFOIDMNDFG {
         static instance: FKFOIDMNDFG = FKFOIDMNDFG {
-            KDDGKLNGNEA: ::protobuf::MessageField::none(),
             BNLLEJPCIGD: ::protobuf::MessageField::none(),
             PHGJIJELKDB: ::protobuf::MessageField::none(),
+            KDDGKLNGNEA: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -187,10 +187,10 @@ impl ::protobuf::reflect::ProtobufValue for FKFOIDMNDFG {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FKFOIDMNDFG.proto\x1a\x11EJHDAJAGFIJ.proto\x1a\x11GCBCKOKEAJH.prot\
-    o\x1a\x11NOAKCDKAAFB.proto\"\x9d\x01\n\x0bFKFOIDMNDFG\x12.\n\x0bKDDGKLNG\
-    NEA\x18\x02\x20\x01(\x0b2\x0c.EJHDAJAGFIJR\x0bKDDGKLNGNEA\x12.\n\x0bBNLL\
-    EJPCIGD\x18\x03\x20\x01(\x0b2\x0c.NOAKCDKAAFBR\x0bBNLLEJPCIGD\x12.\n\x0b\
-    PHGJIJELKDB\x18\x0b\x20\x01(\x0b2\x0c.GCBCKOKEAJHR\x0bPHGJIJELKDBb\x06pr\
+    o\x1a\x11NOAKCDKAAFB.proto\"\x9d\x01\n\x0bFKFOIDMNDFG\x12.\n\x0bBNLLEJPC\
+    IGD\x18\x06\x20\x01(\x0b2\x0c.NOAKCDKAAFBR\x0bBNLLEJPCIGD\x12.\n\x0bPHGJ\
+    IJELKDB\x18\x07\x20\x01(\x0b2\x0c.GCBCKOKEAJHR\x0bPHGJIJELKDB\x12.\n\x0b\
+    KDDGKLNGNEA\x18\x0e\x20\x01(\x0b2\x0c.EJHDAJAGFIJR\x0bKDDGKLNGNEAb\x06pr\
     oto3\
 ";
 

@@ -30,10 +30,10 @@ pub struct OpenRogueChestScRsp {
     // message fields
     // @@protoc_insertion_point(field:OpenRogueChestScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:OpenRogueChestScRsp.reward)
-    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:OpenRogueChestScRsp.ABEMLCJBIEF)
     pub ABEMLCJBIEF: ::protobuf::MessageField<super::LMDPKOELKFL::LMDPKOELKFL>,
+    // @@protoc_insertion_point(field:OpenRogueChestScRsp.reward)
+    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:OpenRogueChestScRsp.drop_data)
     pub drop_data: ::protobuf::MessageField<super::ItemList::ItemList>,
     // special fields
@@ -60,15 +60,15 @@ impl OpenRogueChestScRsp {
             |m: &OpenRogueChestScRsp| { &m.retcode },
             |m: &mut OpenRogueChestScRsp| { &mut m.retcode },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
-            "reward",
-            |m: &OpenRogueChestScRsp| { &m.reward },
-            |m: &mut OpenRogueChestScRsp| { &mut m.reward },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LMDPKOELKFL::LMDPKOELKFL>(
             "ABEMLCJBIEF",
             |m: &OpenRogueChestScRsp| { &m.ABEMLCJBIEF },
             |m: &mut OpenRogueChestScRsp| { &mut m.ABEMLCJBIEF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
+            "reward",
+            |m: &OpenRogueChestScRsp| { &m.reward },
+            |m: &mut OpenRogueChestScRsp| { &mut m.reward },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "drop_data",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for OpenRogueChestScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
                     self.retcode = is.read_uint32()?;
                 },
-                58 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
-                },
-                98 => {
+                42 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.ABEMLCJBIEF)?;
                 },
-                114 => {
+                74 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                },
+                122 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.drop_data)?;
                 },
                 tag => {
@@ -118,13 +118,13 @@ impl ::protobuf::Message for OpenRogueChestScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
         }
-        if let Some(v) = self.reward.as_ref() {
+        if let Some(v) = self.ABEMLCJBIEF.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.ABEMLCJBIEF.as_ref() {
+        if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -139,16 +139,16 @@ impl ::protobuf::Message for OpenRogueChestScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(1, self.retcode)?;
-        }
-        if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            os.write_uint32(2, self.retcode)?;
         }
         if let Some(v) = self.ABEMLCJBIEF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+        }
+        if let Some(v) = self.reward.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         }
         if let Some(v) = self.drop_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -168,8 +168,8 @@ impl ::protobuf::Message for OpenRogueChestScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
-        self.reward.clear();
         self.ABEMLCJBIEF.clear();
+        self.reward.clear();
         self.drop_data.clear();
         self.special_fields.clear();
     }
@@ -177,8 +177,8 @@ impl ::protobuf::Message for OpenRogueChestScRsp {
     fn default_instance() -> &'static OpenRogueChestScRsp {
         static instance: OpenRogueChestScRsp = OpenRogueChestScRsp {
             retcode: 0,
-            reward: ::protobuf::MessageField::none(),
             ABEMLCJBIEF: ::protobuf::MessageField::none(),
+            reward: ::protobuf::MessageField::none(),
             drop_data: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -205,11 +205,11 @@ impl ::protobuf::reflect::ProtobufValue for OpenRogueChestScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x19OpenRogueChestScRsp.proto\x1a\x0eItemList.proto\x1a\x11LMDPKOELKFL\
-    .proto\"\xaa\x01\n\x13OpenRogueChestScRsp\x12\x18\n\x07retcode\x18\x01\
-    \x20\x01(\rR\x07retcode\x12!\n\x06reward\x18\x07\x20\x01(\x0b2\t.ItemLis\
-    tR\x06reward\x12.\n\x0bABEMLCJBIEF\x18\x0c\x20\x01(\x0b2\x0c.LMDPKOELKFL\
-    R\x0bABEMLCJBIEF\x12&\n\tdrop_data\x18\x0e\x20\x01(\x0b2\t.ItemListR\x08\
-    dropDatab\x06proto3\
+    .proto\"\xaa\x01\n\x13OpenRogueChestScRsp\x12\x18\n\x07retcode\x18\x02\
+    \x20\x01(\rR\x07retcode\x12.\n\x0bABEMLCJBIEF\x18\x05\x20\x01(\x0b2\x0c.\
+    LMDPKOELKFLR\x0bABEMLCJBIEF\x12!\n\x06reward\x18\t\x20\x01(\x0b2\t.ItemL\
+    istR\x06reward\x12&\n\tdrop_data\x18\x0f\x20\x01(\x0b2\t.ItemListR\x08dr\
+    opDatab\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

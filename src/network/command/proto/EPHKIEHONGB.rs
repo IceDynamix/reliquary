@@ -30,14 +30,14 @@ pub struct EPHKIEHONGB {
     // message fields
     // @@protoc_insertion_point(field:EPHKIEHONGB.IDBDBICPBBG)
     pub IDBDBICPBBG: u32,
+    // @@protoc_insertion_point(field:EPHKIEHONGB.NIMJPDMFBHN)
+    pub NIMJPDMFBHN: ::protobuf::MessageField<super::AAAKPGJDCFJ::AAAKPGJDCFJ>,
     // @@protoc_insertion_point(field:EPHKIEHONGB.LDAEAHOHMBB)
     pub LDAEAHOHMBB: ::protobuf::MessageField<super::HOKCDEEABII::HOKCDEEABII>,
     // @@protoc_insertion_point(field:EPHKIEHONGB.KAIDKOHAAGI)
     pub KAIDKOHAAGI: ::protobuf::MessageField<super::HJLECIIEKGI::HJLECIIEKGI>,
     // @@protoc_insertion_point(field:EPHKIEHONGB.HEBCOOCAHOL)
     pub HEBCOOCAHOL: ::protobuf::MessageField<super::PNLLCBKLBLE::PNLLCBKLBLE>,
-    // @@protoc_insertion_point(field:EPHKIEHONGB.NIMJPDMFBHN)
-    pub NIMJPDMFBHN: ::protobuf::MessageField<super::AAAKPGJDCFJ::AAAKPGJDCFJ>,
     // special fields
     // @@protoc_insertion_point(special_field:EPHKIEHONGB.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -62,6 +62,11 @@ impl EPHKIEHONGB {
             |m: &EPHKIEHONGB| { &m.IDBDBICPBBG },
             |m: &mut EPHKIEHONGB| { &mut m.IDBDBICPBBG },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::AAAKPGJDCFJ::AAAKPGJDCFJ>(
+            "NIMJPDMFBHN",
+            |m: &EPHKIEHONGB| { &m.NIMJPDMFBHN },
+            |m: &mut EPHKIEHONGB| { &mut m.NIMJPDMFBHN },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HOKCDEEABII::HOKCDEEABII>(
             "LDAEAHOHMBB",
             |m: &EPHKIEHONGB| { &m.LDAEAHOHMBB },
@@ -76,11 +81,6 @@ impl EPHKIEHONGB {
             "HEBCOOCAHOL",
             |m: &EPHKIEHONGB| { &m.HEBCOOCAHOL },
             |m: &mut EPHKIEHONGB| { &mut m.HEBCOOCAHOL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::AAAKPGJDCFJ::AAAKPGJDCFJ>(
-            "NIMJPDMFBHN",
-            |m: &EPHKIEHONGB| { &m.NIMJPDMFBHN },
-            |m: &mut EPHKIEHONGB| { &mut m.NIMJPDMFBHN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EPHKIEHONGB>(
             "EPHKIEHONGB",
@@ -104,16 +104,16 @@ impl ::protobuf::Message for EPHKIEHONGB {
                     self.IDBDBICPBBG = is.read_uint32()?;
                 },
                 26 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LDAEAHOHMBB)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.NIMJPDMFBHN)?;
                 },
                 34 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KAIDKOHAAGI)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LDAEAHOHMBB)?;
                 },
                 50 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HEBCOOCAHOL)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KAIDKOHAAGI)?;
                 },
-                122 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.NIMJPDMFBHN)?;
+                114 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HEBCOOCAHOL)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -130,6 +130,10 @@ impl ::protobuf::Message for EPHKIEHONGB {
         if self.IDBDBICPBBG != 0 {
             my_size += ::protobuf::rt::uint32_size(2, self.IDBDBICPBBG);
         }
+        if let Some(v) = self.NIMJPDMFBHN.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
         if let Some(v) = self.LDAEAHOHMBB.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -139,10 +143,6 @@ impl ::protobuf::Message for EPHKIEHONGB {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if let Some(v) = self.HEBCOOCAHOL.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.NIMJPDMFBHN.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -155,17 +155,17 @@ impl ::protobuf::Message for EPHKIEHONGB {
         if self.IDBDBICPBBG != 0 {
             os.write_uint32(2, self.IDBDBICPBBG)?;
         }
-        if let Some(v) = self.LDAEAHOHMBB.as_ref() {
+        if let Some(v) = self.NIMJPDMFBHN.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
-        if let Some(v) = self.KAIDKOHAAGI.as_ref() {
+        if let Some(v) = self.LDAEAHOHMBB.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
-        if let Some(v) = self.HEBCOOCAHOL.as_ref() {
+        if let Some(v) = self.KAIDKOHAAGI.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
-        if let Some(v) = self.NIMJPDMFBHN.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        if let Some(v) = self.HEBCOOCAHOL.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,20 +185,20 @@ impl ::protobuf::Message for EPHKIEHONGB {
 
     fn clear(&mut self) {
         self.IDBDBICPBBG = 0;
+        self.NIMJPDMFBHN.clear();
         self.LDAEAHOHMBB.clear();
         self.KAIDKOHAAGI.clear();
         self.HEBCOOCAHOL.clear();
-        self.NIMJPDMFBHN.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EPHKIEHONGB {
         static instance: EPHKIEHONGB = EPHKIEHONGB {
             IDBDBICPBBG: 0,
+            NIMJPDMFBHN: ::protobuf::MessageField::none(),
             LDAEAHOHMBB: ::protobuf::MessageField::none(),
             KAIDKOHAAGI: ::protobuf::MessageField::none(),
             HEBCOOCAHOL: ::protobuf::MessageField::none(),
-            NIMJPDMFBHN: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -226,11 +226,11 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EPHKIEHONGB.proto\x1a\x11AAAKPGJDCFJ.proto\x1a\x11HJLECIIEKGI.prot\
     o\x1a\x11HOKCDEEABII.proto\x1a\x11PNLLCBKLBLE.proto\"\xef\x01\n\x0bEPHKI\
     EHONGB\x12\x20\n\x0bIDBDBICPBBG\x18\x02\x20\x01(\rR\x0bIDBDBICPBBG\x12.\
-    \n\x0bLDAEAHOHMBB\x18\x03\x20\x01(\x0b2\x0c.HOKCDEEABIIR\x0bLDAEAHOHMBB\
-    \x12.\n\x0bKAIDKOHAAGI\x18\x04\x20\x01(\x0b2\x0c.HJLECIIEKGIR\x0bKAIDKOH\
-    AAGI\x12.\n\x0bHEBCOOCAHOL\x18\x06\x20\x01(\x0b2\x0c.PNLLCBKLBLER\x0bHEB\
-    COOCAHOL\x12.\n\x0bNIMJPDMFBHN\x18\x0f\x20\x01(\x0b2\x0c.AAAKPGJDCFJR\
-    \x0bNIMJPDMFBHNb\x06proto3\
+    \n\x0bNIMJPDMFBHN\x18\x03\x20\x01(\x0b2\x0c.AAAKPGJDCFJR\x0bNIMJPDMFBHN\
+    \x12.\n\x0bLDAEAHOHMBB\x18\x04\x20\x01(\x0b2\x0c.HOKCDEEABIIR\x0bLDAEAHO\
+    HMBB\x12.\n\x0bKAIDKOHAAGI\x18\x06\x20\x01(\x0b2\x0c.HJLECIIEKGIR\x0bKAI\
+    DKOHAAGI\x12.\n\x0bHEBCOOCAHOL\x18\x0e\x20\x01(\x0b2\x0c.PNLLCBKLBLER\
+    \x0bHEBCOOCAHOLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

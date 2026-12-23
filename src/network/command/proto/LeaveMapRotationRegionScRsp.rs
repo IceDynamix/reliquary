@@ -86,10 +86,10 @@ impl ::protobuf::Message for LeaveMapRotationRegionScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
                     self.client_pos_version = is.read_uint32()?;
                 },
-                32 => {
+                56 => {
                     self.retcode = is.read_uint32()?;
                 },
                 114 => {
@@ -108,10 +108,10 @@ impl ::protobuf::Message for LeaveMapRotationRegionScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.client_pos_version != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.client_pos_version);
+            my_size += ::protobuf::rt::uint32_size(2, self.client_pos_version);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
         }
         if let Some(v) = self.motion.as_ref() {
             let len = v.compute_size();
@@ -124,10 +124,10 @@ impl ::protobuf::Message for LeaveMapRotationRegionScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.client_pos_version != 0 {
-            os.write_uint32(1, self.client_pos_version)?;
+            os.write_uint32(2, self.client_pos_version)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(4, self.retcode)?;
+            os.write_uint32(7, self.retcode)?;
         }
         if let Some(v) = self.motion.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
@@ -185,8 +185,8 @@ impl ::protobuf::reflect::ProtobufValue for LeaveMapRotationRegionScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!LeaveMapRotationRegionScRsp.proto\x1a\x10MotionInfo.proto\"\x8a\x01\n\
-    \x1bLeaveMapRotationRegionScRsp\x12,\n\x12client_pos_version\x18\x01\x20\
-    \x01(\rR\x10clientPosVersion\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\
+    \x1bLeaveMapRotationRegionScRsp\x12,\n\x12client_pos_version\x18\x02\x20\
+    \x01(\rR\x10clientPosVersion\x12\x18\n\x07retcode\x18\x07\x20\x01(\rR\
     \x07retcode\x12#\n\x06motion\x18\x0e\x20\x01(\x0b2\x0b.MotionInfoR\x06mo\
     tionb\x06proto3\
 ";

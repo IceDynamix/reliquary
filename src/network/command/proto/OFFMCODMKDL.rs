@@ -45,48 +45,48 @@ impl OFFMCODMKDL {
         ::std::default::Default::default()
     }
 
-    // .NFDHOCKEPGD H_7fcfa2fe = 1001;
+    // .NFDHOCKEPGD lobby_grid_fight_info = 1001;
 
-    pub fn H_7fcfa2fe(&self) -> &super::NFDHOCKEPGD::NFDHOCKEPGD {
+    pub fn lobby_grid_fight_info(&self) -> &super::NFDHOCKEPGD::NFDHOCKEPGD {
         match self.CGIFMOFGECO {
-            ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(ref v)) => v,
+            ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(ref v)) => v,
             _ => <super::NFDHOCKEPGD::NFDHOCKEPGD as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_H_7fcfa2fe(&mut self) {
+    pub fn clear_lobby_grid_fight_info(&mut self) {
         self.CGIFMOFGECO = ::std::option::Option::None;
     }
 
-    pub fn has_H_7fcfa2fe(&self) -> bool {
+    pub fn has_lobby_grid_fight_info(&self) -> bool {
         match self.CGIFMOFGECO {
-            ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(..)) => true,
+            ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_H_7fcfa2fe(&mut self, v: super::NFDHOCKEPGD::NFDHOCKEPGD) {
-        self.CGIFMOFGECO = ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(v))
+    pub fn set_lobby_grid_fight_info(&mut self, v: super::NFDHOCKEPGD::NFDHOCKEPGD) {
+        self.CGIFMOFGECO = ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_H_7fcfa2fe(&mut self) -> &mut super::NFDHOCKEPGD::NFDHOCKEPGD {
-        if let ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(_)) = self.CGIFMOFGECO {
+    pub fn mut_lobby_grid_fight_info(&mut self) -> &mut super::NFDHOCKEPGD::NFDHOCKEPGD {
+        if let ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(_)) = self.CGIFMOFGECO {
         } else {
-            self.CGIFMOFGECO = ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(super::NFDHOCKEPGD::NFDHOCKEPGD::new()));
+            self.CGIFMOFGECO = ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(super::NFDHOCKEPGD::NFDHOCKEPGD::new()));
         }
         match self.CGIFMOFGECO {
-            ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(ref mut v)) => v,
+            ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_H_7fcfa2fe(&mut self) -> super::NFDHOCKEPGD::NFDHOCKEPGD {
-        if self.has_H_7fcfa2fe() {
+    pub fn take_lobby_grid_fight_info(&mut self) -> super::NFDHOCKEPGD::NFDHOCKEPGD {
+        if self.has_lobby_grid_fight_info() {
             match self.CGIFMOFGECO.take() {
-                ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(v)) => v,
+                ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -294,11 +294,11 @@ impl OFFMCODMKDL {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::NFDHOCKEPGD::NFDHOCKEPGD>(
-            "H_7fcfa2fe",
-            OFFMCODMKDL::has_H_7fcfa2fe,
-            OFFMCODMKDL::H_7fcfa2fe,
-            OFFMCODMKDL::mut_H_7fcfa2fe,
-            OFFMCODMKDL::set_H_7fcfa2fe,
+            "lobby_grid_fight_info",
+            OFFMCODMKDL::has_lobby_grid_fight_info,
+            OFFMCODMKDL::lobby_grid_fight_info,
+            OFFMCODMKDL::mut_lobby_grid_fight_info,
+            OFFMCODMKDL::set_lobby_grid_fight_info,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::CEOJGIDJLOA::CEOJGIDJLOA>(
             "GOKJCFBPHCJ",
@@ -348,7 +348,7 @@ impl ::protobuf::Message for OFFMCODMKDL {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8010 => {
-                    self.CGIFMOFGECO = ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(is.read_message()?));
+                    self.CGIFMOFGECO = ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(is.read_message()?));
                 },
                 8018 => {
                     self.CGIFMOFGECO = ::std::option::Option::Some(offmcodmkdl::CGIFMOFGECO::GOKJCFBPHCJ(is.read_message()?));
@@ -376,7 +376,7 @@ impl ::protobuf::Message for OFFMCODMKDL {
         let mut my_size = 0;
         if let ::std::option::Option::Some(ref v) = self.CGIFMOFGECO {
             match v {
-                &offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(ref v) => {
+                &offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -406,7 +406,7 @@ impl ::protobuf::Message for OFFMCODMKDL {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let ::std::option::Option::Some(ref v) = self.CGIFMOFGECO {
             match v {
-                &offmcodmkdl::CGIFMOFGECO::H7fcfa2fe(ref v) => {
+                &offmcodmkdl::CGIFMOFGECO::LobbyGridFightInfo(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(1001, v, os)?;
                 },
                 &offmcodmkdl::CGIFMOFGECO::GOKJCFBPHCJ(ref v) => {
@@ -481,8 +481,8 @@ pub mod offmcodmkdl {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:OFFMCODMKDL.CGIFMOFGECO)
     pub enum CGIFMOFGECO {
-        // @@protoc_insertion_point(oneof_field:OFFMCODMKDL.H_7fcfa2fe)
-        H7fcfa2fe(super::super::NFDHOCKEPGD::NFDHOCKEPGD),
+        // @@protoc_insertion_point(oneof_field:OFFMCODMKDL.lobby_grid_fight_info)
+        LobbyGridFightInfo(super::super::NFDHOCKEPGD::NFDHOCKEPGD),
         // @@protoc_insertion_point(oneof_field:OFFMCODMKDL.GOKJCFBPHCJ)
         GOKJCFBPHCJ(super::super::CEOJGIDJLOA::CEOJGIDJLOA),
         // @@protoc_insertion_point(oneof_field:OFFMCODMKDL.FNNOPJBPLPF)
@@ -513,13 +513,13 @@ pub mod offmcodmkdl {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OFFMCODMKDL.proto\x1a\x11APCDHOBPBHA.proto\x1a\x11CEOJGIDJLOA.prot\
     o\x1a\x11EDLENJAPMBJ.proto\x1a\x11HGLDJBNCABP.proto\x1a\x11NFDHOCKEPGD.p\
-    roto\"\x98\x02\n\x0bOFFMCODMKDL\x12.\n\nH_7fcfa2fe\x18\xe9\x07\x20\x01(\
-    \x0b2\x0c.NFDHOCKEPGDH\0R\tH7fcfa2fe\x121\n\x0bGOKJCFBPHCJ\x18\xea\x07\
-    \x20\x01(\x0b2\x0c.CEOJGIDJLOAH\0R\x0bGOKJCFBPHCJ\x121\n\x0bFNNOPJBPLPF\
-    \x18\xeb\x07\x20\x01(\x0b2\x0c.APCDHOBPBHAH\0R\x0bFNNOPJBPLPF\x121\n\x0b\
-    MPNPIIHHFPN\x18\xec\x07\x20\x01(\x0b2\x0c.EDLENJAPMBJH\0R\x0bMPNPIIHHFPN\
-    \x121\n\x0bICGJCKLHLAB\x18\xed\x07\x20\x01(\x0b2\x0c.HGLDJBNCABPH\0R\x0b\
-    ICGJCKLHLABB\r\n\x0bCGIFMOFGECOb\x06proto3\
+    roto\"\xac\x02\n\x0bOFFMCODMKDL\x12B\n\x15lobby_grid_fight_info\x18\xe9\
+    \x07\x20\x01(\x0b2\x0c.NFDHOCKEPGDH\0R\x12lobbyGridFightInfo\x121\n\x0bG\
+    OKJCFBPHCJ\x18\xea\x07\x20\x01(\x0b2\x0c.CEOJGIDJLOAH\0R\x0bGOKJCFBPHCJ\
+    \x121\n\x0bFNNOPJBPLPF\x18\xeb\x07\x20\x01(\x0b2\x0c.APCDHOBPBHAH\0R\x0b\
+    FNNOPJBPLPF\x121\n\x0bMPNPIIHHFPN\x18\xec\x07\x20\x01(\x0b2\x0c.EDLENJAP\
+    MBJH\0R\x0bMPNPIIHHFPN\x121\n\x0bICGJCKLHLAB\x18\xed\x07\x20\x01(\x0b2\
+    \x0c.HGLDJBNCABPH\0R\x0bICGJCKLHLABB\r\n\x0bCGIFMOFGECOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MHCOIBONODA {
     // message fields
-    // @@protoc_insertion_point(field:MHCOIBONODA.IMCOGBJLOFP)
-    pub IMCOGBJLOFP: u32,
-    // @@protoc_insertion_point(field:MHCOIBONODA.GOFDNCIPKFH)
-    pub GOFDNCIPKFH: u32,
-    // @@protoc_insertion_point(field:MHCOIBONODA.NMGIABHIJJB)
-    pub NMGIABHIJJB: ::std::vec::Vec<super::BCCONKJHDJL::BCCONKJHDJL>,
     // @@protoc_insertion_point(field:MHCOIBONODA.event_id)
     pub event_id: u32,
+    // @@protoc_insertion_point(field:MHCOIBONODA.NMGIABHIJJB)
+    pub NMGIABHIJJB: ::std::vec::Vec<super::GridFightDropEntry::GridFightDropEntry>,
+    // @@protoc_insertion_point(field:MHCOIBONODA.GOFDNCIPKFH)
+    pub GOFDNCIPKFH: u32,
+    // @@protoc_insertion_point(field:MHCOIBONODA.IMCOGBJLOFP)
+    pub IMCOGBJLOFP: u32,
     // @@protoc_insertion_point(field:MHCOIBONODA.HAFOKMHCGFM)
     pub HAFOKMHCGFM: u32,
     // special fields
@@ -58,14 +58,9 @@ impl MHCOIBONODA {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IMCOGBJLOFP",
-            |m: &MHCOIBONODA| { &m.IMCOGBJLOFP },
-            |m: &mut MHCOIBONODA| { &mut m.IMCOGBJLOFP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GOFDNCIPKFH",
-            |m: &MHCOIBONODA| { &m.GOFDNCIPKFH },
-            |m: &mut MHCOIBONODA| { &mut m.GOFDNCIPKFH },
+            "event_id",
+            |m: &MHCOIBONODA| { &m.event_id },
+            |m: &mut MHCOIBONODA| { &mut m.event_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "NMGIABHIJJB",
@@ -73,9 +68,14 @@ impl MHCOIBONODA {
             |m: &mut MHCOIBONODA| { &mut m.NMGIABHIJJB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "event_id",
-            |m: &MHCOIBONODA| { &m.event_id },
-            |m: &mut MHCOIBONODA| { &mut m.event_id },
+            "GOFDNCIPKFH",
+            |m: &MHCOIBONODA| { &m.GOFDNCIPKFH },
+            |m: &mut MHCOIBONODA| { &mut m.GOFDNCIPKFH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IMCOGBJLOFP",
+            |m: &MHCOIBONODA| { &m.IMCOGBJLOFP },
+            |m: &mut MHCOIBONODA| { &mut m.IMCOGBJLOFP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HAFOKMHCGFM",
@@ -100,17 +100,17 @@ impl ::protobuf::Message for MHCOIBONODA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.IMCOGBJLOFP = is.read_uint32()?;
-                },
                 16 => {
-                    self.GOFDNCIPKFH = is.read_uint32()?;
+                    self.event_id = is.read_uint32()?;
                 },
-                82 => {
+                26 => {
                     self.NMGIABHIJJB.push(is.read_message()?);
                 },
-                88 => {
-                    self.event_id = is.read_uint32()?;
+                48 => {
+                    self.GOFDNCIPKFH = is.read_uint32()?;
+                },
+                96 => {
+                    self.IMCOGBJLOFP = is.read_uint32()?;
                 },
                 104 => {
                     self.HAFOKMHCGFM = is.read_uint32()?;
@@ -127,18 +127,18 @@ impl ::protobuf::Message for MHCOIBONODA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IMCOGBJLOFP != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.IMCOGBJLOFP);
-        }
-        if self.GOFDNCIPKFH != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.GOFDNCIPKFH);
+        if self.event_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.event_id);
         }
         for value in &self.NMGIABHIJJB {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.event_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.event_id);
+        if self.GOFDNCIPKFH != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.GOFDNCIPKFH);
+        }
+        if self.IMCOGBJLOFP != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.IMCOGBJLOFP);
         }
         if self.HAFOKMHCGFM != 0 {
             my_size += ::protobuf::rt::uint32_size(13, self.HAFOKMHCGFM);
@@ -149,17 +149,17 @@ impl ::protobuf::Message for MHCOIBONODA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IMCOGBJLOFP != 0 {
-            os.write_uint32(1, self.IMCOGBJLOFP)?;
-        }
-        if self.GOFDNCIPKFH != 0 {
-            os.write_uint32(2, self.GOFDNCIPKFH)?;
+        if self.event_id != 0 {
+            os.write_uint32(2, self.event_id)?;
         }
         for v in &self.NMGIABHIJJB {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         };
-        if self.event_id != 0 {
-            os.write_uint32(11, self.event_id)?;
+        if self.GOFDNCIPKFH != 0 {
+            os.write_uint32(6, self.GOFDNCIPKFH)?;
+        }
+        if self.IMCOGBJLOFP != 0 {
+            os.write_uint32(12, self.IMCOGBJLOFP)?;
         }
         if self.HAFOKMHCGFM != 0 {
             os.write_uint32(13, self.HAFOKMHCGFM)?;
@@ -181,20 +181,20 @@ impl ::protobuf::Message for MHCOIBONODA {
     }
 
     fn clear(&mut self) {
-        self.IMCOGBJLOFP = 0;
-        self.GOFDNCIPKFH = 0;
-        self.NMGIABHIJJB.clear();
         self.event_id = 0;
+        self.NMGIABHIJJB.clear();
+        self.GOFDNCIPKFH = 0;
+        self.IMCOGBJLOFP = 0;
         self.HAFOKMHCGFM = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MHCOIBONODA {
         static instance: MHCOIBONODA = MHCOIBONODA {
-            IMCOGBJLOFP: 0,
-            GOFDNCIPKFH: 0,
-            NMGIABHIJJB: ::std::vec::Vec::new(),
             event_id: 0,
+            NMGIABHIJJB: ::std::vec::Vec::new(),
+            GOFDNCIPKFH: 0,
+            IMCOGBJLOFP: 0,
             HAFOKMHCGFM: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -220,12 +220,12 @@ impl ::protobuf::reflect::ProtobufValue for MHCOIBONODA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11MHCOIBONODA.proto\x1a\x11BCCONKJHDJL.proto\"\xbe\x01\n\x0bMHCOIBON\
-    ODA\x12\x20\n\x0bIMCOGBJLOFP\x18\x01\x20\x01(\rR\x0bIMCOGBJLOFP\x12\x20\
-    \n\x0bGOFDNCIPKFH\x18\x02\x20\x01(\rR\x0bGOFDNCIPKFH\x12.\n\x0bNMGIABHIJ\
-    JB\x18\n\x20\x03(\x0b2\x0c.BCCONKJHDJLR\x0bNMGIABHIJJB\x12\x19\n\x08even\
-    t_id\x18\x0b\x20\x01(\rR\x07eventId\x12\x20\n\x0bHAFOKMHCGFM\x18\r\x20\
-    \x01(\rR\x0bHAFOKMHCGFMb\x06proto3\
+    \n\x11MHCOIBONODA.proto\x1a\x18GridFightDropEntry.proto\"\xc5\x01\n\x0bM\
+    HCOIBONODA\x12\x19\n\x08event_id\x18\x02\x20\x01(\rR\x07eventId\x125\n\
+    \x0bNMGIABHIJJB\x18\x03\x20\x03(\x0b2\x13.GridFightDropEntryR\x0bNMGIABH\
+    IJJB\x12\x20\n\x0bGOFDNCIPKFH\x18\x06\x20\x01(\rR\x0bGOFDNCIPKFH\x12\x20\
+    \n\x0bIMCOGBJLOFP\x18\x0c\x20\x01(\rR\x0bIMCOGBJLOFP\x12\x20\n\x0bHAFOKM\
+    HCGFM\x18\r\x20\x01(\rR\x0bHAFOKMHCGFMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -243,7 +243,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::BCCONKJHDJL::file_descriptor().clone());
+            deps.push(super::GridFightDropEntry::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(MHCOIBONODA::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

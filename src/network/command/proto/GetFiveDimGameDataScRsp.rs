@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetFiveDimGameDataScRsp {
     // message fields
-    // @@protoc_insertion_point(field:GetFiveDimGameDataScRsp.CPFCMKLCMFG)
-    pub CPFCMKLCMFG: u32,
-    // @@protoc_insertion_point(field:GetFiveDimGameDataScRsp.CFDIKLBINHK)
-    pub CFDIKLBINHK: ::protobuf::MessageField<super::DGHPIDMDOJM::DGHPIDMDOJM>,
-    // @@protoc_insertion_point(field:GetFiveDimGameDataScRsp.KEGAOHGOALD)
-    pub KEGAOHGOALD: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GetFiveDimGameDataScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:GetFiveDimGameDataScRsp.KEGAOHGOALD)
+    pub KEGAOHGOALD: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GetFiveDimGameDataScRsp.CFDIKLBINHK)
+    pub CFDIKLBINHK: ::protobuf::MessageField<super::DGHPIDMDOJM::DGHPIDMDOJM>,
+    // @@protoc_insertion_point(field:GetFiveDimGameDataScRsp.max_jump_energy)
+    pub max_jump_energy: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GetFiveDimGameDataScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,24 +56,24 @@ impl GetFiveDimGameDataScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CPFCMKLCMFG",
-            |m: &GetFiveDimGameDataScRsp| { &m.CPFCMKLCMFG },
-            |m: &mut GetFiveDimGameDataScRsp| { &mut m.CPFCMKLCMFG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DGHPIDMDOJM::DGHPIDMDOJM>(
-            "CFDIKLBINHK",
-            |m: &GetFiveDimGameDataScRsp| { &m.CFDIKLBINHK },
-            |m: &mut GetFiveDimGameDataScRsp| { &mut m.CFDIKLBINHK },
+            "retcode",
+            |m: &GetFiveDimGameDataScRsp| { &m.retcode },
+            |m: &mut GetFiveDimGameDataScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "KEGAOHGOALD",
             |m: &GetFiveDimGameDataScRsp| { &m.KEGAOHGOALD },
             |m: &mut GetFiveDimGameDataScRsp| { &mut m.KEGAOHGOALD },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DGHPIDMDOJM::DGHPIDMDOJM>(
+            "CFDIKLBINHK",
+            |m: &GetFiveDimGameDataScRsp| { &m.CFDIKLBINHK },
+            |m: &mut GetFiveDimGameDataScRsp| { &mut m.CFDIKLBINHK },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetFiveDimGameDataScRsp| { &m.retcode },
-            |m: &mut GetFiveDimGameDataScRsp| { &mut m.retcode },
+            "max_jump_energy",
+            |m: &GetFiveDimGameDataScRsp| { &m.max_jump_energy },
+            |m: &mut GetFiveDimGameDataScRsp| { &mut m.max_jump_energy },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetFiveDimGameDataScRsp>(
             "GetFiveDimGameDataScRsp",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for GetFiveDimGameDataScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.CPFCMKLCMFG = is.read_uint32()?;
+                32 => {
+                    self.retcode = is.read_uint32()?;
                 },
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CFDIKLBINHK)?;
-                },
-                34 => {
+                74 => {
                     is.read_repeated_packed_uint32_into(&mut self.KEGAOHGOALD)?;
                 },
-                32 => {
+                72 => {
                     self.KEGAOHGOALD.push(is.read_uint32()?);
                 },
-                88 => {
-                    self.retcode = is.read_uint32()?;
+                90 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CFDIKLBINHK)?;
+                },
+                112 => {
+                    self.max_jump_energy = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,16 +120,16 @@ impl ::protobuf::Message for GetFiveDimGameDataScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CPFCMKLCMFG != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.CPFCMKLCMFG);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
         }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.KEGAOHGOALD);
         if let Some(v) = self.CFDIKLBINHK.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.KEGAOHGOALD);
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
+        if self.max_jump_energy != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.max_jump_energy);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -137,15 +137,15 @@ impl ::protobuf::Message for GetFiveDimGameDataScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CPFCMKLCMFG != 0 {
-            os.write_uint32(1, self.CPFCMKLCMFG)?;
-        }
-        if let Some(v) = self.CFDIKLBINHK.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        }
-        os.write_repeated_packed_uint32(4, &self.KEGAOHGOALD)?;
         if self.retcode != 0 {
-            os.write_uint32(11, self.retcode)?;
+            os.write_uint32(4, self.retcode)?;
+        }
+        os.write_repeated_packed_uint32(9, &self.KEGAOHGOALD)?;
+        if let Some(v) = self.CFDIKLBINHK.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+        }
+        if self.max_jump_energy != 0 {
+            os.write_uint32(14, self.max_jump_energy)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,19 +164,19 @@ impl ::protobuf::Message for GetFiveDimGameDataScRsp {
     }
 
     fn clear(&mut self) {
-        self.CPFCMKLCMFG = 0;
-        self.CFDIKLBINHK.clear();
-        self.KEGAOHGOALD.clear();
         self.retcode = 0;
+        self.KEGAOHGOALD.clear();
+        self.CFDIKLBINHK.clear();
+        self.max_jump_energy = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetFiveDimGameDataScRsp {
         static instance: GetFiveDimGameDataScRsp = GetFiveDimGameDataScRsp {
-            CPFCMKLCMFG: 0,
-            CFDIKLBINHK: ::protobuf::MessageField::none(),
-            KEGAOHGOALD: ::std::vec::Vec::new(),
             retcode: 0,
+            KEGAOHGOALD: ::std::vec::Vec::new(),
+            CFDIKLBINHK: ::protobuf::MessageField::none(),
+            max_jump_energy: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for GetFiveDimGameDataScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1dGetFiveDimGameDataScRsp.proto\x1a\x11DGHPIDMDOJM.proto\"\xa7\x01\n\
-    \x17GetFiveDimGameDataScRsp\x12\x20\n\x0bCPFCMKLCMFG\x18\x01\x20\x01(\rR\
-    \x0bCPFCMKLCMFG\x12.\n\x0bCFDIKLBINHK\x18\x02\x20\x01(\x0b2\x0c.DGHPIDMD\
-    OJMR\x0bCFDIKLBINHK\x12\x20\n\x0bKEGAOHGOALD\x18\x04\x20\x03(\rR\x0bKEGA\
-    OHGOALD\x12\x18\n\x07retcode\x18\x0b\x20\x01(\rR\x07retcodeb\x06proto3\
+    \n\x1dGetFiveDimGameDataScRsp.proto\x1a\x11DGHPIDMDOJM.proto\"\xad\x01\n\
+    \x17GetFiveDimGameDataScRsp\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\x07\
+    retcode\x12\x20\n\x0bKEGAOHGOALD\x18\t\x20\x03(\rR\x0bKEGAOHGOALD\x12.\n\
+    \x0bCFDIKLBINHK\x18\x0b\x20\x01(\x0b2\x0c.DGHPIDMDOJMR\x0bCFDIKLBINHK\
+    \x12&\n\x0fmax_jump_energy\x18\x0e\x20\x01(\rR\rmaxJumpEnergyb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

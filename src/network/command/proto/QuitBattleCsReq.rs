@@ -79,10 +79,10 @@ impl ::protobuf::Message for QuitBattleCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                16 => {
                     self.NKDAAAGPCDB = is.read_enum_or_unknown()?;
                 },
-                42 => {
+                106 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.stt)?;
                 },
                 tag => {
@@ -97,8 +97,8 @@ impl ::protobuf::Message for QuitBattleCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(4, self.NKDAAAGPCDB.value());
+        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE) {
+            my_size += ::protobuf::rt::int32_size(2, self.NKDAAAGPCDB.value());
         }
         if let Some(v) = self.stt.as_ref() {
             let len = v.compute_size();
@@ -110,11 +110,11 @@ impl ::protobuf::Message for QuitBattleCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ) {
-            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.NKDAAAGPCDB))?;
+        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE) {
+            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.NKDAAAGPCDB))?;
         }
         if let Some(v) = self.stt.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,7 +133,7 @@ impl ::protobuf::Message for QuitBattleCsReq {
     }
 
     fn clear(&mut self) {
-        self.NKDAAAGPCDB = ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ);
+        self.NKDAAAGPCDB = ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE);
         self.stt.clear();
         self.special_fields.clear();
     }
@@ -167,8 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for QuitBattleCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x15QuitBattleCsReq.proto\x1a\x16BattleStatistics.proto\x1a\x12Rebattl\
-    eType.proto\"g\n\x0fQuitBattleCsReq\x12/\n\x0bNKDAAAGPCDB\x18\x04\x20\
-    \x01(\x0e2\r.RebattleTypeR\x0bNKDAAAGPCDB\x12#\n\x03stt\x18\x05\x20\x01(\
+    eType.proto\"g\n\x0fQuitBattleCsReq\x12/\n\x0bNKDAAAGPCDB\x18\x02\x20\
+    \x01(\x0e2\r.RebattleTypeR\x0bNKDAAAGPCDB\x12#\n\x03stt\x18\r\x20\x01(\
     \x0b2\x11.BattleStatisticsR\x03sttb\x06proto3\
 ";
 

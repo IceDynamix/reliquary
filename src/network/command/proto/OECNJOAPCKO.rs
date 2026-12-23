@@ -79,10 +79,10 @@ impl ::protobuf::Message for OECNJOAPCKO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                64 => {
                     self.FAGJACOFHGF = is.read_uint32()?;
                 },
-                64 => {
+                120 => {
                     self.KMIKBANMAFK = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for OECNJOAPCKO {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.FAGJACOFHGF != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.FAGJACOFHGF);
+            my_size += ::protobuf::rt::uint32_size(8, self.FAGJACOFHGF);
         }
         if self.KMIKBANMAFK != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.KMIKBANMAFK);
+            my_size += ::protobuf::rt::uint32_size(15, self.KMIKBANMAFK);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for OECNJOAPCKO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.FAGJACOFHGF != 0 {
-            os.write_uint32(1, self.FAGJACOFHGF)?;
+            os.write_uint32(8, self.FAGJACOFHGF)?;
         }
         if self.KMIKBANMAFK != 0 {
-            os.write_uint32(8, self.KMIKBANMAFK)?;
+            os.write_uint32(15, self.KMIKBANMAFK)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for OECNJOAPCKO {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OECNJOAPCKO.proto\"Q\n\x0bOECNJOAPCKO\x12\x20\n\x0bFAGJACOFHGF\x18\
-    \x01\x20\x01(\rR\x0bFAGJACOFHGF\x12\x20\n\x0bKMIKBANMAFK\x18\x08\x20\x01\
+    \x08\x20\x01(\rR\x0bFAGJACOFHGF\x12\x20\n\x0bKMIKBANMAFK\x18\x0f\x20\x01\
     (\rR\x0bKMIKBANMAFKb\x06proto3\
 ";
 

@@ -30,10 +30,10 @@ pub struct PlanetFesStartMiniGameScRsp {
     // message fields
     // @@protoc_insertion_point(field:PlanetFesStartMiniGameScRsp.CFDIKLBINHK)
     pub CFDIKLBINHK: ::protobuf::MessageField<super::PGPHEKKPBLD::PGPHEKKPBLD>,
-    // @@protoc_insertion_point(field:PlanetFesStartMiniGameScRsp.reward)
-    pub reward: ::protobuf::MessageField<super::GNMCIEPEBPK::GNMCIEPEBPK>,
     // @@protoc_insertion_point(field:PlanetFesStartMiniGameScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:PlanetFesStartMiniGameScRsp.reward)
+    pub reward: ::protobuf::MessageField<super::GNMCIEPEBPK::GNMCIEPEBPK>,
     // message oneof groups
     pub JIOMPHMGALF: ::std::option::Option<planet_fes_start_mini_game_sc_rsp::JIOMPHMGALF>,
     // special fields
@@ -52,7 +52,7 @@ impl PlanetFesStartMiniGameScRsp {
         ::std::default::Default::default()
     }
 
-    // .PBAPKAGHGFB HMMBBENHIFE = 8;
+    // .PBAPKAGHGFB HMMBBENHIFE = 3;
 
     pub fn HMMBBENHIFE(&self) -> &super::PBAPKAGHGFB::PBAPKAGHGFB {
         match self.JIOMPHMGALF {
@@ -109,22 +109,22 @@ impl PlanetFesStartMiniGameScRsp {
             |m: &PlanetFesStartMiniGameScRsp| { &m.CFDIKLBINHK },
             |m: &mut PlanetFesStartMiniGameScRsp| { &mut m.CFDIKLBINHK },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GNMCIEPEBPK::GNMCIEPEBPK>(
-            "reward",
-            |m: &PlanetFesStartMiniGameScRsp| { &m.reward },
-            |m: &mut PlanetFesStartMiniGameScRsp| { &mut m.reward },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &PlanetFesStartMiniGameScRsp| { &m.retcode },
-            |m: &mut PlanetFesStartMiniGameScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PBAPKAGHGFB::PBAPKAGHGFB>(
             "HMMBBENHIFE",
             PlanetFesStartMiniGameScRsp::has_HMMBBENHIFE,
             PlanetFesStartMiniGameScRsp::HMMBBENHIFE,
             PlanetFesStartMiniGameScRsp::mut_HMMBBENHIFE,
             PlanetFesStartMiniGameScRsp::set_HMMBBENHIFE,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &PlanetFesStartMiniGameScRsp| { &m.retcode },
+            |m: &mut PlanetFesStartMiniGameScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GNMCIEPEBPK::GNMCIEPEBPK>(
+            "reward",
+            |m: &PlanetFesStartMiniGameScRsp| { &m.reward },
+            |m: &mut PlanetFesStartMiniGameScRsp| { &mut m.reward },
         ));
         oneofs.push(planet_fes_start_mini_game_sc_rsp::JIOMPHMGALF::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlanetFesStartMiniGameScRsp>(
@@ -148,14 +148,14 @@ impl ::protobuf::Message for PlanetFesStartMiniGameScRsp {
                 18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CFDIKLBINHK)?;
                 },
-                114 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                26 => {
+                    self.JIOMPHMGALF = ::std::option::Option::Some(planet_fes_start_mini_game_sc_rsp::JIOMPHMGALF::HMMBBENHIFE(is.read_message()?));
                 },
-                120 => {
+                80 => {
                     self.retcode = is.read_uint32()?;
                 },
-                66 => {
-                    self.JIOMPHMGALF = ::std::option::Option::Some(planet_fes_start_mini_game_sc_rsp::JIOMPHMGALF::HMMBBENHIFE(is.read_message()?));
+                98 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -173,12 +173,12 @@ impl ::protobuf::Message for PlanetFesStartMiniGameScRsp {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+        }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
         }
         if let ::std::option::Option::Some(ref v) = self.JIOMPHMGALF {
             match v {
@@ -197,16 +197,16 @@ impl ::protobuf::Message for PlanetFesStartMiniGameScRsp {
         if let Some(v) = self.CFDIKLBINHK.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
-        if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(15, self.retcode)?;
+            os.write_uint32(10, self.retcode)?;
+        }
+        if let Some(v) = self.reward.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         if let ::std::option::Option::Some(ref v) = self.JIOMPHMGALF {
             match v {
                 &planet_fes_start_mini_game_sc_rsp::JIOMPHMGALF::HMMBBENHIFE(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
                 },
             };
         }
@@ -228,17 +228,17 @@ impl ::protobuf::Message for PlanetFesStartMiniGameScRsp {
 
     fn clear(&mut self) {
         self.CFDIKLBINHK.clear();
-        self.reward.clear();
-        self.retcode = 0;
         self.JIOMPHMGALF = ::std::option::Option::None;
+        self.retcode = 0;
+        self.reward.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlanetFesStartMiniGameScRsp {
         static instance: PlanetFesStartMiniGameScRsp = PlanetFesStartMiniGameScRsp {
             CFDIKLBINHK: ::protobuf::MessageField::none(),
-            reward: ::protobuf::MessageField::none(),
             retcode: 0,
+            reward: ::protobuf::MessageField::none(),
             JIOMPHMGALF: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -295,10 +295,10 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n!PlanetFesStartMiniGameScRsp.proto\x1a\x11GNMCIEPEBPK.proto\x1a\x11PBA\
     PKAGHGFB.proto\x1a\x11PGPHEKKPBLD.proto\"\xce\x01\n\x1bPlanetFesStartMin\
     iGameScRsp\x12.\n\x0bCFDIKLBINHK\x18\x02\x20\x01(\x0b2\x0c.PGPHEKKPBLDR\
-    \x0bCFDIKLBINHK\x12$\n\x06reward\x18\x0e\x20\x01(\x0b2\x0c.GNMCIEPEBPKR\
-    \x06reward\x12\x18\n\x07retcode\x18\x0f\x20\x01(\rR\x07retcode\x120\n\
-    \x0bHMMBBENHIFE\x18\x08\x20\x01(\x0b2\x0c.PBAPKAGHGFBH\0R\x0bHMMBBENHIFE\
-    B\r\n\x0bJIOMPHMGALFb\x06proto3\
+    \x0bCFDIKLBINHK\x120\n\x0bHMMBBENHIFE\x18\x03\x20\x01(\x0b2\x0c.PBAPKAGH\
+    GFBH\0R\x0bHMMBBENHIFE\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\
+    \x12$\n\x06reward\x18\x0c\x20\x01(\x0b2\x0c.GNMCIEPEBPKR\x06rewardB\r\n\
+    \x0bJIOMPHMGALFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

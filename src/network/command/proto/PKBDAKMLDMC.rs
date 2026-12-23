@@ -30,10 +30,10 @@ pub struct PKBDAKMLDMC {
     // message fields
     // @@protoc_insertion_point(field:PKBDAKMLDMC.DGKLOCJHKNH)
     pub DGKLOCJHKNH: ::std::vec::Vec<super::JFJDMGOMJOF::JFJDMGOMJOF>,
-    // @@protoc_insertion_point(field:PKBDAKMLDMC.use_item_id)
-    pub use_item_id: u32,
     // @@protoc_insertion_point(field:PKBDAKMLDMC.GNABNEDKPHH)
     pub GNABNEDKPHH: ::std::vec::Vec<super::DFLIHGGNBDB::DFLIHGGNBDB>,
+    // @@protoc_insertion_point(field:PKBDAKMLDMC.use_item_id)
+    pub use_item_id: u32,
     // @@protoc_insertion_point(field:PKBDAKMLDMC.MMLNAMPFAKA)
     pub MMLNAMPFAKA: u32,
     // special fields
@@ -60,15 +60,15 @@ impl PKBDAKMLDMC {
             |m: &PKBDAKMLDMC| { &m.DGKLOCJHKNH },
             |m: &mut PKBDAKMLDMC| { &mut m.DGKLOCJHKNH },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "use_item_id",
-            |m: &PKBDAKMLDMC| { &m.use_item_id },
-            |m: &mut PKBDAKMLDMC| { &mut m.use_item_id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "GNABNEDKPHH",
             |m: &PKBDAKMLDMC| { &m.GNABNEDKPHH },
             |m: &mut PKBDAKMLDMC| { &mut m.GNABNEDKPHH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "use_item_id",
+            |m: &PKBDAKMLDMC| { &m.use_item_id },
+            |m: &mut PKBDAKMLDMC| { &mut m.use_item_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MMLNAMPFAKA",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for PKBDAKMLDMC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
+                18 => {
                     self.DGKLOCJHKNH.push(is.read_message()?);
+                },
+                74 => {
+                    self.GNABNEDKPHH.push(is.read_message()?);
                 },
                 88 => {
                     self.use_item_id = is.read_uint32()?;
                 },
-                106 => {
-                    self.GNABNEDKPHH.push(is.read_message()?);
-                },
-                112 => {
+                120 => {
                     self.MMLNAMPFAKA = is.read_uint32()?;
                 },
                 tag => {
@@ -121,15 +121,15 @@ impl ::protobuf::Message for PKBDAKMLDMC {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.use_item_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.use_item_id);
-        }
         for value in &self.GNABNEDKPHH {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.use_item_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.use_item_id);
+        }
         if self.MMLNAMPFAKA != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.MMLNAMPFAKA);
+            my_size += ::protobuf::rt::uint32_size(15, self.MMLNAMPFAKA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -138,16 +138,16 @@ impl ::protobuf::Message for PKBDAKMLDMC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.DGKLOCJHKNH {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+        };
+        for v in &self.GNABNEDKPHH {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         };
         if self.use_item_id != 0 {
             os.write_uint32(11, self.use_item_id)?;
         }
-        for v in &self.GNABNEDKPHH {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
-        };
         if self.MMLNAMPFAKA != 0 {
-            os.write_uint32(14, self.MMLNAMPFAKA)?;
+            os.write_uint32(15, self.MMLNAMPFAKA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::Message for PKBDAKMLDMC {
 
     fn clear(&mut self) {
         self.DGKLOCJHKNH.clear();
-        self.use_item_id = 0;
         self.GNABNEDKPHH.clear();
+        self.use_item_id = 0;
         self.MMLNAMPFAKA = 0;
         self.special_fields.clear();
     }
@@ -176,8 +176,8 @@ impl ::protobuf::Message for PKBDAKMLDMC {
     fn default_instance() -> &'static PKBDAKMLDMC {
         static instance: PKBDAKMLDMC = PKBDAKMLDMC {
             DGKLOCJHKNH: ::std::vec::Vec::new(),
-            use_item_id: 0,
             GNABNEDKPHH: ::std::vec::Vec::new(),
+            use_item_id: 0,
             MMLNAMPFAKA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for PKBDAKMLDMC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PKBDAKMLDMC.proto\x1a\x11DFLIHGGNBDB.proto\x1a\x11JFJDMGOMJOF.prot\
-    o\"\xaf\x01\n\x0bPKBDAKMLDMC\x12.\n\x0bDGKLOCJHKNH\x18\x05\x20\x03(\x0b2\
-    \x0c.JFJDMGOMJOFR\x0bDGKLOCJHKNH\x12\x1e\n\x0buse_item_id\x18\x0b\x20\
-    \x01(\rR\tuseItemId\x12.\n\x0bGNABNEDKPHH\x18\r\x20\x03(\x0b2\x0c.DFLIHG\
-    GNBDBR\x0bGNABNEDKPHH\x12\x20\n\x0bMMLNAMPFAKA\x18\x0e\x20\x01(\rR\x0bMM\
-    LNAMPFAKAb\x06proto3\
+    o\"\xaf\x01\n\x0bPKBDAKMLDMC\x12.\n\x0bDGKLOCJHKNH\x18\x02\x20\x03(\x0b2\
+    \x0c.JFJDMGOMJOFR\x0bDGKLOCJHKNH\x12.\n\x0bGNABNEDKPHH\x18\t\x20\x03(\
+    \x0b2\x0c.DFLIHGGNBDBR\x0bGNABNEDKPHH\x12\x1e\n\x0buse_item_id\x18\x0b\
+    \x20\x01(\rR\tuseItemId\x12\x20\n\x0bMMLNAMPFAKA\x18\x0f\x20\x01(\rR\x0b\
+    MMLNAMPFAKAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

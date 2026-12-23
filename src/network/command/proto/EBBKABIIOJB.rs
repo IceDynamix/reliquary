@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EBBKABIIOJB {
     // message fields
-    // @@protoc_insertion_point(field:EBBKABIIOJB.IEOGEFBLNEL)
-    pub IEOGEFBLNEL: u32,
     // @@protoc_insertion_point(field:EBBKABIIOJB.role_id)
     pub role_id: u32,
+    // @@protoc_insertion_point(field:EBBKABIIOJB.IEOGEFBLNEL)
+    pub IEOGEFBLNEL: u32,
     // @@protoc_insertion_point(field:EBBKABIIOJB.MDNAGANGNKK)
     pub MDNAGANGNKK: u32,
     // special fields
@@ -54,14 +54,14 @@ impl EBBKABIIOJB {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IEOGEFBLNEL",
-            |m: &EBBKABIIOJB| { &m.IEOGEFBLNEL },
-            |m: &mut EBBKABIIOJB| { &mut m.IEOGEFBLNEL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "role_id",
             |m: &EBBKABIIOJB| { &m.role_id },
             |m: &mut EBBKABIIOJB| { &mut m.role_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IEOGEFBLNEL",
+            |m: &EBBKABIIOJB| { &m.IEOGEFBLNEL },
+            |m: &mut EBBKABIIOJB| { &mut m.IEOGEFBLNEL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MDNAGANGNKK",
@@ -87,12 +87,12 @@ impl ::protobuf::Message for EBBKABIIOJB {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.IEOGEFBLNEL = is.read_uint32()?;
-                },
-                40 => {
                     self.role_id = is.read_uint32()?;
                 },
-                88 => {
+                16 => {
+                    self.IEOGEFBLNEL = is.read_uint32()?;
+                },
+                48 => {
                     self.MDNAGANGNKK = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for EBBKABIIOJB {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IEOGEFBLNEL != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.IEOGEFBLNEL);
-        }
         if self.role_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.role_id);
+            my_size += ::protobuf::rt::uint32_size(1, self.role_id);
+        }
+        if self.IEOGEFBLNEL != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.IEOGEFBLNEL);
         }
         if self.MDNAGANGNKK != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.MDNAGANGNKK);
+            my_size += ::protobuf::rt::uint32_size(6, self.MDNAGANGNKK);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for EBBKABIIOJB {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IEOGEFBLNEL != 0 {
-            os.write_uint32(1, self.IEOGEFBLNEL)?;
-        }
         if self.role_id != 0 {
-            os.write_uint32(5, self.role_id)?;
+            os.write_uint32(1, self.role_id)?;
+        }
+        if self.IEOGEFBLNEL != 0 {
+            os.write_uint32(2, self.IEOGEFBLNEL)?;
         }
         if self.MDNAGANGNKK != 0 {
-            os.write_uint32(11, self.MDNAGANGNKK)?;
+            os.write_uint32(6, self.MDNAGANGNKK)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for EBBKABIIOJB {
     }
 
     fn clear(&mut self) {
-        self.IEOGEFBLNEL = 0;
         self.role_id = 0;
+        self.IEOGEFBLNEL = 0;
         self.MDNAGANGNKK = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EBBKABIIOJB {
         static instance: EBBKABIIOJB = EBBKABIIOJB {
-            IEOGEFBLNEL: 0,
             role_id: 0,
+            IEOGEFBLNEL: 0,
             MDNAGANGNKK: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for EBBKABIIOJB {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11EBBKABIIOJB.proto\"j\n\x0bEBBKABIIOJB\x12\x20\n\x0bIEOGEFBLNEL\x18\
-    \x01\x20\x01(\rR\x0bIEOGEFBLNEL\x12\x17\n\x07role_id\x18\x05\x20\x01(\rR\
-    \x06roleId\x12\x20\n\x0bMDNAGANGNKK\x18\x0b\x20\x01(\rR\x0bMDNAGANGNKKb\
+    \n\x11EBBKABIIOJB.proto\"j\n\x0bEBBKABIIOJB\x12\x17\n\x07role_id\x18\x01\
+    \x20\x01(\rR\x06roleId\x12\x20\n\x0bIEOGEFBLNEL\x18\x02\x20\x01(\rR\x0bI\
+    EOGEFBLNEL\x12\x20\n\x0bMDNAGANGNKK\x18\x06\x20\x01(\rR\x0bMDNAGANGNKKb\
     \x06proto3\
 ";
 

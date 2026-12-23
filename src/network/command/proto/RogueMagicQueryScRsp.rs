@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RogueMagicQueryScRsp {
     // message fields
-    // @@protoc_insertion_point(field:RogueMagicQueryScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:RogueMagicQueryScRsp.LFLCDNGALME)
     pub LFLCDNGALME: ::protobuf::MessageField<super::CILKBJMGNGL::CILKBJMGNGL>,
+    // @@protoc_insertion_point(field:RogueMagicQueryScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:RogueMagicQueryScRsp.PHGJIJELKDB)
     pub PHGJIJELKDB: ::protobuf::MessageField<super::GCBCKOKEAJH::GCBCKOKEAJH>,
     // special fields
@@ -53,15 +53,15 @@ impl RogueMagicQueryScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &RogueMagicQueryScRsp| { &m.retcode },
-            |m: &mut RogueMagicQueryScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CILKBJMGNGL::CILKBJMGNGL>(
             "LFLCDNGALME",
             |m: &RogueMagicQueryScRsp| { &m.LFLCDNGALME },
             |m: &mut RogueMagicQueryScRsp| { &mut m.LFLCDNGALME },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &RogueMagicQueryScRsp| { &m.retcode },
+            |m: &mut RogueMagicQueryScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GCBCKOKEAJH::GCBCKOKEAJH>(
             "PHGJIJELKDB",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for RogueMagicQueryScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                50 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LFLCDNGALME)?;
+                },
                 88 => {
                     self.retcode = is.read_uint32()?;
                 },
                 98 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LFLCDNGALME)?;
-                },
-                122 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.PHGJIJELKDB)?;
                 },
                 tag => {
@@ -107,12 +107,12 @@ impl ::protobuf::Message for RogueMagicQueryScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
-        }
         if let Some(v) = self.LFLCDNGALME.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
         }
         if let Some(v) = self.PHGJIJELKDB.as_ref() {
             let len = v.compute_size();
@@ -124,14 +124,14 @@ impl ::protobuf::Message for RogueMagicQueryScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if let Some(v) = self.LFLCDNGALME.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+        }
         if self.retcode != 0 {
             os.write_uint32(11, self.retcode)?;
         }
-        if let Some(v) = self.LFLCDNGALME.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
-        }
         if let Some(v) = self.PHGJIJELKDB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,16 +150,16 @@ impl ::protobuf::Message for RogueMagicQueryScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
         self.LFLCDNGALME.clear();
+        self.retcode = 0;
         self.PHGJIJELKDB.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RogueMagicQueryScRsp {
         static instance: RogueMagicQueryScRsp = RogueMagicQueryScRsp {
-            retcode: 0,
             LFLCDNGALME: ::protobuf::MessageField::none(),
+            retcode: 0,
             PHGJIJELKDB: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -186,9 +186,9 @@ impl ::protobuf::reflect::ProtobufValue for RogueMagicQueryScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aRogueMagicQueryScRsp.proto\x1a\x11CILKBJMGNGL.proto\x1a\x11GCBCKOK\
-    EAJH.proto\"\x90\x01\n\x14RogueMagicQueryScRsp\x12\x18\n\x07retcode\x18\
-    \x0b\x20\x01(\rR\x07retcode\x12.\n\x0bLFLCDNGALME\x18\x0c\x20\x01(\x0b2\
-    \x0c.CILKBJMGNGLR\x0bLFLCDNGALME\x12.\n\x0bPHGJIJELKDB\x18\x0f\x20\x01(\
+    EAJH.proto\"\x90\x01\n\x14RogueMagicQueryScRsp\x12.\n\x0bLFLCDNGALME\x18\
+    \x06\x20\x01(\x0b2\x0c.CILKBJMGNGLR\x0bLFLCDNGALME\x12\x18\n\x07retcode\
+    \x18\x0b\x20\x01(\rR\x07retcode\x12.\n\x0bPHGJIJELKDB\x18\x0c\x20\x01(\
     \x0b2\x0c.GCBCKOKEAJHR\x0bPHGJIJELKDBb\x06proto3\
 ";
 

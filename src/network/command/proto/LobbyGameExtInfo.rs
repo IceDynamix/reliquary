@@ -197,52 +197,52 @@ impl LobbyGameExtInfo {
         }
     }
 
-    // .H_9d7c7608 H_7fcfa2fe = 1004;
+    // .LobbyGridFightInfo lobby_grid_fight_info = 1004;
 
-    pub fn H_7fcfa2fe(&self) -> &super::H_9d7c7608::H_9d7c7608 {
+    pub fn lobby_grid_fight_info(&self) -> &super::LobbyGridFightInfo::LobbyGridFightInfo {
         match self.APEMJMHJHKD {
-            ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(ref v)) => v,
-            _ => <super::H_9d7c7608::H_9d7c7608 as ::protobuf::Message>::default_instance(),
+            ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(ref v)) => v,
+            _ => <super::LobbyGridFightInfo::LobbyGridFightInfo as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_H_7fcfa2fe(&mut self) {
+    pub fn clear_lobby_grid_fight_info(&mut self) {
         self.APEMJMHJHKD = ::std::option::Option::None;
     }
 
-    pub fn has_H_7fcfa2fe(&self) -> bool {
+    pub fn has_lobby_grid_fight_info(&self) -> bool {
         match self.APEMJMHJHKD {
-            ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(..)) => true,
+            ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_H_7fcfa2fe(&mut self, v: super::H_9d7c7608::H_9d7c7608) {
-        self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(v))
+    pub fn set_lobby_grid_fight_info(&mut self, v: super::LobbyGridFightInfo::LobbyGridFightInfo) {
+        self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_H_7fcfa2fe(&mut self) -> &mut super::H_9d7c7608::H_9d7c7608 {
-        if let ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(_)) = self.APEMJMHJHKD {
+    pub fn mut_lobby_grid_fight_info(&mut self) -> &mut super::LobbyGridFightInfo::LobbyGridFightInfo {
+        if let ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(_)) = self.APEMJMHJHKD {
         } else {
-            self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(super::H_9d7c7608::H_9d7c7608::new()));
+            self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(super::LobbyGridFightInfo::LobbyGridFightInfo::new()));
         }
         match self.APEMJMHJHKD {
-            ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(ref mut v)) => v,
+            ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_H_7fcfa2fe(&mut self) -> super::H_9d7c7608::H_9d7c7608 {
-        if self.has_H_7fcfa2fe() {
+    pub fn take_lobby_grid_fight_info(&mut self) -> super::LobbyGridFightInfo::LobbyGridFightInfo {
+        if self.has_lobby_grid_fight_info() {
             match self.APEMJMHJHKD.take() {
-                ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(v)) => v,
+                ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(v)) => v,
                 _ => panic!(),
             }
         } else {
-            super::H_9d7c7608::H_9d7c7608::new()
+            super::LobbyGridFightInfo::LobbyGridFightInfo::new()
         }
     }
 
@@ -427,12 +427,12 @@ impl LobbyGameExtInfo {
             LobbyGameExtInfo::mut_PHIBAOMGNOH,
             LobbyGameExtInfo::set_PHIBAOMGNOH,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::H_9d7c7608::H_9d7c7608>(
-            "H_7fcfa2fe",
-            LobbyGameExtInfo::has_H_7fcfa2fe,
-            LobbyGameExtInfo::H_7fcfa2fe,
-            LobbyGameExtInfo::mut_H_7fcfa2fe,
-            LobbyGameExtInfo::set_H_7fcfa2fe,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LobbyGridFightInfo::LobbyGridFightInfo>(
+            "lobby_grid_fight_info",
+            LobbyGameExtInfo::has_lobby_grid_fight_info,
+            LobbyGameExtInfo::lobby_grid_fight_info,
+            LobbyGameExtInfo::mut_lobby_grid_fight_info,
+            LobbyGameExtInfo::set_lobby_grid_fight_info,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::IPIJFDIPNDE::IPIJFDIPNDE>(
             "GOKJCFBPHCJ",
@@ -490,7 +490,7 @@ impl ::protobuf::Message for LobbyGameExtInfo {
                     self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::PHIBAOMGNOH(is.read_message()?));
                 },
                 8034 => {
-                    self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(is.read_message()?));
+                    self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(is.read_message()?));
                 },
                 8042 => {
                     self.APEMJMHJHKD = ::std::option::Option::Some(lobby_game_ext_info::APEMJMHJHKD::GOKJCFBPHCJ(is.read_message()?));
@@ -533,7 +533,7 @@ impl ::protobuf::Message for LobbyGameExtInfo {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(ref v) => {
+                &lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -574,7 +574,7 @@ impl ::protobuf::Message for LobbyGameExtInfo {
                 &lobby_game_ext_info::APEMJMHJHKD::PHIBAOMGNOH(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(1003, v, os)?;
                 },
-                &lobby_game_ext_info::APEMJMHJHKD::H7fcfa2fe(ref v) => {
+                &lobby_game_ext_info::APEMJMHJHKD::LobbyGridFightInfo(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(1004, v, os)?;
                 },
                 &lobby_game_ext_info::APEMJMHJHKD::GOKJCFBPHCJ(ref v) => {
@@ -658,8 +658,8 @@ pub mod lobby_game_ext_info {
         LobbyMarbleInfo(super::super::LobbyMarbleInfo::LobbyMarbleInfo),
         // @@protoc_insertion_point(oneof_field:LobbyGameExtInfo.PHIBAOMGNOH)
         PHIBAOMGNOH(super::super::JMFPICAMLIG::JMFPICAMLIG),
-        // @@protoc_insertion_point(oneof_field:LobbyGameExtInfo.H_7fcfa2fe)
-        H7fcfa2fe(super::super::H_9d7c7608::H_9d7c7608),
+        // @@protoc_insertion_point(oneof_field:LobbyGameExtInfo.lobby_grid_fight_info)
+        LobbyGridFightInfo(super::super::LobbyGridFightInfo::LobbyGridFightInfo),
         // @@protoc_insertion_point(oneof_field:LobbyGameExtInfo.GOKJCFBPHCJ)
         GOKJCFBPHCJ(super::super::IPIJFDIPNDE::IPIJFDIPNDE),
         // @@protoc_insertion_point(oneof_field:LobbyGameExtInfo.MPNPIIHHFPN)
@@ -686,20 +686,21 @@ pub mod lobby_game_ext_info {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x16LobbyGameExtInfo.proto\x1a\x10H_9d7c7608.proto\x1a\x11IPIJFDIPNDE.\
-    proto\x1a\x11JMFPICAMLIG.proto\x1a\x11KEIDHKJDDJF.proto\x1a\x15LobbyMarb\
-    leInfo.proto\x1a\x14LobbyMarchInfo.proto\x1a\x11PCBLIKPEEJA.proto\"\xdf\
-    \x03\n\x10LobbyGameExtInfo\x12\x20\n\x0bMLAFBFEBNHB\x18\x01\x20\x03(\tR\
-    \x0bMLAFBFEBNHB\x12\x20\n\x0bELJECOAKNOF\x18\x02\x20\x01(\x08R\x0bELJECO\
-    AKNOF\x12<\n\x10lobby_march_info\x18\xe9\x07\x20\x01(\x0b2\x0f.LobbyMarc\
-    hInfoH\0R\x0elobbyMarchInfo\x12?\n\x11lobby_marble_info\x18\xea\x07\x20\
-    \x01(\x0b2\x10.LobbyMarbleInfoH\0R\x0flobbyMarbleInfo\x121\n\x0bPHIBAOMG\
-    NOH\x18\xeb\x07\x20\x01(\x0b2\x0c.JMFPICAMLIGH\0R\x0bPHIBAOMGNOH\x12-\n\
-    \nH_7fcfa2fe\x18\xec\x07\x20\x01(\x0b2\x0b.H_9d7c7608H\0R\tH7fcfa2fe\x12\
-    1\n\x0bGOKJCFBPHCJ\x18\xed\x07\x20\x01(\x0b2\x0c.IPIJFDIPNDEH\0R\x0bGOKJ\
-    CFBPHCJ\x121\n\x0bMPNPIIHHFPN\x18\xee\x07\x20\x01(\x0b2\x0c.PCBLIKPEEJAH\
-    \0R\x0bMPNPIIHHFPN\x121\n\x0bICGJCKLHLAB\x18\xef\x07\x20\x01(\x0b2\x0c.K\
-    EIDHKJDDJFH\0R\x0bICGJCKLHLABB\r\n\x0bAPEMJMHJHKDb\x06proto3\
+    \n\x16LobbyGameExtInfo.proto\x1a\x11IPIJFDIPNDE.proto\x1a\x11JMFPICAMLIG\
+    .proto\x1a\x11KEIDHKJDDJF.proto\x1a\x18LobbyGridFightInfo.proto\x1a\x15L\
+    obbyMarbleInfo.proto\x1a\x14LobbyMarchInfo.proto\x1a\x11PCBLIKPEEJA.prot\
+    o\"\xfb\x03\n\x10LobbyGameExtInfo\x12\x20\n\x0bMLAFBFEBNHB\x18\x01\x20\
+    \x03(\tR\x0bMLAFBFEBNHB\x12\x20\n\x0bELJECOAKNOF\x18\x02\x20\x01(\x08R\
+    \x0bELJECOAKNOF\x12<\n\x10lobby_march_info\x18\xe9\x07\x20\x01(\x0b2\x0f\
+    .LobbyMarchInfoH\0R\x0elobbyMarchInfo\x12?\n\x11lobby_marble_info\x18\
+    \xea\x07\x20\x01(\x0b2\x10.LobbyMarbleInfoH\0R\x0flobbyMarbleInfo\x121\n\
+    \x0bPHIBAOMGNOH\x18\xeb\x07\x20\x01(\x0b2\x0c.JMFPICAMLIGH\0R\x0bPHIBAOM\
+    GNOH\x12I\n\x15lobby_grid_fight_info\x18\xec\x07\x20\x01(\x0b2\x13.Lobby\
+    GridFightInfoH\0R\x12lobbyGridFightInfo\x121\n\x0bGOKJCFBPHCJ\x18\xed\
+    \x07\x20\x01(\x0b2\x0c.IPIJFDIPNDEH\0R\x0bGOKJCFBPHCJ\x121\n\x0bMPNPIIHH\
+    FPN\x18\xee\x07\x20\x01(\x0b2\x0c.PCBLIKPEEJAH\0R\x0bMPNPIIHHFPN\x121\n\
+    \x0bICGJCKLHLAB\x18\xef\x07\x20\x01(\x0b2\x0c.KEIDHKJDDJFH\0R\x0bICGJCKL\
+    HLABB\r\n\x0bAPEMJMHJHKDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -717,10 +718,10 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(7);
-            deps.push(super::H_9d7c7608::file_descriptor().clone());
             deps.push(super::IPIJFDIPNDE::file_descriptor().clone());
             deps.push(super::JMFPICAMLIG::file_descriptor().clone());
             deps.push(super::KEIDHKJDDJF::file_descriptor().clone());
+            deps.push(super::LobbyGridFightInfo::file_descriptor().clone());
             deps.push(super::LobbyMarbleInfo::file_descriptor().clone());
             deps.push(super::LobbyMarchInfo::file_descriptor().clone());
             deps.push(super::PCBLIKPEEJA::file_descriptor().clone());

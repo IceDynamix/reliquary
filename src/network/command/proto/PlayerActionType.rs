@@ -27,58 +27,58 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
 // @@protoc_insertion_point(enum:PlayerActionType)
 pub enum PlayerActionType {
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionNone)
-    PlayerActionNone = 0,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleFightGameBegin)
-    PlayerActionMarbleFightGameBegin = 6873,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleFightGameEnd)
-    PlayerActionMarbleFightGameEnd = 6874,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleFightGameRound)
-    PlayerActionMarbleFightGameRound = 6875,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleFightGameTurn)
-    PlayerActionMarbleFightGameTurn = 6876,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionCakeRaceSectionBegin)
-    PlayerActionCakeRaceSectionBegin = 7142,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionCakeRaceSectionEnd)
-    PlayerActionCakeRaceSectionEnd = 7143,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionCakeRaceRoomSectionSettle)
-    PlayerActionCakeRaceRoomSectionSettle = 7144,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatBegin)
-    PlayerActionDiceCombatBegin = 7354,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatTurnEnd)
-    PlayerActionDiceCombatTurnEnd = 7355,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatEnd)
-    PlayerActionDiceCombatEnd = 7356,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionTeamTowersPvpStart)
-    PlayerActionTeamTowersPvpStart = 7672,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionTeamTowersPvpEnd)
-    PlayerActionTeamTowersPvpEnd = 7673,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleCoopBossBegin)
-    PlayerActionMarbleCoopBossBegin = 7692,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleCoopBossEnd)
-    PlayerActionMarbleCoopBossEnd = 7693,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleCoopBossRoundBegin)
-    PlayerActionMarbleCoopBossRoundBegin = 7694,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleCoopBossRoundEnd)
-    PlayerActionMarbleCoopBossRoundEnd = 7695,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionMarbleCoopBossTurn)
-    PlayerActionMarbleCoopBossTurn = 7696,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatV2Begin)
-    PlayerActionDiceCombatV2Begin = 7477,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatV2TurnEnd)
-    PlayerActionDiceCombatV2TurnEnd = 7478,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatV2End)
-    PlayerActionDiceCombatV2End = 7479,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatV2TacticsPointChange)
-    PlayerActionDiceCombatV2TacticsPointChange = 7480,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatV2TacticsCardChange)
-    PlayerActionDiceCombatV2TacticsCardChange = 7481,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatV2DiceChangeRequest)
-    PlayerActionDiceCombatV2DiceChangeRequest = 7482,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionDiceCombatV2DiceChange)
-    PlayerActionDiceCombatV2DiceChange = 7483,
-    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionFightCsharpFrameworkEnd)
-    PlayerActionFightCsharpFrameworkEnd = 501000,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionNone)
+    PlayerActionType_PlayerActionNone = 0,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleFightGameBegin)
+    PlayerActionType_PlayerActionMarbleFightGameBegin = 6873,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleFightGameEnd)
+    PlayerActionType_PlayerActionMarbleFightGameEnd = 6874,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleFightGameRound)
+    PlayerActionType_PlayerActionMarbleFightGameRound = 6875,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleFightGameTurn)
+    PlayerActionType_PlayerActionMarbleFightGameTurn = 6876,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionCakeRaceSectionBegin)
+    PlayerActionType_PlayerActionCakeRaceSectionBegin = 7142,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionCakeRaceSectionEnd)
+    PlayerActionType_PlayerActionCakeRaceSectionEnd = 7143,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionCakeRaceRoomSectionSettle)
+    PlayerActionType_PlayerActionCakeRaceRoomSectionSettle = 7144,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatBegin)
+    PlayerActionType_PlayerActionDiceCombatBegin = 7354,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatTurnEnd)
+    PlayerActionType_PlayerActionDiceCombatTurnEnd = 7355,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatEnd)
+    PlayerActionType_PlayerActionDiceCombatEnd = 7356,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatV2Begin)
+    PlayerActionType_PlayerActionDiceCombatV2Begin = 7477,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatV2TurnEnd)
+    PlayerActionType_PlayerActionDiceCombatV2TurnEnd = 7478,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatV2End)
+    PlayerActionType_PlayerActionDiceCombatV2End = 7479,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatV2TacticsPointChange)
+    PlayerActionType_PlayerActionDiceCombatV2TacticsPointChange = 7480,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatV2TacticsCardChange)
+    PlayerActionType_PlayerActionDiceCombatV2TacticsCardChange = 7481,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatV2DiceChangeRequest)
+    PlayerActionType_PlayerActionDiceCombatV2DiceChangeRequest = 7482,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionDiceCombatV2DiceChange)
+    PlayerActionType_PlayerActionDiceCombatV2DiceChange = 7483,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionTeamTowersPvpStart)
+    PlayerActionType_PlayerActionTeamTowersPvpStart = 7672,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionTeamTowersPvpEnd)
+    PlayerActionType_PlayerActionTeamTowersPvpEnd = 7673,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleCoopBossBegin)
+    PlayerActionType_PlayerActionMarbleCoopBossBegin = 7692,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleCoopBossEnd)
+    PlayerActionType_PlayerActionMarbleCoopBossEnd = 7693,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleCoopBossRoundBegin)
+    PlayerActionType_PlayerActionMarbleCoopBossRoundBegin = 7694,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleCoopBossRoundEnd)
+    PlayerActionType_PlayerActionMarbleCoopBossRoundEnd = 7695,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionMarbleCoopBossTurn)
+    PlayerActionType_PlayerActionMarbleCoopBossTurn = 7696,
+    // @@protoc_insertion_point(enum_value:PlayerActionType.PlayerActionType_PlayerActionFightCsharpFrameworkEnd)
+    PlayerActionType_PlayerActionFightCsharpFrameworkEnd = 501000,
 }
 
 impl ::protobuf::Enum for PlayerActionType {
@@ -90,95 +90,95 @@ impl ::protobuf::Enum for PlayerActionType {
 
     fn from_i32(value: i32) -> ::std::option::Option<PlayerActionType> {
         match value {
-            0 => ::std::option::Option::Some(PlayerActionType::PlayerActionNone),
-            6873 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameBegin),
-            6874 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameEnd),
-            6875 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameRound),
-            6876 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameTurn),
-            7142 => ::std::option::Option::Some(PlayerActionType::PlayerActionCakeRaceSectionBegin),
-            7143 => ::std::option::Option::Some(PlayerActionType::PlayerActionCakeRaceSectionEnd),
-            7144 => ::std::option::Option::Some(PlayerActionType::PlayerActionCakeRaceRoomSectionSettle),
-            7354 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatBegin),
-            7355 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatTurnEnd),
-            7356 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatEnd),
-            7672 => ::std::option::Option::Some(PlayerActionType::PlayerActionTeamTowersPvpStart),
-            7673 => ::std::option::Option::Some(PlayerActionType::PlayerActionTeamTowersPvpEnd),
-            7692 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossBegin),
-            7693 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossEnd),
-            7694 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossRoundBegin),
-            7695 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossRoundEnd),
-            7696 => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossTurn),
-            7477 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2Begin),
-            7478 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2TurnEnd),
-            7479 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2End),
-            7480 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2TacticsPointChange),
-            7481 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2TacticsCardChange),
-            7482 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2DiceChangeRequest),
-            7483 => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2DiceChange),
-            501000 => ::std::option::Option::Some(PlayerActionType::PlayerActionFightCsharpFrameworkEnd),
+            0 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionNone),
+            6873 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameBegin),
+            6874 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameEnd),
+            6875 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameRound),
+            6876 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameTurn),
+            7142 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionBegin),
+            7143 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionEnd),
+            7144 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionCakeRaceRoomSectionSettle),
+            7354 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatBegin),
+            7355 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatTurnEnd),
+            7356 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatEnd),
+            7477 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2Begin),
+            7478 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TurnEnd),
+            7479 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2End),
+            7480 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsPointChange),
+            7481 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsCardChange),
+            7482 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChangeRequest),
+            7483 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChange),
+            7672 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpStart),
+            7673 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpEnd),
+            7692 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossBegin),
+            7693 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossEnd),
+            7694 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundBegin),
+            7695 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundEnd),
+            7696 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossTurn),
+            501000 => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionFightCsharpFrameworkEnd),
             _ => ::std::option::Option::None
         }
     }
 
     fn from_str(str: &str) -> ::std::option::Option<PlayerActionType> {
         match str {
-            "PlayerActionNone" => ::std::option::Option::Some(PlayerActionType::PlayerActionNone),
-            "PlayerActionMarbleFightGameBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameBegin),
-            "PlayerActionMarbleFightGameEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameEnd),
-            "PlayerActionMarbleFightGameRound" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameRound),
-            "PlayerActionMarbleFightGameTurn" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleFightGameTurn),
-            "PlayerActionCakeRaceSectionBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionCakeRaceSectionBegin),
-            "PlayerActionCakeRaceSectionEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionCakeRaceSectionEnd),
-            "PlayerActionCakeRaceRoomSectionSettle" => ::std::option::Option::Some(PlayerActionType::PlayerActionCakeRaceRoomSectionSettle),
-            "PlayerActionDiceCombatBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatBegin),
-            "PlayerActionDiceCombatTurnEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatTurnEnd),
-            "PlayerActionDiceCombatEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatEnd),
-            "PlayerActionTeamTowersPvpStart" => ::std::option::Option::Some(PlayerActionType::PlayerActionTeamTowersPvpStart),
-            "PlayerActionTeamTowersPvpEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionTeamTowersPvpEnd),
-            "PlayerActionMarbleCoopBossBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossBegin),
-            "PlayerActionMarbleCoopBossEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossEnd),
-            "PlayerActionMarbleCoopBossRoundBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossRoundBegin),
-            "PlayerActionMarbleCoopBossRoundEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossRoundEnd),
-            "PlayerActionMarbleCoopBossTurn" => ::std::option::Option::Some(PlayerActionType::PlayerActionMarbleCoopBossTurn),
-            "PlayerActionDiceCombatV2Begin" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2Begin),
-            "PlayerActionDiceCombatV2TurnEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2TurnEnd),
-            "PlayerActionDiceCombatV2End" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2End),
-            "PlayerActionDiceCombatV2TacticsPointChange" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2TacticsPointChange),
-            "PlayerActionDiceCombatV2TacticsCardChange" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2TacticsCardChange),
-            "PlayerActionDiceCombatV2DiceChangeRequest" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2DiceChangeRequest),
-            "PlayerActionDiceCombatV2DiceChange" => ::std::option::Option::Some(PlayerActionType::PlayerActionDiceCombatV2DiceChange),
-            "PlayerActionFightCsharpFrameworkEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionFightCsharpFrameworkEnd),
+            "PlayerActionType_PlayerActionNone" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionNone),
+            "PlayerActionType_PlayerActionMarbleFightGameBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameBegin),
+            "PlayerActionType_PlayerActionMarbleFightGameEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameEnd),
+            "PlayerActionType_PlayerActionMarbleFightGameRound" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameRound),
+            "PlayerActionType_PlayerActionMarbleFightGameTurn" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameTurn),
+            "PlayerActionType_PlayerActionCakeRaceSectionBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionBegin),
+            "PlayerActionType_PlayerActionCakeRaceSectionEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionEnd),
+            "PlayerActionType_PlayerActionCakeRaceRoomSectionSettle" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionCakeRaceRoomSectionSettle),
+            "PlayerActionType_PlayerActionDiceCombatBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatBegin),
+            "PlayerActionType_PlayerActionDiceCombatTurnEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatTurnEnd),
+            "PlayerActionType_PlayerActionDiceCombatEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatEnd),
+            "PlayerActionType_PlayerActionDiceCombatV2Begin" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2Begin),
+            "PlayerActionType_PlayerActionDiceCombatV2TurnEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TurnEnd),
+            "PlayerActionType_PlayerActionDiceCombatV2End" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2End),
+            "PlayerActionType_PlayerActionDiceCombatV2TacticsPointChange" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsPointChange),
+            "PlayerActionType_PlayerActionDiceCombatV2TacticsCardChange" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsCardChange),
+            "PlayerActionType_PlayerActionDiceCombatV2DiceChangeRequest" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChangeRequest),
+            "PlayerActionType_PlayerActionDiceCombatV2DiceChange" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChange),
+            "PlayerActionType_PlayerActionTeamTowersPvpStart" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpStart),
+            "PlayerActionType_PlayerActionTeamTowersPvpEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpEnd),
+            "PlayerActionType_PlayerActionMarbleCoopBossBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossBegin),
+            "PlayerActionType_PlayerActionMarbleCoopBossEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossEnd),
+            "PlayerActionType_PlayerActionMarbleCoopBossRoundBegin" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundBegin),
+            "PlayerActionType_PlayerActionMarbleCoopBossRoundEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundEnd),
+            "PlayerActionType_PlayerActionMarbleCoopBossTurn" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossTurn),
+            "PlayerActionType_PlayerActionFightCsharpFrameworkEnd" => ::std::option::Option::Some(PlayerActionType::PlayerActionType_PlayerActionFightCsharpFrameworkEnd),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [PlayerActionType] = &[
-        PlayerActionType::PlayerActionNone,
-        PlayerActionType::PlayerActionMarbleFightGameBegin,
-        PlayerActionType::PlayerActionMarbleFightGameEnd,
-        PlayerActionType::PlayerActionMarbleFightGameRound,
-        PlayerActionType::PlayerActionMarbleFightGameTurn,
-        PlayerActionType::PlayerActionCakeRaceSectionBegin,
-        PlayerActionType::PlayerActionCakeRaceSectionEnd,
-        PlayerActionType::PlayerActionCakeRaceRoomSectionSettle,
-        PlayerActionType::PlayerActionDiceCombatBegin,
-        PlayerActionType::PlayerActionDiceCombatTurnEnd,
-        PlayerActionType::PlayerActionDiceCombatEnd,
-        PlayerActionType::PlayerActionTeamTowersPvpStart,
-        PlayerActionType::PlayerActionTeamTowersPvpEnd,
-        PlayerActionType::PlayerActionMarbleCoopBossBegin,
-        PlayerActionType::PlayerActionMarbleCoopBossEnd,
-        PlayerActionType::PlayerActionMarbleCoopBossRoundBegin,
-        PlayerActionType::PlayerActionMarbleCoopBossRoundEnd,
-        PlayerActionType::PlayerActionMarbleCoopBossTurn,
-        PlayerActionType::PlayerActionDiceCombatV2Begin,
-        PlayerActionType::PlayerActionDiceCombatV2TurnEnd,
-        PlayerActionType::PlayerActionDiceCombatV2End,
-        PlayerActionType::PlayerActionDiceCombatV2TacticsPointChange,
-        PlayerActionType::PlayerActionDiceCombatV2TacticsCardChange,
-        PlayerActionType::PlayerActionDiceCombatV2DiceChangeRequest,
-        PlayerActionType::PlayerActionDiceCombatV2DiceChange,
-        PlayerActionType::PlayerActionFightCsharpFrameworkEnd,
+        PlayerActionType::PlayerActionType_PlayerActionNone,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameBegin,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameEnd,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameRound,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameTurn,
+        PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionBegin,
+        PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionEnd,
+        PlayerActionType::PlayerActionType_PlayerActionCakeRaceRoomSectionSettle,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatBegin,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatTurnEnd,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatEnd,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2Begin,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TurnEnd,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2End,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsPointChange,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsCardChange,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChangeRequest,
+        PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChange,
+        PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpStart,
+        PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpEnd,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossBegin,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossEnd,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundBegin,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundEnd,
+        PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossTurn,
+        PlayerActionType::PlayerActionType_PlayerActionFightCsharpFrameworkEnd,
     ];
 }
 
@@ -190,32 +190,32 @@ impl ::protobuf::EnumFull for PlayerActionType {
 
     fn descriptor(&self) -> ::protobuf::reflect::EnumValueDescriptor {
         let index = match self {
-            PlayerActionType::PlayerActionNone => 0,
-            PlayerActionType::PlayerActionMarbleFightGameBegin => 1,
-            PlayerActionType::PlayerActionMarbleFightGameEnd => 2,
-            PlayerActionType::PlayerActionMarbleFightGameRound => 3,
-            PlayerActionType::PlayerActionMarbleFightGameTurn => 4,
-            PlayerActionType::PlayerActionCakeRaceSectionBegin => 5,
-            PlayerActionType::PlayerActionCakeRaceSectionEnd => 6,
-            PlayerActionType::PlayerActionCakeRaceRoomSectionSettle => 7,
-            PlayerActionType::PlayerActionDiceCombatBegin => 8,
-            PlayerActionType::PlayerActionDiceCombatTurnEnd => 9,
-            PlayerActionType::PlayerActionDiceCombatEnd => 10,
-            PlayerActionType::PlayerActionTeamTowersPvpStart => 11,
-            PlayerActionType::PlayerActionTeamTowersPvpEnd => 12,
-            PlayerActionType::PlayerActionMarbleCoopBossBegin => 13,
-            PlayerActionType::PlayerActionMarbleCoopBossEnd => 14,
-            PlayerActionType::PlayerActionMarbleCoopBossRoundBegin => 15,
-            PlayerActionType::PlayerActionMarbleCoopBossRoundEnd => 16,
-            PlayerActionType::PlayerActionMarbleCoopBossTurn => 17,
-            PlayerActionType::PlayerActionDiceCombatV2Begin => 18,
-            PlayerActionType::PlayerActionDiceCombatV2TurnEnd => 19,
-            PlayerActionType::PlayerActionDiceCombatV2End => 20,
-            PlayerActionType::PlayerActionDiceCombatV2TacticsPointChange => 21,
-            PlayerActionType::PlayerActionDiceCombatV2TacticsCardChange => 22,
-            PlayerActionType::PlayerActionDiceCombatV2DiceChangeRequest => 23,
-            PlayerActionType::PlayerActionDiceCombatV2DiceChange => 24,
-            PlayerActionType::PlayerActionFightCsharpFrameworkEnd => 25,
+            PlayerActionType::PlayerActionType_PlayerActionNone => 0,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameBegin => 1,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameEnd => 2,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameRound => 3,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleFightGameTurn => 4,
+            PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionBegin => 5,
+            PlayerActionType::PlayerActionType_PlayerActionCakeRaceSectionEnd => 6,
+            PlayerActionType::PlayerActionType_PlayerActionCakeRaceRoomSectionSettle => 7,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatBegin => 8,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatTurnEnd => 9,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatEnd => 10,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2Begin => 11,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TurnEnd => 12,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2End => 13,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsPointChange => 14,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2TacticsCardChange => 15,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChangeRequest => 16,
+            PlayerActionType::PlayerActionType_PlayerActionDiceCombatV2DiceChange => 17,
+            PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpStart => 18,
+            PlayerActionType::PlayerActionType_PlayerActionTeamTowersPvpEnd => 19,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossBegin => 20,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossEnd => 21,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundBegin => 22,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossRoundEnd => 23,
+            PlayerActionType::PlayerActionType_PlayerActionMarbleCoopBossTurn => 24,
+            PlayerActionType::PlayerActionType_PlayerActionFightCsharpFrameworkEnd => 25,
         };
         Self::enum_descriptor().value_by_index(index)
     }
@@ -223,7 +223,7 @@ impl ::protobuf::EnumFull for PlayerActionType {
 
 impl ::std::default::Default for PlayerActionType {
     fn default() -> Self {
-        PlayerActionType::PlayerActionNone
+        PlayerActionType::PlayerActionType_PlayerActionNone
     }
 }
 
@@ -234,26 +234,31 @@ impl PlayerActionType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x16PlayerActionType.proto*\xfb\x07\n\x10PlayerActionType\x12\x14\n\
-    \x10PlayerActionNone\x10\0\x12%\n\x20PlayerActionMarbleFightGameBegin\
-    \x10\xd95\x12#\n\x1ePlayerActionMarbleFightGameEnd\x10\xda5\x12%\n\x20Pl\
-    ayerActionMarbleFightGameRound\x10\xdb5\x12$\n\x1fPlayerActionMarbleFigh\
-    tGameTurn\x10\xdc5\x12%\n\x20PlayerActionCakeRaceSectionBegin\x10\xe67\
-    \x12#\n\x1ePlayerActionCakeRaceSectionEnd\x10\xe77\x12*\n%PlayerActionCa\
-    keRaceRoomSectionSettle\x10\xe87\x12\x20\n\x1bPlayerActionDiceCombatBegi\
-    n\x10\xba9\x12\"\n\x1dPlayerActionDiceCombatTurnEnd\x10\xbb9\x12\x1e\n\
-    \x19PlayerActionDiceCombatEnd\x10\xbc9\x12#\n\x1ePlayerActionTeamTowersP\
-    vpStart\x10\xf8;\x12!\n\x1cPlayerActionTeamTowersPvpEnd\x10\xf9;\x12$\n\
-    \x1fPlayerActionMarbleCoopBossBegin\x10\x8c<\x12\"\n\x1dPlayerActionMarb\
-    leCoopBossEnd\x10\x8d<\x12)\n$PlayerActionMarbleCoopBossRoundBegin\x10\
-    \x8e<\x12'\n\"PlayerActionMarbleCoopBossRoundEnd\x10\x8f<\x12#\n\x1ePlay\
-    erActionMarbleCoopBossTurn\x10\x90<\x12\"\n\x1dPlayerActionDiceCombatV2B\
-    egin\x10\xb5:\x12$\n\x1fPlayerActionDiceCombatV2TurnEnd\x10\xb6:\x12\x20\
-    \n\x1bPlayerActionDiceCombatV2End\x10\xb7:\x12/\n*PlayerActionDiceCombat\
-    V2TacticsPointChange\x10\xb8:\x12.\n)PlayerActionDiceCombatV2TacticsCard\
-    Change\x10\xb9:\x12.\n)PlayerActionDiceCombatV2DiceChangeRequest\x10\xba\
-    :\x12'\n\"PlayerActionDiceCombatV2DiceChange\x10\xbb:\x12)\n#PlayerActio\
-    nFightCsharpFrameworkEnd\x10\x88\xca\x1eb\x06proto3\
+    \n\x16PlayerActionType.proto*\xb5\x0b\n\x10PlayerActionType\x12%\n!Playe\
+    rActionType_PlayerActionNone\x10\0\x126\n1PlayerActionType_PlayerActionM\
+    arbleFightGameBegin\x10\xd95\x124\n/PlayerActionType_PlayerActionMarbleF\
+    ightGameEnd\x10\xda5\x126\n1PlayerActionType_PlayerActionMarbleFightGame\
+    Round\x10\xdb5\x125\n0PlayerActionType_PlayerActionMarbleFightGameTurn\
+    \x10\xdc5\x126\n1PlayerActionType_PlayerActionCakeRaceSectionBegin\x10\
+    \xe67\x124\n/PlayerActionType_PlayerActionCakeRaceSectionEnd\x10\xe77\
+    \x12;\n6PlayerActionType_PlayerActionCakeRaceRoomSectionSettle\x10\xe87\
+    \x121\n,PlayerActionType_PlayerActionDiceCombatBegin\x10\xba9\x123\n.Pla\
+    yerActionType_PlayerActionDiceCombatTurnEnd\x10\xbb9\x12/\n*PlayerAction\
+    Type_PlayerActionDiceCombatEnd\x10\xbc9\x123\n.PlayerActionType_PlayerAc\
+    tionDiceCombatV2Begin\x10\xb5:\x125\n0PlayerActionType_PlayerActionDiceC\
+    ombatV2TurnEnd\x10\xb6:\x121\n,PlayerActionType_PlayerActionDiceCombatV2\
+    End\x10\xb7:\x12@\n;PlayerActionType_PlayerActionDiceCombatV2TacticsPoin\
+    tChange\x10\xb8:\x12?\n:PlayerActionType_PlayerActionDiceCombatV2Tactics\
+    CardChange\x10\xb9:\x12?\n:PlayerActionType_PlayerActionDiceCombatV2Dice\
+    ChangeRequest\x10\xba:\x128\n3PlayerActionType_PlayerActionDiceCombatV2D\
+    iceChange\x10\xbb:\x124\n/PlayerActionType_PlayerActionTeamTowersPvpStar\
+    t\x10\xf8;\x122\n-PlayerActionType_PlayerActionTeamTowersPvpEnd\x10\xf9;\
+    \x125\n0PlayerActionType_PlayerActionMarbleCoopBossBegin\x10\x8c<\x123\n\
+    .PlayerActionType_PlayerActionMarbleCoopBossEnd\x10\x8d<\x12:\n5PlayerAc\
+    tionType_PlayerActionMarbleCoopBossRoundBegin\x10\x8e<\x128\n3PlayerActi\
+    onType_PlayerActionMarbleCoopBossRoundEnd\x10\x8f<\x124\n/PlayerActionTy\
+    pe_PlayerActionMarbleCoopBossTurn\x10\x90<\x12:\n4PlayerActionType_Playe\
+    rActionFightCsharpFrameworkEnd\x10\x88\xca\x1eb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

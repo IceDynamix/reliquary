@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PAEFDELFKJK {
     // message fields
-    // @@protoc_insertion_point(field:PAEFDELFKJK.BAMDEHAICDA)
-    pub BAMDEHAICDA: ::protobuf::MessageField<super::H_02594731::H_02594731>,
-    // @@protoc_insertion_point(field:PAEFDELFKJK.BEBEEMKOBNN)
-    pub BEBEEMKOBNN: ::protobuf::EnumOrUnknown<super::BattleRecordType::BattleRecordType>,
+    // @@protoc_insertion_point(field:PAEFDELFKJK.display_type)
+    pub display_type: ::protobuf::EnumOrUnknown<super::BattleRecordType::BattleRecordType>,
     // @@protoc_insertion_point(field:PAEFDELFKJK.AMLDHBMIGEN)
     pub AMLDHBMIGEN: ::protobuf::MessageField<super::ICMGDJBDFEA::ICMGDJBDFEA>,
+    // @@protoc_insertion_point(field:PAEFDELFKJK.BAMDEHAICDA)
+    pub BAMDEHAICDA: ::protobuf::MessageField<super::FriendGridFightRecord::FriendGridFightRecord>,
     // @@protoc_insertion_point(field:PAEFDELFKJK.KBLKLGDCOMF)
     pub KBLKLGDCOMF: ::protobuf::MessageField<super::EJAKBKOEEPC::EJAKBKOEEPC>,
     // special fields
@@ -55,20 +55,20 @@ impl PAEFDELFKJK {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::H_02594731::H_02594731>(
-            "BAMDEHAICDA",
-            |m: &PAEFDELFKJK| { &m.BAMDEHAICDA },
-            |m: &mut PAEFDELFKJK| { &mut m.BAMDEHAICDA },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BEBEEMKOBNN",
-            |m: &PAEFDELFKJK| { &m.BEBEEMKOBNN },
-            |m: &mut PAEFDELFKJK| { &mut m.BEBEEMKOBNN },
+            "display_type",
+            |m: &PAEFDELFKJK| { &m.display_type },
+            |m: &mut PAEFDELFKJK| { &mut m.display_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ICMGDJBDFEA::ICMGDJBDFEA>(
             "AMLDHBMIGEN",
             |m: &PAEFDELFKJK| { &m.AMLDHBMIGEN },
             |m: &mut PAEFDELFKJK| { &mut m.AMLDHBMIGEN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::FriendGridFightRecord::FriendGridFightRecord>(
+            "BAMDEHAICDA",
+            |m: &PAEFDELFKJK| { &m.BAMDEHAICDA },
+            |m: &mut PAEFDELFKJK| { &mut m.BAMDEHAICDA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::EJAKBKOEEPC::EJAKBKOEEPC>(
             "KBLKLGDCOMF",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for PAEFDELFKJK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                34 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BAMDEHAICDA)?;
-                },
-                48 => {
-                    self.BEBEEMKOBNN = is.read_enum_or_unknown()?;
+                24 => {
+                    self.display_type = is.read_enum_or_unknown()?;
                 },
                 74 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.AMLDHBMIGEN)?;
                 },
-                122 => {
+                90 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BAMDEHAICDA)?;
+                },
+                114 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.KBLKLGDCOMF)?;
                 },
                 tag => {
@@ -117,14 +117,14 @@ impl ::protobuf::Message for PAEFDELFKJK {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.BAMDEHAICDA.as_ref() {
+        if self.display_type != ::protobuf::EnumOrUnknown::new(super::BattleRecordType::BattleRecordType::BattleRecordType_BattleRecordNone) {
+            my_size += ::protobuf::rt::int32_size(3, self.display_type.value());
+        }
+        if let Some(v) = self.AMLDHBMIGEN.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.BEBEEMKOBNN != ::protobuf::EnumOrUnknown::new(super::BattleRecordType::BattleRecordType::BattleRecordType_BattleRecordNone) {
-            my_size += ::protobuf::rt::int32_size(6, self.BEBEEMKOBNN.value());
-        }
-        if let Some(v) = self.AMLDHBMIGEN.as_ref() {
+        if let Some(v) = self.BAMDEHAICDA.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -138,17 +138,17 @@ impl ::protobuf::Message for PAEFDELFKJK {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.BAMDEHAICDA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-        }
-        if self.BEBEEMKOBNN != ::protobuf::EnumOrUnknown::new(super::BattleRecordType::BattleRecordType::BattleRecordType_BattleRecordNone) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.BEBEEMKOBNN))?;
+        if self.display_type != ::protobuf::EnumOrUnknown::new(super::BattleRecordType::BattleRecordType::BattleRecordType_BattleRecordNone) {
+            os.write_enum(3, ::protobuf::EnumOrUnknown::value(&self.display_type))?;
         }
         if let Some(v) = self.AMLDHBMIGEN.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         }
+        if let Some(v) = self.BAMDEHAICDA.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+        }
         if let Some(v) = self.KBLKLGDCOMF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,18 +167,18 @@ impl ::protobuf::Message for PAEFDELFKJK {
     }
 
     fn clear(&mut self) {
-        self.BAMDEHAICDA.clear();
-        self.BEBEEMKOBNN = ::protobuf::EnumOrUnknown::new(super::BattleRecordType::BattleRecordType::BattleRecordType_BattleRecordNone);
+        self.display_type = ::protobuf::EnumOrUnknown::new(super::BattleRecordType::BattleRecordType::BattleRecordType_BattleRecordNone);
         self.AMLDHBMIGEN.clear();
+        self.BAMDEHAICDA.clear();
         self.KBLKLGDCOMF.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PAEFDELFKJK {
         static instance: PAEFDELFKJK = PAEFDELFKJK {
-            BAMDEHAICDA: ::protobuf::MessageField::none(),
-            BEBEEMKOBNN: ::protobuf::EnumOrUnknown::from_i32(0),
+            display_type: ::protobuf::EnumOrUnknown::from_i32(0),
             AMLDHBMIGEN: ::protobuf::MessageField::none(),
+            BAMDEHAICDA: ::protobuf::MessageField::none(),
             KBLKLGDCOMF: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -205,12 +205,12 @@ impl ::protobuf::reflect::ProtobufValue for PAEFDELFKJK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PAEFDELFKJK.proto\x1a\x16BattleRecordType.proto\x1a\x11EJAKBKOEEPC\
-    .proto\x1a\x10H_02594731.proto\x1a\x11ICMGDJBDFEA.proto\"\xd1\x01\n\x0bP\
-    AEFDELFKJK\x12-\n\x0bBAMDEHAICDA\x18\x04\x20\x01(\x0b2\x0b.H_02594731R\
-    \x0bBAMDEHAICDA\x123\n\x0bBEBEEMKOBNN\x18\x06\x20\x01(\x0e2\x11.BattleRe\
-    cordTypeR\x0bBEBEEMKOBNN\x12.\n\x0bAMLDHBMIGEN\x18\t\x20\x01(\x0b2\x0c.I\
-    CMGDJBDFEAR\x0bAMLDHBMIGEN\x12.\n\x0bKBLKLGDCOMF\x18\x0f\x20\x01(\x0b2\
-    \x0c.EJAKBKOEEPCR\x0bKBLKLGDCOMFb\x06proto3\
+    .proto\x1a\x1bFriendGridFightRecord.proto\x1a\x11ICMGDJBDFEA.proto\"\xdd\
+    \x01\n\x0bPAEFDELFKJK\x124\n\x0cdisplay_type\x18\x03\x20\x01(\x0e2\x11.B\
+    attleRecordTypeR\x0bdisplayType\x12.\n\x0bAMLDHBMIGEN\x18\t\x20\x01(\x0b\
+    2\x0c.ICMGDJBDFEAR\x0bAMLDHBMIGEN\x128\n\x0bBAMDEHAICDA\x18\x0b\x20\x01(\
+    \x0b2\x16.FriendGridFightRecordR\x0bBAMDEHAICDA\x12.\n\x0bKBLKLGDCOMF\
+    \x18\x0e\x20\x01(\x0b2\x0c.EJAKBKOEEPCR\x0bKBLKLGDCOMFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -230,7 +230,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
             let mut deps = ::std::vec::Vec::with_capacity(4);
             deps.push(super::BattleRecordType::file_descriptor().clone());
             deps.push(super::EJAKBKOEEPC::file_descriptor().clone());
-            deps.push(super::H_02594731::file_descriptor().clone());
+            deps.push(super::FriendGridFightRecord::file_descriptor().clone());
             deps.push(super::ICMGDJBDFEA::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(PAEFDELFKJK::generated_message_descriptor_data());

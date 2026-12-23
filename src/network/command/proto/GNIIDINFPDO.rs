@@ -79,16 +79,16 @@ impl ::protobuf::Message for GNIIDINFPDO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
+                34 => {
                     is.read_repeated_packed_uint32_into(&mut self.JHGCJKCHNCO)?;
                 },
-                40 => {
+                32 => {
                     self.JHGCJKCHNCO.push(is.read_uint32()?);
                 },
-                98 => {
+                42 => {
                     is.read_repeated_packed_uint32_into(&mut self.MOOIOOBHGKB)?;
                 },
-                96 => {
+                40 => {
                     self.MOOIOOBHGKB.push(is.read_uint32()?);
                 },
                 tag => {
@@ -103,16 +103,16 @@ impl ::protobuf::Message for GNIIDINFPDO {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.JHGCJKCHNCO);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.MOOIOOBHGKB);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.JHGCJKCHNCO);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.MOOIOOBHGKB);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(5, &self.JHGCJKCHNCO)?;
-        os.write_repeated_packed_uint32(12, &self.MOOIOOBHGKB)?;
+        os.write_repeated_packed_uint32(4, &self.JHGCJKCHNCO)?;
+        os.write_repeated_packed_uint32(5, &self.MOOIOOBHGKB)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -164,7 +164,7 @@ impl ::protobuf::reflect::ProtobufValue for GNIIDINFPDO {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GNIIDINFPDO.proto\"Q\n\x0bGNIIDINFPDO\x12\x20\n\x0bJHGCJKCHNCO\x18\
-    \x05\x20\x03(\rR\x0bJHGCJKCHNCO\x12\x20\n\x0bMOOIOOBHGKB\x18\x0c\x20\x03\
+    \x04\x20\x03(\rR\x0bJHGCJKCHNCO\x12\x20\n\x0bMOOIOOBHGKB\x18\x05\x20\x03\
     (\rR\x0bMOOIOOBHGKBb\x06proto3\
 ";
 

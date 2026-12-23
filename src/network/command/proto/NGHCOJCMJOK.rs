@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct NGHCOJCMJOK {
     // message fields
-    // @@protoc_insertion_point(field:NGHCOJCMJOK.HAINMHKIOMJ)
-    pub HAINMHKIOMJ: ::std::vec::Vec<super::EKPBGMKJGDL::EKPBGMKJGDL>,
     // @@protoc_insertion_point(field:NGHCOJCMJOK.BNCOJCEGBPG)
     pub BNCOJCEGBPG: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:NGHCOJCMJOK.HAINMHKIOMJ)
+    pub HAINMHKIOMJ: ::std::vec::Vec<super::EKPBGMKJGDL::EKPBGMKJGDL>,
     // @@protoc_insertion_point(field:NGHCOJCMJOK.OPOIDCHIMEK)
     pub OPOIDCHIMEK: ::protobuf::MessageField<super::NCFKHDIKCNI::NCFKHDIKCNI>,
     // @@protoc_insertion_point(field:NGHCOJCMJOK.FAJLFDNKFGJ)
@@ -56,14 +56,14 @@ impl NGHCOJCMJOK {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HAINMHKIOMJ",
-            |m: &NGHCOJCMJOK| { &m.HAINMHKIOMJ },
-            |m: &mut NGHCOJCMJOK| { &mut m.HAINMHKIOMJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BNCOJCEGBPG",
             |m: &NGHCOJCMJOK| { &m.BNCOJCEGBPG },
             |m: &mut NGHCOJCMJOK| { &mut m.BNCOJCEGBPG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "HAINMHKIOMJ",
+            |m: &NGHCOJCMJOK| { &m.HAINMHKIOMJ },
+            |m: &mut NGHCOJCMJOK| { &mut m.HAINMHKIOMJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NCFKHDIKCNI::NCFKHDIKCNI>(
             "OPOIDCHIMEK",
@@ -94,18 +94,18 @@ impl ::protobuf::Message for NGHCOJCMJOK {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 18 => {
-                    self.HAINMHKIOMJ.push(is.read_message()?);
-                },
-                50 => {
                     is.read_repeated_packed_uint32_into(&mut self.BNCOJCEGBPG)?;
                 },
-                48 => {
+                16 => {
                     self.BNCOJCEGBPG.push(is.read_uint32()?);
                 },
-                90 => {
+                50 => {
+                    self.HAINMHKIOMJ.push(is.read_message()?);
+                },
+                58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.OPOIDCHIMEK)?;
                 },
-                114 => {
+                98 => {
                     self.FAJLFDNKFGJ.push(is.read_message()?);
                 },
                 tag => {
@@ -120,11 +120,11 @@ impl ::protobuf::Message for NGHCOJCMJOK {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.BNCOJCEGBPG);
         for value in &self.HAINMHKIOMJ {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.BNCOJCEGBPG);
         if let Some(v) = self.OPOIDCHIMEK.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -139,15 +139,15 @@ impl ::protobuf::Message for NGHCOJCMJOK {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        os.write_repeated_packed_uint32(2, &self.BNCOJCEGBPG)?;
         for v in &self.HAINMHKIOMJ {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         };
-        os.write_repeated_packed_uint32(6, &self.BNCOJCEGBPG)?;
         if let Some(v) = self.OPOIDCHIMEK.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         for v in &self.FAJLFDNKFGJ {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::Message for NGHCOJCMJOK {
     }
 
     fn clear(&mut self) {
-        self.HAINMHKIOMJ.clear();
         self.BNCOJCEGBPG.clear();
+        self.HAINMHKIOMJ.clear();
         self.OPOIDCHIMEK.clear();
         self.FAJLFDNKFGJ.clear();
         self.special_fields.clear();
@@ -175,8 +175,8 @@ impl ::protobuf::Message for NGHCOJCMJOK {
 
     fn default_instance() -> &'static NGHCOJCMJOK {
         static instance: NGHCOJCMJOK = NGHCOJCMJOK {
-            HAINMHKIOMJ: ::std::vec::Vec::new(),
             BNCOJCEGBPG: ::std::vec::Vec::new(),
+            HAINMHKIOMJ: ::std::vec::Vec::new(),
             OPOIDCHIMEK: ::protobuf::MessageField::none(),
             FAJLFDNKFGJ: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for NGHCOJCMJOK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NGHCOJCMJOK.proto\x1a\x11EKPBGMKJGDL.proto\x1a\x11IPMLDNLACFO.prot\
-    o\x1a\x11NCFKHDIKCNI.proto\"\xbf\x01\n\x0bNGHCOJCMJOK\x12.\n\x0bHAINMHKI\
-    OMJ\x18\x02\x20\x03(\x0b2\x0c.EKPBGMKJGDLR\x0bHAINMHKIOMJ\x12\x20\n\x0bB\
-    NCOJCEGBPG\x18\x06\x20\x03(\rR\x0bBNCOJCEGBPG\x12.\n\x0bOPOIDCHIMEK\x18\
-    \x0b\x20\x01(\x0b2\x0c.NCFKHDIKCNIR\x0bOPOIDCHIMEK\x12.\n\x0bFAJLFDNKFGJ\
-    \x18\x0e\x20\x03(\x0b2\x0c.IPMLDNLACFOR\x0bFAJLFDNKFGJb\x06proto3\
+    o\x1a\x11NCFKHDIKCNI.proto\"\xbf\x01\n\x0bNGHCOJCMJOK\x12\x20\n\x0bBNCOJ\
+    CEGBPG\x18\x02\x20\x03(\rR\x0bBNCOJCEGBPG\x12.\n\x0bHAINMHKIOMJ\x18\x06\
+    \x20\x03(\x0b2\x0c.EKPBGMKJGDLR\x0bHAINMHKIOMJ\x12.\n\x0bOPOIDCHIMEK\x18\
+    \x07\x20\x01(\x0b2\x0c.NCFKHDIKCNIR\x0bOPOIDCHIMEK\x12.\n\x0bFAJLFDNKFGJ\
+    \x18\x0c\x20\x03(\x0b2\x0c.IPMLDNLACFOR\x0bFAJLFDNKFGJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

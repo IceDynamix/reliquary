@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MonopolyTakeRaffleTicketRewardScRsp {
     // message fields
-    // @@protoc_insertion_point(field:MonopolyTakeRaffleTicketRewardScRsp.BBPGHFJOADI)
-    pub BBPGHFJOADI: u32,
-    // @@protoc_insertion_point(field:MonopolyTakeRaffleTicketRewardScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:MonopolyTakeRaffleTicketRewardScRsp.reward_list)
     pub reward_list: ::protobuf::MessageField<super::ItemList::ItemList>,
-    // @@protoc_insertion_point(field:MonopolyTakeRaffleTicketRewardScRsp.GACKJLBPKGD)
-    pub GACKJLBPKGD: u32,
+    // @@protoc_insertion_point(field:MonopolyTakeRaffleTicketRewardScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:MonopolyTakeRaffleTicketRewardScRsp.BBPGHFJOADI)
+    pub BBPGHFJOADI: u32,
+    // @@protoc_insertion_point(field:MonopolyTakeRaffleTicketRewardScRsp.pool_id)
+    pub pool_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:MonopolyTakeRaffleTicketRewardScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,25 +55,25 @@ impl MonopolyTakeRaffleTicketRewardScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BBPGHFJOADI",
-            |m: &MonopolyTakeRaffleTicketRewardScRsp| { &m.BBPGHFJOADI },
-            |m: &mut MonopolyTakeRaffleTicketRewardScRsp| { &mut m.BBPGHFJOADI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &MonopolyTakeRaffleTicketRewardScRsp| { &m.retcode },
-            |m: &mut MonopolyTakeRaffleTicketRewardScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "reward_list",
             |m: &MonopolyTakeRaffleTicketRewardScRsp| { &m.reward_list },
             |m: &mut MonopolyTakeRaffleTicketRewardScRsp| { &mut m.reward_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GACKJLBPKGD",
-            |m: &MonopolyTakeRaffleTicketRewardScRsp| { &m.GACKJLBPKGD },
-            |m: &mut MonopolyTakeRaffleTicketRewardScRsp| { &mut m.GACKJLBPKGD },
+            "retcode",
+            |m: &MonopolyTakeRaffleTicketRewardScRsp| { &m.retcode },
+            |m: &mut MonopolyTakeRaffleTicketRewardScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BBPGHFJOADI",
+            |m: &MonopolyTakeRaffleTicketRewardScRsp| { &m.BBPGHFJOADI },
+            |m: &mut MonopolyTakeRaffleTicketRewardScRsp| { &mut m.BBPGHFJOADI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "pool_id",
+            |m: &MonopolyTakeRaffleTicketRewardScRsp| { &m.pool_id },
+            |m: &mut MonopolyTakeRaffleTicketRewardScRsp| { &mut m.pool_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MonopolyTakeRaffleTicketRewardScRsp>(
             "MonopolyTakeRaffleTicketRewardScRsp",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for MonopolyTakeRaffleTicketRewardScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.BBPGHFJOADI = is.read_uint32()?;
-                },
-                64 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                82 => {
+                18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward_list)?;
                 },
+                104 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                112 => {
+                    self.BBPGHFJOADI = is.read_uint32()?;
+                },
                 120 => {
-                    self.GACKJLBPKGD = is.read_uint32()?;
+                    self.pool_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,18 +117,18 @@ impl ::protobuf::Message for MonopolyTakeRaffleTicketRewardScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BBPGHFJOADI != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.BBPGHFJOADI);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
-        }
         if let Some(v) = self.reward_list.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.GACKJLBPKGD != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.GACKJLBPKGD);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.retcode);
+        }
+        if self.BBPGHFJOADI != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.BBPGHFJOADI);
+        }
+        if self.pool_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.pool_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,17 +136,17 @@ impl ::protobuf::Message for MonopolyTakeRaffleTicketRewardScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BBPGHFJOADI != 0 {
-            os.write_uint32(6, self.BBPGHFJOADI)?;
+        if let Some(v) = self.reward_list.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(8, self.retcode)?;
+            os.write_uint32(13, self.retcode)?;
         }
-        if let Some(v) = self.reward_list.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        if self.BBPGHFJOADI != 0 {
+            os.write_uint32(14, self.BBPGHFJOADI)?;
         }
-        if self.GACKJLBPKGD != 0 {
-            os.write_uint32(15, self.GACKJLBPKGD)?;
+        if self.pool_id != 0 {
+            os.write_uint32(15, self.pool_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,19 +165,19 @@ impl ::protobuf::Message for MonopolyTakeRaffleTicketRewardScRsp {
     }
 
     fn clear(&mut self) {
-        self.BBPGHFJOADI = 0;
-        self.retcode = 0;
         self.reward_list.clear();
-        self.GACKJLBPKGD = 0;
+        self.retcode = 0;
+        self.BBPGHFJOADI = 0;
+        self.pool_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MonopolyTakeRaffleTicketRewardScRsp {
         static instance: MonopolyTakeRaffleTicketRewardScRsp = MonopolyTakeRaffleTicketRewardScRsp {
-            BBPGHFJOADI: 0,
-            retcode: 0,
             reward_list: ::protobuf::MessageField::none(),
-            GACKJLBPKGD: 0,
+            retcode: 0,
+            BBPGHFJOADI: 0,
+            pool_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -202,12 +202,11 @@ impl ::protobuf::reflect::ProtobufValue for MonopolyTakeRaffleTicketRewardScRsp 
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n)MonopolyTakeRaffleTicketRewardScRsp.proto\x1a\x0eItemList.proto\"\xaf\
-    \x01\n#MonopolyTakeRaffleTicketRewardScRsp\x12\x20\n\x0bBBPGHFJOADI\x18\
-    \x06\x20\x01(\rR\x0bBBPGHFJOADI\x12\x18\n\x07retcode\x18\x08\x20\x01(\rR\
-    \x07retcode\x12*\n\x0breward_list\x18\n\x20\x01(\x0b2\t.ItemListR\nrewar\
-    dList\x12\x20\n\x0bGACKJLBPKGD\x18\x0f\x20\x01(\rR\x0bGACKJLBPKGDb\x06pr\
-    oto3\
+    \n)MonopolyTakeRaffleTicketRewardScRsp.proto\x1a\x0eItemList.proto\"\xa6\
+    \x01\n#MonopolyTakeRaffleTicketRewardScRsp\x12*\n\x0breward_list\x18\x02\
+    \x20\x01(\x0b2\t.ItemListR\nrewardList\x12\x18\n\x07retcode\x18\r\x20\
+    \x01(\rR\x07retcode\x12\x20\n\x0bBBPGHFJOADI\x18\x0e\x20\x01(\rR\x0bBBPG\
+    HFJOADI\x12\x17\n\x07pool_id\x18\x0f\x20\x01(\rR\x06poolIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

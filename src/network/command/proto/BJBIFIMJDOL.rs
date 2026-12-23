@@ -86,13 +86,13 @@ impl ::protobuf::Message for BJBIFIMJDOL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                24 => {
                     self.LIAGGDDILGO = is.read_int32()?;
                 },
-                42 => {
+                50 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.cost_data)?;
                 },
-                80 => {
+                120 => {
                     self.JFIGNBBLCIM = is.read_uint32()?;
                 },
                 tag => {
@@ -108,14 +108,14 @@ impl ::protobuf::Message for BJBIFIMJDOL {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LIAGGDDILGO != 0 {
-            my_size += ::protobuf::rt::int32_size(4, self.LIAGGDDILGO);
+            my_size += ::protobuf::rt::int32_size(3, self.LIAGGDDILGO);
         }
         if let Some(v) = self.cost_data.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.JFIGNBBLCIM != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.JFIGNBBLCIM);
+            my_size += ::protobuf::rt::uint32_size(15, self.JFIGNBBLCIM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for BJBIFIMJDOL {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LIAGGDDILGO != 0 {
-            os.write_int32(4, self.LIAGGDDILGO)?;
+            os.write_int32(3, self.LIAGGDDILGO)?;
         }
         if let Some(v) = self.cost_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         if self.JFIGNBBLCIM != 0 {
-            os.write_uint32(10, self.JFIGNBBLCIM)?;
+            os.write_uint32(15, self.JFIGNBBLCIM)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for BJBIFIMJDOL {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BJBIFIMJDOL.proto\x1a\x12ItemCostData.proto\"}\n\x0bBJBIFIMJDOL\
-    \x12\x20\n\x0bLIAGGDDILGO\x18\x04\x20\x01(\x05R\x0bLIAGGDDILGO\x12*\n\tc\
-    ost_data\x18\x05\x20\x01(\x0b2\r.ItemCostDataR\x08costData\x12\x20\n\x0b\
-    JFIGNBBLCIM\x18\n\x20\x01(\rR\x0bJFIGNBBLCIMb\x06proto3\
+    \x12\x20\n\x0bLIAGGDDILGO\x18\x03\x20\x01(\x05R\x0bLIAGGDDILGO\x12*\n\tc\
+    ost_data\x18\x06\x20\x01(\x0b2\r.ItemCostDataR\x08costData\x12\x20\n\x0b\
+    JFIGNBBLCIM\x18\x0f\x20\x01(\rR\x0bJFIGNBBLCIMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

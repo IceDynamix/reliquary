@@ -30,12 +30,12 @@ pub struct LeaveFiveDimGameCsReq {
     // message fields
     // @@protoc_insertion_point(field:LeaveFiveDimGameCsReq.PJLKEHONHED)
     pub PJLKEHONHED: u32,
-    // @@protoc_insertion_point(field:LeaveFiveDimGameCsReq.KEHGFMAMEPD)
-    pub KEHGFMAMEPD: ::protobuf::EnumOrUnknown<super::KFDEPBCLENF::KFDEPBCLENF>,
     // @@protoc_insertion_point(field:LeaveFiveDimGameCsReq.COGDLBMPPNM)
     pub COGDLBMPPNM: u32,
     // @@protoc_insertion_point(field:LeaveFiveDimGameCsReq.HKGDHOPGCKF)
     pub HKGDHOPGCKF: ::protobuf::MessageField<super::MotionInfo::MotionInfo>,
+    // @@protoc_insertion_point(field:LeaveFiveDimGameCsReq.KEHGFMAMEPD)
+    pub KEHGFMAMEPD: ::protobuf::EnumOrUnknown<super::KFDEPBCLENF::KFDEPBCLENF>,
     // special fields
     // @@protoc_insertion_point(special_field:LeaveFiveDimGameCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,11 +61,6 @@ impl LeaveFiveDimGameCsReq {
             |m: &mut LeaveFiveDimGameCsReq| { &mut m.PJLKEHONHED },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KEHGFMAMEPD",
-            |m: &LeaveFiveDimGameCsReq| { &m.KEHGFMAMEPD },
-            |m: &mut LeaveFiveDimGameCsReq| { &mut m.KEHGFMAMEPD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "COGDLBMPPNM",
             |m: &LeaveFiveDimGameCsReq| { &m.COGDLBMPPNM },
             |m: &mut LeaveFiveDimGameCsReq| { &mut m.COGDLBMPPNM },
@@ -74,6 +69,11 @@ impl LeaveFiveDimGameCsReq {
             "HKGDHOPGCKF",
             |m: &LeaveFiveDimGameCsReq| { &m.HKGDHOPGCKF },
             |m: &mut LeaveFiveDimGameCsReq| { &mut m.HKGDHOPGCKF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "KEHGFMAMEPD",
+            |m: &LeaveFiveDimGameCsReq| { &m.KEHGFMAMEPD },
+            |m: &mut LeaveFiveDimGameCsReq| { &mut m.KEHGFMAMEPD },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LeaveFiveDimGameCsReq>(
             "LeaveFiveDimGameCsReq",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for LeaveFiveDimGameCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                32 => {
                     self.PJLKEHONHED = is.read_uint32()?;
                 },
-                56 => {
-                    self.KEHGFMAMEPD = is.read_enum_or_unknown()?;
-                },
-                64 => {
+                72 => {
                     self.COGDLBMPPNM = is.read_uint32()?;
                 },
-                82 => {
+                98 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.HKGDHOPGCKF)?;
+                },
+                104 => {
+                    self.KEHGFMAMEPD = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -118,17 +118,17 @@ impl ::protobuf::Message for LeaveFiveDimGameCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.PJLKEHONHED != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.PJLKEHONHED);
-        }
-        if self.KEHGFMAMEPD != ::protobuf::EnumOrUnknown::new(super::KFDEPBCLENF::KFDEPBCLENF::KFDEPBCLENF_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(7, self.KEHGFMAMEPD.value());
+            my_size += ::protobuf::rt::uint32_size(4, self.PJLKEHONHED);
         }
         if self.COGDLBMPPNM != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.COGDLBMPPNM);
+            my_size += ::protobuf::rt::uint32_size(9, self.COGDLBMPPNM);
         }
         if let Some(v) = self.HKGDHOPGCKF.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.KEHGFMAMEPD != ::protobuf::EnumOrUnknown::new(super::KFDEPBCLENF::KFDEPBCLENF::KFDEPBCLENF_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(13, self.KEHGFMAMEPD.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -137,16 +137,16 @@ impl ::protobuf::Message for LeaveFiveDimGameCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.PJLKEHONHED != 0 {
-            os.write_uint32(5, self.PJLKEHONHED)?;
-        }
-        if self.KEHGFMAMEPD != ::protobuf::EnumOrUnknown::new(super::KFDEPBCLENF::KFDEPBCLENF::KFDEPBCLENF_NLCDGIPGFDJ) {
-            os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.KEHGFMAMEPD))?;
+            os.write_uint32(4, self.PJLKEHONHED)?;
         }
         if self.COGDLBMPPNM != 0 {
-            os.write_uint32(8, self.COGDLBMPPNM)?;
+            os.write_uint32(9, self.COGDLBMPPNM)?;
         }
         if let Some(v) = self.HKGDHOPGCKF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        }
+        if self.KEHGFMAMEPD != ::protobuf::EnumOrUnknown::new(super::KFDEPBCLENF::KFDEPBCLENF::KFDEPBCLENF_NLCDGIPGFDJ) {
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.KEHGFMAMEPD))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,18 +166,18 @@ impl ::protobuf::Message for LeaveFiveDimGameCsReq {
 
     fn clear(&mut self) {
         self.PJLKEHONHED = 0;
-        self.KEHGFMAMEPD = ::protobuf::EnumOrUnknown::new(super::KFDEPBCLENF::KFDEPBCLENF::KFDEPBCLENF_NLCDGIPGFDJ);
         self.COGDLBMPPNM = 0;
         self.HKGDHOPGCKF.clear();
+        self.KEHGFMAMEPD = ::protobuf::EnumOrUnknown::new(super::KFDEPBCLENF::KFDEPBCLENF::KFDEPBCLENF_NLCDGIPGFDJ);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LeaveFiveDimGameCsReq {
         static instance: LeaveFiveDimGameCsReq = LeaveFiveDimGameCsReq {
             PJLKEHONHED: 0,
-            KEHGFMAMEPD: ::protobuf::EnumOrUnknown::from_i32(0),
             COGDLBMPPNM: 0,
             HKGDHOPGCKF: ::protobuf::MessageField::none(),
+            KEHGFMAMEPD: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -204,10 +204,10 @@ impl ::protobuf::reflect::ProtobufValue for LeaveFiveDimGameCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bLeaveFiveDimGameCsReq.proto\x1a\x11KFDEPBCLENF.proto\x1a\x10Motion\
     Info.proto\"\xba\x01\n\x15LeaveFiveDimGameCsReq\x12\x20\n\x0bPJLKEHONHED\
-    \x18\x05\x20\x01(\rR\x0bPJLKEHONHED\x12.\n\x0bKEHGFMAMEPD\x18\x07\x20\
-    \x01(\x0e2\x0c.KFDEPBCLENFR\x0bKEHGFMAMEPD\x12\x20\n\x0bCOGDLBMPPNM\x18\
-    \x08\x20\x01(\rR\x0bCOGDLBMPPNM\x12-\n\x0bHKGDHOPGCKF\x18\n\x20\x01(\x0b\
-    2\x0b.MotionInfoR\x0bHKGDHOPGCKFb\x06proto3\
+    \x18\x04\x20\x01(\rR\x0bPJLKEHONHED\x12\x20\n\x0bCOGDLBMPPNM\x18\t\x20\
+    \x01(\rR\x0bCOGDLBMPPNM\x12-\n\x0bHKGDHOPGCKF\x18\x0c\x20\x01(\x0b2\x0b.\
+    MotionInfoR\x0bHKGDHOPGCKF\x12.\n\x0bKEHGFMAMEPD\x18\r\x20\x01(\x0e2\x0c\
+    .KFDEPBCLENFR\x0bKEHGFMAMEPDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

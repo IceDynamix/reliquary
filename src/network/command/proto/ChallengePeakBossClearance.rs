@@ -28,22 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChallengePeakBossClearance {
     // message fields
-    // @@protoc_insertion_point(field:ChallengePeakBossClearance.peak_avatar_id_list)
-    pub peak_avatar_id_list: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:ChallengePeakBossClearance.LAMPCACOCHP)
-    pub LAMPCACOCHP: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:ChallengePeakBossClearance.NHOJDHPGBBO)
-    pub NHOJDHPGBBO: u32,
-    // @@protoc_insertion_point(field:ChallengePeakBossClearance.DJFGDMIDEHJ)
-    pub DJFGDMIDEHJ: u32,
-    // @@protoc_insertion_point(field:ChallengePeakBossClearance.has_passed)
-    pub has_passed: bool,
-    // @@protoc_insertion_point(field:ChallengePeakBossClearance.EBNNJAEPBGD)
-    pub EBNNJAEPBGD: ::std::vec::Vec<super::ABCHBKBKCDF::ABCHBKBKCDF>,
-    // @@protoc_insertion_point(field:ChallengePeakBossClearance.buff_id)
-    pub buff_id: u32,
     // @@protoc_insertion_point(field:ChallengePeakBossClearance.best_cycle_count)
     pub best_cycle_count: u32,
+    // @@protoc_insertion_point(field:ChallengePeakBossClearance.peak_avatar_id_list)
+    pub peak_avatar_id_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:ChallengePeakBossClearance.best_record_buff_id)
+    pub best_record_buff_id: u32,
+    // @@protoc_insertion_point(field:ChallengePeakBossClearance.buff_id)
+    pub buff_id: u32,
+    // @@protoc_insertion_point(field:ChallengePeakBossClearance.has_passed)
+    pub has_passed: bool,
+    // @@protoc_insertion_point(field:ChallengePeakBossClearance.max_left_turn)
+    pub max_left_turn: u32,
+    // @@protoc_insertion_point(field:ChallengePeakBossClearance.LAMPCACOCHP)
+    pub LAMPCACOCHP: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:ChallengePeakBossClearance.best_record_avatar_list)
+    pub best_record_avatar_list: ::std::vec::Vec<super::ChallengePeakRecordAvatar::ChallengePeakRecordAvatar>,
     // special fields
     // @@protoc_insertion_point(special_field:ChallengePeakBossClearance.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,35 +63,20 @@ impl ChallengePeakBossClearance {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(8);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "best_cycle_count",
+            |m: &ChallengePeakBossClearance| { &m.best_cycle_count },
+            |m: &mut ChallengePeakBossClearance| { &mut m.best_cycle_count },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "peak_avatar_id_list",
             |m: &ChallengePeakBossClearance| { &m.peak_avatar_id_list },
             |m: &mut ChallengePeakBossClearance| { &mut m.peak_avatar_id_list },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LAMPCACOCHP",
-            |m: &ChallengePeakBossClearance| { &m.LAMPCACOCHP },
-            |m: &mut ChallengePeakBossClearance| { &mut m.LAMPCACOCHP },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NHOJDHPGBBO",
-            |m: &ChallengePeakBossClearance| { &m.NHOJDHPGBBO },
-            |m: &mut ChallengePeakBossClearance| { &mut m.NHOJDHPGBBO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DJFGDMIDEHJ",
-            |m: &ChallengePeakBossClearance| { &m.DJFGDMIDEHJ },
-            |m: &mut ChallengePeakBossClearance| { &mut m.DJFGDMIDEHJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "has_passed",
-            |m: &ChallengePeakBossClearance| { &m.has_passed },
-            |m: &mut ChallengePeakBossClearance| { &mut m.has_passed },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "EBNNJAEPBGD",
-            |m: &ChallengePeakBossClearance| { &m.EBNNJAEPBGD },
-            |m: &mut ChallengePeakBossClearance| { &mut m.EBNNJAEPBGD },
+            "best_record_buff_id",
+            |m: &ChallengePeakBossClearance| { &m.best_record_buff_id },
+            |m: &mut ChallengePeakBossClearance| { &mut m.best_record_buff_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "buff_id",
@@ -99,9 +84,24 @@ impl ChallengePeakBossClearance {
             |m: &mut ChallengePeakBossClearance| { &mut m.buff_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "best_cycle_count",
-            |m: &ChallengePeakBossClearance| { &m.best_cycle_count },
-            |m: &mut ChallengePeakBossClearance| { &mut m.best_cycle_count },
+            "has_passed",
+            |m: &ChallengePeakBossClearance| { &m.has_passed },
+            |m: &mut ChallengePeakBossClearance| { &mut m.has_passed },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "max_left_turn",
+            |m: &ChallengePeakBossClearance| { &m.max_left_turn },
+            |m: &mut ChallengePeakBossClearance| { &mut m.max_left_turn },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "LAMPCACOCHP",
+            |m: &ChallengePeakBossClearance| { &m.LAMPCACOCHP },
+            |m: &mut ChallengePeakBossClearance| { &mut m.LAMPCACOCHP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "best_record_avatar_list",
+            |m: &ChallengePeakBossClearance| { &m.best_record_avatar_list },
+            |m: &mut ChallengePeakBossClearance| { &mut m.best_record_avatar_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChallengePeakBossClearance>(
             "ChallengePeakBossClearance",
@@ -121,35 +121,35 @@ impl ::protobuf::Message for ChallengePeakBossClearance {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                8 => {
+                    self.best_cycle_count = is.read_uint32()?;
+                },
+                18 => {
                     is.read_repeated_packed_uint32_into(&mut self.peak_avatar_id_list)?;
                 },
-                24 => {
+                16 => {
                     self.peak_avatar_id_list.push(is.read_uint32()?);
                 },
-                34 => {
-                    is.read_repeated_packed_uint32_into(&mut self.LAMPCACOCHP)?;
+                24 => {
+                    self.best_record_buff_id = is.read_uint32()?;
                 },
                 32 => {
-                    self.LAMPCACOCHP.push(is.read_uint32()?);
-                },
-                48 => {
-                    self.NHOJDHPGBBO = is.read_uint32()?;
-                },
-                80 => {
-                    self.DJFGDMIDEHJ = is.read_uint32()?;
-                },
-                88 => {
-                    self.has_passed = is.read_bool()?;
-                },
-                98 => {
-                    self.EBNNJAEPBGD.push(is.read_message()?);
-                },
-                104 => {
                     self.buff_id = is.read_uint32()?;
                 },
-                120 => {
-                    self.best_cycle_count = is.read_uint32()?;
+                40 => {
+                    self.has_passed = is.read_bool()?;
+                },
+                56 => {
+                    self.max_left_turn = is.read_uint32()?;
+                },
+                82 => {
+                    is.read_repeated_packed_uint32_into(&mut self.LAMPCACOCHP)?;
+                },
+                80 => {
+                    self.LAMPCACOCHP.push(is.read_uint32()?);
+                },
+                106 => {
+                    self.best_record_avatar_list.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -163,53 +163,53 @@ impl ::protobuf::Message for ChallengePeakBossClearance {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.peak_avatar_id_list);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.LAMPCACOCHP);
-        if self.NHOJDHPGBBO != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.NHOJDHPGBBO);
+        if self.best_cycle_count != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.best_cycle_count);
         }
-        if self.DJFGDMIDEHJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.DJFGDMIDEHJ);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.peak_avatar_id_list);
+        if self.best_record_buff_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.best_record_buff_id);
+        }
+        if self.buff_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.buff_id);
         }
         if self.has_passed != false {
             my_size += 1 + 1;
         }
-        for value in &self.EBNNJAEPBGD {
+        if self.max_left_turn != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.max_left_turn);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.LAMPCACOCHP);
+        for value in &self.best_record_avatar_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.buff_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.buff_id);
-        }
-        if self.best_cycle_count != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.best_cycle_count);
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(3, &self.peak_avatar_id_list)?;
-        os.write_repeated_packed_uint32(4, &self.LAMPCACOCHP)?;
-        if self.NHOJDHPGBBO != 0 {
-            os.write_uint32(6, self.NHOJDHPGBBO)?;
+        if self.best_cycle_count != 0 {
+            os.write_uint32(1, self.best_cycle_count)?;
         }
-        if self.DJFGDMIDEHJ != 0 {
-            os.write_uint32(10, self.DJFGDMIDEHJ)?;
+        os.write_repeated_packed_uint32(2, &self.peak_avatar_id_list)?;
+        if self.best_record_buff_id != 0 {
+            os.write_uint32(3, self.best_record_buff_id)?;
+        }
+        if self.buff_id != 0 {
+            os.write_uint32(4, self.buff_id)?;
         }
         if self.has_passed != false {
-            os.write_bool(11, self.has_passed)?;
+            os.write_bool(5, self.has_passed)?;
         }
-        for v in &self.EBNNJAEPBGD {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        if self.max_left_turn != 0 {
+            os.write_uint32(7, self.max_left_turn)?;
+        }
+        os.write_repeated_packed_uint32(10, &self.LAMPCACOCHP)?;
+        for v in &self.best_record_avatar_list {
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
-        if self.buff_id != 0 {
-            os.write_uint32(13, self.buff_id)?;
-        }
-        if self.best_cycle_count != 0 {
-            os.write_uint32(15, self.best_cycle_count)?;
-        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -227,27 +227,27 @@ impl ::protobuf::Message for ChallengePeakBossClearance {
     }
 
     fn clear(&mut self) {
-        self.peak_avatar_id_list.clear();
-        self.LAMPCACOCHP.clear();
-        self.NHOJDHPGBBO = 0;
-        self.DJFGDMIDEHJ = 0;
-        self.has_passed = false;
-        self.EBNNJAEPBGD.clear();
-        self.buff_id = 0;
         self.best_cycle_count = 0;
+        self.peak_avatar_id_list.clear();
+        self.best_record_buff_id = 0;
+        self.buff_id = 0;
+        self.has_passed = false;
+        self.max_left_turn = 0;
+        self.LAMPCACOCHP.clear();
+        self.best_record_avatar_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChallengePeakBossClearance {
         static instance: ChallengePeakBossClearance = ChallengePeakBossClearance {
-            peak_avatar_id_list: ::std::vec::Vec::new(),
-            LAMPCACOCHP: ::std::vec::Vec::new(),
-            NHOJDHPGBBO: 0,
-            DJFGDMIDEHJ: 0,
-            has_passed: false,
-            EBNNJAEPBGD: ::std::vec::Vec::new(),
-            buff_id: 0,
             best_cycle_count: 0,
+            peak_avatar_id_list: ::std::vec::Vec::new(),
+            best_record_buff_id: 0,
+            buff_id: 0,
+            has_passed: false,
+            max_left_turn: 0,
+            LAMPCACOCHP: ::std::vec::Vec::new(),
+            best_record_avatar_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -272,15 +272,16 @@ impl ::protobuf::reflect::ProtobufValue for ChallengePeakBossClearance {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x20ChallengePeakBossClearance.proto\x1a\x11ABCHBKBKCDF.proto\"\xc3\
-    \x02\n\x1aChallengePeakBossClearance\x12-\n\x13peak_avatar_id_list\x18\
-    \x03\x20\x03(\rR\x10peakAvatarIdList\x12\x20\n\x0bLAMPCACOCHP\x18\x04\
-    \x20\x03(\rR\x0bLAMPCACOCHP\x12\x20\n\x0bNHOJDHPGBBO\x18\x06\x20\x01(\rR\
-    \x0bNHOJDHPGBBO\x12\x20\n\x0bDJFGDMIDEHJ\x18\n\x20\x01(\rR\x0bDJFGDMIDEH\
-    J\x12\x1d\n\nhas_passed\x18\x0b\x20\x01(\x08R\thasPassed\x12.\n\x0bEBNNJ\
-    AEPBGD\x18\x0c\x20\x03(\x0b2\x0c.ABCHBKBKCDFR\x0bEBNNJAEPBGD\x12\x17\n\
-    \x07buff_id\x18\r\x20\x01(\rR\x06buffId\x12(\n\x10best_cycle_count\x18\
-    \x0f\x20\x01(\rR\x0ebestCycleCountb\x06proto3\
+    \n\x20ChallengePeakBossClearance.proto\x1a\x1fChallengePeakRecordAvatar.\
+    proto\"\xf5\x02\n\x1aChallengePeakBossClearance\x12(\n\x10best_cycle_cou\
+    nt\x18\x01\x20\x01(\rR\x0ebestCycleCount\x12-\n\x13peak_avatar_id_list\
+    \x18\x02\x20\x03(\rR\x10peakAvatarIdList\x12-\n\x13best_record_buff_id\
+    \x18\x03\x20\x01(\rR\x10bestRecordBuffId\x12\x17\n\x07buff_id\x18\x04\
+    \x20\x01(\rR\x06buffId\x12\x1d\n\nhas_passed\x18\x05\x20\x01(\x08R\thasP\
+    assed\x12\"\n\rmax_left_turn\x18\x07\x20\x01(\rR\x0bmaxLeftTurn\x12\x20\
+    \n\x0bLAMPCACOCHP\x18\n\x20\x03(\rR\x0bLAMPCACOCHP\x12Q\n\x17best_record\
+    _avatar_list\x18\r\x20\x03(\x0b2\x1a.ChallengePeakRecordAvatarR\x14bestR\
+    ecordAvatarListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -298,7 +299,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::ABCHBKBKCDF::file_descriptor().clone());
+            deps.push(super::ChallengePeakRecordAvatar::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(ChallengePeakBossClearance::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

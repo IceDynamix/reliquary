@@ -27,12 +27,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
 // @@protoc_insertion_point(enum:PlanetFesCardPieceApplyPermissionType)
 pub enum PlanetFesCardPieceApplyPermissionType {
-    // @@protoc_insertion_point(enum_value:PlanetFesCardPieceApplyPermissionType.PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionReview)
-    PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionReview = 0,
-    // @@protoc_insertion_point(enum_value:PlanetFesCardPieceApplyPermissionType.PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionFree)
-    PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionFree = 1,
-    // @@protoc_insertion_point(enum_value:PlanetFesCardPieceApplyPermissionType.PlanetFesCardPieceApplyPermissionType_PlanetFesCardPiecePermissionBan)
-    PlanetFesCardPieceApplyPermissionType_PlanetFesCardPiecePermissionBan = 2,
+    // @@protoc_insertion_point(enum_value:PlanetFesCardPieceApplyPermissionType.PlanetFesCardPieceApplyPermissionType_OAPAHOMMCGO)
+    PlanetFesCardPieceApplyPermissionType_OAPAHOMMCGO = 0,
+    // @@protoc_insertion_point(enum_value:PlanetFesCardPieceApplyPermissionType.PlanetFesCardPieceApplyPermissionType_GOJLDPCAMHM)
+    PlanetFesCardPieceApplyPermissionType_GOJLDPCAMHM = 1,
+    // @@protoc_insertion_point(enum_value:PlanetFesCardPieceApplyPermissionType.PlanetFesCardPieceApplyPermissionType_MKAAHIPOJBJ)
+    PlanetFesCardPieceApplyPermissionType_MKAAHIPOJBJ = 2,
 }
 
 impl ::protobuf::Enum for PlanetFesCardPieceApplyPermissionType {
@@ -44,26 +44,26 @@ impl ::protobuf::Enum for PlanetFesCardPieceApplyPermissionType {
 
     fn from_i32(value: i32) -> ::std::option::Option<PlanetFesCardPieceApplyPermissionType> {
         match value {
-            0 => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionReview),
-            1 => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionFree),
-            2 => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPiecePermissionBan),
+            0 => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_OAPAHOMMCGO),
+            1 => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_GOJLDPCAMHM),
+            2 => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_MKAAHIPOJBJ),
             _ => ::std::option::Option::None
         }
     }
 
     fn from_str(str: &str) -> ::std::option::Option<PlanetFesCardPieceApplyPermissionType> {
         match str {
-            "PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionReview" => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionReview),
-            "PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionFree" => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionFree),
-            "PlanetFesCardPieceApplyPermissionType_PlanetFesCardPiecePermissionBan" => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPiecePermissionBan),
+            "PlanetFesCardPieceApplyPermissionType_OAPAHOMMCGO" => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_OAPAHOMMCGO),
+            "PlanetFesCardPieceApplyPermissionType_GOJLDPCAMHM" => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_GOJLDPCAMHM),
+            "PlanetFesCardPieceApplyPermissionType_MKAAHIPOJBJ" => ::std::option::Option::Some(PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_MKAAHIPOJBJ),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [PlanetFesCardPieceApplyPermissionType] = &[
-        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionReview,
-        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionFree,
-        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPiecePermissionBan,
+        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_OAPAHOMMCGO,
+        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_GOJLDPCAMHM,
+        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_MKAAHIPOJBJ,
     ];
 }
 
@@ -81,7 +81,7 @@ impl ::protobuf::EnumFull for PlanetFesCardPieceApplyPermissionType {
 
 impl ::std::default::Default for PlanetFesCardPieceApplyPermissionType {
     fn default() -> Self {
-        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_PlanetFesCardPieceApplyPermissionReview
+        PlanetFesCardPieceApplyPermissionType::PlanetFesCardPieceApplyPermissionType_OAPAHOMMCGO
     }
 }
 
@@ -92,11 +92,10 @@ impl PlanetFesCardPieceApplyPermissionType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n+PlanetFesCardPieceApplyPermissionType.proto*\x96\x02\n%PlanetFesCardP\
-    ieceApplyPermissionType\x12Q\nMPlanetFesCardPieceApplyPermissionType_Pla\
-    netFesCardPieceApplyPermissionReview\x10\0\x12O\nKPlanetFesCardPieceAppl\
-    yPermissionType_PlanetFesCardPieceApplyPermissionFree\x10\x01\x12I\nEPla\
-    netFesCardPieceApplyPermissionType_PlanetFesCardPiecePermissionBan\x10\
+    \n+PlanetFesCardPieceApplyPermissionType.proto*\xcc\x01\n%PlanetFesCardP\
+    ieceApplyPermissionType\x125\n1PlanetFesCardPieceApplyPermissionType_OAP\
+    AHOMMCGO\x10\0\x125\n1PlanetFesCardPieceApplyPermissionType_GOJLDPCAMHM\
+    \x10\x01\x125\n1PlanetFesCardPieceApplyPermissionType_MKAAHIPOJBJ\x10\
     \x02b\x06proto3\
 ";
 

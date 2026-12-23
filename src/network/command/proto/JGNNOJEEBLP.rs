@@ -79,10 +79,10 @@ impl ::protobuf::Message for JGNNOJEEBLP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                112 => {
+                24 => {
                     self.MODPKCCOAJL = is.read_uint32()?;
                 },
-                120 => {
+                112 => {
                     self.buff_id = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for JGNNOJEEBLP {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.MODPKCCOAJL != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.MODPKCCOAJL);
+            my_size += ::protobuf::rt::uint32_size(3, self.MODPKCCOAJL);
         }
         if self.buff_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.buff_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.buff_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for JGNNOJEEBLP {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.MODPKCCOAJL != 0 {
-            os.write_uint32(14, self.MODPKCCOAJL)?;
+            os.write_uint32(3, self.MODPKCCOAJL)?;
         }
         if self.buff_id != 0 {
-            os.write_uint32(15, self.buff_id)?;
+            os.write_uint32(14, self.buff_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for JGNNOJEEBLP {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JGNNOJEEBLP.proto\"H\n\x0bJGNNOJEEBLP\x12\x20\n\x0bMODPKCCOAJL\x18\
-    \x0e\x20\x01(\rR\x0bMODPKCCOAJL\x12\x17\n\x07buff_id\x18\x0f\x20\x01(\rR\
+    \x03\x20\x01(\rR\x0bMODPKCCOAJL\x12\x17\n\x07buff_id\x18\x0e\x20\x01(\rR\
     \x06buffIdb\x06proto3\
 ";
 

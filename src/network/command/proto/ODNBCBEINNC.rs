@@ -30,10 +30,10 @@ pub struct ODNBCBEINNC {
     // message fields
     // @@protoc_insertion_point(field:ODNBCBEINNC.status)
     pub status: ::protobuf::EnumOrUnknown<super::IIAOGEIADGA::IIAOGEIADGA>,
-    // @@protoc_insertion_point(field:ODNBCBEINNC.EEPIDJJJMAH)
-    pub EEPIDJJJMAH: u32,
     // @@protoc_insertion_point(field:ODNBCBEINNC.GHEHGIOAGDG)
     pub GHEHGIOAGDG: u32,
+    // @@protoc_insertion_point(field:ODNBCBEINNC.EEPIDJJJMAH)
+    pub EEPIDJJJMAH: u32,
     // @@protoc_insertion_point(field:ODNBCBEINNC.room_id)
     pub room_id: u32,
     // @@protoc_insertion_point(field:ODNBCBEINNC.LHLKJIDFLIN)
@@ -56,7 +56,7 @@ impl ODNBCBEINNC {
         ::std::default::Default::default()
     }
 
-    // .ELHLCFBPAMO FIADMEPDAOG = 4;
+    // .ELHLCFBPAMO FIADMEPDAOG = 1;
 
     pub fn FIADMEPDAOG(&self) -> &super::ELHLCFBPAMO::ELHLCFBPAMO {
         match self.BHGKHELCPGO {
@@ -108,20 +108,27 @@ impl ODNBCBEINNC {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ELHLCFBPAMO::ELHLCFBPAMO>(
+            "FIADMEPDAOG",
+            ODNBCBEINNC::has_FIADMEPDAOG,
+            ODNBCBEINNC::FIADMEPDAOG,
+            ODNBCBEINNC::mut_FIADMEPDAOG,
+            ODNBCBEINNC::set_FIADMEPDAOG,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "status",
             |m: &ODNBCBEINNC| { &m.status },
             |m: &mut ODNBCBEINNC| { &mut m.status },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EEPIDJJJMAH",
-            |m: &ODNBCBEINNC| { &m.EEPIDJJJMAH },
-            |m: &mut ODNBCBEINNC| { &mut m.EEPIDJJJMAH },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GHEHGIOAGDG",
             |m: &ODNBCBEINNC| { &m.GHEHGIOAGDG },
             |m: &mut ODNBCBEINNC| { &mut m.GHEHGIOAGDG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EEPIDJJJMAH",
+            |m: &ODNBCBEINNC| { &m.EEPIDJJJMAH },
+            |m: &mut ODNBCBEINNC| { &mut m.EEPIDJJJMAH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "room_id",
@@ -132,13 +139,6 @@ impl ODNBCBEINNC {
             "LHLKJIDFLIN",
             |m: &ODNBCBEINNC| { &m.LHLKJIDFLIN },
             |m: &mut ODNBCBEINNC| { &mut m.LHLKJIDFLIN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ELHLCFBPAMO::ELHLCFBPAMO>(
-            "FIADMEPDAOG",
-            ODNBCBEINNC::has_FIADMEPDAOG,
-            ODNBCBEINNC::FIADMEPDAOG,
-            ODNBCBEINNC::mut_FIADMEPDAOG,
-            ODNBCBEINNC::set_FIADMEPDAOG,
         ));
         oneofs.push(odnbcbeinnc::BHGKHELCPGO::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ODNBCBEINNC>(
@@ -159,23 +159,23 @@ impl ::protobuf::Message for ODNBCBEINNC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.status = is.read_enum_or_unknown()?;
+                10 => {
+                    self.BHGKHELCPGO = ::std::option::Option::Some(odnbcbeinnc::BHGKHELCPGO::FIADMEPDAOG(is.read_message()?));
                 },
                 24 => {
-                    self.EEPIDJJJMAH = is.read_uint32()?;
+                    self.status = is.read_enum_or_unknown()?;
                 },
-                56 => {
+                40 => {
                     self.GHEHGIOAGDG = is.read_uint32()?;
                 },
-                96 => {
+                64 => {
+                    self.EEPIDJJJMAH = is.read_uint32()?;
+                },
+                72 => {
                     self.room_id = is.read_uint32()?;
                 },
-                104 => {
+                88 => {
                     self.LHLKJIDFLIN = is.read_uint32()?;
-                },
-                34 => {
-                    self.BHGKHELCPGO = ::std::option::Option::Some(odnbcbeinnc::BHGKHELCPGO::FIADMEPDAOG(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -190,19 +190,19 @@ impl ::protobuf::Message for ODNBCBEINNC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.status != ::protobuf::EnumOrUnknown::new(super::IIAOGEIADGA::IIAOGEIADGA::IIAOGEIADGA_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(2, self.status.value());
-        }
-        if self.EEPIDJJJMAH != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.EEPIDJJJMAH);
+            my_size += ::protobuf::rt::int32_size(3, self.status.value());
         }
         if self.GHEHGIOAGDG != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.GHEHGIOAGDG);
+            my_size += ::protobuf::rt::uint32_size(5, self.GHEHGIOAGDG);
+        }
+        if self.EEPIDJJJMAH != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.EEPIDJJJMAH);
         }
         if self.room_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.room_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.room_id);
         }
         if self.LHLKJIDFLIN != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.LHLKJIDFLIN);
+            my_size += ::protobuf::rt::uint32_size(11, self.LHLKJIDFLIN);
         }
         if let ::std::option::Option::Some(ref v) = self.BHGKHELCPGO {
             match v {
@@ -219,24 +219,24 @@ impl ::protobuf::Message for ODNBCBEINNC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.status != ::protobuf::EnumOrUnknown::new(super::IIAOGEIADGA::IIAOGEIADGA::IIAOGEIADGA_NLCDGIPGFDJ) {
-            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.status))?;
-        }
-        if self.EEPIDJJJMAH != 0 {
-            os.write_uint32(3, self.EEPIDJJJMAH)?;
+            os.write_enum(3, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
         if self.GHEHGIOAGDG != 0 {
-            os.write_uint32(7, self.GHEHGIOAGDG)?;
+            os.write_uint32(5, self.GHEHGIOAGDG)?;
+        }
+        if self.EEPIDJJJMAH != 0 {
+            os.write_uint32(8, self.EEPIDJJJMAH)?;
         }
         if self.room_id != 0 {
-            os.write_uint32(12, self.room_id)?;
+            os.write_uint32(9, self.room_id)?;
         }
         if self.LHLKJIDFLIN != 0 {
-            os.write_uint32(13, self.LHLKJIDFLIN)?;
+            os.write_uint32(11, self.LHLKJIDFLIN)?;
         }
         if let ::std::option::Option::Some(ref v) = self.BHGKHELCPGO {
             match v {
                 &odnbcbeinnc::BHGKHELCPGO::FIADMEPDAOG(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
                 },
             };
         }
@@ -257,20 +257,20 @@ impl ::protobuf::Message for ODNBCBEINNC {
     }
 
     fn clear(&mut self) {
+        self.BHGKHELCPGO = ::std::option::Option::None;
         self.status = ::protobuf::EnumOrUnknown::new(super::IIAOGEIADGA::IIAOGEIADGA::IIAOGEIADGA_NLCDGIPGFDJ);
-        self.EEPIDJJJMAH = 0;
         self.GHEHGIOAGDG = 0;
+        self.EEPIDJJJMAH = 0;
         self.room_id = 0;
         self.LHLKJIDFLIN = 0;
-        self.BHGKHELCPGO = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ODNBCBEINNC {
         static instance: ODNBCBEINNC = ODNBCBEINNC {
             status: ::protobuf::EnumOrUnknown::from_i32(0),
-            EEPIDJJJMAH: 0,
             GHEHGIOAGDG: 0,
+            EEPIDJJJMAH: 0,
             room_id: 0,
             LHLKJIDFLIN: 0,
             BHGKHELCPGO: ::std::option::Option::None,
@@ -327,13 +327,13 @@ pub mod odnbcbeinnc {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11ODNBCBEINNC.proto\x1a\x11ELHLCFBPAMO.proto\x1a\x11IIAOGEIADGA.prot\
-    o\"\xf3\x01\n\x0bODNBCBEINNC\x12$\n\x06status\x18\x02\x20\x01(\x0e2\x0c.\
-    IIAOGEIADGAR\x06status\x12\x20\n\x0bEEPIDJJJMAH\x18\x03\x20\x01(\rR\x0bE\
-    EPIDJJJMAH\x12\x20\n\x0bGHEHGIOAGDG\x18\x07\x20\x01(\rR\x0bGHEHGIOAGDG\
-    \x12\x17\n\x07room_id\x18\x0c\x20\x01(\rR\x06roomId\x12\x20\n\x0bLHLKJID\
-    FLIN\x18\r\x20\x01(\rR\x0bLHLKJIDFLIN\x120\n\x0bFIADMEPDAOG\x18\x04\x20\
-    \x01(\x0b2\x0c.ELHLCFBPAMOH\0R\x0bFIADMEPDAOGB\r\n\x0bBHGKHELCPGOb\x06pr\
-    oto3\
+    o\"\xf3\x01\n\x0bODNBCBEINNC\x120\n\x0bFIADMEPDAOG\x18\x01\x20\x01(\x0b2\
+    \x0c.ELHLCFBPAMOH\0R\x0bFIADMEPDAOG\x12$\n\x06status\x18\x03\x20\x01(\
+    \x0e2\x0c.IIAOGEIADGAR\x06status\x12\x20\n\x0bGHEHGIOAGDG\x18\x05\x20\
+    \x01(\rR\x0bGHEHGIOAGDG\x12\x20\n\x0bEEPIDJJJMAH\x18\x08\x20\x01(\rR\x0b\
+    EEPIDJJJMAH\x12\x17\n\x07room_id\x18\t\x20\x01(\rR\x06roomId\x12\x20\n\
+    \x0bLHLKJIDFLIN\x18\x0b\x20\x01(\rR\x0bLHLKJIDFLINB\r\n\x0bBHGKHELCPGOb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

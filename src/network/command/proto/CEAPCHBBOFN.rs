@@ -79,10 +79,10 @@ impl ::protobuf::Message for CEAPCHBBOFN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                88 => {
                     self.uid = is.read_uint32()?;
                 },
-                16 => {
+                104 => {
                     self.MBIAIMKHNDB = is.read_bool()?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for CEAPCHBBOFN {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.uid != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.uid);
+            my_size += ::protobuf::rt::uint32_size(11, self.uid);
         }
         if self.MBIAIMKHNDB != false {
             my_size += 1 + 1;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for CEAPCHBBOFN {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.uid != 0 {
-            os.write_uint32(1, self.uid)?;
+            os.write_uint32(11, self.uid)?;
         }
         if self.MBIAIMKHNDB != false {
-            os.write_bool(2, self.MBIAIMKHNDB)?;
+            os.write_bool(13, self.MBIAIMKHNDB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for CEAPCHBBOFN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CEAPCHBBOFN.proto\"A\n\x0bCEAPCHBBOFN\x12\x10\n\x03uid\x18\x01\x20\
-    \x01(\rR\x03uid\x12\x20\n\x0bMBIAIMKHNDB\x18\x02\x20\x01(\x08R\x0bMBIAIM\
-    KHNDBb\x06proto3\
+    \n\x11CEAPCHBBOFN.proto\"A\n\x0bCEAPCHBBOFN\x12\x10\n\x03uid\x18\x0b\x20\
+    \x01(\rR\x03uid\x12\x20\n\x0bMBIAIMKHNDB\x18\r\x20\x01(\x08R\x0bMBIAIMKH\
+    NDBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

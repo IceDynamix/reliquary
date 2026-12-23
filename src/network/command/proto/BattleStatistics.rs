@@ -74,8 +74,8 @@ pub struct BattleStatistics {
     pub battle_target_info: ::std::collections::HashMap<u32, super::BattleTargetList::BattleTargetList>,
     // @@protoc_insertion_point(field:BattleStatistics.LGKAKIEEOMG)
     pub LGKAKIEEOMG: ::std::vec::Vec<super::MKICACCMBOF::MKICACCMBOF>,
-    // @@protoc_insertion_point(field:BattleStatistics.PMCEKILFBIO)
-    pub PMCEKILFBIO: ::protobuf::MessageField<super::H_63defa27::H_63defa27>,
+    // @@protoc_insertion_point(field:BattleStatistics.battle_evolve_build_data)
+    pub battle_evolve_build_data: ::protobuf::MessageField<super::BattleGridFightSpecialBattleInfo::BattleGridFightSpecialBattleInfo>,
     // @@protoc_insertion_point(field:BattleStatistics.DOAFGHLAICM)
     pub DOAFGHLAICM: ::protobuf::MessageField<super::OJEANLINGCJ::OJEANLINGCJ>,
     // @@protoc_insertion_point(field:BattleStatistics.ADGBAKBCOKF)
@@ -100,8 +100,8 @@ pub struct BattleStatistics {
     pub IEOGEFBLNEL: u32,
     // @@protoc_insertion_point(field:BattleStatistics.MHLCFDEGOGN)
     pub MHLCFDEGOGN: ::std::vec::Vec<super::BattleAvatarGlobalBuffInfo::BattleAvatarGlobalBuffInfo>,
-    // @@protoc_insertion_point(field:BattleStatistics.APAGMJNECCN)
-    pub APAGMJNECCN: ::protobuf::MessageField<super::MGMJOPHJCNL::MGMJOPHJCNL>,
+    // @@protoc_insertion_point(field:BattleStatistics.grid_fight_statistics)
+    pub grid_fight_statistics: ::protobuf::MessageField<super::GridFightBattleResultStatistics::GridFightBattleResultStatistics>,
     // @@protoc_insertion_point(field:BattleStatistics.GBLEKIOCFMA)
     pub GBLEKIOCFMA: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:BattleStatistics.MEBKILMPMGA)
@@ -250,10 +250,10 @@ impl BattleStatistics {
             |m: &BattleStatistics| { &m.LGKAKIEEOMG },
             |m: &mut BattleStatistics| { &mut m.LGKAKIEEOMG },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::H_63defa27::H_63defa27>(
-            "PMCEKILFBIO",
-            |m: &BattleStatistics| { &m.PMCEKILFBIO },
-            |m: &mut BattleStatistics| { &mut m.PMCEKILFBIO },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BattleGridFightSpecialBattleInfo::BattleGridFightSpecialBattleInfo>(
+            "battle_evolve_build_data",
+            |m: &BattleStatistics| { &m.battle_evolve_build_data },
+            |m: &mut BattleStatistics| { &mut m.battle_evolve_build_data },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OJEANLINGCJ::OJEANLINGCJ>(
             "DOAFGHLAICM",
@@ -315,10 +315,10 @@ impl BattleStatistics {
             |m: &BattleStatistics| { &m.MHLCFDEGOGN },
             |m: &mut BattleStatistics| { &mut m.MHLCFDEGOGN },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MGMJOPHJCNL::MGMJOPHJCNL>(
-            "APAGMJNECCN",
-            |m: &BattleStatistics| { &m.APAGMJNECCN },
-            |m: &mut BattleStatistics| { &mut m.APAGMJNECCN },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GridFightBattleResultStatistics::GridFightBattleResultStatistics>(
+            "grid_fight_statistics",
+            |m: &BattleStatistics| { &m.grid_fight_statistics },
+            |m: &mut BattleStatistics| { &mut m.grid_fight_statistics },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "GBLEKIOCFMA",
@@ -473,7 +473,7 @@ impl ::protobuf::Message for BattleStatistics {
                     self.LGKAKIEEOMG.push(is.read_message()?);
                 },
                 242 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.PMCEKILFBIO)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_evolve_build_data)?;
                 },
                 250 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.DOAFGHLAICM)?;
@@ -512,7 +512,7 @@ impl ::protobuf::Message for BattleStatistics {
                     self.MHLCFDEGOGN.push(is.read_message()?);
                 },
                 346 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.APAGMJNECCN)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.grid_fight_statistics)?;
                 },
                 354 => {
                     is.read_repeated_packed_uint32_into(&mut self.GBLEKIOCFMA)?;
@@ -636,7 +636,7 @@ impl ::protobuf::Message for BattleStatistics {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.PMCEKILFBIO.as_ref() {
+        if let Some(v) = self.battle_evolve_build_data.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -685,7 +685,7 @@ impl ::protobuf::Message for BattleStatistics {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.APAGMJNECCN.as_ref() {
+        if let Some(v) = self.grid_fight_statistics.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -791,7 +791,7 @@ impl ::protobuf::Message for BattleStatistics {
         for v in &self.LGKAKIEEOMG {
             ::protobuf::rt::write_message_field_with_cached_size(29, v, os)?;
         };
-        if let Some(v) = self.PMCEKILFBIO.as_ref() {
+        if let Some(v) = self.battle_evolve_build_data.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(30, v, os)?;
         }
         if let Some(v) = self.DOAFGHLAICM.as_ref() {
@@ -830,7 +830,7 @@ impl ::protobuf::Message for BattleStatistics {
         for v in &self.MHLCFDEGOGN {
             ::protobuf::rt::write_message_field_with_cached_size(42, v, os)?;
         };
-        if let Some(v) = self.APAGMJNECCN.as_ref() {
+        if let Some(v) = self.grid_fight_statistics.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(43, v, os)?;
         }
         os.write_repeated_packed_uint32(44, &self.GBLEKIOCFMA)?;
@@ -888,7 +888,7 @@ impl ::protobuf::Message for BattleStatistics {
         self.ECFFMBFGPOJ.clear();
         self.battle_target_info.clear();
         self.LGKAKIEEOMG.clear();
-        self.PMCEKILFBIO.clear();
+        self.battle_evolve_build_data.clear();
         self.DOAFGHLAICM.clear();
         self.ADGBAKBCOKF = false;
         self.DCMAHKHAFEH.clear();
@@ -901,7 +901,7 @@ impl ::protobuf::Message for BattleStatistics {
         self.OFMIGBJPKMH.clear();
         self.IEOGEFBLNEL = 0;
         self.MHLCFDEGOGN.clear();
-        self.APAGMJNECCN.clear();
+        self.grid_fight_statistics.clear();
         self.GBLEKIOCFMA.clear();
         self.MEBKILMPMGA.clear();
         self.KFPEKBCKKPM.clear();
@@ -939,38 +939,39 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16BattleStatistics.proto\x1a\x11AFGMNFFBBIG.proto\x1a\x16AvatarBattl\
     eInfo.proto\x1a\x11BJOFJDKIOPG.proto\x1a\x11BMKIIODBMJF.proto\x1a\x20Bat\
     tleAvatarGlobalBuffInfo.proto\x1a\x15BattleEndReason.proto\x1a\x1bBattle\
-    EventBattleInfo.proto\x1a\x16BattleTargetList.proto\x1a\x11CDMPJODLBEE.p\
-    roto\x1a\x11CKOKAGGLKHG.proto\x1a\x11EANJJJPKIPJ.proto\x1a\x11FAHGFCIJHF\
-    K.proto\x1a\x11FMEKABDGCEC.proto\x1a\x11GBJMLKNLEPD.proto\x1a\x11HDKEPPD\
-    IDIH.proto\x1a\x10H_63defa27.proto\x1a\x11KNBMAPNNDJL.proto\x1a\x11MGMJO\
-    PHJCNL.proto\x1a\x11MKICACCMBOF.proto\x1a\x17MonsterBattleInfo.proto\x1a\
-    \x11NHPAECJCOCG.proto\x1a\x11OHDHNDMJFAP.proto\x1a\x11OJEANLINGCJ.proto\
-    \x1a\x14StatisticEvent.proto\"\x9c\x11\n\x10BattleStatistics\x12,\n\x12t\
-    otal_battle_turns\x18\x01\x20\x01(\rR\x10totalBattleTurns\x12(\n\x10tota\
-    l_auto_turns\x18\x02\x20\x01(\rR\x0etotalAutoTurns\x12$\n\x0eavatar_id_l\
-    ist\x18\x03\x20\x03(\rR\x0cavatarIdList\x12\x1b\n\tultra_cnt\x18\x04\x20\
-    \x01(\rR\x08ultraCnt\x120\n\x14total_delay_cumulate\x18\x05\x20\x01(\x01\
-    R\x12totalDelayCumulate\x12\x1b\n\tcost_time\x18\x06\x20\x01(\x01R\x08co\
-    stTime\x12?\n\x12battle_avatar_list\x18\x07\x20\x03(\x0b2\x11.AvatarBatt\
-    leInfoR\x10battleAvatarList\x125\n\x0cmonster_list\x18\x08\x20\x03(\x0b2\
-    \x12.MonsterBattleInfoR\x0bmonsterList\x12\x1b\n\tround_cnt\x18\t\x20\
-    \x01(\rR\x08roundCnt\x12(\n\x10cocoon_dead_wave\x18\n\x20\x01(\rR\x0ecoc\
-    oonDeadWave\x12.\n\x13avatar_battle_turns\x18\x0b\x20\x01(\rR\x11avatarB\
-    attleTurns\x120\n\x14monster_battle_turns\x18\x0c\x20\x01(\rR\x12monster\
-    BattleTurns\x12H\n\rcustom_values\x18\r\x20\x03(\x0b2#.BattleStatistics.\
-    CustomValuesEntryR\x0ccustomValues\x12'\n\x0fchallenge_score\x18\x0e\x20\
-    \x01(\rR\x0echallengeScore\x128\n\x0bBDCHEJKPOAF\x18\x10\x20\x03(\x0b2\
-    \x16.BattleEventBattleInfoR\x0bBDCHEJKPOAF\x12/\n\nend_reason\x18\x13\
-    \x20\x01(\x0e2\x10.BattleEndReasonR\tendReason\x12.\n\x0bOKFALMGFHMA\x18\
-    \x15\x20\x03(\x0b2\x0c.HDKEPPDIDIHR\x0bOKFALMGFHMA\x12\x20\n\x0bAKFFKEMD\
-    PLG\x18\x16\x20\x03(\x05R\x0bAKFFKEMDPLG\x12.\n\x0bENPBMPKGLOM\x18\x17\
-    \x20\x03(\x0b2\x0c.AFGMNFFBBIGR\x0bENPBMPKGLOM\x121\n\x0bEIPBMOMKJDO\x18\
-    \x1a\x20\x03(\x0b2\x0f.StatisticEventR\x0bEIPBMOMKJDO\x12.\n\x0bECFFMBFG\
-    POJ\x18\x1b\x20\x03(\x0b2\x0c.CDMPJODLBEER\x0bECFFMBFGPOJ\x12U\n\x12batt\
-    le_target_info\x18\x1c\x20\x03(\x0b2'.BattleStatistics.BattleTargetInfoE\
-    ntryR\x10battleTargetInfo\x12.\n\x0bLGKAKIEEOMG\x18\x1d\x20\x03(\x0b2\
-    \x0c.MKICACCMBOFR\x0bLGKAKIEEOMG\x12-\n\x0bPMCEKILFBIO\x18\x1e\x20\x01(\
-    \x0b2\x0b.H_63defa27R\x0bPMCEKILFBIO\x12.\n\x0bDOAFGHLAICM\x18\x1f\x20\
+    EventBattleInfo.proto\x1a&BattleGridFightSpecialBattleInfo.proto\x1a\x16\
+    BattleTargetList.proto\x1a\x11CDMPJODLBEE.proto\x1a\x11CKOKAGGLKHG.proto\
+    \x1a\x11EANJJJPKIPJ.proto\x1a\x11FAHGFCIJHFK.proto\x1a\x11FMEKABDGCEC.pr\
+    oto\x1a\x11GBJMLKNLEPD.proto\x1a%GridFightBattleResultStatistics.proto\
+    \x1a\x11HDKEPPDIDIH.proto\x1a\x11KNBMAPNNDJL.proto\x1a\x11MKICACCMBOF.pr\
+    oto\x1a\x17MonsterBattleInfo.proto\x1a\x11NHPAECJCOCG.proto\x1a\x11OHDHN\
+    DMJFAP.proto\x1a\x11OJEANLINGCJ.proto\x1a\x14StatisticEvent.proto\"\xef\
+    \x11\n\x10BattleStatistics\x12,\n\x12total_battle_turns\x18\x01\x20\x01(\
+    \rR\x10totalBattleTurns\x12(\n\x10total_auto_turns\x18\x02\x20\x01(\rR\
+    \x0etotalAutoTurns\x12$\n\x0eavatar_id_list\x18\x03\x20\x03(\rR\x0cavata\
+    rIdList\x12\x1b\n\tultra_cnt\x18\x04\x20\x01(\rR\x08ultraCnt\x120\n\x14t\
+    otal_delay_cumulate\x18\x05\x20\x01(\x01R\x12totalDelayCumulate\x12\x1b\
+    \n\tcost_time\x18\x06\x20\x01(\x01R\x08costTime\x12?\n\x12battle_avatar_\
+    list\x18\x07\x20\x03(\x0b2\x11.AvatarBattleInfoR\x10battleAvatarList\x12\
+    5\n\x0cmonster_list\x18\x08\x20\x03(\x0b2\x12.MonsterBattleInfoR\x0bmons\
+    terList\x12\x1b\n\tround_cnt\x18\t\x20\x01(\rR\x08roundCnt\x12(\n\x10coc\
+    oon_dead_wave\x18\n\x20\x01(\rR\x0ecocoonDeadWave\x12.\n\x13avatar_battl\
+    e_turns\x18\x0b\x20\x01(\rR\x11avatarBattleTurns\x120\n\x14monster_battl\
+    e_turns\x18\x0c\x20\x01(\rR\x12monsterBattleTurns\x12H\n\rcustom_values\
+    \x18\r\x20\x03(\x0b2#.BattleStatistics.CustomValuesEntryR\x0ccustomValue\
+    s\x12'\n\x0fchallenge_score\x18\x0e\x20\x01(\rR\x0echallengeScore\x128\n\
+    \x0bBDCHEJKPOAF\x18\x10\x20\x03(\x0b2\x16.BattleEventBattleInfoR\x0bBDCH\
+    EJKPOAF\x12/\n\nend_reason\x18\x13\x20\x01(\x0e2\x10.BattleEndReasonR\te\
+    ndReason\x12.\n\x0bOKFALMGFHMA\x18\x15\x20\x03(\x0b2\x0c.HDKEPPDIDIHR\
+    \x0bOKFALMGFHMA\x12\x20\n\x0bAKFFKEMDPLG\x18\x16\x20\x03(\x05R\x0bAKFFKE\
+    MDPLG\x12.\n\x0bENPBMPKGLOM\x18\x17\x20\x03(\x0b2\x0c.AFGMNFFBBIGR\x0bEN\
+    PBMPKGLOM\x121\n\x0bEIPBMOMKJDO\x18\x1a\x20\x03(\x0b2\x0f.StatisticEvent\
+    R\x0bEIPBMOMKJDO\x12.\n\x0bECFFMBFGPOJ\x18\x1b\x20\x03(\x0b2\x0c.CDMPJOD\
+    LBEER\x0bECFFMBFGPOJ\x12U\n\x12battle_target_info\x18\x1c\x20\x03(\x0b2'\
+    .BattleStatistics.BattleTargetInfoEntryR\x10battleTargetInfo\x12.\n\x0bL\
+    GKAKIEEOMG\x18\x1d\x20\x03(\x0b2\x0c.MKICACCMBOFR\x0bLGKAKIEEOMG\x12Z\n\
+    \x18battle_evolve_build_data\x18\x1e\x20\x01(\x0b2!.BattleGridFightSpeci\
+    alBattleInfoR\x15battleEvolveBuildData\x12.\n\x0bDOAFGHLAICM\x18\x1f\x20\
     \x01(\x0b2\x0c.OJEANLINGCJR\x0bDOAFGHLAICM\x12\x20\n\x0bADGBAKBCOKF\x18\
     \x20\x20\x01(\x08R\x0bADGBAKBCOKF\x12.\n\x0bDCMAHKHAFEH\x18!\x20\x03(\
     \x0b2\x0c.BMKIIODBMJFR\x0bDCMAHKHAFEH\x12.\n\x0bAIOKGNBLMDI\x18\"\x20\
@@ -982,19 +983,19 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \x0b2\x0c.OHDHNDMJFAPR\x0bIAGKLJEKAOL\x12.\n\x0bOFMIGBJPKMH\x18(\x20\x01\
     (\x0b2\x0c.FMEKABDGCECR\x0bOFMIGBJPKMH\x12\x20\n\x0bIEOGEFBLNEL\x18)\x20\
     \x01(\rR\x0bIEOGEFBLNEL\x12=\n\x0bMHLCFDEGOGN\x18*\x20\x03(\x0b2\x1b.Bat\
-    tleAvatarGlobalBuffInfoR\x0bMHLCFDEGOGN\x12.\n\x0bAPAGMJNECCN\x18+\x20\
-    \x01(\x0b2\x0c.MGMJOPHJCNLR\x0bAPAGMJNECCN\x12\x20\n\x0bGBLEKIOCFMA\x18,\
-    \x20\x03(\rR\x0bGBLEKIOCFMA\x12\x20\n\x0bMEBKILMPMGA\x18-\x20\x03(\rR\
-    \x0bMEBKILMPMGA\x12.\n\x0bKFPEKBCKKPM\x18.\x20\x01(\x0b2\x0c.KNBMAPNNDJL\
-    R\x0bKFPEKBCKKPM\x12.\n\x0bILNNGPJAEGH\x18/\x20\x01(\x0b2\x0c.CKOKAGGLKH\
-    GR\x0bILNNGPJAEGH\x12.\n\x0bMFOJKJGKDGD\x180\x20\x01(\x0b2\x0c.FAHGFCIJH\
-    FKR\x0bMFOJKJGKDGD\x12\x20\n\x0bJFFBHFJMIOK\x181\x20\x01(\rR\x0bJFFBHFJM\
-    IOK\x12\x20\n\x0bOJMNOMDEECI\x182\x20\x03(\rR\x0bOJMNOMDEECI\x1a?\n\x11C\
-    ustomValuesEntry\x12\x10\n\x03key\x18\x01\x20\x01(\tR\x03key\x12\x14\n\
-    \x05value\x18\x02\x20\x01(\x02R\x05value:\x028\x01\x1aV\n\x15BattleTarge\
-    tInfoEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12'\n\x05value\
-    \x18\x02\x20\x01(\x0b2\x11.BattleTargetListR\x05value:\x028\x01b\x06prot\
-    o3\
+    tleAvatarGlobalBuffInfoR\x0bMHLCFDEGOGN\x12T\n\x15grid_fight_statistics\
+    \x18+\x20\x01(\x0b2\x20.GridFightBattleResultStatisticsR\x13gridFightSta\
+    tistics\x12\x20\n\x0bGBLEKIOCFMA\x18,\x20\x03(\rR\x0bGBLEKIOCFMA\x12\x20\
+    \n\x0bMEBKILMPMGA\x18-\x20\x03(\rR\x0bMEBKILMPMGA\x12.\n\x0bKFPEKBCKKPM\
+    \x18.\x20\x01(\x0b2\x0c.KNBMAPNNDJLR\x0bKFPEKBCKKPM\x12.\n\x0bILNNGPJAEG\
+    H\x18/\x20\x01(\x0b2\x0c.CKOKAGGLKHGR\x0bILNNGPJAEGH\x12.\n\x0bMFOJKJGKD\
+    GD\x180\x20\x01(\x0b2\x0c.FAHGFCIJHFKR\x0bMFOJKJGKDGD\x12\x20\n\x0bJFFBH\
+    FJMIOK\x181\x20\x01(\rR\x0bJFFBHFJMIOK\x12\x20\n\x0bOJMNOMDEECI\x182\x20\
+    \x03(\rR\x0bOJMNOMDEECI\x1a?\n\x11CustomValuesEntry\x12\x10\n\x03key\x18\
+    \x01\x20\x01(\tR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\x02R\x05valu\
+    e:\x028\x01\x1aV\n\x15BattleTargetInfoEntry\x12\x10\n\x03key\x18\x01\x20\
+    \x01(\rR\x03key\x12'\n\x05value\x18\x02\x20\x01(\x0b2\x11.BattleTargetLi\
+    stR\x05value:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -1019,6 +1020,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
             deps.push(super::BattleAvatarGlobalBuffInfo::file_descriptor().clone());
             deps.push(super::BattleEndReason::file_descriptor().clone());
             deps.push(super::BattleEventBattleInfo::file_descriptor().clone());
+            deps.push(super::BattleGridFightSpecialBattleInfo::file_descriptor().clone());
             deps.push(super::BattleTargetList::file_descriptor().clone());
             deps.push(super::CDMPJODLBEE::file_descriptor().clone());
             deps.push(super::CKOKAGGLKHG::file_descriptor().clone());
@@ -1026,10 +1028,9 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
             deps.push(super::FAHGFCIJHFK::file_descriptor().clone());
             deps.push(super::FMEKABDGCEC::file_descriptor().clone());
             deps.push(super::GBJMLKNLEPD::file_descriptor().clone());
+            deps.push(super::GridFightBattleResultStatistics::file_descriptor().clone());
             deps.push(super::HDKEPPDIDIH::file_descriptor().clone());
-            deps.push(super::H_63defa27::file_descriptor().clone());
             deps.push(super::KNBMAPNNDJL::file_descriptor().clone());
-            deps.push(super::MGMJOPHJCNL::file_descriptor().clone());
             deps.push(super::MKICACCMBOF::file_descriptor().clone());
             deps.push(super::MonsterBattleInfo::file_descriptor().clone());
             deps.push(super::NHPAECJCOCG::file_descriptor().clone());

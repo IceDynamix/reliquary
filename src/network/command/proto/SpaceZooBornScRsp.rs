@@ -30,12 +30,12 @@ pub struct SpaceZooBornScRsp {
     // message fields
     // @@protoc_insertion_point(field:SpaceZooBornScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:SpaceZooBornScRsp.HCGHLFAKIKI)
+    pub HCGHLFAKIKI: bool,
     // @@protoc_insertion_point(field:SpaceZooBornScRsp.DLMJNMIPDCO)
     pub DLMJNMIPDCO: ::protobuf::MessageField<super::DBLILHCLPPL::DBLILHCLPPL>,
     // @@protoc_insertion_point(field:SpaceZooBornScRsp.JKMIFNJEBJO)
     pub JKMIFNJEBJO: ::std::vec::Vec<super::GFFFJCEHBEB::GFFFJCEHBEB>,
-    // @@protoc_insertion_point(field:SpaceZooBornScRsp.HCGHLFAKIKI)
-    pub HCGHLFAKIKI: bool,
     // special fields
     // @@protoc_insertion_point(special_field:SpaceZooBornScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -60,6 +60,11 @@ impl SpaceZooBornScRsp {
             |m: &SpaceZooBornScRsp| { &m.retcode },
             |m: &mut SpaceZooBornScRsp| { &mut m.retcode },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HCGHLFAKIKI",
+            |m: &SpaceZooBornScRsp| { &m.HCGHLFAKIKI },
+            |m: &mut SpaceZooBornScRsp| { &mut m.HCGHLFAKIKI },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DBLILHCLPPL::DBLILHCLPPL>(
             "DLMJNMIPDCO",
             |m: &SpaceZooBornScRsp| { &m.DLMJNMIPDCO },
@@ -69,11 +74,6 @@ impl SpaceZooBornScRsp {
             "JKMIFNJEBJO",
             |m: &SpaceZooBornScRsp| { &m.JKMIFNJEBJO },
             |m: &mut SpaceZooBornScRsp| { &mut m.JKMIFNJEBJO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HCGHLFAKIKI",
-            |m: &SpaceZooBornScRsp| { &m.HCGHLFAKIKI },
-            |m: &mut SpaceZooBornScRsp| { &mut m.HCGHLFAKIKI },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SpaceZooBornScRsp>(
             "SpaceZooBornScRsp",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for SpaceZooBornScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                8 => {
                     self.retcode = is.read_uint32()?;
                 },
-                42 => {
+                16 => {
+                    self.HCGHLFAKIKI = is.read_bool()?;
+                },
+                66 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.DLMJNMIPDCO)?;
                 },
-                90 => {
+                114 => {
                     self.JKMIFNJEBJO.push(is.read_message()?);
-                },
-                120 => {
-                    self.HCGHLFAKIKI = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -118,7 +118,10 @@ impl ::protobuf::Message for SpaceZooBornScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
+        }
+        if self.HCGHLFAKIKI != false {
+            my_size += 1 + 1;
         }
         if let Some(v) = self.DLMJNMIPDCO.as_ref() {
             let len = v.compute_size();
@@ -128,9 +131,6 @@ impl ::protobuf::Message for SpaceZooBornScRsp {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.HCGHLFAKIKI != false {
-            my_size += 1 + 1;
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -138,17 +138,17 @@ impl ::protobuf::Message for SpaceZooBornScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(4, self.retcode)?;
+            os.write_uint32(1, self.retcode)?;
+        }
+        if self.HCGHLFAKIKI != false {
+            os.write_bool(2, self.HCGHLFAKIKI)?;
         }
         if let Some(v) = self.DLMJNMIPDCO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
         for v in &self.JKMIFNJEBJO {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
-        if self.HCGHLFAKIKI != false {
-            os.write_bool(15, self.HCGHLFAKIKI)?;
-        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -167,18 +167,18 @@ impl ::protobuf::Message for SpaceZooBornScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
+        self.HCGHLFAKIKI = false;
         self.DLMJNMIPDCO.clear();
         self.JKMIFNJEBJO.clear();
-        self.HCGHLFAKIKI = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SpaceZooBornScRsp {
         static instance: SpaceZooBornScRsp = SpaceZooBornScRsp {
             retcode: 0,
+            HCGHLFAKIKI: false,
             DLMJNMIPDCO: ::protobuf::MessageField::none(),
             JKMIFNJEBJO: ::std::vec::Vec::new(),
-            HCGHLFAKIKI: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for SpaceZooBornScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x17SpaceZooBornScRsp.proto\x1a\x11DBLILHCLPPL.proto\x1a\x11GFFFJCEHBE\
-    B.proto\"\xaf\x01\n\x11SpaceZooBornScRsp\x12\x18\n\x07retcode\x18\x04\
-    \x20\x01(\rR\x07retcode\x12.\n\x0bDLMJNMIPDCO\x18\x05\x20\x01(\x0b2\x0c.\
-    DBLILHCLPPLR\x0bDLMJNMIPDCO\x12.\n\x0bJKMIFNJEBJO\x18\x0b\x20\x03(\x0b2\
-    \x0c.GFFFJCEHBEBR\x0bJKMIFNJEBJO\x12\x20\n\x0bHCGHLFAKIKI\x18\x0f\x20\
-    \x01(\x08R\x0bHCGHLFAKIKIb\x06proto3\
+    B.proto\"\xaf\x01\n\x11SpaceZooBornScRsp\x12\x18\n\x07retcode\x18\x01\
+    \x20\x01(\rR\x07retcode\x12\x20\n\x0bHCGHLFAKIKI\x18\x02\x20\x01(\x08R\
+    \x0bHCGHLFAKIKI\x12.\n\x0bDLMJNMIPDCO\x18\x08\x20\x01(\x0b2\x0c.DBLILHCL\
+    PPLR\x0bDLMJNMIPDCO\x12.\n\x0bJKMIFNJEBJO\x18\x0e\x20\x03(\x0b2\x0c.GFFF\
+    JCEHBEBR\x0bJKMIFNJEBJOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

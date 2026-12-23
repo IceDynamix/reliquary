@@ -30,8 +30,8 @@ pub struct BJGNOHEEIGD {
     // message fields
     // @@protoc_insertion_point(field:BJGNOHEEIGD.DCOONCCIKGL)
     pub DCOONCCIKGL: u32,
-    // @@protoc_insertion_point(field:BJGNOHEEIGD.FHOBMIHDCDJ)
-    pub FHOBMIHDCDJ: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:BJGNOHEEIGD.DECFDGJJFGL)
+    pub DECFDGJJFGL: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:BJGNOHEEIGD.LCFLDHCDNPA)
     pub LCFLDHCDNPA: u32,
     // special fields
@@ -59,9 +59,9 @@ impl BJGNOHEEIGD {
             |m: &mut BJGNOHEEIGD| { &mut m.DCOONCCIKGL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "FHOBMIHDCDJ",
-            |m: &BJGNOHEEIGD| { &m.FHOBMIHDCDJ },
-            |m: &mut BJGNOHEEIGD| { &mut m.FHOBMIHDCDJ },
+            "DECFDGJJFGL",
+            |m: &BJGNOHEEIGD| { &m.DECFDGJJFGL },
+            |m: &mut BJGNOHEEIGD| { &mut m.DECFDGJJFGL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LCFLDHCDNPA",
@@ -89,13 +89,13 @@ impl ::protobuf::Message for BJGNOHEEIGD {
                 32 => {
                     self.DCOONCCIKGL = is.read_uint32()?;
                 },
-                66 => {
-                    is.read_repeated_packed_uint32_into(&mut self.FHOBMIHDCDJ)?;
+                50 => {
+                    is.read_repeated_packed_uint32_into(&mut self.DECFDGJJFGL)?;
                 },
-                64 => {
-                    self.FHOBMIHDCDJ.push(is.read_uint32()?);
+                48 => {
+                    self.DECFDGJJFGL.push(is.read_uint32()?);
                 },
-                96 => {
+                72 => {
                     self.LCFLDHCDNPA = is.read_uint32()?;
                 },
                 tag => {
@@ -113,9 +113,9 @@ impl ::protobuf::Message for BJGNOHEEIGD {
         if self.DCOONCCIKGL != 0 {
             my_size += ::protobuf::rt::uint32_size(4, self.DCOONCCIKGL);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.FHOBMIHDCDJ);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.DECFDGJJFGL);
         if self.LCFLDHCDNPA != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.LCFLDHCDNPA);
+            my_size += ::protobuf::rt::uint32_size(9, self.LCFLDHCDNPA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -126,9 +126,9 @@ impl ::protobuf::Message for BJGNOHEEIGD {
         if self.DCOONCCIKGL != 0 {
             os.write_uint32(4, self.DCOONCCIKGL)?;
         }
-        os.write_repeated_packed_uint32(8, &self.FHOBMIHDCDJ)?;
+        os.write_repeated_packed_uint32(6, &self.DECFDGJJFGL)?;
         if self.LCFLDHCDNPA != 0 {
-            os.write_uint32(12, self.LCFLDHCDNPA)?;
+            os.write_uint32(9, self.LCFLDHCDNPA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,7 +148,7 @@ impl ::protobuf::Message for BJGNOHEEIGD {
 
     fn clear(&mut self) {
         self.DCOONCCIKGL = 0;
-        self.FHOBMIHDCDJ.clear();
+        self.DECFDGJJFGL.clear();
         self.LCFLDHCDNPA = 0;
         self.special_fields.clear();
     }
@@ -156,7 +156,7 @@ impl ::protobuf::Message for BJGNOHEEIGD {
     fn default_instance() -> &'static BJGNOHEEIGD {
         static instance: BJGNOHEEIGD = BJGNOHEEIGD {
             DCOONCCIKGL: 0,
-            FHOBMIHDCDJ: ::std::vec::Vec::new(),
+            DECFDGJJFGL: ::std::vec::Vec::new(),
             LCFLDHCDNPA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for BJGNOHEEIGD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BJGNOHEEIGD.proto\"s\n\x0bBJGNOHEEIGD\x12\x20\n\x0bDCOONCCIKGL\x18\
-    \x04\x20\x01(\rR\x0bDCOONCCIKGL\x12\x20\n\x0bFHOBMIHDCDJ\x18\x08\x20\x03\
-    (\rR\x0bFHOBMIHDCDJ\x12\x20\n\x0bLCFLDHCDNPA\x18\x0c\x20\x01(\rR\x0bLCFL\
-    DHCDNPAb\x06proto3\
+    \x04\x20\x01(\rR\x0bDCOONCCIKGL\x12\x20\n\x0bDECFDGJJFGL\x18\x06\x20\x03\
+    (\rR\x0bDECFDGJJFGL\x12\x20\n\x0bLCFLDHCDNPA\x18\t\x20\x01(\rR\x0bLCFLDH\
+    CDNPAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

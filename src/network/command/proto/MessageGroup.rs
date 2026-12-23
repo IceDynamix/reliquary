@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MessageGroup {
     // message fields
-    // @@protoc_insertion_point(field:MessageGroup.message_section_id)
-    pub message_section_id: u32,
     // @@protoc_insertion_point(field:MessageGroup.status)
     pub status: ::protobuf::EnumOrUnknown<super::MessageGroupStatus::MessageGroupStatus>,
     // @@protoc_insertion_point(field:MessageGroup.refresh_time)
     pub refresh_time: i64,
+    // @@protoc_insertion_point(field:MessageGroup.message_section_id)
+    pub message_section_id: u32,
     // @@protoc_insertion_point(field:MessageGroup.id)
     pub id: u32,
     // @@protoc_insertion_point(field:MessageGroup.message_section_list)
@@ -58,11 +58,6 @@ impl MessageGroup {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "message_section_id",
-            |m: &MessageGroup| { &m.message_section_id },
-            |m: &mut MessageGroup| { &mut m.message_section_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "status",
             |m: &MessageGroup| { &m.status },
             |m: &mut MessageGroup| { &mut m.status },
@@ -71,6 +66,11 @@ impl MessageGroup {
             "refresh_time",
             |m: &MessageGroup| { &m.refresh_time },
             |m: &mut MessageGroup| { &mut m.refresh_time },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "message_section_id",
+            |m: &MessageGroup| { &m.message_section_id },
+            |m: &mut MessageGroup| { &mut m.message_section_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "id",
@@ -100,19 +100,19 @@ impl ::protobuf::Message for MessageGroup {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.message_section_id = is.read_uint32()?;
-                },
-                56 => {
+                40 => {
                     self.status = is.read_enum_or_unknown()?;
                 },
-                104 => {
+                48 => {
                     self.refresh_time = is.read_int64()?;
                 },
-                112 => {
+                64 => {
+                    self.message_section_id = is.read_uint32()?;
+                },
+                72 => {
                     self.id = is.read_uint32()?;
                 },
-                122 => {
+                98 => {
                     self.message_section_list.push(is.read_message()?);
                 },
                 tag => {
@@ -127,17 +127,17 @@ impl ::protobuf::Message for MessageGroup {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.message_section_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.message_section_id);
-        }
         if self.status != ::protobuf::EnumOrUnknown::new(super::MessageGroupStatus::MessageGroupStatus::MessageGroupStatus_MessageGroupNone) {
-            my_size += ::protobuf::rt::int32_size(7, self.status.value());
+            my_size += ::protobuf::rt::int32_size(5, self.status.value());
         }
         if self.refresh_time != 0 {
-            my_size += ::protobuf::rt::int64_size(13, self.refresh_time);
+            my_size += ::protobuf::rt::int64_size(6, self.refresh_time);
+        }
+        if self.message_section_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.message_section_id);
         }
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.id);
+            my_size += ::protobuf::rt::uint32_size(9, self.id);
         }
         for value in &self.message_section_list {
             let len = value.compute_size();
@@ -149,20 +149,20 @@ impl ::protobuf::Message for MessageGroup {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.message_section_id != 0 {
-            os.write_uint32(3, self.message_section_id)?;
-        }
         if self.status != ::protobuf::EnumOrUnknown::new(super::MessageGroupStatus::MessageGroupStatus::MessageGroupStatus_MessageGroupNone) {
-            os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.status))?;
+            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
         if self.refresh_time != 0 {
-            os.write_int64(13, self.refresh_time)?;
+            os.write_int64(6, self.refresh_time)?;
+        }
+        if self.message_section_id != 0 {
+            os.write_uint32(8, self.message_section_id)?;
         }
         if self.id != 0 {
-            os.write_uint32(14, self.id)?;
+            os.write_uint32(9, self.id)?;
         }
         for v in &self.message_section_list {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,9 +181,9 @@ impl ::protobuf::Message for MessageGroup {
     }
 
     fn clear(&mut self) {
-        self.message_section_id = 0;
         self.status = ::protobuf::EnumOrUnknown::new(super::MessageGroupStatus::MessageGroupStatus::MessageGroupStatus_MessageGroupNone);
         self.refresh_time = 0;
+        self.message_section_id = 0;
         self.id = 0;
         self.message_section_list.clear();
         self.special_fields.clear();
@@ -191,9 +191,9 @@ impl ::protobuf::Message for MessageGroup {
 
     fn default_instance() -> &'static MessageGroup {
         static instance: MessageGroup = MessageGroup {
-            message_section_id: 0,
             status: ::protobuf::EnumOrUnknown::from_i32(0),
             refresh_time: 0,
+            message_section_id: 0,
             id: 0,
             message_section_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -221,12 +221,12 @@ impl ::protobuf::reflect::ProtobufValue for MessageGroup {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x12MessageGroup.proto\x1a\x18MessageGroupStatus.proto\x1a\x14MessageS\
-    ection.proto\"\xdf\x01\n\x0cMessageGroup\x12,\n\x12message_section_id\
-    \x18\x03\x20\x01(\rR\x10messageSectionId\x12+\n\x06status\x18\x07\x20\
+    ection.proto\"\xdf\x01\n\x0cMessageGroup\x12+\n\x06status\x18\x05\x20\
     \x01(\x0e2\x13.MessageGroupStatusR\x06status\x12!\n\x0crefresh_time\x18\
-    \r\x20\x01(\x03R\x0brefreshTime\x12\x0e\n\x02id\x18\x0e\x20\x01(\rR\x02i\
-    d\x12A\n\x14message_section_list\x18\x0f\x20\x03(\x0b2\x0f.MessageSectio\
-    nR\x12messageSectionListb\x06proto3\
+    \x06\x20\x01(\x03R\x0brefreshTime\x12,\n\x12message_section_id\x18\x08\
+    \x20\x01(\rR\x10messageSectionId\x12\x0e\n\x02id\x18\t\x20\x01(\rR\x02id\
+    \x12A\n\x14message_section_list\x18\x0c\x20\x03(\x0b2\x0f.MessageSection\
+    R\x12messageSectionListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

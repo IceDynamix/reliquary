@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GLMGJFEEJHD {
     // message fields
-    // @@protoc_insertion_point(field:GLMGJFEEJHD.AFDNFCBCFBF)
-    pub AFDNFCBCFBF: u32,
-    // @@protoc_insertion_point(field:GLMGJFEEJHD.config_id)
-    pub config_id: u32,
+    // @@protoc_insertion_point(field:GLMGJFEEJHD.ratio)
+    pub ratio: u32,
     // @@protoc_insertion_point(field:GLMGJFEEJHD.BAJHKGJPFED)
     pub BAJHKGJPFED: u32,
+    // @@protoc_insertion_point(field:GLMGJFEEJHD.config_id)
+    pub config_id: u32,
     // message oneof groups
     pub JMPNIHHAMPH: ::std::option::Option<glmgjfeejhd::JMPNIHHAMPH>,
     // special fields
@@ -52,56 +52,7 @@ impl GLMGJFEEJHD {
         ::std::default::Default::default()
     }
 
-    // .JGKNADEDNHB LOCHFJEECKL = 3;
-
-    pub fn LOCHFJEECKL(&self) -> &super::JGKNADEDNHB::JGKNADEDNHB {
-        match self.JMPNIHHAMPH {
-            ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref v)) => v,
-            _ => <super::JGKNADEDNHB::JGKNADEDNHB as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_LOCHFJEECKL(&mut self) {
-        self.JMPNIHHAMPH = ::std::option::Option::None;
-    }
-
-    pub fn has_LOCHFJEECKL(&self) -> bool {
-        match self.JMPNIHHAMPH {
-            ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_LOCHFJEECKL(&mut self, v: super::JGKNADEDNHB::JGKNADEDNHB) {
-        self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_LOCHFJEECKL(&mut self) -> &mut super::JGKNADEDNHB::JGKNADEDNHB {
-        if let ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(_)) = self.JMPNIHHAMPH {
-        } else {
-            self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(super::JGKNADEDNHB::JGKNADEDNHB::new()));
-        }
-        match self.JMPNIHHAMPH {
-            ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_LOCHFJEECKL(&mut self) -> super::JGKNADEDNHB::JGKNADEDNHB {
-        if self.has_LOCHFJEECKL() {
-            match self.JMPNIHHAMPH.take() {
-                ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::JGKNADEDNHB::JGKNADEDNHB::new()
-        }
-    }
-
-    // .LOEBAOEFMDC COKLIDDAEOH = 5;
+    // .LOEBAOEFMDC COKLIDDAEOH = 2;
 
     pub fn COKLIDDAEOH(&self) -> &super::LOEBAOEFMDC::LOEBAOEFMDC {
         match self.JMPNIHHAMPH {
@@ -150,7 +101,7 @@ impl GLMGJFEEJHD {
         }
     }
 
-    // .KDPGIMOOLON AGLMEDOBMAL = 8;
+    // .KDPGIMOOLON AGLMEDOBMAL = 12;
 
     pub fn AGLMEDOBMAL(&self) -> &super::KDPGIMOOLON::KDPGIMOOLON {
         match self.JMPNIHHAMPH {
@@ -199,31 +150,58 @@ impl GLMGJFEEJHD {
         }
     }
 
+    // .JGKNADEDNHB LOCHFJEECKL = 15;
+
+    pub fn LOCHFJEECKL(&self) -> &super::JGKNADEDNHB::JGKNADEDNHB {
+        match self.JMPNIHHAMPH {
+            ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref v)) => v,
+            _ => <super::JGKNADEDNHB::JGKNADEDNHB as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_LOCHFJEECKL(&mut self) {
+        self.JMPNIHHAMPH = ::std::option::Option::None;
+    }
+
+    pub fn has_LOCHFJEECKL(&self) -> bool {
+        match self.JMPNIHHAMPH {
+            ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_LOCHFJEECKL(&mut self, v: super::JGKNADEDNHB::JGKNADEDNHB) {
+        self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_LOCHFJEECKL(&mut self) -> &mut super::JGKNADEDNHB::JGKNADEDNHB {
+        if let ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(_)) = self.JMPNIHHAMPH {
+        } else {
+            self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(super::JGKNADEDNHB::JGKNADEDNHB::new()));
+        }
+        match self.JMPNIHHAMPH {
+            ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_LOCHFJEECKL(&mut self) -> super::JGKNADEDNHB::JGKNADEDNHB {
+        if self.has_LOCHFJEECKL() {
+            match self.JMPNIHHAMPH.take() {
+                ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::JGKNADEDNHB::JGKNADEDNHB::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AFDNFCBCFBF",
-            |m: &GLMGJFEEJHD| { &m.AFDNFCBCFBF },
-            |m: &mut GLMGJFEEJHD| { &mut m.AFDNFCBCFBF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "config_id",
-            |m: &GLMGJFEEJHD| { &m.config_id },
-            |m: &mut GLMGJFEEJHD| { &mut m.config_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BAJHKGJPFED",
-            |m: &GLMGJFEEJHD| { &m.BAJHKGJPFED },
-            |m: &mut GLMGJFEEJHD| { &mut m.BAJHKGJPFED },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::JGKNADEDNHB::JGKNADEDNHB>(
-            "LOCHFJEECKL",
-            GLMGJFEEJHD::has_LOCHFJEECKL,
-            GLMGJFEEJHD::LOCHFJEECKL,
-            GLMGJFEEJHD::mut_LOCHFJEECKL,
-            GLMGJFEEJHD::set_LOCHFJEECKL,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LOEBAOEFMDC::LOEBAOEFMDC>(
             "COKLIDDAEOH",
             GLMGJFEEJHD::has_COKLIDDAEOH,
@@ -237,6 +215,28 @@ impl GLMGJFEEJHD {
             GLMGJFEEJHD::AGLMEDOBMAL,
             GLMGJFEEJHD::mut_AGLMEDOBMAL,
             GLMGJFEEJHD::set_AGLMEDOBMAL,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::JGKNADEDNHB::JGKNADEDNHB>(
+            "LOCHFJEECKL",
+            GLMGJFEEJHD::has_LOCHFJEECKL,
+            GLMGJFEEJHD::LOCHFJEECKL,
+            GLMGJFEEJHD::mut_LOCHFJEECKL,
+            GLMGJFEEJHD::set_LOCHFJEECKL,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ratio",
+            |m: &GLMGJFEEJHD| { &m.ratio },
+            |m: &mut GLMGJFEEJHD| { &mut m.ratio },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BAJHKGJPFED",
+            |m: &GLMGJFEEJHD| { &m.BAJHKGJPFED },
+            |m: &mut GLMGJFEEJHD| { &mut m.BAJHKGJPFED },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "config_id",
+            |m: &GLMGJFEEJHD| { &m.config_id },
+            |m: &mut GLMGJFEEJHD| { &mut m.config_id },
         ));
         oneofs.push(glmgjfeejhd::JMPNIHHAMPH::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GLMGJFEEJHD>(
@@ -257,23 +257,23 @@ impl ::protobuf::Message for GLMGJFEEJHD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.AFDNFCBCFBF = is.read_uint32()?;
-                },
-                104 => {
-                    self.config_id = is.read_uint32()?;
-                },
-                120 => {
-                    self.BAJHKGJPFED = is.read_uint32()?;
-                },
-                26 => {
-                    self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(is.read_message()?));
-                },
-                42 => {
+                18 => {
                     self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::COKLIDDAEOH(is.read_message()?));
                 },
-                66 => {
+                98 => {
                     self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::AGLMEDOBMAL(is.read_message()?));
+                },
+                122 => {
+                    self.JMPNIHHAMPH = ::std::option::Option::Some(glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(is.read_message()?));
+                },
+                24 => {
+                    self.ratio = is.read_uint32()?;
+                },
+                48 => {
+                    self.BAJHKGJPFED = is.read_uint32()?;
+                },
+                88 => {
+                    self.config_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -287,26 +287,26 @@ impl ::protobuf::Message for GLMGJFEEJHD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.AFDNFCBCFBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.AFDNFCBCFBF);
-        }
-        if self.config_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.config_id);
+        if self.ratio != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.ratio);
         }
         if self.BAJHKGJPFED != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.BAJHKGJPFED);
+            my_size += ::protobuf::rt::uint32_size(6, self.BAJHKGJPFED);
+        }
+        if self.config_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.config_id);
         }
         if let ::std::option::Option::Some(ref v) = self.JMPNIHHAMPH {
             match v {
-                &glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &glmgjfeejhd::JMPNIHHAMPH::COKLIDDAEOH(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &glmgjfeejhd::JMPNIHHAMPH::AGLMEDOBMAL(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -318,25 +318,25 @@ impl ::protobuf::Message for GLMGJFEEJHD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.AFDNFCBCFBF != 0 {
-            os.write_uint32(1, self.AFDNFCBCFBF)?;
-        }
-        if self.config_id != 0 {
-            os.write_uint32(13, self.config_id)?;
+        if self.ratio != 0 {
+            os.write_uint32(3, self.ratio)?;
         }
         if self.BAJHKGJPFED != 0 {
-            os.write_uint32(15, self.BAJHKGJPFED)?;
+            os.write_uint32(6, self.BAJHKGJPFED)?;
+        }
+        if self.config_id != 0 {
+            os.write_uint32(11, self.config_id)?;
         }
         if let ::std::option::Option::Some(ref v) = self.JMPNIHHAMPH {
             match v {
-                &glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-                },
                 &glmgjfeejhd::JMPNIHHAMPH::COKLIDDAEOH(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
                 },
                 &glmgjfeejhd::JMPNIHHAMPH::AGLMEDOBMAL(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+                },
+                &glmgjfeejhd::JMPNIHHAMPH::LOCHFJEECKL(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
                 },
             };
         }
@@ -357,20 +357,20 @@ impl ::protobuf::Message for GLMGJFEEJHD {
     }
 
     fn clear(&mut self) {
-        self.AFDNFCBCFBF = 0;
-        self.config_id = 0;
+        self.JMPNIHHAMPH = ::std::option::Option::None;
+        self.JMPNIHHAMPH = ::std::option::Option::None;
+        self.JMPNIHHAMPH = ::std::option::Option::None;
+        self.ratio = 0;
         self.BAJHKGJPFED = 0;
-        self.JMPNIHHAMPH = ::std::option::Option::None;
-        self.JMPNIHHAMPH = ::std::option::Option::None;
-        self.JMPNIHHAMPH = ::std::option::Option::None;
+        self.config_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GLMGJFEEJHD {
         static instance: GLMGJFEEJHD = GLMGJFEEJHD {
-            AFDNFCBCFBF: 0,
-            config_id: 0,
+            ratio: 0,
             BAJHKGJPFED: 0,
+            config_id: 0,
             JMPNIHHAMPH: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -402,12 +402,12 @@ pub mod glmgjfeejhd {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:GLMGJFEEJHD.JMPNIHHAMPH)
     pub enum JMPNIHHAMPH {
-        // @@protoc_insertion_point(oneof_field:GLMGJFEEJHD.LOCHFJEECKL)
-        LOCHFJEECKL(super::super::JGKNADEDNHB::JGKNADEDNHB),
         // @@protoc_insertion_point(oneof_field:GLMGJFEEJHD.COKLIDDAEOH)
         COKLIDDAEOH(super::super::LOEBAOEFMDC::LOEBAOEFMDC),
         // @@protoc_insertion_point(oneof_field:GLMGJFEEJHD.AGLMEDOBMAL)
         AGLMEDOBMAL(super::super::KDPGIMOOLON::KDPGIMOOLON),
+        // @@protoc_insertion_point(oneof_field:GLMGJFEEJHD.LOCHFJEECKL)
+        LOCHFJEECKL(super::super::JGKNADEDNHB::JGKNADEDNHB),
     }
 
     impl ::protobuf::Oneof for JMPNIHHAMPH {
@@ -429,13 +429,13 @@ pub mod glmgjfeejhd {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GLMGJFEEJHD.proto\x1a\x11JGKNADEDNHB.proto\x1a\x11KDPGIMOOLON.prot\
-    o\x1a\x11LOEBAOEFMDC.proto\"\x93\x02\n\x0bGLMGJFEEJHD\x12\x20\n\x0bAFDNF\
-    CBCFBF\x18\x01\x20\x01(\rR\x0bAFDNFCBCFBF\x12\x1b\n\tconfig_id\x18\r\x20\
-    \x01(\rR\x08configId\x12\x20\n\x0bBAJHKGJPFED\x18\x0f\x20\x01(\rR\x0bBAJ\
-    HKGJPFED\x120\n\x0bLOCHFJEECKL\x18\x03\x20\x01(\x0b2\x0c.JGKNADEDNHBH\0R\
-    \x0bLOCHFJEECKL\x120\n\x0bCOKLIDDAEOH\x18\x05\x20\x01(\x0b2\x0c.LOEBAOEF\
-    MDCH\0R\x0bCOKLIDDAEOH\x120\n\x0bAGLMEDOBMAL\x18\x08\x20\x01(\x0b2\x0c.K\
-    DPGIMOOLONH\0R\x0bAGLMEDOBMALB\r\n\x0bJMPNIHHAMPHb\x06proto3\
+    o\x1a\x11LOEBAOEFMDC.proto\"\x87\x02\n\x0bGLMGJFEEJHD\x120\n\x0bCOKLIDDA\
+    EOH\x18\x02\x20\x01(\x0b2\x0c.LOEBAOEFMDCH\0R\x0bCOKLIDDAEOH\x120\n\x0bA\
+    GLMEDOBMAL\x18\x0c\x20\x01(\x0b2\x0c.KDPGIMOOLONH\0R\x0bAGLMEDOBMAL\x120\
+    \n\x0bLOCHFJEECKL\x18\x0f\x20\x01(\x0b2\x0c.JGKNADEDNHBH\0R\x0bLOCHFJEEC\
+    KL\x12\x14\n\x05ratio\x18\x03\x20\x01(\rR\x05ratio\x12\x20\n\x0bBAJHKGJP\
+    FED\x18\x06\x20\x01(\rR\x0bBAJHKGJPFED\x12\x1b\n\tconfig_id\x18\x0b\x20\
+    \x01(\rR\x08configIdB\r\n\x0bJMPNIHHAMPHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

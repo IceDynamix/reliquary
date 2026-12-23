@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BFMDDFLMAKD {
     // message fields
-    // @@protoc_insertion_point(field:BFMDDFLMAKD.H_37e3a39e)
-    pub H_37e3a39e: ::std::vec::Vec<super::ACFLKPFDHIM::ACFLKPFDHIM>,
-    // @@protoc_insertion_point(field:BFMDDFLMAKD.BANBECDCDHG)
-    pub BANBECDCDHG: ::std::collections::HashMap<u32, u32>,
+    // @@protoc_insertion_point(field:BFMDDFLMAKD.grid_fight_equipment_list)
+    pub grid_fight_equipment_list: ::std::vec::Vec<super::BattleGridFightEquipInfo::BattleGridFightEquipInfo>,
+    // @@protoc_insertion_point(field:BFMDDFLMAKD.additional_properties)
+    pub additional_properties: ::std::collections::HashMap<u32, u32>,
     // @@protoc_insertion_point(field:BFMDDFLMAKD.PHEHJENMMII)
     pub PHEHJENMMII: u32,
     // special fields
@@ -54,14 +54,14 @@ impl BFMDDFLMAKD {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "H_37e3a39e",
-            |m: &BFMDDFLMAKD| { &m.H_37e3a39e },
-            |m: &mut BFMDDFLMAKD| { &mut m.H_37e3a39e },
+            "grid_fight_equipment_list",
+            |m: &BFMDDFLMAKD| { &m.grid_fight_equipment_list },
+            |m: &mut BFMDDFLMAKD| { &mut m.grid_fight_equipment_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "BANBECDCDHG",
-            |m: &BFMDDFLMAKD| { &m.BANBECDCDHG },
-            |m: &mut BFMDDFLMAKD| { &mut m.BANBECDCDHG },
+            "additional_properties",
+            |m: &BFMDDFLMAKD| { &m.additional_properties },
+            |m: &mut BFMDDFLMAKD| { &mut m.additional_properties },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PHEHJENMMII",
@@ -87,7 +87,7 @@ impl ::protobuf::Message for BFMDDFLMAKD {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 10 => {
-                    self.H_37e3a39e.push(is.read_message()?);
+                    self.grid_fight_equipment_list.push(is.read_message()?);
                 },
                 18 => {
                     let len = is.read_raw_varint32()?;
@@ -102,7 +102,7 @@ impl ::protobuf::Message for BFMDDFLMAKD {
                         };
                     }
                     is.pop_limit(old_limit);
-                    self.BANBECDCDHG.insert(key, value);
+                    self.additional_properties.insert(key, value);
                 },
                 24 => {
                     self.PHEHJENMMII = is.read_uint32()?;
@@ -119,11 +119,11 @@ impl ::protobuf::Message for BFMDDFLMAKD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.H_37e3a39e {
+        for value in &self.grid_fight_equipment_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for (k, v) in &self.BANBECDCDHG {
+        for (k, v) in &self.additional_properties {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
@@ -138,10 +138,10 @@ impl ::protobuf::Message for BFMDDFLMAKD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.H_37e3a39e {
+        for v in &self.grid_fight_equipment_list {
             ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
-        for (k, v) in &self.BANBECDCDHG {
+        for (k, v) in &self.additional_properties {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
@@ -170,8 +170,8 @@ impl ::protobuf::Message for BFMDDFLMAKD {
     }
 
     fn clear(&mut self) {
-        self.H_37e3a39e.clear();
-        self.BANBECDCDHG.clear();
+        self.grid_fight_equipment_list.clear();
+        self.additional_properties.clear();
         self.PHEHJENMMII = 0;
         self.special_fields.clear();
     }
@@ -200,13 +200,14 @@ impl ::protobuf::reflect::ProtobufValue for BFMDDFLMAKD {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BFMDDFLMAKD.proto\x1a\x11ACFLKPFDHIM.proto\"\xdd\x01\n\x0bBFMDDFLM\
-    AKD\x12+\n\nH_37e3a39e\x18\x01\x20\x03(\x0b2\x0c.ACFLKPFDHIMR\tH37e3a39e\
-    \x12?\n\x0bBANBECDCDHG\x18\x02\x20\x03(\x0b2\x1d.BFMDDFLMAKD.BANBECDCDHG\
-    EntryR\x0bBANBECDCDHG\x12\x20\n\x0bPHEHJENMMII\x18\x03\x20\x01(\rR\x0bPH\
-    EHJENMMII\x1a>\n\x10BANBECDCDHGEntry\x12\x10\n\x03key\x18\x01\x20\x01(\r\
-    R\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06p\
-    roto3\
+    \n\x11BFMDDFLMAKD.proto\x1a\x1eBattleGridFightEquipInfo.proto\"\xab\x02\
+    \n\x0bBFMDDFLMAKD\x12T\n\x19grid_fight_equipment_list\x18\x01\x20\x03(\
+    \x0b2\x19.BattleGridFightEquipInfoR\x16gridFightEquipmentList\x12[\n\x15\
+    additional_properties\x18\x02\x20\x03(\x0b2&.BFMDDFLMAKD.AdditionalPrope\
+    rtiesEntryR\x14additionalProperties\x12\x20\n\x0bPHEHJENMMII\x18\x03\x20\
+    \x01(\rR\x0bPHEHJENMMII\x1aG\n\x19AdditionalPropertiesEntry\x12\x10\n\
+    \x03key\x18\x01\x20\x01(\rR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\r\
+    R\x05value:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -224,7 +225,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::ACFLKPFDHIM::file_descriptor().clone());
+            deps.push(super::BattleGridFightEquipInfo::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(BFMDDFLMAKD::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

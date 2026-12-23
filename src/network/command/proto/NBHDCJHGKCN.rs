@@ -30,10 +30,10 @@ pub struct NBHDCJHGKCN {
     // message fields
     // @@protoc_insertion_point(field:NBHDCJHGKCN.uid)
     pub uid: u32,
-    // @@protoc_insertion_point(field:NBHDCJHGKCN.IJCJBDDGGJF)
-    pub IJCJBDDGGJF: u32,
     // @@protoc_insertion_point(field:NBHDCJHGKCN.BEJCJJCLJHL)
     pub BEJCJJCLJHL: u64,
+    // @@protoc_insertion_point(field:NBHDCJHGKCN.IJCJBDDGGJF)
+    pub IJCJBDDGGJF: u32,
     // special fields
     // @@protoc_insertion_point(special_field:NBHDCJHGKCN.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl NBHDCJHGKCN {
             |m: &mut NBHDCJHGKCN| { &mut m.uid },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IJCJBDDGGJF",
-            |m: &NBHDCJHGKCN| { &m.IJCJBDDGGJF },
-            |m: &mut NBHDCJHGKCN| { &mut m.IJCJBDDGGJF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BEJCJJCLJHL",
             |m: &NBHDCJHGKCN| { &m.BEJCJJCLJHL },
             |m: &mut NBHDCJHGKCN| { &mut m.BEJCJJCLJHL },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IJCJBDDGGJF",
+            |m: &NBHDCJHGKCN| { &m.IJCJBDDGGJF },
+            |m: &mut NBHDCJHGKCN| { &mut m.IJCJBDDGGJF },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<NBHDCJHGKCN>(
             "NBHDCJHGKCN",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for NBHDCJHGKCN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                8 => {
                     self.uid = is.read_uint32()?;
                 },
-                48 => {
-                    self.IJCJBDDGGJF = is.read_uint32()?;
-                },
-                112 => {
+                56 => {
                     self.BEJCJJCLJHL = is.read_uint64()?;
+                },
+                88 => {
+                    self.IJCJBDDGGJF = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for NBHDCJHGKCN {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.uid != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.uid);
-        }
-        if self.IJCJBDDGGJF != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.IJCJBDDGGJF);
+            my_size += ::protobuf::rt::uint32_size(1, self.uid);
         }
         if self.BEJCJJCLJHL != 0 {
-            my_size += ::protobuf::rt::uint64_size(14, self.BEJCJJCLJHL);
+            my_size += ::protobuf::rt::uint64_size(7, self.BEJCJJCLJHL);
+        }
+        if self.IJCJBDDGGJF != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.IJCJBDDGGJF);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for NBHDCJHGKCN {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.uid != 0 {
-            os.write_uint32(5, self.uid)?;
-        }
-        if self.IJCJBDDGGJF != 0 {
-            os.write_uint32(6, self.IJCJBDDGGJF)?;
+            os.write_uint32(1, self.uid)?;
         }
         if self.BEJCJJCLJHL != 0 {
-            os.write_uint64(14, self.BEJCJJCLJHL)?;
+            os.write_uint64(7, self.BEJCJJCLJHL)?;
+        }
+        if self.IJCJBDDGGJF != 0 {
+            os.write_uint32(11, self.IJCJBDDGGJF)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for NBHDCJHGKCN {
 
     fn clear(&mut self) {
         self.uid = 0;
-        self.IJCJBDDGGJF = 0;
         self.BEJCJJCLJHL = 0;
+        self.IJCJBDDGGJF = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static NBHDCJHGKCN {
         static instance: NBHDCJHGKCN = NBHDCJHGKCN {
             uid: 0,
-            IJCJBDDGGJF: 0,
             BEJCJJCLJHL: 0,
+            IJCJBDDGGJF: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for NBHDCJHGKCN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11NBHDCJHGKCN.proto\"c\n\x0bNBHDCJHGKCN\x12\x10\n\x03uid\x18\x05\x20\
-    \x01(\rR\x03uid\x12\x20\n\x0bIJCJBDDGGJF\x18\x06\x20\x01(\rR\x0bIJCJBDDG\
-    GJF\x12\x20\n\x0bBEJCJJCLJHL\x18\x0e\x20\x01(\x04R\x0bBEJCJJCLJHLb\x06pr\
+    \n\x11NBHDCJHGKCN.proto\"c\n\x0bNBHDCJHGKCN\x12\x10\n\x03uid\x18\x01\x20\
+    \x01(\rR\x03uid\x12\x20\n\x0bBEJCJJCLJHL\x18\x07\x20\x01(\x04R\x0bBEJCJJ\
+    CLJHL\x12\x20\n\x0bIJCJBDDGGJF\x18\x0b\x20\x01(\rR\x0bIJCJBDDGGJFb\x06pr\
     oto3\
 ";
 

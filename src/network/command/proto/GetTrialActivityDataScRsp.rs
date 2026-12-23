@@ -30,10 +30,10 @@ pub struct GetTrialActivityDataScRsp {
     // message fields
     // @@protoc_insertion_point(field:GetTrialActivityDataScRsp.trial_activity_info_list)
     pub trial_activity_info_list: ::std::vec::Vec<super::TrialActivityInfo::TrialActivityInfo>,
-    // @@protoc_insertion_point(field:GetTrialActivityDataScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:GetTrialActivityDataScRsp.OBOPMFBGBAE)
     pub OBOPMFBGBAE: ::std::vec::Vec<super::PAALDKHKOLE::PAALDKHKOLE>,
+    // @@protoc_insertion_point(field:GetTrialActivityDataScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:GetTrialActivityDataScRsp.activity_stage_id)
     pub activity_stage_id: u32,
     // special fields
@@ -60,15 +60,15 @@ impl GetTrialActivityDataScRsp {
             |m: &GetTrialActivityDataScRsp| { &m.trial_activity_info_list },
             |m: &mut GetTrialActivityDataScRsp| { &mut m.trial_activity_info_list },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetTrialActivityDataScRsp| { &m.retcode },
-            |m: &mut GetTrialActivityDataScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "OBOPMFBGBAE",
             |m: &GetTrialActivityDataScRsp| { &m.OBOPMFBGBAE },
             |m: &mut GetTrialActivityDataScRsp| { &mut m.OBOPMFBGBAE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetTrialActivityDataScRsp| { &m.retcode },
+            |m: &mut GetTrialActivityDataScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "activity_stage_id",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for GetTrialActivityDataScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                34 => {
+                66 => {
                     self.trial_activity_info_list.push(is.read_message()?);
                 },
-                72 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                98 => {
+                74 => {
                     self.OBOPMFBGBAE.push(is.read_message()?);
                 },
-                120 => {
+                96 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                104 => {
                     self.activity_stage_id = is.read_uint32()?;
                 },
                 tag => {
@@ -121,15 +121,15 @@ impl ::protobuf::Message for GetTrialActivityDataScRsp {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
-        }
         for value in &self.OBOPMFBGBAE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+        }
         if self.activity_stage_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.activity_stage_id);
+            my_size += ::protobuf::rt::uint32_size(13, self.activity_stage_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -138,16 +138,16 @@ impl ::protobuf::Message for GetTrialActivityDataScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.trial_activity_info_list {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+        };
+        for v in &self.OBOPMFBGBAE {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         };
         if self.retcode != 0 {
-            os.write_uint32(9, self.retcode)?;
+            os.write_uint32(12, self.retcode)?;
         }
-        for v in &self.OBOPMFBGBAE {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
-        };
         if self.activity_stage_id != 0 {
-            os.write_uint32(15, self.activity_stage_id)?;
+            os.write_uint32(13, self.activity_stage_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::Message for GetTrialActivityDataScRsp {
 
     fn clear(&mut self) {
         self.trial_activity_info_list.clear();
-        self.retcode = 0;
         self.OBOPMFBGBAE.clear();
+        self.retcode = 0;
         self.activity_stage_id = 0;
         self.special_fields.clear();
     }
@@ -176,8 +176,8 @@ impl ::protobuf::Message for GetTrialActivityDataScRsp {
     fn default_instance() -> &'static GetTrialActivityDataScRsp {
         static instance: GetTrialActivityDataScRsp = GetTrialActivityDataScRsp {
             trial_activity_info_list: ::std::vec::Vec::new(),
-            retcode: 0,
             OBOPMFBGBAE: ::std::vec::Vec::new(),
+            retcode: 0,
             activity_stage_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -205,11 +205,11 @@ impl ::protobuf::reflect::ProtobufValue for GetTrialActivityDataScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1fGetTrialActivityDataScRsp.proto\x1a\x11PAALDKHKOLE.proto\x1a\x17Tr\
     ialActivityInfo.proto\"\xde\x01\n\x19GetTrialActivityDataScRsp\x12K\n\
-    \x18trial_activity_info_list\x18\x04\x20\x03(\x0b2\x12.TrialActivityInfo\
-    R\x15trialActivityInfoList\x12\x18\n\x07retcode\x18\t\x20\x01(\rR\x07ret\
-    code\x12.\n\x0bOBOPMFBGBAE\x18\x0c\x20\x03(\x0b2\x0c.PAALDKHKOLER\x0bOBO\
-    PMFBGBAE\x12*\n\x11activity_stage_id\x18\x0f\x20\x01(\rR\x0factivityStag\
-    eIdb\x06proto3\
+    \x18trial_activity_info_list\x18\x08\x20\x03(\x0b2\x12.TrialActivityInfo\
+    R\x15trialActivityInfoList\x12.\n\x0bOBOPMFBGBAE\x18\t\x20\x03(\x0b2\x0c\
+    .PAALDKHKOLER\x0bOBOPMFBGBAE\x12\x18\n\x07retcode\x18\x0c\x20\x01(\rR\
+    \x07retcode\x12*\n\x11activity_stage_id\x18\r\x20\x01(\rR\x0factivitySta\
+    geIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

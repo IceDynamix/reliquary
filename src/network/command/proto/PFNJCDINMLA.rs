@@ -30,8 +30,8 @@ pub struct PFNJCDINMLA {
     // message fields
     // @@protoc_insertion_point(field:PFNJCDINMLA.EBAAFDHEPLO)
     pub EBAAFDHEPLO: u64,
-    // @@protoc_insertion_point(field:PFNJCDINMLA.summoned_pet_id)
-    pub summoned_pet_id: u32,
+    // @@protoc_insertion_point(field:PFNJCDINMLA.pet_id)
+    pub pet_id: u32,
     // @@protoc_insertion_point(field:PFNJCDINMLA.HEOHMOFNOIH)
     pub HEOHMOFNOIH: u32,
     // @@protoc_insertion_point(field:PFNJCDINMLA.IEBIKNPNPNO)
@@ -61,9 +61,9 @@ impl PFNJCDINMLA {
             |m: &mut PFNJCDINMLA| { &mut m.EBAAFDHEPLO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "summoned_pet_id",
-            |m: &PFNJCDINMLA| { &m.summoned_pet_id },
-            |m: &mut PFNJCDINMLA| { &mut m.summoned_pet_id },
+            "pet_id",
+            |m: &PFNJCDINMLA| { &m.pet_id },
+            |m: &mut PFNJCDINMLA| { &mut m.pet_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HEOHMOFNOIH",
@@ -97,7 +97,7 @@ impl ::protobuf::Message for PFNJCDINMLA {
                     self.EBAAFDHEPLO = is.read_uint64()?;
                 },
                 16 => {
-                    self.summoned_pet_id = is.read_uint32()?;
+                    self.pet_id = is.read_uint32()?;
                 },
                 24 => {
                     self.HEOHMOFNOIH = is.read_uint32()?;
@@ -120,8 +120,8 @@ impl ::protobuf::Message for PFNJCDINMLA {
         if self.EBAAFDHEPLO != 0 {
             my_size += ::protobuf::rt::uint64_size(1, self.EBAAFDHEPLO);
         }
-        if self.summoned_pet_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.summoned_pet_id);
+        if self.pet_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.pet_id);
         }
         if self.HEOHMOFNOIH != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.HEOHMOFNOIH);
@@ -138,8 +138,8 @@ impl ::protobuf::Message for PFNJCDINMLA {
         if self.EBAAFDHEPLO != 0 {
             os.write_uint64(1, self.EBAAFDHEPLO)?;
         }
-        if self.summoned_pet_id != 0 {
-            os.write_uint32(2, self.summoned_pet_id)?;
+        if self.pet_id != 0 {
+            os.write_uint32(2, self.pet_id)?;
         }
         if self.HEOHMOFNOIH != 0 {
             os.write_uint32(3, self.HEOHMOFNOIH)?;
@@ -165,7 +165,7 @@ impl ::protobuf::Message for PFNJCDINMLA {
 
     fn clear(&mut self) {
         self.EBAAFDHEPLO = 0;
-        self.summoned_pet_id = 0;
+        self.pet_id = 0;
         self.HEOHMOFNOIH = 0;
         self.IEBIKNPNPNO = false;
         self.special_fields.clear();
@@ -174,7 +174,7 @@ impl ::protobuf::Message for PFNJCDINMLA {
     fn default_instance() -> &'static PFNJCDINMLA {
         static instance: PFNJCDINMLA = PFNJCDINMLA {
             EBAAFDHEPLO: 0,
-            summoned_pet_id: 0,
+            pet_id: 0,
             HEOHMOFNOIH: 0,
             IEBIKNPNPNO: false,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for PFNJCDINMLA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PFNJCDINMLA.proto\"\x9b\x01\n\x0bPFNJCDINMLA\x12\x20\n\x0bEBAAFDHE\
-    PLO\x18\x01\x20\x01(\x04R\x0bEBAAFDHEPLO\x12&\n\x0fsummoned_pet_id\x18\
-    \x02\x20\x01(\rR\rsummonedPetId\x12\x20\n\x0bHEOHMOFNOIH\x18\x03\x20\x01\
-    (\rR\x0bHEOHMOFNOIH\x12\x20\n\x0bIEBIKNPNPNO\x18\x04\x20\x01(\x08R\x0bIE\
-    BIKNPNPNOb\x06proto3\
+    \n\x11PFNJCDINMLA.proto\"\x8a\x01\n\x0bPFNJCDINMLA\x12\x20\n\x0bEBAAFDHE\
+    PLO\x18\x01\x20\x01(\x04R\x0bEBAAFDHEPLO\x12\x15\n\x06pet_id\x18\x02\x20\
+    \x01(\rR\x05petId\x12\x20\n\x0bHEOHMOFNOIH\x18\x03\x20\x01(\rR\x0bHEOHMO\
+    FNOIH\x12\x20\n\x0bIEBIKNPNPNO\x18\x04\x20\x01(\x08R\x0bIEBIKNPNPNOb\x06\
+    proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

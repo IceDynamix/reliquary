@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TelevisionActivityBattleEndScNotify {
     // message fields
-    // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.BFNNIFEPAEC)
-    pub BFNNIFEPAEC: u32,
-    // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.DJEIMGGHMGM)
-    pub DJEIMGGHMGM: u32,
     // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.turn_left)
     pub turn_left: u32,
-    // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.AAJFIPMBMHC)
-    pub AAJFIPMBMHC: u32,
     // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.GBHAIBBFPHJ)
     pub GBHAIBBFPHJ: ::protobuf::MessageField<super::PAAIMLDHJCI::PAAIMLDHJCI>,
+    // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.total_score)
+    pub total_score: u32,
+    // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.round_score)
+    pub round_score: u32,
+    // @@protoc_insertion_point(field:TelevisionActivityBattleEndScNotify.AAJFIPMBMHC)
+    pub AAJFIPMBMHC: u32,
     // special fields
     // @@protoc_insertion_point(special_field:TelevisionActivityBattleEndScNotify.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,29 +58,29 @@ impl TelevisionActivityBattleEndScNotify {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BFNNIFEPAEC",
-            |m: &TelevisionActivityBattleEndScNotify| { &m.BFNNIFEPAEC },
-            |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.BFNNIFEPAEC },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DJEIMGGHMGM",
-            |m: &TelevisionActivityBattleEndScNotify| { &m.DJEIMGGHMGM },
-            |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.DJEIMGGHMGM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "turn_left",
             |m: &TelevisionActivityBattleEndScNotify| { &m.turn_left },
             |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.turn_left },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AAJFIPMBMHC",
-            |m: &TelevisionActivityBattleEndScNotify| { &m.AAJFIPMBMHC },
-            |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.AAJFIPMBMHC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PAAIMLDHJCI::PAAIMLDHJCI>(
             "GBHAIBBFPHJ",
             |m: &TelevisionActivityBattleEndScNotify| { &m.GBHAIBBFPHJ },
             |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.GBHAIBBFPHJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "total_score",
+            |m: &TelevisionActivityBattleEndScNotify| { &m.total_score },
+            |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.total_score },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "round_score",
+            |m: &TelevisionActivityBattleEndScNotify| { &m.round_score },
+            |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.round_score },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "AAJFIPMBMHC",
+            |m: &TelevisionActivityBattleEndScNotify| { &m.AAJFIPMBMHC },
+            |m: &mut TelevisionActivityBattleEndScNotify| { &mut m.AAJFIPMBMHC },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TelevisionActivityBattleEndScNotify>(
             "TelevisionActivityBattleEndScNotify",
@@ -100,20 +100,20 @@ impl ::protobuf::Message for TelevisionActivityBattleEndScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.BFNNIFEPAEC = is.read_uint32()?;
-                },
                 40 => {
-                    self.DJEIMGGHMGM = is.read_uint32()?;
-                },
-                48 => {
                     self.turn_left = is.read_uint32()?;
+                },
+                74 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GBHAIBBFPHJ)?;
+                },
+                80 => {
+                    self.total_score = is.read_uint32()?;
+                },
+                88 => {
+                    self.round_score = is.read_uint32()?;
                 },
                 104 => {
                     self.AAJFIPMBMHC = is.read_uint32()?;
-                },
-                114 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GBHAIBBFPHJ)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,21 +127,21 @@ impl ::protobuf::Message for TelevisionActivityBattleEndScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BFNNIFEPAEC != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.BFNNIFEPAEC);
-        }
-        if self.DJEIMGGHMGM != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.DJEIMGGHMGM);
-        }
         if self.turn_left != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.turn_left);
-        }
-        if self.AAJFIPMBMHC != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.AAJFIPMBMHC);
+            my_size += ::protobuf::rt::uint32_size(5, self.turn_left);
         }
         if let Some(v) = self.GBHAIBBFPHJ.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.total_score != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.total_score);
+        }
+        if self.round_score != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.round_score);
+        }
+        if self.AAJFIPMBMHC != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.AAJFIPMBMHC);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,20 +149,20 @@ impl ::protobuf::Message for TelevisionActivityBattleEndScNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BFNNIFEPAEC != 0 {
-            os.write_uint32(4, self.BFNNIFEPAEC)?;
-        }
-        if self.DJEIMGGHMGM != 0 {
-            os.write_uint32(5, self.DJEIMGGHMGM)?;
-        }
         if self.turn_left != 0 {
-            os.write_uint32(6, self.turn_left)?;
+            os.write_uint32(5, self.turn_left)?;
+        }
+        if let Some(v) = self.GBHAIBBFPHJ.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+        }
+        if self.total_score != 0 {
+            os.write_uint32(10, self.total_score)?;
+        }
+        if self.round_score != 0 {
+            os.write_uint32(11, self.round_score)?;
         }
         if self.AAJFIPMBMHC != 0 {
             os.write_uint32(13, self.AAJFIPMBMHC)?;
-        }
-        if let Some(v) = self.GBHAIBBFPHJ.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,21 +181,21 @@ impl ::protobuf::Message for TelevisionActivityBattleEndScNotify {
     }
 
     fn clear(&mut self) {
-        self.BFNNIFEPAEC = 0;
-        self.DJEIMGGHMGM = 0;
         self.turn_left = 0;
-        self.AAJFIPMBMHC = 0;
         self.GBHAIBBFPHJ.clear();
+        self.total_score = 0;
+        self.round_score = 0;
+        self.AAJFIPMBMHC = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TelevisionActivityBattleEndScNotify {
         static instance: TelevisionActivityBattleEndScNotify = TelevisionActivityBattleEndScNotify {
-            BFNNIFEPAEC: 0,
-            DJEIMGGHMGM: 0,
             turn_left: 0,
-            AAJFIPMBMHC: 0,
             GBHAIBBFPHJ: ::protobuf::MessageField::none(),
+            total_score: 0,
+            round_score: 0,
+            AAJFIPMBMHC: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -221,12 +221,11 @@ impl ::protobuf::reflect::ProtobufValue for TelevisionActivityBattleEndScNotify 
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n)TelevisionActivityBattleEndScNotify.proto\x1a\x11PAAIMLDHJCI.proto\"\
-    \xd8\x01\n#TelevisionActivityBattleEndScNotify\x12\x20\n\x0bBFNNIFEPAEC\
-    \x18\x04\x20\x01(\rR\x0bBFNNIFEPAEC\x12\x20\n\x0bDJEIMGGHMGM\x18\x05\x20\
-    \x01(\rR\x0bDJEIMGGHMGM\x12\x1b\n\tturn_left\x18\x06\x20\x01(\rR\x08turn\
-    Left\x12\x20\n\x0bAAJFIPMBMHC\x18\r\x20\x01(\rR\x0bAAJFIPMBMHC\x12.\n\
-    \x0bGBHAIBBFPHJ\x18\x0e\x20\x01(\x0b2\x0c.PAAIMLDHJCIR\x0bGBHAIBBFPHJb\
-    \x06proto3\
+    \xd6\x01\n#TelevisionActivityBattleEndScNotify\x12\x1b\n\tturn_left\x18\
+    \x05\x20\x01(\rR\x08turnLeft\x12.\n\x0bGBHAIBBFPHJ\x18\t\x20\x01(\x0b2\
+    \x0c.PAAIMLDHJCIR\x0bGBHAIBBFPHJ\x12\x1f\n\x0btotal_score\x18\n\x20\x01(\
+    \rR\ntotalScore\x12\x1f\n\x0bround_score\x18\x0b\x20\x01(\rR\nroundScore\
+    \x12\x20\n\x0bAAJFIPMBMHC\x18\r\x20\x01(\rR\x0bAAJFIPMBMHCb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

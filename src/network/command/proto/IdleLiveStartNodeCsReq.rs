@@ -30,8 +30,8 @@ pub struct IdleLiveStartNodeCsReq {
     // message fields
     // @@protoc_insertion_point(field:IdleLiveStartNodeCsReq.KJJJPMAPFOH)
     pub KJJJPMAPFOH: u32,
-    // @@protoc_insertion_point(field:IdleLiveStartNodeCsReq.CGDNMDDIHKA)
-    pub CGDNMDDIHKA: u32,
+    // @@protoc_insertion_point(field:IdleLiveStartNodeCsReq.chapter_index)
+    pub chapter_index: u32,
     // special fields
     // @@protoc_insertion_point(special_field:IdleLiveStartNodeCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl IdleLiveStartNodeCsReq {
             |m: &mut IdleLiveStartNodeCsReq| { &mut m.KJJJPMAPFOH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CGDNMDDIHKA",
-            |m: &IdleLiveStartNodeCsReq| { &m.CGDNMDDIHKA },
-            |m: &mut IdleLiveStartNodeCsReq| { &mut m.CGDNMDDIHKA },
+            "chapter_index",
+            |m: &IdleLiveStartNodeCsReq| { &m.chapter_index },
+            |m: &mut IdleLiveStartNodeCsReq| { &mut m.chapter_index },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<IdleLiveStartNodeCsReq>(
             "IdleLiveStartNodeCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for IdleLiveStartNodeCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                104 => {
                     self.KJJJPMAPFOH = is.read_uint32()?;
                 },
-                40 => {
-                    self.CGDNMDDIHKA = is.read_uint32()?;
+                112 => {
+                    self.chapter_index = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -98,10 +98,10 @@ impl ::protobuf::Message for IdleLiveStartNodeCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.KJJJPMAPFOH != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.KJJJPMAPFOH);
+            my_size += ::protobuf::rt::uint32_size(13, self.KJJJPMAPFOH);
         }
-        if self.CGDNMDDIHKA != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.CGDNMDDIHKA);
+        if self.chapter_index != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.chapter_index);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for IdleLiveStartNodeCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.KJJJPMAPFOH != 0 {
-            os.write_uint32(3, self.KJJJPMAPFOH)?;
+            os.write_uint32(13, self.KJJJPMAPFOH)?;
         }
-        if self.CGDNMDDIHKA != 0 {
-            os.write_uint32(5, self.CGDNMDDIHKA)?;
+        if self.chapter_index != 0 {
+            os.write_uint32(14, self.chapter_index)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for IdleLiveStartNodeCsReq {
 
     fn clear(&mut self) {
         self.KJJJPMAPFOH = 0;
-        self.CGDNMDDIHKA = 0;
+        self.chapter_index = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static IdleLiveStartNodeCsReq {
         static instance: IdleLiveStartNodeCsReq = IdleLiveStartNodeCsReq {
             KJJJPMAPFOH: 0,
-            CGDNMDDIHKA: 0,
+            chapter_index: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for IdleLiveStartNodeCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1cIdleLiveStartNodeCsReq.proto\"\\\n\x16IdleLiveStartNodeCsReq\x12\
-    \x20\n\x0bKJJJPMAPFOH\x18\x03\x20\x01(\rR\x0bKJJJPMAPFOH\x12\x20\n\x0bCG\
-    DNMDDIHKA\x18\x05\x20\x01(\rR\x0bCGDNMDDIHKAb\x06proto3\
+    \n\x1cIdleLiveStartNodeCsReq.proto\"_\n\x16IdleLiveStartNodeCsReq\x12\
+    \x20\n\x0bKJJJPMAPFOH\x18\r\x20\x01(\rR\x0bKJJJPMAPFOH\x12#\n\rchapter_i\
+    ndex\x18\x0e\x20\x01(\rR\x0cchapterIndexb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

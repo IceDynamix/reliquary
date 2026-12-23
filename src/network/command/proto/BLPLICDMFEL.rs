@@ -82,7 +82,7 @@ impl ::protobuf::Message for BLPLICDMFEL {
                 34 => {
                     self.PEPOGGNCGLD.push(is.read_message()?);
                 },
-                104 => {
+                80 => {
                     self.floor_id = is.read_uint32()?;
                 },
                 tag => {
@@ -102,7 +102,7 @@ impl ::protobuf::Message for BLPLICDMFEL {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.floor_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.floor_id);
+            my_size += ::protobuf::rt::uint32_size(10, self.floor_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -114,7 +114,7 @@ impl ::protobuf::Message for BLPLICDMFEL {
             ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         };
         if self.floor_id != 0 {
-            os.write_uint32(13, self.floor_id)?;
+            os.write_uint32(10, self.floor_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -168,7 +168,7 @@ impl ::protobuf::reflect::ProtobufValue for BLPLICDMFEL {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BLPLICDMFEL.proto\x1a\x11MJEIKNGOCJO.proto\"X\n\x0bBLPLICDMFEL\x12\
     .\n\x0bPEPOGGNCGLD\x18\x04\x20\x03(\x0b2\x0c.MJEIKNGOCJOR\x0bPEPOGGNCGLD\
-    \x12\x19\n\x08floor_id\x18\r\x20\x01(\rR\x07floorIdb\x06proto3\
+    \x12\x19\n\x08floor_id\x18\n\x20\x01(\rR\x07floorIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

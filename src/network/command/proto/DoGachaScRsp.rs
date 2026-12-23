@@ -28,24 +28,24 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DoGachaScRsp {
     // message fields
-    // @@protoc_insertion_point(field:DoGachaScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:DoGachaScRsp.gacha_item_list)
-    pub gacha_item_list: ::std::vec::Vec<super::GachaItem::GachaItem>,
-    // @@protoc_insertion_point(field:DoGachaScRsp.GPNLDDLBOLM)
-    pub GPNLDDLBOLM: u32,
-    // @@protoc_insertion_point(field:DoGachaScRsp.NHBBHEMPJJM)
-    pub NHBBHEMPJJM: u32,
-    // @@protoc_insertion_point(field:DoGachaScRsp.gacha_num)
-    pub gacha_num: u32,
     // @@protoc_insertion_point(field:DoGachaScRsp.next_gacha_random)
     pub next_gacha_random: u32,
-    // @@protoc_insertion_point(field:DoGachaScRsp.ceiling_num)
-    pub ceiling_num: u32,
+    // @@protoc_insertion_point(field:DoGachaScRsp.GPNLDDLBOLM)
+    pub GPNLDDLBOLM: u32,
+    // @@protoc_insertion_point(field:DoGachaScRsp.gacha_item_list)
+    pub gacha_item_list: ::std::vec::Vec<super::GachaItem::GachaItem>,
+    // @@protoc_insertion_point(field:DoGachaScRsp.NHBBHEMPJJM)
+    pub NHBBHEMPJJM: u32,
     // @@protoc_insertion_point(field:DoGachaScRsp.GLLJFPENLHD)
     pub GLLJFPENLHD: u32,
     // @@protoc_insertion_point(field:DoGachaScRsp.gacha_id)
     pub gacha_id: u32,
+    // @@protoc_insertion_point(field:DoGachaScRsp.NCBEDGBOJLC)
+    pub NCBEDGBOJLC: u32,
+    // @@protoc_insertion_point(field:DoGachaScRsp.gacha_num)
+    pub gacha_num: u32,
+    // @@protoc_insertion_point(field:DoGachaScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:DoGachaScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -66,9 +66,14 @@ impl DoGachaScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(9);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &DoGachaScRsp| { &m.retcode },
-            |m: &mut DoGachaScRsp| { &mut m.retcode },
+            "next_gacha_random",
+            |m: &DoGachaScRsp| { &m.next_gacha_random },
+            |m: &mut DoGachaScRsp| { &mut m.next_gacha_random },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GPNLDDLBOLM",
+            |m: &DoGachaScRsp| { &m.GPNLDDLBOLM },
+            |m: &mut DoGachaScRsp| { &mut m.GPNLDDLBOLM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "gacha_item_list",
@@ -76,29 +81,9 @@ impl DoGachaScRsp {
             |m: &mut DoGachaScRsp| { &mut m.gacha_item_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GPNLDDLBOLM",
-            |m: &DoGachaScRsp| { &m.GPNLDDLBOLM },
-            |m: &mut DoGachaScRsp| { &mut m.GPNLDDLBOLM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NHBBHEMPJJM",
             |m: &DoGachaScRsp| { &m.NHBBHEMPJJM },
             |m: &mut DoGachaScRsp| { &mut m.NHBBHEMPJJM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "gacha_num",
-            |m: &DoGachaScRsp| { &m.gacha_num },
-            |m: &mut DoGachaScRsp| { &mut m.gacha_num },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "next_gacha_random",
-            |m: &DoGachaScRsp| { &m.next_gacha_random },
-            |m: &mut DoGachaScRsp| { &mut m.next_gacha_random },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ceiling_num",
-            |m: &DoGachaScRsp| { &m.ceiling_num },
-            |m: &mut DoGachaScRsp| { &mut m.ceiling_num },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GLLJFPENLHD",
@@ -109,6 +94,21 @@ impl DoGachaScRsp {
             "gacha_id",
             |m: &DoGachaScRsp| { &m.gacha_id },
             |m: &mut DoGachaScRsp| { &mut m.gacha_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "NCBEDGBOJLC",
+            |m: &DoGachaScRsp| { &m.NCBEDGBOJLC },
+            |m: &mut DoGachaScRsp| { &mut m.NCBEDGBOJLC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "gacha_num",
+            |m: &DoGachaScRsp| { &m.gacha_num },
+            |m: &mut DoGachaScRsp| { &mut m.gacha_num },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &DoGachaScRsp| { &m.retcode },
+            |m: &mut DoGachaScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DoGachaScRsp>(
             "DoGachaScRsp",
@@ -128,32 +128,32 @@ impl ::protobuf::Message for DoGachaScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                18 => {
-                    self.gacha_item_list.push(is.read_message()?);
+                16 => {
+                    self.next_gacha_random = is.read_uint32()?;
                 },
                 24 => {
                     self.GPNLDDLBOLM = is.read_uint32()?;
                 },
-                40 => {
+                34 => {
+                    self.gacha_item_list.push(is.read_message()?);
+                },
+                56 => {
                     self.NHBBHEMPJJM = is.read_uint32()?;
                 },
-                48 => {
-                    self.gacha_num = is.read_uint32()?;
-                },
-                72 => {
-                    self.next_gacha_random = is.read_uint32()?;
-                },
-                80 => {
-                    self.ceiling_num = is.read_uint32()?;
-                },
-                96 => {
+                64 => {
                     self.GLLJFPENLHD = is.read_uint32()?;
                 },
-                104 => {
+                72 => {
                     self.gacha_id = is.read_uint32()?;
+                },
+                96 => {
+                    self.NCBEDGBOJLC = is.read_uint32()?;
+                },
+                104 => {
+                    self.gacha_num = is.read_uint32()?;
+                },
+                112 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -167,33 +167,33 @@ impl ::protobuf::Message for DoGachaScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
+        if self.next_gacha_random != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.next_gacha_random);
+        }
+        if self.GPNLDDLBOLM != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.GPNLDDLBOLM);
         }
         for value in &self.gacha_item_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.GPNLDDLBOLM != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.GPNLDDLBOLM);
-        }
         if self.NHBBHEMPJJM != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.NHBBHEMPJJM);
-        }
-        if self.gacha_num != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.gacha_num);
-        }
-        if self.next_gacha_random != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.next_gacha_random);
-        }
-        if self.ceiling_num != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.ceiling_num);
+            my_size += ::protobuf::rt::uint32_size(7, self.NHBBHEMPJJM);
         }
         if self.GLLJFPENLHD != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.GLLJFPENLHD);
+            my_size += ::protobuf::rt::uint32_size(8, self.GLLJFPENLHD);
         }
         if self.gacha_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.gacha_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.gacha_id);
+        }
+        if self.NCBEDGBOJLC != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.NCBEDGBOJLC);
+        }
+        if self.gacha_num != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.gacha_num);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -201,32 +201,32 @@ impl ::protobuf::Message for DoGachaScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(1, self.retcode)?;
+        if self.next_gacha_random != 0 {
+            os.write_uint32(2, self.next_gacha_random)?;
         }
-        for v in &self.gacha_item_list {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        };
         if self.GPNLDDLBOLM != 0 {
             os.write_uint32(3, self.GPNLDDLBOLM)?;
         }
+        for v in &self.gacha_item_list {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        };
         if self.NHBBHEMPJJM != 0 {
-            os.write_uint32(5, self.NHBBHEMPJJM)?;
-        }
-        if self.gacha_num != 0 {
-            os.write_uint32(6, self.gacha_num)?;
-        }
-        if self.next_gacha_random != 0 {
-            os.write_uint32(9, self.next_gacha_random)?;
-        }
-        if self.ceiling_num != 0 {
-            os.write_uint32(10, self.ceiling_num)?;
+            os.write_uint32(7, self.NHBBHEMPJJM)?;
         }
         if self.GLLJFPENLHD != 0 {
-            os.write_uint32(12, self.GLLJFPENLHD)?;
+            os.write_uint32(8, self.GLLJFPENLHD)?;
         }
         if self.gacha_id != 0 {
-            os.write_uint32(13, self.gacha_id)?;
+            os.write_uint32(9, self.gacha_id)?;
+        }
+        if self.NCBEDGBOJLC != 0 {
+            os.write_uint32(12, self.NCBEDGBOJLC)?;
+        }
+        if self.gacha_num != 0 {
+            os.write_uint32(13, self.gacha_num)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(14, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -245,29 +245,29 @@ impl ::protobuf::Message for DoGachaScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
-        self.gacha_item_list.clear();
-        self.GPNLDDLBOLM = 0;
-        self.NHBBHEMPJJM = 0;
-        self.gacha_num = 0;
         self.next_gacha_random = 0;
-        self.ceiling_num = 0;
+        self.GPNLDDLBOLM = 0;
+        self.gacha_item_list.clear();
+        self.NHBBHEMPJJM = 0;
         self.GLLJFPENLHD = 0;
         self.gacha_id = 0;
+        self.NCBEDGBOJLC = 0;
+        self.gacha_num = 0;
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DoGachaScRsp {
         static instance: DoGachaScRsp = DoGachaScRsp {
-            retcode: 0,
-            gacha_item_list: ::std::vec::Vec::new(),
-            GPNLDDLBOLM: 0,
-            NHBBHEMPJJM: 0,
-            gacha_num: 0,
             next_gacha_random: 0,
-            ceiling_num: 0,
+            GPNLDDLBOLM: 0,
+            gacha_item_list: ::std::vec::Vec::new(),
+            NHBBHEMPJJM: 0,
             GLLJFPENLHD: 0,
             gacha_id: 0,
+            NCBEDGBOJLC: 0,
+            gacha_num: 0,
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -292,15 +292,15 @@ impl ::protobuf::reflect::ProtobufValue for DoGachaScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x12DoGachaScRsp.proto\x1a\x0fGachaItem.proto\"\xc7\x02\n\x0cDoGachaSc\
-    Rsp\x12\x18\n\x07retcode\x18\x01\x20\x01(\rR\x07retcode\x122\n\x0fgacha_\
-    item_list\x18\x02\x20\x03(\x0b2\n.GachaItemR\rgachaItemList\x12\x20\n\
-    \x0bGPNLDDLBOLM\x18\x03\x20\x01(\rR\x0bGPNLDDLBOLM\x12\x20\n\x0bNHBBHEMP\
-    JJM\x18\x05\x20\x01(\rR\x0bNHBBHEMPJJM\x12\x1b\n\tgacha_num\x18\x06\x20\
-    \x01(\rR\x08gachaNum\x12*\n\x11next_gacha_random\x18\t\x20\x01(\rR\x0fne\
-    xtGachaRandom\x12\x1f\n\x0bceiling_num\x18\n\x20\x01(\rR\nceilingNum\x12\
-    \x20\n\x0bGLLJFPENLHD\x18\x0c\x20\x01(\rR\x0bGLLJFPENLHD\x12\x19\n\x08ga\
-    cha_id\x18\r\x20\x01(\rR\x07gachaIdb\x06proto3\
+    \n\x12DoGachaScRsp.proto\x1a\x0fGachaItem.proto\"\xc8\x02\n\x0cDoGachaSc\
+    Rsp\x12*\n\x11next_gacha_random\x18\x02\x20\x01(\rR\x0fnextGachaRandom\
+    \x12\x20\n\x0bGPNLDDLBOLM\x18\x03\x20\x01(\rR\x0bGPNLDDLBOLM\x122\n\x0fg\
+    acha_item_list\x18\x04\x20\x03(\x0b2\n.GachaItemR\rgachaItemList\x12\x20\
+    \n\x0bNHBBHEMPJJM\x18\x07\x20\x01(\rR\x0bNHBBHEMPJJM\x12\x20\n\x0bGLLJFP\
+    ENLHD\x18\x08\x20\x01(\rR\x0bGLLJFPENLHD\x12\x19\n\x08gacha_id\x18\t\x20\
+    \x01(\rR\x07gachaId\x12\x20\n\x0bNCBEDGBOJLC\x18\x0c\x20\x01(\rR\x0bNCBE\
+    DGBOJLC\x12\x1b\n\tgacha_num\x18\r\x20\x01(\rR\x08gachaNum\x12\x18\n\x07\
+    retcode\x18\x0e\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

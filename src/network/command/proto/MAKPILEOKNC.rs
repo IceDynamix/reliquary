@@ -32,10 +32,12 @@ pub struct MAKPILEOKNC {
     pub NBDNMNBPCHB: u32,
     // @@protoc_insertion_point(field:MAKPILEOKNC.INHOMJEKBCO)
     pub INHOMJEKBCO: u32,
-    // @@protoc_insertion_point(field:MAKPILEOKNC.ILIMKMBPEHH)
-    pub ILIMKMBPEHH: bool,
     // @@protoc_insertion_point(field:MAKPILEOKNC.DCICMKFAOBC)
     pub DCICMKFAOBC: u32,
+    // @@protoc_insertion_point(field:MAKPILEOKNC.DKDFBABKLCM)
+    pub DKDFBABKLCM: bool,
+    // @@protoc_insertion_point(field:MAKPILEOKNC.ILIMKMBPEHH)
+    pub ILIMKMBPEHH: bool,
     // special fields
     // @@protoc_insertion_point(special_field:MAKPILEOKNC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,7 +55,7 @@ impl MAKPILEOKNC {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(4);
+        let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NBDNMNBPCHB",
@@ -66,14 +68,19 @@ impl MAKPILEOKNC {
             |m: &mut MAKPILEOKNC| { &mut m.INHOMJEKBCO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ILIMKMBPEHH",
-            |m: &MAKPILEOKNC| { &m.ILIMKMBPEHH },
-            |m: &mut MAKPILEOKNC| { &mut m.ILIMKMBPEHH },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DCICMKFAOBC",
             |m: &MAKPILEOKNC| { &m.DCICMKFAOBC },
             |m: &mut MAKPILEOKNC| { &mut m.DCICMKFAOBC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DKDFBABKLCM",
+            |m: &MAKPILEOKNC| { &m.DKDFBABKLCM },
+            |m: &mut MAKPILEOKNC| { &mut m.DKDFBABKLCM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ILIMKMBPEHH",
+            |m: &MAKPILEOKNC| { &m.ILIMKMBPEHH },
+            |m: &mut MAKPILEOKNC| { &mut m.ILIMKMBPEHH },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MAKPILEOKNC>(
             "MAKPILEOKNC",
@@ -96,14 +103,17 @@ impl ::protobuf::Message for MAKPILEOKNC {
                 40 => {
                     self.NBDNMNBPCHB = is.read_uint32()?;
                 },
-                96 => {
+                48 => {
                     self.INHOMJEKBCO = is.read_uint32()?;
                 },
-                104 => {
-                    self.ILIMKMBPEHH = is.read_bool()?;
+                56 => {
+                    self.DCICMKFAOBC = is.read_uint32()?;
+                },
+                88 => {
+                    self.DKDFBABKLCM = is.read_bool()?;
                 },
                 112 => {
-                    self.DCICMKFAOBC = is.read_uint32()?;
+                    self.ILIMKMBPEHH = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -121,13 +131,16 @@ impl ::protobuf::Message for MAKPILEOKNC {
             my_size += ::protobuf::rt::uint32_size(5, self.NBDNMNBPCHB);
         }
         if self.INHOMJEKBCO != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.INHOMJEKBCO);
+            my_size += ::protobuf::rt::uint32_size(6, self.INHOMJEKBCO);
+        }
+        if self.DCICMKFAOBC != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.DCICMKFAOBC);
+        }
+        if self.DKDFBABKLCM != false {
+            my_size += 1 + 1;
         }
         if self.ILIMKMBPEHH != false {
             my_size += 1 + 1;
-        }
-        if self.DCICMKFAOBC != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.DCICMKFAOBC);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -139,13 +152,16 @@ impl ::protobuf::Message for MAKPILEOKNC {
             os.write_uint32(5, self.NBDNMNBPCHB)?;
         }
         if self.INHOMJEKBCO != 0 {
-            os.write_uint32(12, self.INHOMJEKBCO)?;
-        }
-        if self.ILIMKMBPEHH != false {
-            os.write_bool(13, self.ILIMKMBPEHH)?;
+            os.write_uint32(6, self.INHOMJEKBCO)?;
         }
         if self.DCICMKFAOBC != 0 {
-            os.write_uint32(14, self.DCICMKFAOBC)?;
+            os.write_uint32(7, self.DCICMKFAOBC)?;
+        }
+        if self.DKDFBABKLCM != false {
+            os.write_bool(11, self.DKDFBABKLCM)?;
+        }
+        if self.ILIMKMBPEHH != false {
+            os.write_bool(14, self.ILIMKMBPEHH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +182,9 @@ impl ::protobuf::Message for MAKPILEOKNC {
     fn clear(&mut self) {
         self.NBDNMNBPCHB = 0;
         self.INHOMJEKBCO = 0;
-        self.ILIMKMBPEHH = false;
         self.DCICMKFAOBC = 0;
+        self.DKDFBABKLCM = false;
+        self.ILIMKMBPEHH = false;
         self.special_fields.clear();
     }
 
@@ -175,8 +192,9 @@ impl ::protobuf::Message for MAKPILEOKNC {
         static instance: MAKPILEOKNC = MAKPILEOKNC {
             NBDNMNBPCHB: 0,
             INHOMJEKBCO: 0,
-            ILIMKMBPEHH: false,
             DCICMKFAOBC: 0,
+            DKDFBABKLCM: false,
+            ILIMKMBPEHH: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +219,12 @@ impl ::protobuf::reflect::ProtobufValue for MAKPILEOKNC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11MAKPILEOKNC.proto\"\x95\x01\n\x0bMAKPILEOKNC\x12\x20\n\x0bNBDNMNBP\
-    CHB\x18\x05\x20\x01(\rR\x0bNBDNMNBPCHB\x12\x20\n\x0bINHOMJEKBCO\x18\x0c\
-    \x20\x01(\rR\x0bINHOMJEKBCO\x12\x20\n\x0bILIMKMBPEHH\x18\r\x20\x01(\x08R\
-    \x0bILIMKMBPEHH\x12\x20\n\x0bDCICMKFAOBC\x18\x0e\x20\x01(\rR\x0bDCICMKFA\
-    OBCb\x06proto3\
+    \n\x11MAKPILEOKNC.proto\"\xb7\x01\n\x0bMAKPILEOKNC\x12\x20\n\x0bNBDNMNBP\
+    CHB\x18\x05\x20\x01(\rR\x0bNBDNMNBPCHB\x12\x20\n\x0bINHOMJEKBCO\x18\x06\
+    \x20\x01(\rR\x0bINHOMJEKBCO\x12\x20\n\x0bDCICMKFAOBC\x18\x07\x20\x01(\rR\
+    \x0bDCICMKFAOBC\x12\x20\n\x0bDKDFBABKLCM\x18\x0b\x20\x01(\x08R\x0bDKDFBA\
+    BKLCM\x12\x20\n\x0bILIMKMBPEHH\x18\x0e\x20\x01(\x08R\x0bILIMKMBPEHHb\x06\
+    proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

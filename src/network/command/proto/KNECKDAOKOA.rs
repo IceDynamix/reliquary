@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct KNECKDAOKOA {
     // message fields
-    // @@protoc_insertion_point(field:KNECKDAOKOA.item_value)
-    pub item_value: ::protobuf::MessageField<super::NCFKHDIKCNI::NCFKHDIKCNI>,
-    // @@protoc_insertion_point(field:KNECKDAOKOA.item_list)
-    pub item_list: ::std::vec::Vec<super::FMKMEFMOJGJ::FMKMEFMOJGJ>,
     // @@protoc_insertion_point(field:KNECKDAOKOA.GJPLOMMEBGM)
     pub GJPLOMMEBGM: ::protobuf::MessageField<super::NCFKHDIKCNI::NCFKHDIKCNI>,
+    // @@protoc_insertion_point(field:KNECKDAOKOA.item_list)
+    pub item_list: ::std::vec::Vec<super::FMKMEFMOJGJ::FMKMEFMOJGJ>,
+    // @@protoc_insertion_point(field:KNECKDAOKOA.item_value)
+    pub item_value: ::protobuf::MessageField<super::NCFKHDIKCNI::NCFKHDIKCNI>,
     // special fields
     // @@protoc_insertion_point(special_field:KNECKDAOKOA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl KNECKDAOKOA {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NCFKHDIKCNI::NCFKHDIKCNI>(
-            "item_value",
-            |m: &KNECKDAOKOA| { &m.item_value },
-            |m: &mut KNECKDAOKOA| { &mut m.item_value },
+            "GJPLOMMEBGM",
+            |m: &KNECKDAOKOA| { &m.GJPLOMMEBGM },
+            |m: &mut KNECKDAOKOA| { &mut m.GJPLOMMEBGM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "item_list",
@@ -64,9 +64,9 @@ impl KNECKDAOKOA {
             |m: &mut KNECKDAOKOA| { &mut m.item_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NCFKHDIKCNI::NCFKHDIKCNI>(
-            "GJPLOMMEBGM",
-            |m: &KNECKDAOKOA| { &m.GJPLOMMEBGM },
-            |m: &mut KNECKDAOKOA| { &mut m.GJPLOMMEBGM },
+            "item_value",
+            |m: &KNECKDAOKOA| { &m.item_value },
+            |m: &mut KNECKDAOKOA| { &mut m.item_value },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<KNECKDAOKOA>(
             "KNECKDAOKOA",
@@ -87,13 +87,13 @@ impl ::protobuf::Message for KNECKDAOKOA {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 26 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.item_value)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GJPLOMMEBGM)?;
                 },
-                98 => {
+                74 => {
                     self.item_list.push(is.read_message()?);
                 },
-                114 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GJPLOMMEBGM)?;
+                106 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.item_value)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,7 +107,7 @@ impl ::protobuf::Message for KNECKDAOKOA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.item_value.as_ref() {
+        if let Some(v) = self.GJPLOMMEBGM.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -115,7 +115,7 @@ impl ::protobuf::Message for KNECKDAOKOA {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.GJPLOMMEBGM.as_ref() {
+        if let Some(v) = self.item_value.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -125,14 +125,14 @@ impl ::protobuf::Message for KNECKDAOKOA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.item_value.as_ref() {
+        if let Some(v) = self.GJPLOMMEBGM.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
         for v in &self.item_list {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         };
-        if let Some(v) = self.GJPLOMMEBGM.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+        if let Some(v) = self.item_value.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -151,17 +151,17 @@ impl ::protobuf::Message for KNECKDAOKOA {
     }
 
     fn clear(&mut self) {
-        self.item_value.clear();
-        self.item_list.clear();
         self.GJPLOMMEBGM.clear();
+        self.item_list.clear();
+        self.item_value.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static KNECKDAOKOA {
         static instance: KNECKDAOKOA = KNECKDAOKOA {
-            item_value: ::protobuf::MessageField::none(),
-            item_list: ::std::vec::Vec::new(),
             GJPLOMMEBGM: ::protobuf::MessageField::none(),
+            item_list: ::std::vec::Vec::new(),
+            item_value: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -187,10 +187,10 @@ impl ::protobuf::reflect::ProtobufValue for KNECKDAOKOA {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KNECKDAOKOA.proto\x1a\x11FMKMEFMOJGJ.proto\x1a\x11NCFKHDIKCNI.prot\
-    o\"\x95\x01\n\x0bKNECKDAOKOA\x12+\n\nitem_value\x18\x03\x20\x01(\x0b2\
-    \x0c.NCFKHDIKCNIR\titemValue\x12)\n\titem_list\x18\x0c\x20\x03(\x0b2\x0c\
-    .FMKMEFMOJGJR\x08itemList\x12.\n\x0bGJPLOMMEBGM\x18\x0e\x20\x01(\x0b2\
-    \x0c.NCFKHDIKCNIR\x0bGJPLOMMEBGMb\x06proto3\
+    o\"\x95\x01\n\x0bKNECKDAOKOA\x12.\n\x0bGJPLOMMEBGM\x18\x03\x20\x01(\x0b2\
+    \x0c.NCFKHDIKCNIR\x0bGJPLOMMEBGM\x12)\n\titem_list\x18\t\x20\x03(\x0b2\
+    \x0c.FMKMEFMOJGJR\x08itemList\x12+\n\nitem_value\x18\r\x20\x01(\x0b2\x0c\
+    .NCFKHDIKCNIR\titemValueb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

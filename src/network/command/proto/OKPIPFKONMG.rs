@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OKPIPFKONMG {
     // message fields
-    // @@protoc_insertion_point(field:OKPIPFKONMG.status)
-    pub status: ::protobuf::EnumOrUnknown<super::PONHNPLLKAB::PONHNPLLKAB>,
     // @@protoc_insertion_point(field:OKPIPFKONMG.LDHIJAHNEGK)
     pub LDHIJAHNEGK: ::std::vec::Vec<super::GKFGIMIBBHF::GKFGIMIBBHF>,
     // @@protoc_insertion_point(field:OKPIPFKONMG.CKHCLKOALKE)
     pub CKHCLKOALKE: u32,
+    // @@protoc_insertion_point(field:OKPIPFKONMG.status)
+    pub status: ::protobuf::EnumOrUnknown<super::RogueTalentStatus::RogueTalentStatus>,
     // special fields
     // @@protoc_insertion_point(special_field:OKPIPFKONMG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,11 +53,6 @@ impl OKPIPFKONMG {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "status",
-            |m: &OKPIPFKONMG| { &m.status },
-            |m: &mut OKPIPFKONMG| { &mut m.status },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "LDHIJAHNEGK",
             |m: &OKPIPFKONMG| { &m.LDHIJAHNEGK },
@@ -67,6 +62,11 @@ impl OKPIPFKONMG {
             "CKHCLKOALKE",
             |m: &OKPIPFKONMG| { &m.CKHCLKOALKE },
             |m: &mut OKPIPFKONMG| { &mut m.CKHCLKOALKE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "status",
+            |m: &OKPIPFKONMG| { &m.status },
+            |m: &mut OKPIPFKONMG| { &mut m.status },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<OKPIPFKONMG>(
             "OKPIPFKONMG",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for OKPIPFKONMG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.status = is.read_enum_or_unknown()?;
-                },
-                66 => {
+                18 => {
                     self.LDHIJAHNEGK.push(is.read_message()?);
                 },
-                80 => {
+                32 => {
                     self.CKHCLKOALKE = is.read_uint32()?;
+                },
+                112 => {
+                    self.status = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,15 +107,15 @@ impl ::protobuf::Message for OKPIPFKONMG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.status != ::protobuf::EnumOrUnknown::new(super::PONHNPLLKAB::PONHNPLLKAB::PONHNPLLKAB_GAJGBBFELEL) {
-            my_size += ::protobuf::rt::int32_size(2, self.status.value());
-        }
         for value in &self.LDHIJAHNEGK {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.CKHCLKOALKE != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.CKHCLKOALKE);
+            my_size += ::protobuf::rt::uint32_size(4, self.CKHCLKOALKE);
+        }
+        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTalentStatus::RogueTalentStatus::RogueTalentStatus_Lock) {
+            my_size += ::protobuf::rt::int32_size(14, self.status.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,14 +123,14 @@ impl ::protobuf::Message for OKPIPFKONMG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.status != ::protobuf::EnumOrUnknown::new(super::PONHNPLLKAB::PONHNPLLKAB::PONHNPLLKAB_GAJGBBFELEL) {
-            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.status))?;
-        }
         for v in &self.LDHIJAHNEGK {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
         if self.CKHCLKOALKE != 0 {
-            os.write_uint32(10, self.CKHCLKOALKE)?;
+            os.write_uint32(4, self.CKHCLKOALKE)?;
+        }
+        if self.status != ::protobuf::EnumOrUnknown::new(super::RogueTalentStatus::RogueTalentStatus::RogueTalentStatus_Lock) {
+            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,17 +149,17 @@ impl ::protobuf::Message for OKPIPFKONMG {
     }
 
     fn clear(&mut self) {
-        self.status = ::protobuf::EnumOrUnknown::new(super::PONHNPLLKAB::PONHNPLLKAB::PONHNPLLKAB_GAJGBBFELEL);
         self.LDHIJAHNEGK.clear();
         self.CKHCLKOALKE = 0;
+        self.status = ::protobuf::EnumOrUnknown::new(super::RogueTalentStatus::RogueTalentStatus::RogueTalentStatus_Lock);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static OKPIPFKONMG {
         static instance: OKPIPFKONMG = OKPIPFKONMG {
-            status: ::protobuf::EnumOrUnknown::from_i32(0),
             LDHIJAHNEGK: ::std::vec::Vec::new(),
             CKHCLKOALKE: 0,
+            status: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,11 +184,11 @@ impl ::protobuf::reflect::ProtobufValue for OKPIPFKONMG {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OKPIPFKONMG.proto\x1a\x11GKFGIMIBBHF.proto\x1a\x11PONHNPLLKAB.prot\
-    o\"\x85\x01\n\x0bOKPIPFKONMG\x12$\n\x06status\x18\x02\x20\x01(\x0e2\x0c.\
-    PONHNPLLKABR\x06status\x12.\n\x0bLDHIJAHNEGK\x18\x08\x20\x03(\x0b2\x0c.G\
-    KFGIMIBBHFR\x0bLDHIJAHNEGK\x12\x20\n\x0bCKHCLKOALKE\x18\n\x20\x01(\rR\
-    \x0bCKHCLKOALKEb\x06proto3\
+    \n\x11OKPIPFKONMG.proto\x1a\x11GKFGIMIBBHF.proto\x1a\x17RogueTalentStatu\
+    s.proto\"\x8b\x01\n\x0bOKPIPFKONMG\x12.\n\x0bLDHIJAHNEGK\x18\x02\x20\x03\
+    (\x0b2\x0c.GKFGIMIBBHFR\x0bLDHIJAHNEGK\x12\x20\n\x0bCKHCLKOALKE\x18\x04\
+    \x20\x01(\rR\x0bCKHCLKOALKE\x12*\n\x06status\x18\x0e\x20\x01(\x0e2\x12.R\
+    ogueTalentStatusR\x06statusb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -207,7 +207,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(2);
             deps.push(super::GKFGIMIBBHF::file_descriptor().clone());
-            deps.push(super::PONHNPLLKAB::file_descriptor().clone());
+            deps.push(super::RogueTalentStatus::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(OKPIPFKONMG::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

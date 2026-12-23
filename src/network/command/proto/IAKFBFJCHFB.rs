@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct IAKFBFJCHFB {
     // message fields
-    // @@protoc_insertion_point(field:IAKFBFJCHFB.EAFFACCBAAA)
-    pub EAFFACCBAAA: u32,
     // @@protoc_insertion_point(field:IAKFBFJCHFB.card_id)
     pub card_id: u32,
+    // @@protoc_insertion_point(field:IAKFBFJCHFB.EAFFACCBAAA)
+    pub EAFFACCBAAA: u32,
     // @@protoc_insertion_point(field:IAKFBFJCHFB.unique_id)
     pub unique_id: u32,
     // special fields
@@ -54,14 +54,14 @@ impl IAKFBFJCHFB {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EAFFACCBAAA",
-            |m: &IAKFBFJCHFB| { &m.EAFFACCBAAA },
-            |m: &mut IAKFBFJCHFB| { &mut m.EAFFACCBAAA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "card_id",
             |m: &IAKFBFJCHFB| { &m.card_id },
             |m: &mut IAKFBFJCHFB| { &mut m.card_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EAFFACCBAAA",
+            |m: &IAKFBFJCHFB| { &m.EAFFACCBAAA },
+            |m: &mut IAKFBFJCHFB| { &mut m.EAFFACCBAAA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "unique_id",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for IAKFBFJCHFB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.EAFFACCBAAA = is.read_uint32()?;
-                },
-                104 => {
+                8 => {
                     self.card_id = is.read_uint32()?;
                 },
-                120 => {
+                88 => {
+                    self.EAFFACCBAAA = is.read_uint32()?;
+                },
+                112 => {
                     self.unique_id = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for IAKFBFJCHFB {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.EAFFACCBAAA != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.EAFFACCBAAA);
-        }
         if self.card_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.card_id);
+            my_size += ::protobuf::rt::uint32_size(1, self.card_id);
+        }
+        if self.EAFFACCBAAA != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.EAFFACCBAAA);
         }
         if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.unique_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.unique_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for IAKFBFJCHFB {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.EAFFACCBAAA != 0 {
-            os.write_uint32(3, self.EAFFACCBAAA)?;
-        }
         if self.card_id != 0 {
-            os.write_uint32(13, self.card_id)?;
+            os.write_uint32(1, self.card_id)?;
+        }
+        if self.EAFFACCBAAA != 0 {
+            os.write_uint32(11, self.EAFFACCBAAA)?;
         }
         if self.unique_id != 0 {
-            os.write_uint32(15, self.unique_id)?;
+            os.write_uint32(14, self.unique_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for IAKFBFJCHFB {
     }
 
     fn clear(&mut self) {
-        self.EAFFACCBAAA = 0;
         self.card_id = 0;
+        self.EAFFACCBAAA = 0;
         self.unique_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static IAKFBFJCHFB {
         static instance: IAKFBFJCHFB = IAKFBFJCHFB {
-            EAFFACCBAAA: 0,
             card_id: 0,
+            EAFFACCBAAA: 0,
             unique_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for IAKFBFJCHFB {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11IAKFBFJCHFB.proto\"e\n\x0bIAKFBFJCHFB\x12\x20\n\x0bEAFFACCBAAA\x18\
-    \x03\x20\x01(\rR\x0bEAFFACCBAAA\x12\x17\n\x07card_id\x18\r\x20\x01(\rR\
-    \x06cardId\x12\x1b\n\tunique_id\x18\x0f\x20\x01(\rR\x08uniqueIdb\x06prot\
+    \n\x11IAKFBFJCHFB.proto\"e\n\x0bIAKFBFJCHFB\x12\x17\n\x07card_id\x18\x01\
+    \x20\x01(\rR\x06cardId\x12\x20\n\x0bEAFFACCBAAA\x18\x0b\x20\x01(\rR\x0bE\
+    AFFACCBAAA\x12\x1b\n\tunique_id\x18\x0e\x20\x01(\rR\x08uniqueIdb\x06prot\
     o3\
 ";
 

@@ -79,10 +79,10 @@ impl ::protobuf::Message for NIJPHAAONFB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                48 => {
                     self.IHHNLLAJAGB = is.read_uint32()?;
                 },
-                72 => {
+                120 => {
                     self.role_id = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for NIJPHAAONFB {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.IHHNLLAJAGB != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.IHHNLLAJAGB);
+            my_size += ::protobuf::rt::uint32_size(6, self.IHHNLLAJAGB);
         }
         if self.role_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.role_id);
+            my_size += ::protobuf::rt::uint32_size(15, self.role_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for NIJPHAAONFB {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.IHHNLLAJAGB != 0 {
-            os.write_uint32(1, self.IHHNLLAJAGB)?;
+            os.write_uint32(6, self.IHHNLLAJAGB)?;
         }
         if self.role_id != 0 {
-            os.write_uint32(9, self.role_id)?;
+            os.write_uint32(15, self.role_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for NIJPHAAONFB {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NIJPHAAONFB.proto\"H\n\x0bNIJPHAAONFB\x12\x20\n\x0bIHHNLLAJAGB\x18\
-    \x01\x20\x01(\rR\x0bIHHNLLAJAGB\x12\x17\n\x07role_id\x18\t\x20\x01(\rR\
+    \x06\x20\x01(\rR\x0bIHHNLLAJAGB\x12\x17\n\x07role_id\x18\x0f\x20\x01(\rR\
     \x06roleIdb\x06proto3\
 ";
 

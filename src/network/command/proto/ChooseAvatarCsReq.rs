@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChooseAvatarCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChooseAvatarCsReq.avatar_id)
-    pub avatar_id: u32,
+    // @@protoc_insertion_point(field:ChooseAvatarCsReq.KOEOEHIMOEI)
+    pub KOEOEHIMOEI: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ChooseAvatarCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl ChooseAvatarCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "avatar_id",
-            |m: &ChooseAvatarCsReq| { &m.avatar_id },
-            |m: &mut ChooseAvatarCsReq| { &mut m.avatar_id },
+            "KOEOEHIMOEI",
+            |m: &ChooseAvatarCsReq| { &m.KOEOEHIMOEI },
+            |m: &mut ChooseAvatarCsReq| { &mut m.KOEOEHIMOEI },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChooseAvatarCsReq>(
             "ChooseAvatarCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for ChooseAvatarCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
-                    self.avatar_id = is.read_uint32()?;
+                72 => {
+                    self.KOEOEHIMOEI = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for ChooseAvatarCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.avatar_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.avatar_id);
+        if self.KOEOEHIMOEI != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.KOEOEHIMOEI);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for ChooseAvatarCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.avatar_id != 0 {
-            os.write_uint32(10, self.avatar_id)?;
+        if self.KOEOEHIMOEI != 0 {
+            os.write_uint32(9, self.KOEOEHIMOEI)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for ChooseAvatarCsReq {
     }
 
     fn clear(&mut self) {
-        self.avatar_id = 0;
+        self.KOEOEHIMOEI = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChooseAvatarCsReq {
         static instance: ChooseAvatarCsReq = ChooseAvatarCsReq {
-            avatar_id: 0,
+            KOEOEHIMOEI: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for ChooseAvatarCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x17ChooseAvatarCsReq.proto\"0\n\x11ChooseAvatarCsReq\x12\x1b\n\tavata\
-    r_id\x18\n\x20\x01(\rR\x08avatarIdb\x06proto3\
+    \n\x17ChooseAvatarCsReq.proto\"5\n\x11ChooseAvatarCsReq\x12\x20\n\x0bKOE\
+    OEHIMOEI\x18\t\x20\x01(\rR\x0bKOEOEHIMOEIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

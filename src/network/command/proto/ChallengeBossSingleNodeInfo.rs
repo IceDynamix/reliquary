@@ -93,16 +93,16 @@ impl ::protobuf::Message for ChallengeBossSingleNodeInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                64 => {
                     self.max_score = is.read_uint32()?;
                 },
-                40 => {
+                88 => {
                     self.MBHCJPONJOM = is.read_bool()?;
                 },
-                56 => {
+                104 => {
                     self.is_win = is.read_bool()?;
                 },
-                80 => {
+                112 => {
                     self.buff_id = is.read_uint32()?;
                 },
                 tag => {
@@ -118,7 +118,7 @@ impl ::protobuf::Message for ChallengeBossSingleNodeInfo {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.max_score != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.max_score);
+            my_size += ::protobuf::rt::uint32_size(8, self.max_score);
         }
         if self.MBHCJPONJOM != false {
             my_size += 1 + 1;
@@ -127,7 +127,7 @@ impl ::protobuf::Message for ChallengeBossSingleNodeInfo {
             my_size += 1 + 1;
         }
         if self.buff_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.buff_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.buff_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,16 +136,16 @@ impl ::protobuf::Message for ChallengeBossSingleNodeInfo {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.max_score != 0 {
-            os.write_uint32(4, self.max_score)?;
+            os.write_uint32(8, self.max_score)?;
         }
         if self.MBHCJPONJOM != false {
-            os.write_bool(5, self.MBHCJPONJOM)?;
+            os.write_bool(11, self.MBHCJPONJOM)?;
         }
         if self.is_win != false {
-            os.write_bool(7, self.is_win)?;
+            os.write_bool(13, self.is_win)?;
         }
         if self.buff_id != 0 {
-            os.write_uint32(10, self.buff_id)?;
+            os.write_uint32(14, self.buff_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -202,9 +202,9 @@ impl ::protobuf::reflect::ProtobufValue for ChallengeBossSingleNodeInfo {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!ChallengeBossSingleNodeInfo.proto\"\x8c\x01\n\x1bChallengeBossSingleN\
-    odeInfo\x12\x1b\n\tmax_score\x18\x04\x20\x01(\rR\x08maxScore\x12\x20\n\
-    \x0bMBHCJPONJOM\x18\x05\x20\x01(\x08R\x0bMBHCJPONJOM\x12\x15\n\x06is_win\
-    \x18\x07\x20\x01(\x08R\x05isWin\x12\x17\n\x07buff_id\x18\n\x20\x01(\rR\
+    odeInfo\x12\x1b\n\tmax_score\x18\x08\x20\x01(\rR\x08maxScore\x12\x20\n\
+    \x0bMBHCJPONJOM\x18\x0b\x20\x01(\x08R\x0bMBHCJPONJOM\x12\x15\n\x06is_win\
+    \x18\r\x20\x01(\x08R\x05isWin\x12\x17\n\x07buff_id\x18\x0e\x20\x01(\rR\
     \x06buffIdb\x06proto3\
 ";
 

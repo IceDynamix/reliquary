@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChessRogueEnterScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ChessRogueEnterScRsp.CIKPBGDIABO)
-    pub CIKPBGDIABO: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
-    // @@protoc_insertion_point(field:ChessRogueEnterScRsp.id)
-    pub id: u32,
     // @@protoc_insertion_point(field:ChessRogueEnterScRsp.retcode)
     pub retcode: u32,
     // @@protoc_insertion_point(field:ChessRogueEnterScRsp.stage_info)
     pub stage_info: ::protobuf::MessageField<super::MANINNKMFHG::MANINNKMFHG>,
+    // @@protoc_insertion_point(field:ChessRogueEnterScRsp.id)
+    pub id: u32,
+    // @@protoc_insertion_point(field:ChessRogueEnterScRsp.info)
+    pub info: ::protobuf::MessageField<super::DJEKEGMEHLK::DJEKEGMEHLK>,
     // special fields
     // @@protoc_insertion_point(special_field:ChessRogueEnterScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,16 +55,6 @@ impl ChessRogueEnterScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
-            "CIKPBGDIABO",
-            |m: &ChessRogueEnterScRsp| { &m.CIKPBGDIABO },
-            |m: &mut ChessRogueEnterScRsp| { &mut m.CIKPBGDIABO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "id",
-            |m: &ChessRogueEnterScRsp| { &m.id },
-            |m: &mut ChessRogueEnterScRsp| { &mut m.id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &ChessRogueEnterScRsp| { &m.retcode },
@@ -74,6 +64,16 @@ impl ChessRogueEnterScRsp {
             "stage_info",
             |m: &ChessRogueEnterScRsp| { &m.stage_info },
             |m: &mut ChessRogueEnterScRsp| { &mut m.stage_info },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "id",
+            |m: &ChessRogueEnterScRsp| { &m.id },
+            |m: &mut ChessRogueEnterScRsp| { &mut m.id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DJEKEGMEHLK::DJEKEGMEHLK>(
+            "info",
+            |m: &ChessRogueEnterScRsp| { &m.info },
+            |m: &mut ChessRogueEnterScRsp| { &mut m.info },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChessRogueEnterScRsp>(
             "ChessRogueEnterScRsp",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for ChessRogueEnterScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CIKPBGDIABO)?;
-                },
-                72 => {
-                    self.id = is.read_uint32()?;
-                },
-                104 => {
+                16 => {
                     self.retcode = is.read_uint32()?;
                 },
-                114 => {
+                34 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.stage_info)?;
+                },
+                48 => {
+                    self.id = is.read_uint32()?;
+                },
+                66 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.info)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,17 +117,17 @@ impl ::protobuf::Message for ChessRogueEnterScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+        }
+        if let Some(v) = self.stage_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.id);
+            my_size += ::protobuf::rt::uint32_size(6, self.id);
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.retcode);
-        }
-        if let Some(v) = self.stage_info.as_ref() {
+        if let Some(v) = self.info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -137,17 +137,17 @@ impl ::protobuf::Message for ChessRogueEnterScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.CIKPBGDIABO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        }
-        if self.id != 0 {
-            os.write_uint32(9, self.id)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(13, self.retcode)?;
+            os.write_uint32(2, self.retcode)?;
         }
         if let Some(v) = self.stage_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        }
+        if self.id != 0 {
+            os.write_uint32(6, self.id)?;
+        }
+        if let Some(v) = self.info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,19 +166,19 @@ impl ::protobuf::Message for ChessRogueEnterScRsp {
     }
 
     fn clear(&mut self) {
-        self.CIKPBGDIABO.clear();
-        self.id = 0;
         self.retcode = 0;
         self.stage_info.clear();
+        self.id = 0;
+        self.info.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChessRogueEnterScRsp {
         static instance: ChessRogueEnterScRsp = ChessRogueEnterScRsp {
-            CIKPBGDIABO: ::protobuf::MessageField::none(),
-            id: 0,
             retcode: 0,
             stage_info: ::protobuf::MessageField::none(),
+            id: 0,
+            info: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -204,11 +204,10 @@ impl ::protobuf::reflect::ProtobufValue for ChessRogueEnterScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aChessRogueEnterScRsp.proto\x1a\x11DJEKEGMEHLK.proto\x1a\x11MANINNK\
-    MFHG.proto\"\x9d\x01\n\x14ChessRogueEnterScRsp\x12.\n\x0bCIKPBGDIABO\x18\
-    \x05\x20\x01(\x0b2\x0c.DJEKEGMEHLKR\x0bCIKPBGDIABO\x12\x0e\n\x02id\x18\t\
-    \x20\x01(\rR\x02id\x12\x18\n\x07retcode\x18\r\x20\x01(\rR\x07retcode\x12\
-    +\n\nstage_info\x18\x0e\x20\x01(\x0b2\x0c.MANINNKMFHGR\tstageInfob\x06pr\
-    oto3\
+    MFHG.proto\"\x8f\x01\n\x14ChessRogueEnterScRsp\x12\x18\n\x07retcode\x18\
+    \x02\x20\x01(\rR\x07retcode\x12+\n\nstage_info\x18\x04\x20\x01(\x0b2\x0c\
+    .MANINNKMFHGR\tstageInfo\x12\x0e\n\x02id\x18\x06\x20\x01(\rR\x02id\x12\
+    \x20\n\x04info\x18\x08\x20\x01(\x0b2\x0c.DJEKEGMEHLKR\x04infob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
