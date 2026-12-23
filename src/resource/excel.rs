@@ -82,12 +82,6 @@ pub struct AvatarConfig {
     pub AvatarCutinBgImgPath: String,
     pub AvatarCutinFrontImgPath: String,
     pub AvatarCutinIntroText: Option<TextMapEntry>,
-    pub AvatarDropOffset: Vec<f32>,
-    pub AvatarTrialOffset: Vec<f32>,
-    pub PlayerCardOffset: Vec<f32>,
-    pub AssistOffset: Vec<f32>,
-    pub AssistBgOffset: Vec<f32>,
-    pub AvatarSelfShowOffset: Vec<f32>,
 }
 
 #[derive(Resource, Deserialize, Serialize, Debug)]
