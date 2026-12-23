@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct KDGHLGHJDMC {
     // message fields
-    // @@protoc_insertion_point(field:KDGHLGHJDMC.pos_index)
-    pub pos_index: u32,
+    // @@protoc_insertion_point(field:KDGHLGHJDMC.pos)
+    pub pos: u32,
     // special fields
     // @@protoc_insertion_point(special_field:KDGHLGHJDMC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl KDGHLGHJDMC {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "pos_index",
-            |m: &KDGHLGHJDMC| { &m.pos_index },
-            |m: &mut KDGHLGHJDMC| { &mut m.pos_index },
+            "pos",
+            |m: &KDGHLGHJDMC| { &m.pos },
+            |m: &mut KDGHLGHJDMC| { &mut m.pos },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<KDGHLGHJDMC>(
             "KDGHLGHJDMC",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for KDGHLGHJDMC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.pos_index = is.read_uint32()?;
+                88 => {
+                    self.pos = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for KDGHLGHJDMC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.pos_index != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.pos_index);
+        if self.pos != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.pos);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for KDGHLGHJDMC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.pos_index != 0 {
-            os.write_uint32(1, self.pos_index)?;
+        if self.pos != 0 {
+            os.write_uint32(11, self.pos)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for KDGHLGHJDMC {
     }
 
     fn clear(&mut self) {
-        self.pos_index = 0;
+        self.pos = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static KDGHLGHJDMC {
         static instance: KDGHLGHJDMC = KDGHLGHJDMC {
-            pos_index: 0,
+            pos: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for KDGHLGHJDMC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11KDGHLGHJDMC.proto\"*\n\x0bKDGHLGHJDMC\x12\x1b\n\tpos_index\x18\x01\
-    \x20\x01(\rR\x08posIndexb\x06proto3\
+    \n\x11KDGHLGHJDMC.proto\"\x1f\n\x0bKDGHLGHJDMC\x12\x10\n\x03pos\x18\x0b\
+    \x20\x01(\rR\x03posb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

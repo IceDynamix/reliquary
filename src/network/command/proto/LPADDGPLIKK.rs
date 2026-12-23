@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LPADDGPLIKK {
     // message fields
-    // @@protoc_insertion_point(field:LPADDGPLIKK.LONFKFCFDND)
-    pub LONFKFCFDND: ::std::vec::Vec<super::BDJLHJDPEEK::BDJLHJDPEEK>,
-    // @@protoc_insertion_point(field:LPADDGPLIKK.PJOAKLHHCNI)
-    pub PJOAKLHHCNI: u32,
-    // @@protoc_insertion_point(field:LPADDGPLIKK.NMMCOBBKKHA)
-    pub NMMCOBBKKHA: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:LPADDGPLIKK.AMOABLICEDP)
-    pub AMOABLICEDP: u32,
     // @@protoc_insertion_point(field:LPADDGPLIKK.BIMFEAHDMIK)
     pub BIMFEAHDMIK: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:LPADDGPLIKK.NMMCOBBKKHA)
+    pub NMMCOBBKKHA: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:LPADDGPLIKK.PJOAKLHHCNI)
+    pub PJOAKLHHCNI: u32,
     // @@protoc_insertion_point(field:LPADDGPLIKK.MKJDMNAEAED)
     pub MKJDMNAEAED: u32,
+    // @@protoc_insertion_point(field:LPADDGPLIKK.AMOABLICEDP)
+    pub AMOABLICEDP: u32,
+    // @@protoc_insertion_point(field:LPADDGPLIKK.LONFKFCFDND)
+    pub LONFKFCFDND: ::std::vec::Vec<super::BDJLHJDPEEK::BDJLHJDPEEK>,
     // special fields
     // @@protoc_insertion_point(special_field:LPADDGPLIKK.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -60,14 +60,9 @@ impl LPADDGPLIKK {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LONFKFCFDND",
-            |m: &LPADDGPLIKK| { &m.LONFKFCFDND },
-            |m: &mut LPADDGPLIKK| { &mut m.LONFKFCFDND },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PJOAKLHHCNI",
-            |m: &LPADDGPLIKK| { &m.PJOAKLHHCNI },
-            |m: &mut LPADDGPLIKK| { &mut m.PJOAKLHHCNI },
+            "BIMFEAHDMIK",
+            |m: &LPADDGPLIKK| { &m.BIMFEAHDMIK },
+            |m: &mut LPADDGPLIKK| { &mut m.BIMFEAHDMIK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "NMMCOBBKKHA",
@@ -75,19 +70,24 @@ impl LPADDGPLIKK {
             |m: &mut LPADDGPLIKK| { &mut m.NMMCOBBKKHA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AMOABLICEDP",
-            |m: &LPADDGPLIKK| { &m.AMOABLICEDP },
-            |m: &mut LPADDGPLIKK| { &mut m.AMOABLICEDP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BIMFEAHDMIK",
-            |m: &LPADDGPLIKK| { &m.BIMFEAHDMIK },
-            |m: &mut LPADDGPLIKK| { &mut m.BIMFEAHDMIK },
+            "PJOAKLHHCNI",
+            |m: &LPADDGPLIKK| { &m.PJOAKLHHCNI },
+            |m: &mut LPADDGPLIKK| { &mut m.PJOAKLHHCNI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MKJDMNAEAED",
             |m: &LPADDGPLIKK| { &m.MKJDMNAEAED },
             |m: &mut LPADDGPLIKK| { &mut m.MKJDMNAEAED },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "AMOABLICEDP",
+            |m: &LPADDGPLIKK| { &m.AMOABLICEDP },
+            |m: &mut LPADDGPLIKK| { &mut m.AMOABLICEDP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "LONFKFCFDND",
+            |m: &LPADDGPLIKK| { &m.LONFKFCFDND },
+            |m: &mut LPADDGPLIKK| { &mut m.LONFKFCFDND },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LPADDGPLIKK>(
             "LPADDGPLIKK",
@@ -108,28 +108,28 @@ impl ::protobuf::Message for LPADDGPLIKK {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 42 => {
-                    self.LONFKFCFDND.push(is.read_message()?);
-                },
-                72 => {
-                    self.PJOAKLHHCNI = is.read_uint32()?;
-                },
-                82 => {
-                    is.read_repeated_packed_uint32_into(&mut self.NMMCOBBKKHA)?;
-                },
-                80 => {
-                    self.NMMCOBBKKHA.push(is.read_uint32()?);
-                },
-                96 => {
-                    self.AMOABLICEDP = is.read_uint32()?;
-                },
-                114 => {
                     is.read_repeated_packed_uint32_into(&mut self.BIMFEAHDMIK)?;
                 },
-                112 => {
+                40 => {
                     self.BIMFEAHDMIK.push(is.read_uint32()?);
                 },
-                120 => {
+                50 => {
+                    is.read_repeated_packed_uint32_into(&mut self.NMMCOBBKKHA)?;
+                },
+                48 => {
+                    self.NMMCOBBKKHA.push(is.read_uint32()?);
+                },
+                56 => {
+                    self.PJOAKLHHCNI = is.read_uint32()?;
+                },
+                64 => {
                     self.MKJDMNAEAED = is.read_uint32()?;
+                },
+                88 => {
+                    self.AMOABLICEDP = is.read_uint32()?;
+                },
+                106 => {
+                    self.LONFKFCFDND.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -143,41 +143,41 @@ impl ::protobuf::Message for LPADDGPLIKK {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.BIMFEAHDMIK);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.NMMCOBBKKHA);
+        if self.PJOAKLHHCNI != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.PJOAKLHHCNI);
+        }
+        if self.MKJDMNAEAED != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.MKJDMNAEAED);
+        }
+        if self.AMOABLICEDP != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.AMOABLICEDP);
+        }
         for value in &self.LONFKFCFDND {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.PJOAKLHHCNI != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.PJOAKLHHCNI);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.NMMCOBBKKHA);
-        if self.AMOABLICEDP != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.AMOABLICEDP);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.BIMFEAHDMIK);
-        if self.MKJDMNAEAED != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.MKJDMNAEAED);
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.LONFKFCFDND {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        };
+        os.write_repeated_packed_uint32(5, &self.BIMFEAHDMIK)?;
+        os.write_repeated_packed_uint32(6, &self.NMMCOBBKKHA)?;
         if self.PJOAKLHHCNI != 0 {
-            os.write_uint32(9, self.PJOAKLHHCNI)?;
+            os.write_uint32(7, self.PJOAKLHHCNI)?;
         }
-        os.write_repeated_packed_uint32(10, &self.NMMCOBBKKHA)?;
-        if self.AMOABLICEDP != 0 {
-            os.write_uint32(12, self.AMOABLICEDP)?;
-        }
-        os.write_repeated_packed_uint32(14, &self.BIMFEAHDMIK)?;
         if self.MKJDMNAEAED != 0 {
-            os.write_uint32(15, self.MKJDMNAEAED)?;
+            os.write_uint32(8, self.MKJDMNAEAED)?;
         }
+        if self.AMOABLICEDP != 0 {
+            os.write_uint32(11, self.AMOABLICEDP)?;
+        }
+        for v in &self.LONFKFCFDND {
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -195,23 +195,23 @@ impl ::protobuf::Message for LPADDGPLIKK {
     }
 
     fn clear(&mut self) {
-        self.LONFKFCFDND.clear();
-        self.PJOAKLHHCNI = 0;
-        self.NMMCOBBKKHA.clear();
-        self.AMOABLICEDP = 0;
         self.BIMFEAHDMIK.clear();
+        self.NMMCOBBKKHA.clear();
+        self.PJOAKLHHCNI = 0;
         self.MKJDMNAEAED = 0;
+        self.AMOABLICEDP = 0;
+        self.LONFKFCFDND.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LPADDGPLIKK {
         static instance: LPADDGPLIKK = LPADDGPLIKK {
-            LONFKFCFDND: ::std::vec::Vec::new(),
-            PJOAKLHHCNI: 0,
-            NMMCOBBKKHA: ::std::vec::Vec::new(),
-            AMOABLICEDP: 0,
             BIMFEAHDMIK: ::std::vec::Vec::new(),
+            NMMCOBBKKHA: ::std::vec::Vec::new(),
+            PJOAKLHHCNI: 0,
             MKJDMNAEAED: 0,
+            AMOABLICEDP: 0,
+            LONFKFCFDND: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -237,12 +237,12 @@ impl ::protobuf::reflect::ProtobufValue for LPADDGPLIKK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LPADDGPLIKK.proto\x1a\x11BDJLHJDPEEK.proto\"\xe7\x01\n\x0bLPADDGPL\
-    IKK\x12.\n\x0bLONFKFCFDND\x18\x05\x20\x03(\x0b2\x0c.BDJLHJDPEEKR\x0bLONF\
-    KFCFDND\x12\x20\n\x0bPJOAKLHHCNI\x18\t\x20\x01(\rR\x0bPJOAKLHHCNI\x12\
-    \x20\n\x0bNMMCOBBKKHA\x18\n\x20\x03(\rR\x0bNMMCOBBKKHA\x12\x20\n\x0bAMOA\
-    BLICEDP\x18\x0c\x20\x01(\rR\x0bAMOABLICEDP\x12\x20\n\x0bBIMFEAHDMIK\x18\
-    \x0e\x20\x03(\rR\x0bBIMFEAHDMIK\x12\x20\n\x0bMKJDMNAEAED\x18\x0f\x20\x01\
-    (\rR\x0bMKJDMNAEAEDb\x06proto3\
+    IKK\x12\x20\n\x0bBIMFEAHDMIK\x18\x05\x20\x03(\rR\x0bBIMFEAHDMIK\x12\x20\
+    \n\x0bNMMCOBBKKHA\x18\x06\x20\x03(\rR\x0bNMMCOBBKKHA\x12\x20\n\x0bPJOAKL\
+    HHCNI\x18\x07\x20\x01(\rR\x0bPJOAKLHHCNI\x12\x20\n\x0bMKJDMNAEAED\x18\
+    \x08\x20\x01(\rR\x0bMKJDMNAEAED\x12\x20\n\x0bAMOABLICEDP\x18\x0b\x20\x01\
+    (\rR\x0bAMOABLICEDP\x12.\n\x0bLONFKFCFDND\x18\r\x20\x03(\x0b2\x0c.BDJLHJ\
+    DPEEKR\x0bLONFKFCFDNDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -45,7 +45,7 @@ impl CGLCHFIKLPJ {
         ::std::default::Default::default()
     }
 
-    // .IFJHBKDGDAG HJJPILGEFKK = 2;
+    // .IFJHBKDGDAG HJJPILGEFKK = 1;
 
     pub fn HJJPILGEFKK(&self) -> &super::IFJHBKDGDAG::IFJHBKDGDAG {
         match self.FFBBOFAGGDI {
@@ -94,7 +94,7 @@ impl CGLCHFIKLPJ {
         }
     }
 
-    // .HGGGKJMCJOO HCDIBHEDDEC = 8;
+    // .HGGGKJMCJOO HCDIBHEDDEC = 10;
 
     pub fn HCDIBHEDDEC(&self) -> &super::HGGGKJMCJOO::HGGGKJMCJOO {
         match self.FFBBOFAGGDI {
@@ -179,10 +179,10 @@ impl ::protobuf::Message for CGLCHFIKLPJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                10 => {
                     self.FFBBOFAGGDI = ::std::option::Option::Some(cglchfiklpj::FFBBOFAGGDI::HJJPILGEFKK(is.read_message()?));
                 },
-                66 => {
+                82 => {
                     self.FFBBOFAGGDI = ::std::option::Option::Some(cglchfiklpj::FFBBOFAGGDI::HCDIBHEDDEC(is.read_message()?));
                 },
                 tag => {
@@ -218,10 +218,10 @@ impl ::protobuf::Message for CGLCHFIKLPJ {
         if let ::std::option::Option::Some(ref v) = self.FFBBOFAGGDI {
             match v {
                 &cglchfiklpj::FFBBOFAGGDI::HJJPILGEFKK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
                 },
                 &cglchfiklpj::FFBBOFAGGDI::HCDIBHEDDEC(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
                 },
             };
         }
@@ -305,10 +305,9 @@ pub mod cglchfiklpj {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CGLCHFIKLPJ.proto\x1a\x11HGGGKJMCJOO.proto\x1a\x11IFJHBKDGDAG.prot\
-    o\"\x80\x01\n\x0bCGLCHFIKLPJ\x120\n\x0bHJJPILGEFKK\x18\x02\x20\x01(\x0b2\
-    \x0c.IFJHBKDGDAGH\0R\x0bHJJPILGEFKK\x120\n\x0bHCDIBHEDDEC\x18\x08\x20\
-    \x01(\x0b2\x0c.HGGGKJMCJOOH\0R\x0bHCDIBHEDDECB\r\n\x0bFFBBOFAGGDIb\x06pr\
-    oto3\
+    o\"\x80\x01\n\x0bCGLCHFIKLPJ\x120\n\x0bHJJPILGEFKK\x18\x01\x20\x01(\x0b2\
+    \x0c.IFJHBKDGDAGH\0R\x0bHJJPILGEFKK\x120\n\x0bHCDIBHEDDEC\x18\n\x20\x01(\
+    \x0b2\x0c.HGGGKJMCJOOH\0R\x0bHCDIBHEDDECB\r\n\x0bFFBBOFAGGDIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

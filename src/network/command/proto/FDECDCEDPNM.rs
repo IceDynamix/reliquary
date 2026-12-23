@@ -93,19 +93,19 @@ impl ::protobuf::Message for FDECDCEDPNM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                42 => {
                     is.read_repeated_packed_uint32_into(&mut self.ICCCHCCDKND)?;
                 },
-                16 => {
+                40 => {
                     self.ICCCHCCDKND.push(is.read_uint32()?);
                 },
-                64 => {
+                72 => {
                     self.id = is.read_uint32()?;
                 },
-                88 => {
+                80 => {
                     self.BGMFEHBEABC = is.read_uint32()?;
                 },
-                104 => {
+                88 => {
                     self.is_new = is.read_bool()?;
                 },
                 tag => {
@@ -120,12 +120,12 @@ impl ::protobuf::Message for FDECDCEDPNM {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.ICCCHCCDKND);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.ICCCHCCDKND);
         if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.id);
+            my_size += ::protobuf::rt::uint32_size(9, self.id);
         }
         if self.BGMFEHBEABC != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.BGMFEHBEABC);
+            my_size += ::protobuf::rt::uint32_size(10, self.BGMFEHBEABC);
         }
         if self.is_new != false {
             my_size += 1 + 1;
@@ -136,15 +136,15 @@ impl ::protobuf::Message for FDECDCEDPNM {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(2, &self.ICCCHCCDKND)?;
+        os.write_repeated_packed_uint32(5, &self.ICCCHCCDKND)?;
         if self.id != 0 {
-            os.write_uint32(8, self.id)?;
+            os.write_uint32(9, self.id)?;
         }
         if self.BGMFEHBEABC != 0 {
-            os.write_uint32(11, self.BGMFEHBEABC)?;
+            os.write_uint32(10, self.BGMFEHBEABC)?;
         }
         if self.is_new != false {
-            os.write_bool(13, self.is_new)?;
+            os.write_bool(11, self.is_new)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -201,9 +201,9 @@ impl ::protobuf::reflect::ProtobufValue for FDECDCEDPNM {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FDECDCEDPNM.proto\"x\n\x0bFDECDCEDPNM\x12\x20\n\x0bICCCHCCDKND\x18\
-    \x02\x20\x03(\rR\x0bICCCHCCDKND\x12\x0e\n\x02id\x18\x08\x20\x01(\rR\x02i\
-    d\x12\x20\n\x0bBGMFEHBEABC\x18\x0b\x20\x01(\rR\x0bBGMFEHBEABC\x12\x15\n\
-    \x06is_new\x18\r\x20\x01(\x08R\x05isNewb\x06proto3\
+    \x05\x20\x03(\rR\x0bICCCHCCDKND\x12\x0e\n\x02id\x18\t\x20\x01(\rR\x02id\
+    \x12\x20\n\x0bBGMFEHBEABC\x18\n\x20\x01(\rR\x0bBGMFEHBEABC\x12\x15\n\x06\
+    is_new\x18\x0b\x20\x01(\x08R\x05isNewb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

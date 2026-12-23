@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OFMCKLEMOMP {
     // message fields
-    // @@protoc_insertion_point(field:OFMCKLEMOMP.GOOMJPLEIKL)
-    pub GOOMJPLEIKL: ::protobuf::MessageField<super::ItemCostData::ItemCostData>,
-    // @@protoc_insertion_point(field:OFMCKLEMOMP.ONECEAIJLAM)
-    pub ONECEAIJLAM: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:OFMCKLEMOMP.LGIPILAKIKB)
     pub LGIPILAKIKB: u32,
-    // @@protoc_insertion_point(field:OFMCKLEMOMP.OELJGANLKLJ)
-    pub OELJGANLKLJ: bool,
-    // @@protoc_insertion_point(field:OFMCKLEMOMP.DENIIHGKNFM)
-    pub DENIIHGKNFM: u32,
     // @@protoc_insertion_point(field:OFMCKLEMOMP.OJCEEICJBGI)
     pub OJCEEICJBGI: u32,
+    // @@protoc_insertion_point(field:OFMCKLEMOMP.DENIIHGKNFM)
+    pub DENIIHGKNFM: u32,
+    // @@protoc_insertion_point(field:OFMCKLEMOMP.ONECEAIJLAM)
+    pub ONECEAIJLAM: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:OFMCKLEMOMP.can_roll)
+    pub can_roll: bool,
+    // @@protoc_insertion_point(field:OFMCKLEMOMP.GOOMJPLEIKL)
+    pub GOOMJPLEIKL: ::protobuf::MessageField<super::ItemCostData::ItemCostData>,
     // special fields
     // @@protoc_insertion_point(special_field:OFMCKLEMOMP.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,10 +59,20 @@ impl OFMCKLEMOMP {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemCostData::ItemCostData>(
-            "GOOMJPLEIKL",
-            |m: &OFMCKLEMOMP| { &m.GOOMJPLEIKL },
-            |m: &mut OFMCKLEMOMP| { &mut m.GOOMJPLEIKL },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LGIPILAKIKB",
+            |m: &OFMCKLEMOMP| { &m.LGIPILAKIKB },
+            |m: &mut OFMCKLEMOMP| { &mut m.LGIPILAKIKB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "OJCEEICJBGI",
+            |m: &OFMCKLEMOMP| { &m.OJCEEICJBGI },
+            |m: &mut OFMCKLEMOMP| { &mut m.OJCEEICJBGI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DENIIHGKNFM",
+            |m: &OFMCKLEMOMP| { &m.DENIIHGKNFM },
+            |m: &mut OFMCKLEMOMP| { &mut m.DENIIHGKNFM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "ONECEAIJLAM",
@@ -70,24 +80,14 @@ impl OFMCKLEMOMP {
             |m: &mut OFMCKLEMOMP| { &mut m.ONECEAIJLAM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LGIPILAKIKB",
-            |m: &OFMCKLEMOMP| { &m.LGIPILAKIKB },
-            |m: &mut OFMCKLEMOMP| { &mut m.LGIPILAKIKB },
+            "can_roll",
+            |m: &OFMCKLEMOMP| { &m.can_roll },
+            |m: &mut OFMCKLEMOMP| { &mut m.can_roll },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OELJGANLKLJ",
-            |m: &OFMCKLEMOMP| { &m.OELJGANLKLJ },
-            |m: &mut OFMCKLEMOMP| { &mut m.OELJGANLKLJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DENIIHGKNFM",
-            |m: &OFMCKLEMOMP| { &m.DENIIHGKNFM },
-            |m: &mut OFMCKLEMOMP| { &mut m.DENIIHGKNFM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OJCEEICJBGI",
-            |m: &OFMCKLEMOMP| { &m.OJCEEICJBGI },
-            |m: &mut OFMCKLEMOMP| { &mut m.OJCEEICJBGI },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemCostData::ItemCostData>(
+            "GOOMJPLEIKL",
+            |m: &OFMCKLEMOMP| { &m.GOOMJPLEIKL },
+            |m: &mut OFMCKLEMOMP| { &mut m.GOOMJPLEIKL },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<OFMCKLEMOMP>(
             "OFMCKLEMOMP",
@@ -107,26 +107,26 @@ impl ::protobuf::Message for OFMCKLEMOMP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GOOMJPLEIKL)?;
-                },
-                26 => {
-                    is.read_repeated_packed_uint32_into(&mut self.ONECEAIJLAM)?;
-                },
-                24 => {
-                    self.ONECEAIJLAM.push(is.read_uint32()?);
-                },
-                32 => {
+                16 => {
                     self.LGIPILAKIKB = is.read_uint32()?;
                 },
                 40 => {
-                    self.OELJGANLKLJ = is.read_bool()?;
+                    self.OJCEEICJBGI = is.read_uint32()?;
                 },
-                64 => {
+                48 => {
                     self.DENIIHGKNFM = is.read_uint32()?;
                 },
-                80 => {
-                    self.OJCEEICJBGI = is.read_uint32()?;
+                58 => {
+                    is.read_repeated_packed_uint32_into(&mut self.ONECEAIJLAM)?;
+                },
+                56 => {
+                    self.ONECEAIJLAM.push(is.read_uint32()?);
+                },
+                88 => {
+                    self.can_roll = is.read_bool()?;
+                },
+                122 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GOOMJPLEIKL)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -140,22 +140,22 @@ impl ::protobuf::Message for OFMCKLEMOMP {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.LGIPILAKIKB != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.LGIPILAKIKB);
+        }
+        if self.OJCEEICJBGI != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.OJCEEICJBGI);
+        }
+        if self.DENIIHGKNFM != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.DENIIHGKNFM);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.ONECEAIJLAM);
+        if self.can_roll != false {
+            my_size += 1 + 1;
+        }
         if let Some(v) = self.GOOMJPLEIKL.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.ONECEAIJLAM);
-        if self.LGIPILAKIKB != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.LGIPILAKIKB);
-        }
-        if self.OELJGANLKLJ != false {
-            my_size += 1 + 1;
-        }
-        if self.DENIIHGKNFM != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.DENIIHGKNFM);
-        }
-        if self.OJCEEICJBGI != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.OJCEEICJBGI);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -163,21 +163,21 @@ impl ::protobuf::Message for OFMCKLEMOMP {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.GOOMJPLEIKL.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        }
-        os.write_repeated_packed_uint32(3, &self.ONECEAIJLAM)?;
         if self.LGIPILAKIKB != 0 {
-            os.write_uint32(4, self.LGIPILAKIKB)?;
-        }
-        if self.OELJGANLKLJ != false {
-            os.write_bool(5, self.OELJGANLKLJ)?;
-        }
-        if self.DENIIHGKNFM != 0 {
-            os.write_uint32(8, self.DENIIHGKNFM)?;
+            os.write_uint32(2, self.LGIPILAKIKB)?;
         }
         if self.OJCEEICJBGI != 0 {
-            os.write_uint32(10, self.OJCEEICJBGI)?;
+            os.write_uint32(5, self.OJCEEICJBGI)?;
+        }
+        if self.DENIIHGKNFM != 0 {
+            os.write_uint32(6, self.DENIIHGKNFM)?;
+        }
+        os.write_repeated_packed_uint32(7, &self.ONECEAIJLAM)?;
+        if self.can_roll != false {
+            os.write_bool(11, self.can_roll)?;
+        }
+        if let Some(v) = self.GOOMJPLEIKL.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -196,23 +196,23 @@ impl ::protobuf::Message for OFMCKLEMOMP {
     }
 
     fn clear(&mut self) {
-        self.GOOMJPLEIKL.clear();
-        self.ONECEAIJLAM.clear();
         self.LGIPILAKIKB = 0;
-        self.OELJGANLKLJ = false;
-        self.DENIIHGKNFM = 0;
         self.OJCEEICJBGI = 0;
+        self.DENIIHGKNFM = 0;
+        self.ONECEAIJLAM.clear();
+        self.can_roll = false;
+        self.GOOMJPLEIKL.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static OFMCKLEMOMP {
         static instance: OFMCKLEMOMP = OFMCKLEMOMP {
-            GOOMJPLEIKL: ::protobuf::MessageField::none(),
-            ONECEAIJLAM: ::std::vec::Vec::new(),
             LGIPILAKIKB: 0,
-            OELJGANLKLJ: false,
-            DENIIHGKNFM: 0,
             OJCEEICJBGI: 0,
+            DENIIHGKNFM: 0,
+            ONECEAIJLAM: ::std::vec::Vec::new(),
+            can_roll: false,
+            GOOMJPLEIKL: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -237,13 +237,13 @@ impl ::protobuf::reflect::ProtobufValue for OFMCKLEMOMP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OFMCKLEMOMP.proto\x1a\x12ItemCostData.proto\"\xe8\x01\n\x0bOFMCKLE\
-    MOMP\x12/\n\x0bGOOMJPLEIKL\x18\x02\x20\x01(\x0b2\r.ItemCostDataR\x0bGOOM\
-    JPLEIKL\x12\x20\n\x0bONECEAIJLAM\x18\x03\x20\x03(\rR\x0bONECEAIJLAM\x12\
-    \x20\n\x0bLGIPILAKIKB\x18\x04\x20\x01(\rR\x0bLGIPILAKIKB\x12\x20\n\x0bOE\
-    LJGANLKLJ\x18\x05\x20\x01(\x08R\x0bOELJGANLKLJ\x12\x20\n\x0bDENIIHGKNFM\
-    \x18\x08\x20\x01(\rR\x0bDENIIHGKNFM\x12\x20\n\x0bOJCEEICJBGI\x18\n\x20\
-    \x01(\rR\x0bOJCEEICJBGIb\x06proto3\
+    \n\x11OFMCKLEMOMP.proto\x1a\x12ItemCostData.proto\"\xe1\x01\n\x0bOFMCKLE\
+    MOMP\x12\x20\n\x0bLGIPILAKIKB\x18\x02\x20\x01(\rR\x0bLGIPILAKIKB\x12\x20\
+    \n\x0bOJCEEICJBGI\x18\x05\x20\x01(\rR\x0bOJCEEICJBGI\x12\x20\n\x0bDENIIH\
+    GKNFM\x18\x06\x20\x01(\rR\x0bDENIIHGKNFM\x12\x20\n\x0bONECEAIJLAM\x18\
+    \x07\x20\x03(\rR\x0bONECEAIJLAM\x12\x19\n\x08can_roll\x18\x0b\x20\x01(\
+    \x08R\x07canRoll\x12/\n\x0bGOOMJPLEIKL\x18\x0f\x20\x01(\x0b2\r.ItemCostD\
+    ataR\x0bGOOMJPLEIKLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

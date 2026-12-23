@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GKNOCNDPAJA {
     // message fields
-    // @@protoc_insertion_point(field:GKNOCNDPAJA.HCBADDHNIDG)
-    pub HCBADDHNIDG: u32,
-    // @@protoc_insertion_point(field:GKNOCNDPAJA.IEPAPOPIFHH)
-    pub IEPAPOPIFHH: u64,
     // @@protoc_insertion_point(field:GKNOCNDPAJA.level)
     pub level: u32,
+    // @@protoc_insertion_point(field:GKNOCNDPAJA.IEPAPOPIFHH)
+    pub IEPAPOPIFHH: u64,
+    // @@protoc_insertion_point(field:GKNOCNDPAJA.max_level)
+    pub max_level: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GKNOCNDPAJA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl GKNOCNDPAJA {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HCBADDHNIDG",
-            |m: &GKNOCNDPAJA| { &m.HCBADDHNIDG },
-            |m: &mut GKNOCNDPAJA| { &mut m.HCBADDHNIDG },
+            "level",
+            |m: &GKNOCNDPAJA| { &m.level },
+            |m: &mut GKNOCNDPAJA| { &mut m.level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IEPAPOPIFHH",
@@ -64,9 +64,9 @@ impl GKNOCNDPAJA {
             |m: &mut GKNOCNDPAJA| { &mut m.IEPAPOPIFHH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &GKNOCNDPAJA| { &m.level },
-            |m: &mut GKNOCNDPAJA| { &mut m.level },
+            "max_level",
+            |m: &GKNOCNDPAJA| { &m.max_level },
+            |m: &mut GKNOCNDPAJA| { &mut m.max_level },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GKNOCNDPAJA>(
             "GKNOCNDPAJA",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for GKNOCNDPAJA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.HCBADDHNIDG = is.read_uint32()?;
+                16 => {
+                    self.level = is.read_uint32()?;
                 },
-                48 => {
+                40 => {
                     self.IEPAPOPIFHH = is.read_uint64()?;
                 },
-                56 => {
-                    self.level = is.read_uint32()?;
+                80 => {
+                    self.max_level = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for GKNOCNDPAJA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.HCBADDHNIDG != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.HCBADDHNIDG);
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.level);
         }
         if self.IEPAPOPIFHH != 0 {
-            my_size += ::protobuf::rt::uint64_size(6, self.IEPAPOPIFHH);
+            my_size += ::protobuf::rt::uint64_size(5, self.IEPAPOPIFHH);
         }
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.level);
+        if self.max_level != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.max_level);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for GKNOCNDPAJA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.HCBADDHNIDG != 0 {
-            os.write_uint32(5, self.HCBADDHNIDG)?;
+        if self.level != 0 {
+            os.write_uint32(2, self.level)?;
         }
         if self.IEPAPOPIFHH != 0 {
-            os.write_uint64(6, self.IEPAPOPIFHH)?;
+            os.write_uint64(5, self.IEPAPOPIFHH)?;
         }
-        if self.level != 0 {
-            os.write_uint32(7, self.level)?;
+        if self.max_level != 0 {
+            os.write_uint32(10, self.max_level)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for GKNOCNDPAJA {
     }
 
     fn clear(&mut self) {
-        self.HCBADDHNIDG = 0;
-        self.IEPAPOPIFHH = 0;
         self.level = 0;
+        self.IEPAPOPIFHH = 0;
+        self.max_level = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GKNOCNDPAJA {
         static instance: GKNOCNDPAJA = GKNOCNDPAJA {
-            HCBADDHNIDG: 0,
-            IEPAPOPIFHH: 0,
             level: 0,
+            IEPAPOPIFHH: 0,
+            max_level: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for GKNOCNDPAJA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GKNOCNDPAJA.proto\"g\n\x0bGKNOCNDPAJA\x12\x20\n\x0bHCBADDHNIDG\x18\
-    \x05\x20\x01(\rR\x0bHCBADDHNIDG\x12\x20\n\x0bIEPAPOPIFHH\x18\x06\x20\x01\
-    (\x04R\x0bIEPAPOPIFHH\x12\x14\n\x05level\x18\x07\x20\x01(\rR\x05levelb\
-    \x06proto3\
+    \n\x11GKNOCNDPAJA.proto\"b\n\x0bGKNOCNDPAJA\x12\x14\n\x05level\x18\x02\
+    \x20\x01(\rR\x05level\x12\x20\n\x0bIEPAPOPIFHH\x18\x05\x20\x01(\x04R\x0b\
+    IEPAPOPIFHH\x12\x1b\n\tmax_level\x18\n\x20\x01(\rR\x08maxLevelb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

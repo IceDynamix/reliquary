@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChimeraDuelShopBuyChimeraCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChimeraDuelShopBuyChimeraCsReq.FMMICIHEOCM)
-    pub FMMICIHEOCM: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:ChimeraDuelShopBuyChimeraCsReq.KODOOHHPIKN)
     pub KODOOHHPIKN: u32,
+    // @@protoc_insertion_point(field:ChimeraDuelShopBuyChimeraCsReq.FMMICIHEOCM)
+    pub FMMICIHEOCM: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:ChimeraDuelShopBuyChimeraCsReq.GCKFOOIEHHA)
     pub GCKFOOIEHHA: u32,
     // special fields
@@ -53,15 +53,15 @@ impl ChimeraDuelShopBuyChimeraCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "FMMICIHEOCM",
-            |m: &ChimeraDuelShopBuyChimeraCsReq| { &m.FMMICIHEOCM },
-            |m: &mut ChimeraDuelShopBuyChimeraCsReq| { &mut m.FMMICIHEOCM },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "KODOOHHPIKN",
             |m: &ChimeraDuelShopBuyChimeraCsReq| { &m.KODOOHHPIKN },
             |m: &mut ChimeraDuelShopBuyChimeraCsReq| { &mut m.KODOOHHPIKN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "FMMICIHEOCM",
+            |m: &ChimeraDuelShopBuyChimeraCsReq| { &m.FMMICIHEOCM },
+            |m: &mut ChimeraDuelShopBuyChimeraCsReq| { &mut m.FMMICIHEOCM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GCKFOOIEHHA",
@@ -86,16 +86,16 @@ impl ::protobuf::Message for ChimeraDuelShopBuyChimeraCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                34 => {
-                    is.read_repeated_packed_uint32_into(&mut self.FMMICIHEOCM)?;
-                },
-                32 => {
-                    self.FMMICIHEOCM.push(is.read_uint32()?);
-                },
-                64 => {
+                40 => {
                     self.KODOOHHPIKN = is.read_uint32()?;
                 },
-                104 => {
+                90 => {
+                    is.read_repeated_packed_uint32_into(&mut self.FMMICIHEOCM)?;
+                },
+                88 => {
+                    self.FMMICIHEOCM.push(is.read_uint32()?);
+                },
+                112 => {
                     self.GCKFOOIEHHA = is.read_uint32()?;
                 },
                 tag => {
@@ -110,12 +110,12 @@ impl ::protobuf::Message for ChimeraDuelShopBuyChimeraCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.FMMICIHEOCM);
         if self.KODOOHHPIKN != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.KODOOHHPIKN);
+            my_size += ::protobuf::rt::uint32_size(5, self.KODOOHHPIKN);
         }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.FMMICIHEOCM);
         if self.GCKFOOIEHHA != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.GCKFOOIEHHA);
+            my_size += ::protobuf::rt::uint32_size(14, self.GCKFOOIEHHA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,12 +123,12 @@ impl ::protobuf::Message for ChimeraDuelShopBuyChimeraCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(4, &self.FMMICIHEOCM)?;
         if self.KODOOHHPIKN != 0 {
-            os.write_uint32(8, self.KODOOHHPIKN)?;
+            os.write_uint32(5, self.KODOOHHPIKN)?;
         }
+        os.write_repeated_packed_uint32(11, &self.FMMICIHEOCM)?;
         if self.GCKFOOIEHHA != 0 {
-            os.write_uint32(13, self.GCKFOOIEHHA)?;
+            os.write_uint32(14, self.GCKFOOIEHHA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -147,16 +147,16 @@ impl ::protobuf::Message for ChimeraDuelShopBuyChimeraCsReq {
     }
 
     fn clear(&mut self) {
-        self.FMMICIHEOCM.clear();
         self.KODOOHHPIKN = 0;
+        self.FMMICIHEOCM.clear();
         self.GCKFOOIEHHA = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChimeraDuelShopBuyChimeraCsReq {
         static instance: ChimeraDuelShopBuyChimeraCsReq = ChimeraDuelShopBuyChimeraCsReq {
-            FMMICIHEOCM: ::std::vec::Vec::new(),
             KODOOHHPIKN: 0,
+            FMMICIHEOCM: ::std::vec::Vec::new(),
             GCKFOOIEHHA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for ChimeraDuelShopBuyChimeraCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$ChimeraDuelShopBuyChimeraCsReq.proto\"\x86\x01\n\x1eChimeraDuelShopBu\
-    yChimeraCsReq\x12\x20\n\x0bFMMICIHEOCM\x18\x04\x20\x03(\rR\x0bFMMICIHEOC\
-    M\x12\x20\n\x0bKODOOHHPIKN\x18\x08\x20\x01(\rR\x0bKODOOHHPIKN\x12\x20\n\
-    \x0bGCKFOOIEHHA\x18\r\x20\x01(\rR\x0bGCKFOOIEHHAb\x06proto3\
+    yChimeraCsReq\x12\x20\n\x0bKODOOHHPIKN\x18\x05\x20\x01(\rR\x0bKODOOHHPIK\
+    N\x12\x20\n\x0bFMMICIHEOCM\x18\x0b\x20\x03(\rR\x0bFMMICIHEOCM\x12\x20\n\
+    \x0bGCKFOOIEHHA\x18\x0e\x20\x01(\rR\x0bGCKFOOIEHHAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -79,10 +79,10 @@ impl ::protobuf::Message for ECPHOKOPKBP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                56 => {
                     self.LNAHJENGELA = is.read_uint32()?;
                 },
-                88 => {
+                64 => {
                     self.IJJEGKDGKCJ = is.read_bool()?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for ECPHOKOPKBP {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LNAHJENGELA != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.LNAHJENGELA);
+            my_size += ::protobuf::rt::uint32_size(7, self.LNAHJENGELA);
         }
         if self.IJJEGKDGKCJ != false {
             my_size += 1 + 1;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for ECPHOKOPKBP {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LNAHJENGELA != 0 {
-            os.write_uint32(9, self.LNAHJENGELA)?;
+            os.write_uint32(7, self.LNAHJENGELA)?;
         }
         if self.IJJEGKDGKCJ != false {
-            os.write_bool(11, self.IJJEGKDGKCJ)?;
+            os.write_bool(8, self.IJJEGKDGKCJ)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for ECPHOKOPKBP {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11ECPHOKOPKBP.proto\"Q\n\x0bECPHOKOPKBP\x12\x20\n\x0bLNAHJENGELA\x18\
-    \t\x20\x01(\rR\x0bLNAHJENGELA\x12\x20\n\x0bIJJEGKDGKCJ\x18\x0b\x20\x01(\
-    \x08R\x0bIJJEGKDGKCJb\x06proto3\
+    \x07\x20\x01(\rR\x0bLNAHJENGELA\x12\x20\n\x0bIJJEGKDGKCJ\x18\x08\x20\x01\
+    (\x08R\x0bIJJEGKDGKCJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

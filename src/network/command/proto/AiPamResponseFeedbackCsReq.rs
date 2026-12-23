@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct AiPamResponseFeedbackCsReq {
     // message fields
-    // @@protoc_insertion_point(field:AiPamResponseFeedbackCsReq.IAJAOMAKAHA)
-    pub IAJAOMAKAHA: bool,
-    // @@protoc_insertion_point(field:AiPamResponseFeedbackCsReq.BDPIMPJOJBK)
-    pub BDPIMPJOJBK: ::protobuf::EnumOrUnknown<super::FKNKNLGMACL::FKNKNLGMACL>,
+    // @@protoc_insertion_point(field:AiPamResponseFeedbackCsReq.role)
+    pub role: ::protobuf::EnumOrUnknown<super::FKNKNLGMACL::FKNKNLGMACL>,
     // @@protoc_insertion_point(field:AiPamResponseFeedbackCsReq.NMMJBGFDNAI)
     pub NMMJBGFDNAI: bool,
+    // @@protoc_insertion_point(field:AiPamResponseFeedbackCsReq.IAJAOMAKAHA)
+    pub IAJAOMAKAHA: bool,
     // special fields
     // @@protoc_insertion_point(special_field:AiPamResponseFeedbackCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,19 +54,19 @@ impl AiPamResponseFeedbackCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IAJAOMAKAHA",
-            |m: &AiPamResponseFeedbackCsReq| { &m.IAJAOMAKAHA },
-            |m: &mut AiPamResponseFeedbackCsReq| { &mut m.IAJAOMAKAHA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BDPIMPJOJBK",
-            |m: &AiPamResponseFeedbackCsReq| { &m.BDPIMPJOJBK },
-            |m: &mut AiPamResponseFeedbackCsReq| { &mut m.BDPIMPJOJBK },
+            "role",
+            |m: &AiPamResponseFeedbackCsReq| { &m.role },
+            |m: &mut AiPamResponseFeedbackCsReq| { &mut m.role },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NMMJBGFDNAI",
             |m: &AiPamResponseFeedbackCsReq| { &m.NMMJBGFDNAI },
             |m: &mut AiPamResponseFeedbackCsReq| { &mut m.NMMJBGFDNAI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IAJAOMAKAHA",
+            |m: &AiPamResponseFeedbackCsReq| { &m.IAJAOMAKAHA },
+            |m: &mut AiPamResponseFeedbackCsReq| { &mut m.IAJAOMAKAHA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<AiPamResponseFeedbackCsReq>(
             "AiPamResponseFeedbackCsReq",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for AiPamResponseFeedbackCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.IAJAOMAKAHA = is.read_bool()?;
+                16 => {
+                    self.role = is.read_enum_or_unknown()?;
                 },
-                40 => {
-                    self.BDPIMPJOJBK = is.read_enum_or_unknown()?;
-                },
-                96 => {
+                56 => {
                     self.NMMJBGFDNAI = is.read_bool()?;
+                },
+                72 => {
+                    self.IAJAOMAKAHA = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,13 +107,13 @@ impl ::protobuf::Message for AiPamResponseFeedbackCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IAJAOMAKAHA != false {
-            my_size += 1 + 1;
-        }
-        if self.BDPIMPJOJBK != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(5, self.BDPIMPJOJBK.value());
+        if self.role != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(2, self.role.value());
         }
         if self.NMMJBGFDNAI != false {
+            my_size += 1 + 1;
+        }
+        if self.IAJAOMAKAHA != false {
             my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -122,14 +122,14 @@ impl ::protobuf::Message for AiPamResponseFeedbackCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IAJAOMAKAHA != false {
-            os.write_bool(3, self.IAJAOMAKAHA)?;
-        }
-        if self.BDPIMPJOJBK != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
-            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.BDPIMPJOJBK))?;
+        if self.role != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
+            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.role))?;
         }
         if self.NMMJBGFDNAI != false {
-            os.write_bool(12, self.NMMJBGFDNAI)?;
+            os.write_bool(7, self.NMMJBGFDNAI)?;
+        }
+        if self.IAJAOMAKAHA != false {
+            os.write_bool(9, self.IAJAOMAKAHA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for AiPamResponseFeedbackCsReq {
     }
 
     fn clear(&mut self) {
-        self.IAJAOMAKAHA = false;
-        self.BDPIMPJOJBK = ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ);
+        self.role = ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ);
         self.NMMJBGFDNAI = false;
+        self.IAJAOMAKAHA = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static AiPamResponseFeedbackCsReq {
         static instance: AiPamResponseFeedbackCsReq = AiPamResponseFeedbackCsReq {
-            IAJAOMAKAHA: false,
-            BDPIMPJOJBK: ::protobuf::EnumOrUnknown::from_i32(0),
+            role: ::protobuf::EnumOrUnknown::from_i32(0),
             NMMJBGFDNAI: false,
+            IAJAOMAKAHA: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,11 +183,11 @@ impl ::protobuf::reflect::ProtobufValue for AiPamResponseFeedbackCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x20AiPamResponseFeedbackCsReq.proto\x1a\x11FKNKNLGMACL.proto\"\x90\
-    \x01\n\x1aAiPamResponseFeedbackCsReq\x12\x20\n\x0bIAJAOMAKAHA\x18\x03\
-    \x20\x01(\x08R\x0bIAJAOMAKAHA\x12.\n\x0bBDPIMPJOJBK\x18\x05\x20\x01(\x0e\
-    2\x0c.FKNKNLGMACLR\x0bBDPIMPJOJBK\x12\x20\n\x0bNMMJBGFDNAI\x18\x0c\x20\
-    \x01(\x08R\x0bNMMJBGFDNAIb\x06proto3\
+    \n\x20AiPamResponseFeedbackCsReq.proto\x1a\x11FKNKNLGMACL.proto\"\x82\
+    \x01\n\x1aAiPamResponseFeedbackCsReq\x12\x20\n\x04role\x18\x02\x20\x01(\
+    \x0e2\x0c.FKNKNLGMACLR\x04role\x12\x20\n\x0bNMMJBGFDNAI\x18\x07\x20\x01(\
+    \x08R\x0bNMMJBGFDNAI\x12\x20\n\x0bIAJAOMAKAHA\x18\t\x20\x01(\x08R\x0bIAJ\
+    AOMAKAHAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

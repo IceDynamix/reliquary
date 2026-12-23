@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OHBLOLLNHIC {
     // message fields
-    // @@protoc_insertion_point(field:OHBLOLLNHIC.role_id)
-    pub role_id: u32,
-    // @@protoc_insertion_point(field:OHBLOLLNHIC.ANDIPJEDGMG)
-    pub ANDIPJEDGMG: bool,
     // @@protoc_insertion_point(field:OHBLOLLNHIC.trait_id)
     pub trait_id: u32,
+    // @@protoc_insertion_point(field:OHBLOLLNHIC.ANDIPJEDGMG)
+    pub ANDIPJEDGMG: bool,
+    // @@protoc_insertion_point(field:OHBLOLLNHIC.role_id)
+    pub role_id: u32,
     // @@protoc_insertion_point(field:OHBLOLLNHIC.HOHDOFKJJDJ)
     pub HOHDOFKJJDJ: u32,
     // special fields
@@ -56,9 +56,9 @@ impl OHBLOLLNHIC {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "role_id",
-            |m: &OHBLOLLNHIC| { &m.role_id },
-            |m: &mut OHBLOLLNHIC| { &mut m.role_id },
+            "trait_id",
+            |m: &OHBLOLLNHIC| { &m.trait_id },
+            |m: &mut OHBLOLLNHIC| { &mut m.trait_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "ANDIPJEDGMG",
@@ -66,9 +66,9 @@ impl OHBLOLLNHIC {
             |m: &mut OHBLOLLNHIC| { &mut m.ANDIPJEDGMG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "trait_id",
-            |m: &OHBLOLLNHIC| { &m.trait_id },
-            |m: &mut OHBLOLLNHIC| { &mut m.trait_id },
+            "role_id",
+            |m: &OHBLOLLNHIC| { &m.role_id },
+            |m: &mut OHBLOLLNHIC| { &mut m.role_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HOHDOFKJJDJ",
@@ -93,14 +93,14 @@ impl ::protobuf::Message for OHBLOLLNHIC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.role_id = is.read_uint32()?;
+                32 => {
+                    self.trait_id = is.read_uint32()?;
                 },
-                16 => {
+                48 => {
                     self.ANDIPJEDGMG = is.read_bool()?;
                 },
-                24 => {
-                    self.trait_id = is.read_uint32()?;
+                56 => {
+                    self.role_id = is.read_uint32()?;
                 },
                 80 => {
                     self.HOHDOFKJJDJ = is.read_uint32()?;
@@ -117,14 +117,14 @@ impl ::protobuf::Message for OHBLOLLNHIC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.role_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.role_id);
+        if self.trait_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.trait_id);
         }
         if self.ANDIPJEDGMG != false {
             my_size += 1 + 1;
         }
-        if self.trait_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.trait_id);
+        if self.role_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.role_id);
         }
         if self.HOHDOFKJJDJ != 0 {
             my_size += ::protobuf::rt::uint32_size(10, self.HOHDOFKJJDJ);
@@ -135,14 +135,14 @@ impl ::protobuf::Message for OHBLOLLNHIC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.role_id != 0 {
-            os.write_uint32(1, self.role_id)?;
+        if self.trait_id != 0 {
+            os.write_uint32(4, self.trait_id)?;
         }
         if self.ANDIPJEDGMG != false {
-            os.write_bool(2, self.ANDIPJEDGMG)?;
+            os.write_bool(6, self.ANDIPJEDGMG)?;
         }
-        if self.trait_id != 0 {
-            os.write_uint32(3, self.trait_id)?;
+        if self.role_id != 0 {
+            os.write_uint32(7, self.role_id)?;
         }
         if self.HOHDOFKJJDJ != 0 {
             os.write_uint32(10, self.HOHDOFKJJDJ)?;
@@ -164,18 +164,18 @@ impl ::protobuf::Message for OHBLOLLNHIC {
     }
 
     fn clear(&mut self) {
-        self.role_id = 0;
-        self.ANDIPJEDGMG = false;
         self.trait_id = 0;
+        self.ANDIPJEDGMG = false;
+        self.role_id = 0;
         self.HOHDOFKJJDJ = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static OHBLOLLNHIC {
         static instance: OHBLOLLNHIC = OHBLOLLNHIC {
-            role_id: 0,
-            ANDIPJEDGMG: false,
             trait_id: 0,
+            ANDIPJEDGMG: false,
+            role_id: 0,
             HOHDOFKJJDJ: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -201,10 +201,10 @@ impl ::protobuf::reflect::ProtobufValue for OHBLOLLNHIC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OHBLOLLNHIC.proto\"\x85\x01\n\x0bOHBLOLLNHIC\x12\x17\n\x07role_id\
-    \x18\x01\x20\x01(\rR\x06roleId\x12\x20\n\x0bANDIPJEDGMG\x18\x02\x20\x01(\
-    \x08R\x0bANDIPJEDGMG\x12\x19\n\x08trait_id\x18\x03\x20\x01(\rR\x07traitI\
-    d\x12\x20\n\x0bHOHDOFKJJDJ\x18\n\x20\x01(\rR\x0bHOHDOFKJJDJb\x06proto3\
+    \n\x11OHBLOLLNHIC.proto\"\x85\x01\n\x0bOHBLOLLNHIC\x12\x19\n\x08trait_id\
+    \x18\x04\x20\x01(\rR\x07traitId\x12\x20\n\x0bANDIPJEDGMG\x18\x06\x20\x01\
+    (\x08R\x0bANDIPJEDGMG\x12\x17\n\x07role_id\x18\x07\x20\x01(\rR\x06roleId\
+    \x12\x20\n\x0bHOHDOFKJJDJ\x18\n\x20\x01(\rR\x0bHOHDOFKJJDJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

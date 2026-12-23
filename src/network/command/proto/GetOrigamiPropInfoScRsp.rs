@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetOrigamiPropInfoScRsp {
     // message fields
+    // @@protoc_insertion_point(field:GetOrigamiPropInfoScRsp.HJDJCKJCAKH)
+    pub HJDJCKJCAKH: u32,
     // @@protoc_insertion_point(field:GetOrigamiPropInfoScRsp.retcode)
     pub retcode: u32,
     // @@protoc_insertion_point(field:GetOrigamiPropInfoScRsp.CGOJBLPJFAK)
     pub CGOJBLPJFAK: ::std::vec::Vec<super::BLPLICDMFEL::BLPLICDMFEL>,
     // @@protoc_insertion_point(field:GetOrigamiPropInfoScRsp.IFMCCMLCBGP)
     pub IFMCCMLCBGP: u32,
-    // @@protoc_insertion_point(field:GetOrigamiPropInfoScRsp.content_id)
-    pub content_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GetOrigamiPropInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,6 +56,11 @@ impl GetOrigamiPropInfoScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HJDJCKJCAKH",
+            |m: &GetOrigamiPropInfoScRsp| { &m.HJDJCKJCAKH },
+            |m: &mut GetOrigamiPropInfoScRsp| { &mut m.HJDJCKJCAKH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &GetOrigamiPropInfoScRsp| { &m.retcode },
             |m: &mut GetOrigamiPropInfoScRsp| { &mut m.retcode },
@@ -69,11 +74,6 @@ impl GetOrigamiPropInfoScRsp {
             "IFMCCMLCBGP",
             |m: &GetOrigamiPropInfoScRsp| { &m.IFMCCMLCBGP },
             |m: &mut GetOrigamiPropInfoScRsp| { &mut m.IFMCCMLCBGP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "content_id",
-            |m: &GetOrigamiPropInfoScRsp| { &m.content_id },
-            |m: &mut GetOrigamiPropInfoScRsp| { &mut m.content_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetOrigamiPropInfoScRsp>(
             "GetOrigamiPropInfoScRsp",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for GetOrigamiPropInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                8 => {
+                    self.HJDJCKJCAKH = is.read_uint32()?;
+                },
+                32 => {
                     self.retcode = is.read_uint32()?;
                 },
-                58 => {
+                106 => {
                     self.CGOJBLPJFAK.push(is.read_message()?);
                 },
-                80 => {
+                120 => {
                     self.IFMCCMLCBGP = is.read_uint32()?;
-                },
-                104 => {
-                    self.content_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,18 +117,18 @@ impl ::protobuf::Message for GetOrigamiPropInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.HJDJCKJCAKH != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.HJDJCKJCAKH);
+        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
         }
         for value in &self.CGOJBLPJFAK {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.IFMCCMLCBGP != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.IFMCCMLCBGP);
-        }
-        if self.content_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.content_id);
+            my_size += ::protobuf::rt::uint32_size(15, self.IFMCCMLCBGP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,17 +136,17 @@ impl ::protobuf::Message for GetOrigamiPropInfoScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.HJDJCKJCAKH != 0 {
+            os.write_uint32(1, self.HJDJCKJCAKH)?;
+        }
         if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
+            os.write_uint32(4, self.retcode)?;
         }
         for v in &self.CGOJBLPJFAK {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
         if self.IFMCCMLCBGP != 0 {
-            os.write_uint32(10, self.IFMCCMLCBGP)?;
-        }
-        if self.content_id != 0 {
-            os.write_uint32(13, self.content_id)?;
+            os.write_uint32(15, self.IFMCCMLCBGP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,19 +165,19 @@ impl ::protobuf::Message for GetOrigamiPropInfoScRsp {
     }
 
     fn clear(&mut self) {
+        self.HJDJCKJCAKH = 0;
         self.retcode = 0;
         self.CGOJBLPJFAK.clear();
         self.IFMCCMLCBGP = 0;
-        self.content_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetOrigamiPropInfoScRsp {
         static instance: GetOrigamiPropInfoScRsp = GetOrigamiPropInfoScRsp {
+            HJDJCKJCAKH: 0,
             retcode: 0,
             CGOJBLPJFAK: ::std::vec::Vec::new(),
             IFMCCMLCBGP: 0,
-            content_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -202,11 +202,11 @@ impl ::protobuf::reflect::ProtobufValue for GetOrigamiPropInfoScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1dGetOrigamiPropInfoScRsp.proto\x1a\x11BLPLICDMFEL.proto\"\xa4\x01\n\
-    \x17GetOrigamiPropInfoScRsp\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07\
-    retcode\x12.\n\x0bCGOJBLPJFAK\x18\x07\x20\x03(\x0b2\x0c.BLPLICDMFELR\x0b\
-    CGOJBLPJFAK\x12\x20\n\x0bIFMCCMLCBGP\x18\n\x20\x01(\rR\x0bIFMCCMLCBGP\
-    \x12\x1d\n\ncontent_id\x18\r\x20\x01(\rR\tcontentIdb\x06proto3\
+    \n\x1dGetOrigamiPropInfoScRsp.proto\x1a\x11BLPLICDMFEL.proto\"\xa7\x01\n\
+    \x17GetOrigamiPropInfoScRsp\x12\x20\n\x0bHJDJCKJCAKH\x18\x01\x20\x01(\rR\
+    \x0bHJDJCKJCAKH\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\x07retcode\x12.\
+    \n\x0bCGOJBLPJFAK\x18\r\x20\x03(\x0b2\x0c.BLPLICDMFELR\x0bCGOJBLPJFAK\
+    \x12\x20\n\x0bIFMCCMLCBGP\x18\x0f\x20\x01(\rR\x0bIFMCCMLCBGPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -93,16 +93,16 @@ impl ::protobuf::Message for PLOHACFCDKF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                40 => {
                     self.MMMADINMHFB = is.read_uint32()?;
                 },
-                64 => {
+                88 => {
                     self.OCJKDCPANJM = is.read_uint32()?;
                 },
-                90 => {
+                98 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward_list)?;
                 },
-                96 => {
+                104 => {
                     self.progress = is.read_uint32()?;
                 },
                 tag => {
@@ -118,17 +118,17 @@ impl ::protobuf::Message for PLOHACFCDKF {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.MMMADINMHFB != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.MMMADINMHFB);
+            my_size += ::protobuf::rt::uint32_size(5, self.MMMADINMHFB);
         }
         if self.OCJKDCPANJM != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.OCJKDCPANJM);
+            my_size += ::protobuf::rt::uint32_size(11, self.OCJKDCPANJM);
         }
         if let Some(v) = self.reward_list.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.progress != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.progress);
+            my_size += ::protobuf::rt::uint32_size(13, self.progress);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -137,16 +137,16 @@ impl ::protobuf::Message for PLOHACFCDKF {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.MMMADINMHFB != 0 {
-            os.write_uint32(2, self.MMMADINMHFB)?;
+            os.write_uint32(5, self.MMMADINMHFB)?;
         }
         if self.OCJKDCPANJM != 0 {
-            os.write_uint32(8, self.OCJKDCPANJM)?;
+            os.write_uint32(11, self.OCJKDCPANJM)?;
         }
         if let Some(v) = self.reward_list.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         if self.progress != 0 {
-            os.write_uint32(12, self.progress)?;
+            os.write_uint32(13, self.progress)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for PLOHACFCDKF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PLOHACFCDKF.proto\x1a\x0eItemList.proto\"\x99\x01\n\x0bPLOHACFCDKF\
-    \x12\x20\n\x0bMMMADINMHFB\x18\x02\x20\x01(\rR\x0bMMMADINMHFB\x12\x20\n\
-    \x0bOCJKDCPANJM\x18\x08\x20\x01(\rR\x0bOCJKDCPANJM\x12*\n\x0breward_list\
-    \x18\x0b\x20\x01(\x0b2\t.ItemListR\nrewardList\x12\x1a\n\x08progress\x18\
-    \x0c\x20\x01(\rR\x08progressb\x06proto3\
+    \x12\x20\n\x0bMMMADINMHFB\x18\x05\x20\x01(\rR\x0bMMMADINMHFB\x12\x20\n\
+    \x0bOCJKDCPANJM\x18\x0b\x20\x01(\rR\x0bOCJKDCPANJM\x12*\n\x0breward_list\
+    \x18\x0c\x20\x01(\x0b2\t.ItemListR\nrewardList\x12\x1a\n\x08progress\x18\
+    \r\x20\x01(\rR\x08progressb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

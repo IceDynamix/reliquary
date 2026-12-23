@@ -87,7 +87,7 @@ impl ::protobuf::Message for SceneReviveAfterRebattleCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ) {
+        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE) {
             my_size += ::protobuf::rt::int32_size(8, self.NKDAAAGPCDB.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -96,7 +96,7 @@ impl ::protobuf::Message for SceneReviveAfterRebattleCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ) {
+        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE) {
             os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.NKDAAAGPCDB))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
@@ -116,7 +116,7 @@ impl ::protobuf::Message for SceneReviveAfterRebattleCsReq {
     }
 
     fn clear(&mut self) {
-        self.NKDAAAGPCDB = ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ);
+        self.NKDAAAGPCDB = ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE);
         self.special_fields.clear();
     }
 

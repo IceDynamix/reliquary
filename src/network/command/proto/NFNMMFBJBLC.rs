@@ -79,7 +79,7 @@ impl ::protobuf::Message for NFNMMFBJBLC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                50 => {
+                34 => {
                     self.INLDHMAIPMH.push(is.read_message()?);
                 },
                 80 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for NFNMMFBJBLC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.INLDHMAIPMH {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         };
         if self.LGIPILAKIKB != 0 {
             os.write_uint32(10, self.LGIPILAKIKB)?;
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for NFNMMFBJBLC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NFNMMFBJBLC.proto\x1a\x11OCBPJLLLJGO.proto\"_\n\x0bNFNMMFBJBLC\x12\
-    .\n\x0bINLDHMAIPMH\x18\x06\x20\x03(\x0b2\x0c.OCBPJLLLJGOR\x0bINLDHMAIPMH\
+    .\n\x0bINLDHMAIPMH\x18\x04\x20\x03(\x0b2\x0c.OCBPJLLLJGOR\x0bINLDHMAIPMH\
     \x12\x20\n\x0bLGIPILAKIKB\x18\n\x20\x01(\rR\x0bLGIPILAKIKBb\x06proto3\
 ";
 

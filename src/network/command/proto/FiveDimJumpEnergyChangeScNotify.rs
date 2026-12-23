@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FiveDimJumpEnergyChangeScNotify {
     // message fields
-    // @@protoc_insertion_point(field:FiveDimJumpEnergyChangeScNotify.CPFCMKLCMFG)
-    pub CPFCMKLCMFG: u32,
+    // @@protoc_insertion_point(field:FiveDimJumpEnergyChangeScNotify.max_jump_energy)
+    pub max_jump_energy: u32,
     // special fields
     // @@protoc_insertion_point(special_field:FiveDimJumpEnergyChangeScNotify.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl FiveDimJumpEnergyChangeScNotify {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CPFCMKLCMFG",
-            |m: &FiveDimJumpEnergyChangeScNotify| { &m.CPFCMKLCMFG },
-            |m: &mut FiveDimJumpEnergyChangeScNotify| { &mut m.CPFCMKLCMFG },
+            "max_jump_energy",
+            |m: &FiveDimJumpEnergyChangeScNotify| { &m.max_jump_energy },
+            |m: &mut FiveDimJumpEnergyChangeScNotify| { &mut m.max_jump_energy },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FiveDimJumpEnergyChangeScNotify>(
             "FiveDimJumpEnergyChangeScNotify",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for FiveDimJumpEnergyChangeScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                96 => {
-                    self.CPFCMKLCMFG = is.read_uint32()?;
+                112 => {
+                    self.max_jump_energy = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for FiveDimJumpEnergyChangeScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CPFCMKLCMFG != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.CPFCMKLCMFG);
+        if self.max_jump_energy != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.max_jump_energy);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for FiveDimJumpEnergyChangeScNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CPFCMKLCMFG != 0 {
-            os.write_uint32(12, self.CPFCMKLCMFG)?;
+        if self.max_jump_energy != 0 {
+            os.write_uint32(14, self.max_jump_energy)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for FiveDimJumpEnergyChangeScNotify {
     }
 
     fn clear(&mut self) {
-        self.CPFCMKLCMFG = 0;
+        self.max_jump_energy = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FiveDimJumpEnergyChangeScNotify {
         static instance: FiveDimJumpEnergyChangeScNotify = FiveDimJumpEnergyChangeScNotify {
-            CPFCMKLCMFG: 0,
+            max_jump_energy: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for FiveDimJumpEnergyChangeScNotify {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n%FiveDimJumpEnergyChangeScNotify.proto\"C\n\x1fFiveDimJumpEnergyChange\
-    ScNotify\x12\x20\n\x0bCPFCMKLCMFG\x18\x0c\x20\x01(\rR\x0bCPFCMKLCMFGb\
+    \n%FiveDimJumpEnergyChangeScNotify.proto\"I\n\x1fFiveDimJumpEnergyChange\
+    ScNotify\x12&\n\x0fmax_jump_energy\x18\x0e\x20\x01(\rR\rmaxJumpEnergyb\
     \x06proto3\
 ";
 

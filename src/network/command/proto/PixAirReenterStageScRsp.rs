@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PixAirReenterStageScRsp {
     // message fields
+    // @@protoc_insertion_point(field:PixAirReenterStageScRsp.stage_info)
+    pub stage_info: ::protobuf::MessageField<super::HGNAHHFBMMN::HGNAHHFBMMN>,
     // @@protoc_insertion_point(field:PixAirReenterStageScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:PixAirReenterStageScRsp.MFGMNKMKOON)
-    pub MFGMNKMKOON: ::protobuf::MessageField<super::HGNAHHFBMMN::HGNAHHFBMMN>,
     // special fields
     // @@protoc_insertion_point(special_field:PixAirReenterStageScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl PixAirReenterStageScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HGNAHHFBMMN::HGNAHHFBMMN>(
+            "stage_info",
+            |m: &PixAirReenterStageScRsp| { &m.stage_info },
+            |m: &mut PixAirReenterStageScRsp| { &mut m.stage_info },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &PixAirReenterStageScRsp| { &m.retcode },
             |m: &mut PixAirReenterStageScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HGNAHHFBMMN::HGNAHHFBMMN>(
-            "MFGMNKMKOON",
-            |m: &PixAirReenterStageScRsp| { &m.MFGMNKMKOON },
-            |m: &mut PixAirReenterStageScRsp| { &mut m.MFGMNKMKOON },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PixAirReenterStageScRsp>(
             "PixAirReenterStageScRsp",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for PixAirReenterStageScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.retcode = is.read_uint32()?;
+                26 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stage_info)?;
                 },
-                58 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MFGMNKMKOON)?;
+                48 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,12 +97,12 @@ impl ::protobuf::Message for PixAirReenterStageScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
-        }
-        if let Some(v) = self.MFGMNKMKOON.as_ref() {
+        if let Some(v) = self.stage_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,11 +110,11 @@ impl ::protobuf::Message for PixAirReenterStageScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
+        if let Some(v) = self.stage_info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
-        if let Some(v) = self.MFGMNKMKOON.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        if self.retcode != 0 {
+            os.write_uint32(6, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,15 +133,15 @@ impl ::protobuf::Message for PixAirReenterStageScRsp {
     }
 
     fn clear(&mut self) {
+        self.stage_info.clear();
         self.retcode = 0;
-        self.MFGMNKMKOON.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PixAirReenterStageScRsp {
         static instance: PixAirReenterStageScRsp = PixAirReenterStageScRsp {
+            stage_info: ::protobuf::MessageField::none(),
             retcode: 0,
-            MFGMNKMKOON: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,10 +166,10 @@ impl ::protobuf::reflect::ProtobufValue for PixAirReenterStageScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1dPixAirReenterStageScRsp.proto\x1a\x11HGNAHHFBMMN.proto\"c\n\x17Pix\
-    AirReenterStageScRsp\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\
-    \x12.\n\x0bMFGMNKMKOON\x18\x07\x20\x01(\x0b2\x0c.HGNAHHFBMMNR\x0bMFGMNKM\
-    KOONb\x06proto3\
+    \n\x1dPixAirReenterStageScRsp.proto\x1a\x11HGNAHHFBMMN.proto\"`\n\x17Pix\
+    AirReenterStageScRsp\x12+\n\nstage_info\x18\x03\x20\x01(\x0b2\x0c.HGNAHH\
+    FBMMNR\tstageInfo\x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcodeb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

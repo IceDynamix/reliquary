@@ -27,14 +27,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
 // @@protoc_insertion_point(enum:MarbleCoopBossMarbleType)
 pub enum MarbleCoopBossMarbleType {
-    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.None)
-    None = 0,
-    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.MarbleCoopBossMarbleSelf)
-    MarbleCoopBossMarbleSelf = 1,
-    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.MarbleCoopBossMarbleMate)
-    MarbleCoopBossMarbleMate = 2,
-    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.MarbleCoopBossMarbleEnemy)
-    MarbleCoopBossMarbleEnemy = 3,
+    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.MarbleCoopBossMarbleType_None)
+    MarbleCoopBossMarbleType_None = 0,
+    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.MarbleCoopBossMarbleType_MarbleCoopBossMarbleSelf)
+    MarbleCoopBossMarbleType_MarbleCoopBossMarbleSelf = 1,
+    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.MarbleCoopBossMarbleType_MarbleCoopBossMarbleMate)
+    MarbleCoopBossMarbleType_MarbleCoopBossMarbleMate = 2,
+    // @@protoc_insertion_point(enum_value:MarbleCoopBossMarbleType.MarbleCoopBossMarbleType_MarbleCoopBossMarbleEnemy)
+    MarbleCoopBossMarbleType_MarbleCoopBossMarbleEnemy = 3,
 }
 
 impl ::protobuf::Enum for MarbleCoopBossMarbleType {
@@ -46,29 +46,29 @@ impl ::protobuf::Enum for MarbleCoopBossMarbleType {
 
     fn from_i32(value: i32) -> ::std::option::Option<MarbleCoopBossMarbleType> {
         match value {
-            0 => ::std::option::Option::Some(MarbleCoopBossMarbleType::None),
-            1 => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleSelf),
-            2 => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleMate),
-            3 => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleEnemy),
+            0 => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_None),
+            1 => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleSelf),
+            2 => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleMate),
+            3 => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleEnemy),
             _ => ::std::option::Option::None
         }
     }
 
     fn from_str(str: &str) -> ::std::option::Option<MarbleCoopBossMarbleType> {
         match str {
-            "None" => ::std::option::Option::Some(MarbleCoopBossMarbleType::None),
-            "MarbleCoopBossMarbleSelf" => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleSelf),
-            "MarbleCoopBossMarbleMate" => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleMate),
-            "MarbleCoopBossMarbleEnemy" => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleEnemy),
+            "MarbleCoopBossMarbleType_None" => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_None),
+            "MarbleCoopBossMarbleType_MarbleCoopBossMarbleSelf" => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleSelf),
+            "MarbleCoopBossMarbleType_MarbleCoopBossMarbleMate" => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleMate),
+            "MarbleCoopBossMarbleType_MarbleCoopBossMarbleEnemy" => ::std::option::Option::Some(MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleEnemy),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [MarbleCoopBossMarbleType] = &[
-        MarbleCoopBossMarbleType::None,
-        MarbleCoopBossMarbleType::MarbleCoopBossMarbleSelf,
-        MarbleCoopBossMarbleType::MarbleCoopBossMarbleMate,
-        MarbleCoopBossMarbleType::MarbleCoopBossMarbleEnemy,
+        MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_None,
+        MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleSelf,
+        MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleMate,
+        MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_MarbleCoopBossMarbleEnemy,
     ];
 }
 
@@ -86,7 +86,7 @@ impl ::protobuf::EnumFull for MarbleCoopBossMarbleType {
 
 impl ::std::default::Default for MarbleCoopBossMarbleType {
     fn default() -> Self {
-        MarbleCoopBossMarbleType::None
+        MarbleCoopBossMarbleType::MarbleCoopBossMarbleType_None
     }
 }
 
@@ -97,10 +97,11 @@ impl MarbleCoopBossMarbleType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1eMarbleCoopBossMarbleType.proto*\x7f\n\x18MarbleCoopBossMarbleType\
-    \x12\x08\n\x04None\x10\0\x12\x1c\n\x18MarbleCoopBossMarbleSelf\x10\x01\
-    \x12\x1c\n\x18MarbleCoopBossMarbleMate\x10\x02\x12\x1d\n\x19MarbleCoopBo\
-    ssMarbleEnemy\x10\x03b\x06proto3\
+    \n\x1eMarbleCoopBossMarbleType.proto*\xe3\x01\n\x18MarbleCoopBossMarbleT\
+    ype\x12!\n\x1dMarbleCoopBossMarbleType_None\x10\0\x125\n1MarbleCoopBossM\
+    arbleType_MarbleCoopBossMarbleSelf\x10\x01\x125\n1MarbleCoopBossMarbleTy\
+    pe_MarbleCoopBossMarbleMate\x10\x02\x126\n2MarbleCoopBossMarbleType_Marb\
+    leCoopBossMarbleEnemy\x10\x03b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

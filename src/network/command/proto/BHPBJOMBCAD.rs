@@ -30,10 +30,10 @@ pub struct BHPBJOMBCAD {
     // message fields
     // @@protoc_insertion_point(field:BHPBJOMBCAD.NOALGKCLDHF)
     pub NOALGKCLDHF: bool,
-    // @@protoc_insertion_point(field:BHPBJOMBCAD.group_id)
-    pub group_id: u32,
     // @@protoc_insertion_point(field:BHPBJOMBCAD.IJKIBLJEGGE)
     pub IJKIBLJEGGE: ::std::vec::Vec<super::NEJPAGJBMDA::NEJPAGJBMDA>,
+    // @@protoc_insertion_point(field:BHPBJOMBCAD.group_id)
+    pub group_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:BHPBJOMBCAD.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,15 +58,15 @@ impl BHPBJOMBCAD {
             |m: &BHPBJOMBCAD| { &m.NOALGKCLDHF },
             |m: &mut BHPBJOMBCAD| { &mut m.NOALGKCLDHF },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "group_id",
-            |m: &BHPBJOMBCAD| { &m.group_id },
-            |m: &mut BHPBJOMBCAD| { &mut m.group_id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "IJKIBLJEGGE",
             |m: &BHPBJOMBCAD| { &m.IJKIBLJEGGE },
             |m: &mut BHPBJOMBCAD| { &mut m.IJKIBLJEGGE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "group_id",
+            |m: &BHPBJOMBCAD| { &m.group_id },
+            |m: &mut BHPBJOMBCAD| { &mut m.group_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BHPBJOMBCAD>(
             "BHPBJOMBCAD",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for BHPBJOMBCAD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                32 => {
                     self.NOALGKCLDHF = is.read_bool()?;
                 },
-                56 => {
-                    self.group_id = is.read_uint32()?;
-                },
-                74 => {
+                42 => {
                     self.IJKIBLJEGGE.push(is.read_message()?);
+                },
+                72 => {
+                    self.group_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,13 +110,13 @@ impl ::protobuf::Message for BHPBJOMBCAD {
         if self.NOALGKCLDHF != false {
             my_size += 1 + 1;
         }
-        if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.group_id);
-        }
         for value in &self.IJKIBLJEGGE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.group_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.group_id);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -124,14 +124,14 @@ impl ::protobuf::Message for BHPBJOMBCAD {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.NOALGKCLDHF != false {
-            os.write_bool(1, self.NOALGKCLDHF)?;
-        }
-        if self.group_id != 0 {
-            os.write_uint32(7, self.group_id)?;
+            os.write_bool(4, self.NOALGKCLDHF)?;
         }
         for v in &self.IJKIBLJEGGE {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         };
+        if self.group_id != 0 {
+            os.write_uint32(9, self.group_id)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -150,16 +150,16 @@ impl ::protobuf::Message for BHPBJOMBCAD {
 
     fn clear(&mut self) {
         self.NOALGKCLDHF = false;
-        self.group_id = 0;
         self.IJKIBLJEGGE.clear();
+        self.group_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BHPBJOMBCAD {
         static instance: BHPBJOMBCAD = BHPBJOMBCAD {
             NOALGKCLDHF: false,
-            group_id: 0,
             IJKIBLJEGGE: ::std::vec::Vec::new(),
+            group_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for BHPBJOMBCAD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BHPBJOMBCAD.proto\x1a\x11NEJPAGJBMDA.proto\"z\n\x0bBHPBJOMBCAD\x12\
-    \x20\n\x0bNOALGKCLDHF\x18\x01\x20\x01(\x08R\x0bNOALGKCLDHF\x12\x19\n\x08\
-    group_id\x18\x07\x20\x01(\rR\x07groupId\x12.\n\x0bIJKIBLJEGGE\x18\t\x20\
-    \x03(\x0b2\x0c.NEJPAGJBMDAR\x0bIJKIBLJEGGEb\x06proto3\
+    \x20\n\x0bNOALGKCLDHF\x18\x04\x20\x01(\x08R\x0bNOALGKCLDHF\x12.\n\x0bIJK\
+    IBLJEGGE\x18\x05\x20\x03(\x0b2\x0c.NEJPAGJBMDAR\x0bIJKIBLJEGGE\x12\x19\n\
+    \x08group_id\x18\t\x20\x01(\rR\x07groupIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

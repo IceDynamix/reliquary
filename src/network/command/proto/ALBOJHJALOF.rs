@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ALBOJHJALOF {
     // message fields
-    // @@protoc_insertion_point(field:ALBOJHJALOF.id)
-    pub id: u32,
+    // @@protoc_insertion_point(field:ALBOJHJALOF.param)
+    pub param: u32,
     // @@protoc_insertion_point(field:ALBOJHJALOF.type)
     pub type_: ::protobuf::EnumOrUnknown<super::MissionSyncRecord::MissionSyncRecord>,
-    // @@protoc_insertion_point(field:ALBOJHJALOF.display_value)
-    pub display_value: u32,
+    // @@protoc_insertion_point(field:ALBOJHJALOF.id)
+    pub id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ALBOJHJALOF.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl ALBOJHJALOF {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "id",
-            |m: &ALBOJHJALOF| { &m.id },
-            |m: &mut ALBOJHJALOF| { &mut m.id },
+            "param",
+            |m: &ALBOJHJALOF| { &m.param },
+            |m: &mut ALBOJHJALOF| { &mut m.param },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "type",
@@ -64,9 +64,9 @@ impl ALBOJHJALOF {
             |m: &mut ALBOJHJALOF| { &mut m.type_ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "display_value",
-            |m: &ALBOJHJALOF| { &m.display_value },
-            |m: &mut ALBOJHJALOF| { &mut m.display_value },
+            "id",
+            |m: &ALBOJHJALOF| { &m.id },
+            |m: &mut ALBOJHJALOF| { &mut m.id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ALBOJHJALOF>(
             "ALBOJHJALOF",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for ALBOJHJALOF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.id = is.read_uint32()?;
+                40 => {
+                    self.param = is.read_uint32()?;
                 },
-                32 => {
+                104 => {
                     self.type_ = is.read_enum_or_unknown()?;
                 },
-                112 => {
-                    self.display_value = is.read_uint32()?;
+                120 => {
+                    self.id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for ALBOJHJALOF {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.id);
+        if self.param != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.param);
         }
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::MissionSyncRecord::MissionSyncRecord::MissionSyncRecord_DOJFCPKAJEN) {
-            my_size += ::protobuf::rt::int32_size(4, self.type_.value());
+            my_size += ::protobuf::rt::int32_size(13, self.type_.value());
         }
-        if self.display_value != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.display_value);
+        if self.id != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for ALBOJHJALOF {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.id != 0 {
-            os.write_uint32(2, self.id)?;
+        if self.param != 0 {
+            os.write_uint32(5, self.param)?;
         }
         if self.type_ != ::protobuf::EnumOrUnknown::new(super::MissionSyncRecord::MissionSyncRecord::MissionSyncRecord_DOJFCPKAJEN) {
-            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.type_))?;
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.type_))?;
         }
-        if self.display_value != 0 {
-            os.write_uint32(14, self.display_value)?;
+        if self.id != 0 {
+            os.write_uint32(15, self.id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for ALBOJHJALOF {
     }
 
     fn clear(&mut self) {
-        self.id = 0;
+        self.param = 0;
         self.type_ = ::protobuf::EnumOrUnknown::new(super::MissionSyncRecord::MissionSyncRecord::MissionSyncRecord_DOJFCPKAJEN);
-        self.display_value = 0;
+        self.id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ALBOJHJALOF {
         static instance: ALBOJHJALOF = ALBOJHJALOF {
-            id: 0,
+            param: 0,
             type_: ::protobuf::EnumOrUnknown::from_i32(0),
-            display_value: 0,
+            id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for ALBOJHJALOF {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ALBOJHJALOF.proto\x1a\x17MissionSyncRecord.proto\"j\n\x0bALBOJHJAL\
-    OF\x12\x0e\n\x02id\x18\x02\x20\x01(\rR\x02id\x12&\n\x04type\x18\x04\x20\
-    \x01(\x0e2\x12.MissionSyncRecordR\x04type\x12#\n\rdisplay_value\x18\x0e\
-    \x20\x01(\rR\x0cdisplayValueb\x06proto3\
+    \n\x11ALBOJHJALOF.proto\x1a\x17MissionSyncRecord.proto\"[\n\x0bALBOJHJAL\
+    OF\x12\x14\n\x05param\x18\x05\x20\x01(\rR\x05param\x12&\n\x04type\x18\r\
+    \x20\x01(\x0e2\x12.MissionSyncRecordR\x04type\x12\x0e\n\x02id\x18\x0f\
+    \x20\x01(\rR\x02idb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

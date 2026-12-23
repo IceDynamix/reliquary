@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TravelBrochureSelectMessageScRsp {
     // message fields
-    // @@protoc_insertion_point(field:TravelBrochureSelectMessageScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:TravelBrochureSelectMessageScRsp.reward)
-    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:TravelBrochureSelectMessageScRsp.EDLLNJIEFBO)
     pub EDLLNJIEFBO: ::protobuf::MessageField<super::KJMKOJEHMII::KJMKOJEHMII>,
+    // @@protoc_insertion_point(field:TravelBrochureSelectMessageScRsp.reward)
+    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
+    // @@protoc_insertion_point(field:TravelBrochureSelectMessageScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:TravelBrochureSelectMessageScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,20 +53,20 @@ impl TravelBrochureSelectMessageScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &TravelBrochureSelectMessageScRsp| { &m.retcode },
-            |m: &mut TravelBrochureSelectMessageScRsp| { &mut m.retcode },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KJMKOJEHMII::KJMKOJEHMII>(
+            "EDLLNJIEFBO",
+            |m: &TravelBrochureSelectMessageScRsp| { &m.EDLLNJIEFBO },
+            |m: &mut TravelBrochureSelectMessageScRsp| { &mut m.EDLLNJIEFBO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "reward",
             |m: &TravelBrochureSelectMessageScRsp| { &m.reward },
             |m: &mut TravelBrochureSelectMessageScRsp| { &mut m.reward },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KJMKOJEHMII::KJMKOJEHMII>(
-            "EDLLNJIEFBO",
-            |m: &TravelBrochureSelectMessageScRsp| { &m.EDLLNJIEFBO },
-            |m: &mut TravelBrochureSelectMessageScRsp| { &mut m.EDLLNJIEFBO },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &TravelBrochureSelectMessageScRsp| { &m.retcode },
+            |m: &mut TravelBrochureSelectMessageScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TravelBrochureSelectMessageScRsp>(
             "TravelBrochureSelectMessageScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for TravelBrochureSelectMessageScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.retcode = is.read_uint32()?;
+                50 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.EDLLNJIEFBO)?;
                 },
                 58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
-                98 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.EDLLNJIEFBO)?;
+                96 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,16 +107,16 @@ impl ::protobuf::Message for TravelBrochureSelectMessageScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+        if let Some(v) = self.EDLLNJIEFBO.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.EDLLNJIEFBO.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,14 +124,14 @@ impl ::protobuf::Message for TravelBrochureSelectMessageScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
+        if let Some(v) = self.EDLLNJIEFBO.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         if let Some(v) = self.reward.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
-        if let Some(v) = self.EDLLNJIEFBO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        if self.retcode != 0 {
+            os.write_uint32(12, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,17 +150,17 @@ impl ::protobuf::Message for TravelBrochureSelectMessageScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
-        self.reward.clear();
         self.EDLLNJIEFBO.clear();
+        self.reward.clear();
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TravelBrochureSelectMessageScRsp {
         static instance: TravelBrochureSelectMessageScRsp = TravelBrochureSelectMessageScRsp {
-            retcode: 0,
-            reward: ::protobuf::MessageField::none(),
             EDLLNJIEFBO: ::protobuf::MessageField::none(),
+            reward: ::protobuf::MessageField::none(),
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -186,10 +186,10 @@ impl ::protobuf::reflect::ProtobufValue for TravelBrochureSelectMessageScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n&TravelBrochureSelectMessageScRsp.proto\x1a\x0eItemList.proto\x1a\x11K\
-    JMKOJEHMII.proto\"\x8f\x01\n\x20TravelBrochureSelectMessageScRsp\x12\x18\
-    \n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\x12!\n\x06reward\x18\x07\
-    \x20\x01(\x0b2\t.ItemListR\x06reward\x12.\n\x0bEDLLNJIEFBO\x18\x0c\x20\
-    \x01(\x0b2\x0c.KJMKOJEHMIIR\x0bEDLLNJIEFBOb\x06proto3\
+    JMKOJEHMII.proto\"\x8f\x01\n\x20TravelBrochureSelectMessageScRsp\x12.\n\
+    \x0bEDLLNJIEFBO\x18\x06\x20\x01(\x0b2\x0c.KJMKOJEHMIIR\x0bEDLLNJIEFBO\
+    \x12!\n\x06reward\x18\x07\x20\x01(\x0b2\t.ItemListR\x06reward\x12\x18\n\
+    \x07retcode\x18\x0c\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

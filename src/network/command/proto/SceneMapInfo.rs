@@ -28,38 +28,38 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SceneMapInfo {
     // message fields
-    // @@protoc_insertion_point(field:SceneMapInfo.unlocked_teleport_list)
-    pub unlocked_teleport_list: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:SceneMapInfo.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:SceneMapInfo.opened_chest_id_list)
-    pub opened_chest_id_list: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:SceneMapInfo.maze_prop_list)
-    pub maze_prop_list: ::std::vec::Vec<super::MazePropState::MazePropState>,
     // @@protoc_insertion_point(field:SceneMapInfo.dimension_id)
     pub dimension_id: u32,
-    // @@protoc_insertion_point(field:SceneMapInfo.entry_id)
-    pub entry_id: u32,
-    // @@protoc_insertion_point(field:SceneMapInfo.chest_monster_num)
-    pub chest_monster_num: u32,
-    // @@protoc_insertion_point(field:SceneMapInfo.floor_id)
-    pub floor_id: u32,
-    // @@protoc_insertion_point(field:SceneMapInfo.maze_group_list)
-    pub maze_group_list: ::std::vec::Vec<super::MazeGroup::MazeGroup>,
-    // @@protoc_insertion_point(field:SceneMapInfo.LJGOCDDBLNO)
-    pub LJGOCDDBLNO: ::std::vec::Vec<super::FAHFBEJCKLF::FAHFBEJCKLF>,
-    // @@protoc_insertion_point(field:SceneMapInfo.floor_saved_data)
-    pub floor_saved_data: ::std::collections::HashMap<::std::string::String, i32>,
-    // @@protoc_insertion_point(field:SceneMapInfo.chest_list)
-    pub chest_list: ::std::vec::Vec<super::ChestInfo::ChestInfo>,
-    // @@protoc_insertion_point(field:SceneMapInfo.finished_chest_monster_id_list)
-    pub finished_chest_monster_id_list: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:SceneMapInfo.scene_mission_info)
-    pub scene_mission_info: ::protobuf::MessageField<super::MissionStatusBySceneInfo::MissionStatusBySceneInfo>,
-    // @@protoc_insertion_point(field:SceneMapInfo.scene_identifier)
-    pub scene_identifier: ::protobuf::MessageField<super::SceneIdentifier::SceneIdentifier>,
     // @@protoc_insertion_point(field:SceneMapInfo.lighten_section_list)
     pub lighten_section_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:SceneMapInfo.maze_prop_list)
+    pub maze_prop_list: ::std::vec::Vec<super::MazePropState::MazePropState>,
+    // @@protoc_insertion_point(field:SceneMapInfo.cur_map_entry_id)
+    pub cur_map_entry_id: u32,
+    // @@protoc_insertion_point(field:SceneMapInfo.maze_group_list)
+    pub maze_group_list: ::std::vec::Vec<super::MazeGroup::MazeGroup>,
+    // @@protoc_insertion_point(field:SceneMapInfo.unlock_teleport_list)
+    pub unlock_teleport_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:SceneMapInfo.chest_monster_list)
+    pub chest_monster_list: ::std::vec::Vec<super::ChestMonsterStat::ChestMonsterStat>,
+    // @@protoc_insertion_point(field:SceneMapInfo.chest_list)
+    pub chest_list: ::std::vec::Vec<super::ChestInfo::ChestInfo>,
+    // @@protoc_insertion_point(field:SceneMapInfo.floor_saved_value_map)
+    pub floor_saved_value_map: ::std::collections::HashMap<::std::string::String, i32>,
+    // @@protoc_insertion_point(field:SceneMapInfo.entry_id)
+    pub entry_id: u32,
+    // @@protoc_insertion_point(field:SceneMapInfo.floor_id)
+    pub floor_id: u32,
+    // @@protoc_insertion_point(field:SceneMapInfo.finished_chest_monster_id_list)
+    pub finished_chest_monster_id_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:SceneMapInfo.scene_identifier)
+    pub scene_identifier: ::protobuf::MessageField<super::SceneIdentifier::SceneIdentifier>,
+    // @@protoc_insertion_point(field:SceneMapInfo.opened_chest_id_list)
+    pub opened_chest_id_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:SceneMapInfo.client_group_mission_info)
+    pub client_group_mission_info: ::protobuf::MessageField<super::MissionStatusBySceneInfo::MissionStatusBySceneInfo>,
     // special fields
     // @@protoc_insertion_point(special_field:SceneMapInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -79,20 +79,20 @@ impl SceneMapInfo {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(16);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "unlocked_teleport_list",
-            |m: &SceneMapInfo| { &m.unlocked_teleport_list },
-            |m: &mut SceneMapInfo| { &mut m.unlocked_teleport_list },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &SceneMapInfo| { &m.retcode },
             |m: &mut SceneMapInfo| { &mut m.retcode },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "dimension_id",
+            |m: &SceneMapInfo| { &m.dimension_id },
+            |m: &mut SceneMapInfo| { &mut m.dimension_id },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "opened_chest_id_list",
-            |m: &SceneMapInfo| { &m.opened_chest_id_list },
-            |m: &mut SceneMapInfo| { &mut m.opened_chest_id_list },
+            "lighten_section_list",
+            |m: &SceneMapInfo| { &m.lighten_section_list },
+            |m: &mut SceneMapInfo| { &mut m.lighten_section_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "maze_prop_list",
@@ -100,24 +100,9 @@ impl SceneMapInfo {
             |m: &mut SceneMapInfo| { &mut m.maze_prop_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "dimension_id",
-            |m: &SceneMapInfo| { &m.dimension_id },
-            |m: &mut SceneMapInfo| { &mut m.dimension_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "entry_id",
-            |m: &SceneMapInfo| { &m.entry_id },
-            |m: &mut SceneMapInfo| { &mut m.entry_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "chest_monster_num",
-            |m: &SceneMapInfo| { &m.chest_monster_num },
-            |m: &mut SceneMapInfo| { &mut m.chest_monster_num },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "floor_id",
-            |m: &SceneMapInfo| { &m.floor_id },
-            |m: &mut SceneMapInfo| { &mut m.floor_id },
+            "cur_map_entry_id",
+            |m: &SceneMapInfo| { &m.cur_map_entry_id },
+            |m: &mut SceneMapInfo| { &mut m.cur_map_entry_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "maze_group_list",
@@ -125,29 +110,39 @@ impl SceneMapInfo {
             |m: &mut SceneMapInfo| { &mut m.maze_group_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LJGOCDDBLNO",
-            |m: &SceneMapInfo| { &m.LJGOCDDBLNO },
-            |m: &mut SceneMapInfo| { &mut m.LJGOCDDBLNO },
+            "unlock_teleport_list",
+            |m: &SceneMapInfo| { &m.unlock_teleport_list },
+            |m: &mut SceneMapInfo| { &mut m.unlock_teleport_list },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "floor_saved_data",
-            |m: &SceneMapInfo| { &m.floor_saved_data },
-            |m: &mut SceneMapInfo| { &mut m.floor_saved_data },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "chest_monster_list",
+            |m: &SceneMapInfo| { &m.chest_monster_list },
+            |m: &mut SceneMapInfo| { &mut m.chest_monster_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "chest_list",
             |m: &SceneMapInfo| { &m.chest_list },
             |m: &mut SceneMapInfo| { &mut m.chest_list },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "floor_saved_value_map",
+            |m: &SceneMapInfo| { &m.floor_saved_value_map },
+            |m: &mut SceneMapInfo| { &mut m.floor_saved_value_map },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "entry_id",
+            |m: &SceneMapInfo| { &m.entry_id },
+            |m: &mut SceneMapInfo| { &mut m.entry_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "floor_id",
+            |m: &SceneMapInfo| { &m.floor_id },
+            |m: &mut SceneMapInfo| { &mut m.floor_id },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "finished_chest_monster_id_list",
             |m: &SceneMapInfo| { &m.finished_chest_monster_id_list },
             |m: &mut SceneMapInfo| { &mut m.finished_chest_monster_id_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MissionStatusBySceneInfo::MissionStatusBySceneInfo>(
-            "scene_mission_info",
-            |m: &SceneMapInfo| { &m.scene_mission_info },
-            |m: &mut SceneMapInfo| { &mut m.scene_mission_info },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::SceneIdentifier::SceneIdentifier>(
             "scene_identifier",
@@ -155,9 +150,14 @@ impl SceneMapInfo {
             |m: &mut SceneMapInfo| { &mut m.scene_identifier },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "lighten_section_list",
-            |m: &SceneMapInfo| { &m.lighten_section_list },
-            |m: &mut SceneMapInfo| { &mut m.lighten_section_list },
+            "opened_chest_id_list",
+            |m: &SceneMapInfo| { &m.opened_chest_id_list },
+            |m: &mut SceneMapInfo| { &mut m.opened_chest_id_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MissionStatusBySceneInfo::MissionStatusBySceneInfo>(
+            "client_group_mission_info",
+            |m: &SceneMapInfo| { &m.client_group_mission_info },
+            |m: &mut SceneMapInfo| { &mut m.client_group_mission_info },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SceneMapInfo>(
             "SceneMapInfo",
@@ -177,43 +177,40 @@ impl ::protobuf::Message for SceneMapInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    is.read_repeated_packed_uint32_into(&mut self.unlocked_teleport_list)?;
-                },
-                8 => {
-                    self.unlocked_teleport_list.push(is.read_uint32()?);
-                },
                 24 => {
                     self.retcode = is.read_uint32()?;
                 },
-                34 => {
-                    is.read_repeated_packed_uint32_into(&mut self.opened_chest_id_list)?;
-                },
                 32 => {
-                    self.opened_chest_id_list.push(is.read_uint32()?);
+                    self.dimension_id = is.read_uint32()?;
+                },
+                42 => {
+                    is.read_repeated_packed_uint32_into(&mut self.lighten_section_list)?;
+                },
+                40 => {
+                    self.lighten_section_list.push(is.read_uint32()?);
                 },
                 50 => {
                     self.maze_prop_list.push(is.read_message()?);
                 },
                 56 => {
-                    self.dimension_id = is.read_uint32()?;
+                    self.cur_map_entry_id = is.read_uint32()?;
                 },
-                72 => {
-                    self.entry_id = is.read_uint32()?;
-                },
-                80 => {
-                    self.chest_monster_num = is.read_uint32()?;
-                },
-                88 => {
-                    self.floor_id = is.read_uint32()?;
-                },
-                98 => {
+                66 => {
                     self.maze_group_list.push(is.read_message()?);
                 },
-                106 => {
-                    self.LJGOCDDBLNO.push(is.read_message()?);
+                74 => {
+                    is.read_repeated_packed_uint32_into(&mut self.unlock_teleport_list)?;
                 },
-                114 => {
+                72 => {
+                    self.unlock_teleport_list.push(is.read_uint32()?);
+                },
+                82 => {
+                    self.chest_monster_list.push(is.read_message()?);
+                },
+                90 => {
+                    self.chest_list.push(is.read_message()?);
+                },
+                98 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -226,28 +223,31 @@ impl ::protobuf::Message for SceneMapInfo {
                         };
                     }
                     is.pop_limit(old_limit);
-                    self.floor_saved_data.insert(key, value);
+                    self.floor_saved_value_map.insert(key, value);
                 },
-                122 => {
-                    self.chest_list.push(is.read_message()?);
+                104 => {
+                    self.entry_id = is.read_uint32()?;
                 },
-                5946 => {
+                112 => {
+                    self.floor_id = is.read_uint32()?;
+                },
+                4242 => {
                     is.read_repeated_packed_uint32_into(&mut self.finished_chest_monster_id_list)?;
                 },
-                5944 => {
+                4240 => {
                     self.finished_chest_monster_id_list.push(is.read_uint32()?);
                 },
-                11434 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.scene_mission_info)?;
-                },
-                12498 => {
+                8106 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.scene_identifier)?;
                 },
-                13202 => {
-                    is.read_repeated_packed_uint32_into(&mut self.lighten_section_list)?;
+                14530 => {
+                    is.read_repeated_packed_uint32_into(&mut self.opened_chest_id_list)?;
                 },
-                13200 => {
-                    self.lighten_section_list.push(is.read_uint32()?);
+                14528 => {
+                    self.opened_chest_id_list.push(is.read_uint32()?);
+                },
+                15802 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.client_group_mission_info)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -261,107 +261,107 @@ impl ::protobuf::Message for SceneMapInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.unlocked_teleport_list);
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.retcode);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.opened_chest_id_list);
+        if self.dimension_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.dimension_id);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.lighten_section_list);
         for value in &self.maze_prop_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.dimension_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.dimension_id);
-        }
-        if self.entry_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.entry_id);
-        }
-        if self.chest_monster_num != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.chest_monster_num);
-        }
-        if self.floor_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.floor_id);
+        if self.cur_map_entry_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.cur_map_entry_id);
         }
         for value in &self.maze_group_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for value in &self.LJGOCDDBLNO {
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.unlock_teleport_list);
+        for value in &self.chest_monster_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        for (k, v) in &self.floor_saved_data {
-            let mut entry_size = 0;
-            entry_size += ::protobuf::rt::string_size(1, &k);
-            entry_size += ::protobuf::rt::int32_size(2, *v);
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
         for value in &self.chest_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(743, &self.finished_chest_monster_id_list);
-        if let Some(v) = self.scene_mission_info.as_ref() {
-            let len = v.compute_size();
-            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        for (k, v) in &self.floor_saved_value_map {
+            let mut entry_size = 0;
+            entry_size += ::protobuf::rt::string_size(1, &k);
+            entry_size += ::protobuf::rt::int32_size(2, *v);
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
+        };
+        if self.entry_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.entry_id);
         }
+        if self.floor_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.floor_id);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(530, &self.finished_chest_monster_id_list);
         if let Some(v) = self.scene_identifier.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(1650, &self.lighten_section_list);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(1816, &self.opened_chest_id_list);
+        if let Some(v) = self.client_group_mission_info.as_ref() {
+            let len = v.compute_size();
+            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(1, &self.unlocked_teleport_list)?;
         if self.retcode != 0 {
             os.write_uint32(3, self.retcode)?;
         }
-        os.write_repeated_packed_uint32(4, &self.opened_chest_id_list)?;
+        if self.dimension_id != 0 {
+            os.write_uint32(4, self.dimension_id)?;
+        }
+        os.write_repeated_packed_uint32(5, &self.lighten_section_list)?;
         for v in &self.maze_prop_list {
             ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         };
-        if self.dimension_id != 0 {
-            os.write_uint32(7, self.dimension_id)?;
-        }
-        if self.entry_id != 0 {
-            os.write_uint32(9, self.entry_id)?;
-        }
-        if self.chest_monster_num != 0 {
-            os.write_uint32(10, self.chest_monster_num)?;
-        }
-        if self.floor_id != 0 {
-            os.write_uint32(11, self.floor_id)?;
+        if self.cur_map_entry_id != 0 {
+            os.write_uint32(7, self.cur_map_entry_id)?;
         }
         for v in &self.maze_group_list {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
-        for v in &self.LJGOCDDBLNO {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+        os.write_repeated_packed_uint32(9, &self.unlock_teleport_list)?;
+        for v in &self.chest_monster_list {
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         };
-        for (k, v) in &self.floor_saved_data {
+        for v in &self.chest_list {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+        };
+        for (k, v) in &self.floor_saved_value_map {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::string_size(1, &k);
             entry_size += ::protobuf::rt::int32_size(2, *v);
-            os.write_raw_varint32(114)?; // Tag.
+            os.write_raw_varint32(98)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_string(1, &k)?;
             os.write_int32(2, *v)?;
         };
-        for v in &self.chest_list {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
-        };
-        os.write_repeated_packed_uint32(743, &self.finished_chest_monster_id_list)?;
-        if let Some(v) = self.scene_mission_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1429, v, os)?;
+        if self.entry_id != 0 {
+            os.write_uint32(13, self.entry_id)?;
         }
+        if self.floor_id != 0 {
+            os.write_uint32(14, self.floor_id)?;
+        }
+        os.write_repeated_packed_uint32(530, &self.finished_chest_monster_id_list)?;
         if let Some(v) = self.scene_identifier.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1562, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1013, v, os)?;
         }
-        os.write_repeated_packed_uint32(1650, &self.lighten_section_list)?;
+        os.write_repeated_packed_uint32(1816, &self.opened_chest_id_list)?;
+        if let Some(v) = self.client_group_mission_info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1975, v, os)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -379,22 +379,22 @@ impl ::protobuf::Message for SceneMapInfo {
     }
 
     fn clear(&mut self) {
-        self.unlocked_teleport_list.clear();
         self.retcode = 0;
-        self.opened_chest_id_list.clear();
-        self.maze_prop_list.clear();
         self.dimension_id = 0;
-        self.entry_id = 0;
-        self.chest_monster_num = 0;
-        self.floor_id = 0;
-        self.maze_group_list.clear();
-        self.LJGOCDDBLNO.clear();
-        self.floor_saved_data.clear();
-        self.chest_list.clear();
-        self.finished_chest_monster_id_list.clear();
-        self.scene_mission_info.clear();
-        self.scene_identifier.clear();
         self.lighten_section_list.clear();
+        self.maze_prop_list.clear();
+        self.cur_map_entry_id = 0;
+        self.maze_group_list.clear();
+        self.unlock_teleport_list.clear();
+        self.chest_monster_list.clear();
+        self.chest_list.clear();
+        self.floor_saved_value_map.clear();
+        self.entry_id = 0;
+        self.floor_id = 0;
+        self.finished_chest_monster_id_list.clear();
+        self.scene_identifier.clear();
+        self.opened_chest_id_list.clear();
+        self.client_group_mission_info.clear();
         self.special_fields.clear();
     }
 
@@ -422,28 +422,29 @@ impl ::protobuf::reflect::ProtobufValue for SceneMapInfo {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x12SceneMapInfo.proto\x1a\x0fChestInfo.proto\x1a\x11FAHFBEJCKLF.proto\
-    \x1a\x0fMazeGroup.proto\x1a\x13MazePropState.proto\x1a\x1eMissionStatusB\
-    ySceneInfo.proto\x1a\x15SceneIdentifier.proto\"\xe9\x06\n\x0cSceneMapInf\
-    o\x124\n\x16unlocked_teleport_list\x18\x01\x20\x03(\rR\x14unlockedTelepo\
-    rtList\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12/\n\x14ope\
-    ned_chest_id_list\x18\x04\x20\x03(\rR\x11openedChestIdList\x124\n\x0emaz\
-    e_prop_list\x18\x06\x20\x03(\x0b2\x0e.MazePropStateR\x0cmazePropList\x12\
-    !\n\x0cdimension_id\x18\x07\x20\x01(\rR\x0bdimensionId\x12\x19\n\x08entr\
-    y_id\x18\t\x20\x01(\rR\x07entryId\x12*\n\x11chest_monster_num\x18\n\x20\
-    \x01(\rR\x0fchestMonsterNum\x12\x19\n\x08floor_id\x18\x0b\x20\x01(\rR\
-    \x07floorId\x122\n\x0fmaze_group_list\x18\x0c\x20\x03(\x0b2\n.MazeGroupR\
-    \rmazeGroupList\x12.\n\x0bLJGOCDDBLNO\x18\r\x20\x03(\x0b2\x0c.FAHFBEJCKL\
-    FR\x0bLJGOCDDBLNO\x12K\n\x10floor_saved_data\x18\x0e\x20\x03(\x0b2!.Scen\
-    eMapInfo.FloorSavedDataEntryR\x0efloorSavedData\x12)\n\nchest_list\x18\
-    \x0f\x20\x03(\x0b2\n.ChestInfoR\tchestList\x12C\n\x1efinished_chest_mons\
-    ter_id_list\x18\xe7\x05\x20\x03(\rR\x1afinishedChestMonsterIdList\x12H\n\
-    \x12scene_mission_info\x18\x95\x0b\x20\x01(\x0b2\x19.MissionStatusByScen\
-    eInfoR\x10sceneMissionInfo\x12<\n\x10scene_identifier\x18\x9a\x0c\x20\
-    \x01(\x0b2\x10.SceneIdentifierR\x0fsceneIdentifier\x121\n\x14lighten_sec\
-    tion_list\x18\xf2\x0c\x20\x03(\rR\x12lightenSectionList\x1aA\n\x13FloorS\
-    avedDataEntry\x12\x10\n\x03key\x18\x01\x20\x01(\tR\x03key\x12\x14\n\x05v\
-    alue\x18\x02\x20\x01(\x05R\x05value:\x028\x01b\x06proto3\
+    \n\x12SceneMapInfo.proto\x1a\x0fChestInfo.proto\x1a\x16ChestMonsterStat.\
+    proto\x1a\x0fMazeGroup.proto\x1a\x13MazePropState.proto\x1a\x1eMissionSt\
+    atusBySceneInfo.proto\x1a\x15SceneIdentifier.proto\"\x91\x07\n\x0cSceneM\
+    apInfo\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12!\n\x0cdim\
+    ension_id\x18\x04\x20\x01(\rR\x0bdimensionId\x120\n\x14lighten_section_l\
+    ist\x18\x05\x20\x03(\rR\x12lightenSectionList\x124\n\x0emaze_prop_list\
+    \x18\x06\x20\x03(\x0b2\x0e.MazePropStateR\x0cmazePropList\x12'\n\x10cur_\
+    map_entry_id\x18\x07\x20\x01(\rR\rcurMapEntryId\x122\n\x0fmaze_group_lis\
+    t\x18\x08\x20\x03(\x0b2\n.MazeGroupR\rmazeGroupList\x120\n\x14unlock_tel\
+    eport_list\x18\t\x20\x03(\rR\x12unlockTeleportList\x12?\n\x12chest_monst\
+    er_list\x18\n\x20\x03(\x0b2\x11.ChestMonsterStatR\x10chestMonsterList\
+    \x12)\n\nchest_list\x18\x0b\x20\x03(\x0b2\n.ChestInfoR\tchestList\x12X\n\
+    \x15floor_saved_value_map\x18\x0c\x20\x03(\x0b2%.SceneMapInfo.FloorSaved\
+    ValueMapEntryR\x12floorSavedValueMap\x12\x19\n\x08entry_id\x18\r\x20\x01\
+    (\rR\x07entryId\x12\x19\n\x08floor_id\x18\x0e\x20\x01(\rR\x07floorId\x12\
+    C\n\x1efinished_chest_monster_id_list\x18\x92\x04\x20\x03(\rR\x1afinishe\
+    dChestMonsterIdList\x12<\n\x10scene_identifier\x18\xf5\x07\x20\x01(\x0b2\
+    \x10.SceneIdentifierR\x0fsceneIdentifier\x120\n\x14opened_chest_id_list\
+    \x18\x98\x0e\x20\x03(\rR\x11openedChestIdList\x12U\n\x19client_group_mis\
+    sion_info\x18\xb7\x0f\x20\x01(\x0b2\x19.MissionStatusBySceneInfoR\x16cli\
+    entGroupMissionInfo\x1aE\n\x17FloorSavedValueMapEntry\x12\x10\n\x03key\
+    \x18\x01\x20\x01(\tR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\x05R\x05\
+    value:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -462,7 +463,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(6);
             deps.push(super::ChestInfo::file_descriptor().clone());
-            deps.push(super::FAHFBEJCKLF::file_descriptor().clone());
+            deps.push(super::ChestMonsterStat::file_descriptor().clone());
             deps.push(super::MazeGroup::file_descriptor().clone());
             deps.push(super::MazePropState::file_descriptor().clone());
             deps.push(super::MissionStatusBySceneInfo::file_descriptor().clone());

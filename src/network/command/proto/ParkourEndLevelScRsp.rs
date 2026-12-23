@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ParkourEndLevelScRsp {
     // message fields
+    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.time)
+    pub time: u32,
     // @@protoc_insertion_point(field:ParkourEndLevelScRsp.end_reason)
     pub end_reason: ::protobuf::EnumOrUnknown<super::OHFECKKADEK::OHFECKKADEK>,
-    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.level_id)
-    pub level_id: u32,
+    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.AJGOLAKNGPA)
+    pub AJGOLAKNGPA: bool,
     // @@protoc_insertion_point(field:ParkourEndLevelScRsp.ENKCCEACJKL)
     pub ENKCCEACJKL: ::protobuf::MessageField<super::BADOONPCDLO::BADOONPCDLO>,
     // @@protoc_insertion_point(field:ParkourEndLevelScRsp.ADJLGNBJAOC)
     pub ADJLGNBJAOC: bool,
-    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.AJGOLAKNGPA)
-    pub AJGOLAKNGPA: bool,
-    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.time)
-    pub time: u32,
+    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.level_id)
+    pub level_id: u32,
+    // @@protoc_insertion_point(field:ParkourEndLevelScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ParkourEndLevelScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -62,19 +62,19 @@ impl ParkourEndLevelScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "time",
+            |m: &ParkourEndLevelScRsp| { &m.time },
+            |m: &mut ParkourEndLevelScRsp| { &mut m.time },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "end_reason",
             |m: &ParkourEndLevelScRsp| { &m.end_reason },
             |m: &mut ParkourEndLevelScRsp| { &mut m.end_reason },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ParkourEndLevelScRsp| { &m.retcode },
-            |m: &mut ParkourEndLevelScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level_id",
-            |m: &ParkourEndLevelScRsp| { &m.level_id },
-            |m: &mut ParkourEndLevelScRsp| { &mut m.level_id },
+            "AJGOLAKNGPA",
+            |m: &ParkourEndLevelScRsp| { &m.AJGOLAKNGPA },
+            |m: &mut ParkourEndLevelScRsp| { &mut m.AJGOLAKNGPA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BADOONPCDLO::BADOONPCDLO>(
             "ENKCCEACJKL",
@@ -87,14 +87,14 @@ impl ParkourEndLevelScRsp {
             |m: &mut ParkourEndLevelScRsp| { &mut m.ADJLGNBJAOC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AJGOLAKNGPA",
-            |m: &ParkourEndLevelScRsp| { &m.AJGOLAKNGPA },
-            |m: &mut ParkourEndLevelScRsp| { &mut m.AJGOLAKNGPA },
+            "level_id",
+            |m: &ParkourEndLevelScRsp| { &m.level_id },
+            |m: &mut ParkourEndLevelScRsp| { &mut m.level_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "time",
-            |m: &ParkourEndLevelScRsp| { &m.time },
-            |m: &mut ParkourEndLevelScRsp| { &mut m.time },
+            "retcode",
+            |m: &ParkourEndLevelScRsp| { &m.retcode },
+            |m: &mut ParkourEndLevelScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ParkourEndLevelScRsp>(
             "ParkourEndLevelScRsp",
@@ -115,25 +115,25 @@ impl ::protobuf::Message for ParkourEndLevelScRsp {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 16 => {
-                    self.end_reason = is.read_enum_or_unknown()?;
+                    self.time = is.read_uint32()?;
                 },
                 24 => {
-                    self.retcode = is.read_uint32()?;
+                    self.end_reason = is.read_enum_or_unknown()?;
                 },
-                40 => {
-                    self.level_id = is.read_uint32()?;
+                48 => {
+                    self.AJGOLAKNGPA = is.read_bool()?;
                 },
                 66 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.ENKCCEACJKL)?;
                 },
-                80 => {
+                72 => {
                     self.ADJLGNBJAOC = is.read_bool()?;
                 },
-                88 => {
-                    self.AJGOLAKNGPA = is.read_bool()?;
+                96 => {
+                    self.level_id = is.read_uint32()?;
                 },
-                120 => {
-                    self.time = is.read_uint32()?;
+                112 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -147,14 +147,14 @@ impl ::protobuf::Message for ParkourEndLevelScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.time != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.time);
+        }
         if self.end_reason != ::protobuf::EnumOrUnknown::new(super::OHFECKKADEK::OHFECKKADEK::OHFECKKADEK_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(2, self.end_reason.value());
+            my_size += ::protobuf::rt::int32_size(3, self.end_reason.value());
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
-        }
-        if self.level_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.level_id);
+        if self.AJGOLAKNGPA != false {
+            my_size += 1 + 1;
         }
         if let Some(v) = self.ENKCCEACJKL.as_ref() {
             let len = v.compute_size();
@@ -163,11 +163,11 @@ impl ::protobuf::Message for ParkourEndLevelScRsp {
         if self.ADJLGNBJAOC != false {
             my_size += 1 + 1;
         }
-        if self.AJGOLAKNGPA != false {
-            my_size += 1 + 1;
+        if self.level_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.level_id);
         }
-        if self.time != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.time);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -175,26 +175,26 @@ impl ::protobuf::Message for ParkourEndLevelScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.time != 0 {
+            os.write_uint32(2, self.time)?;
+        }
         if self.end_reason != ::protobuf::EnumOrUnknown::new(super::OHFECKKADEK::OHFECKKADEK::OHFECKKADEK_NLCDGIPGFDJ) {
-            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.end_reason))?;
+            os.write_enum(3, ::protobuf::EnumOrUnknown::value(&self.end_reason))?;
         }
-        if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
-        }
-        if self.level_id != 0 {
-            os.write_uint32(5, self.level_id)?;
+        if self.AJGOLAKNGPA != false {
+            os.write_bool(6, self.AJGOLAKNGPA)?;
         }
         if let Some(v) = self.ENKCCEACJKL.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
         if self.ADJLGNBJAOC != false {
-            os.write_bool(10, self.ADJLGNBJAOC)?;
+            os.write_bool(9, self.ADJLGNBJAOC)?;
         }
-        if self.AJGOLAKNGPA != false {
-            os.write_bool(11, self.AJGOLAKNGPA)?;
+        if self.level_id != 0 {
+            os.write_uint32(12, self.level_id)?;
         }
-        if self.time != 0 {
-            os.write_uint32(15, self.time)?;
+        if self.retcode != 0 {
+            os.write_uint32(14, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -213,25 +213,25 @@ impl ::protobuf::Message for ParkourEndLevelScRsp {
     }
 
     fn clear(&mut self) {
+        self.time = 0;
         self.end_reason = ::protobuf::EnumOrUnknown::new(super::OHFECKKADEK::OHFECKKADEK::OHFECKKADEK_NLCDGIPGFDJ);
-        self.retcode = 0;
-        self.level_id = 0;
+        self.AJGOLAKNGPA = false;
         self.ENKCCEACJKL.clear();
         self.ADJLGNBJAOC = false;
-        self.AJGOLAKNGPA = false;
-        self.time = 0;
+        self.level_id = 0;
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ParkourEndLevelScRsp {
         static instance: ParkourEndLevelScRsp = ParkourEndLevelScRsp {
+            time: 0,
             end_reason: ::protobuf::EnumOrUnknown::from_i32(0),
-            retcode: 0,
-            level_id: 0,
+            AJGOLAKNGPA: false,
             ENKCCEACJKL: ::protobuf::MessageField::none(),
             ADJLGNBJAOC: false,
-            AJGOLAKNGPA: false,
-            time: 0,
+            level_id: 0,
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -257,13 +257,13 @@ impl ::protobuf::reflect::ProtobufValue for ParkourEndLevelScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aParkourEndLevelScRsp.proto\x1a\x11BADOONPCDLO.proto\x1a\x11OHFECKK\
-    ADEK.proto\"\x80\x02\n\x14ParkourEndLevelScRsp\x12+\n\nend_reason\x18\
-    \x02\x20\x01(\x0e2\x0c.OHFECKKADEKR\tendReason\x12\x18\n\x07retcode\x18\
-    \x03\x20\x01(\rR\x07retcode\x12\x19\n\x08level_id\x18\x05\x20\x01(\rR\
-    \x07levelId\x12.\n\x0bENKCCEACJKL\x18\x08\x20\x01(\x0b2\x0c.BADOONPCDLOR\
-    \x0bENKCCEACJKL\x12\x20\n\x0bADJLGNBJAOC\x18\n\x20\x01(\x08R\x0bADJLGNBJ\
-    AOC\x12\x20\n\x0bAJGOLAKNGPA\x18\x0b\x20\x01(\x08R\x0bAJGOLAKNGPA\x12\
-    \x12\n\x04time\x18\x0f\x20\x01(\rR\x04timeb\x06proto3\
+    ADEK.proto\"\x80\x02\n\x14ParkourEndLevelScRsp\x12\x12\n\x04time\x18\x02\
+    \x20\x01(\rR\x04time\x12+\n\nend_reason\x18\x03\x20\x01(\x0e2\x0c.OHFECK\
+    KADEKR\tendReason\x12\x20\n\x0bAJGOLAKNGPA\x18\x06\x20\x01(\x08R\x0bAJGO\
+    LAKNGPA\x12.\n\x0bENKCCEACJKL\x18\x08\x20\x01(\x0b2\x0c.BADOONPCDLOR\x0b\
+    ENKCCEACJKL\x12\x20\n\x0bADJLGNBJAOC\x18\t\x20\x01(\x08R\x0bADJLGNBJAOC\
+    \x12\x19\n\x08level_id\x18\x0c\x20\x01(\rR\x07levelId\x12\x18\n\x07retco\
+    de\x18\x0e\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PGPHEKKPBLD {
     // message fields
-    // @@protoc_insertion_point(field:PGPHEKKPBLD.AFDNFCBCFBF)
-    pub AFDNFCBCFBF: u32,
+    // @@protoc_insertion_point(field:PGPHEKKPBLD.ratio)
+    pub ratio: u32,
     // @@protoc_insertion_point(field:PGPHEKKPBLD.DLFHABGGHFF)
     pub DLFHABGGHFF: u32,
     // message oneof groups
@@ -50,7 +50,7 @@ impl PGPHEKKPBLD {
         ::std::default::Default::default()
     }
 
-    // .NMKNOLPFJDN AGLMEDOBMAL = 8;
+    // .NMKNOLPFJDN AGLMEDOBMAL = 9;
 
     pub fn AGLMEDOBMAL(&self) -> &super::NMKNOLPFJDN::NMKNOLPFJDN {
         match self.JMPNIHHAMPH {
@@ -102,22 +102,22 @@ impl PGPHEKKPBLD {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AFDNFCBCFBF",
-            |m: &PGPHEKKPBLD| { &m.AFDNFCBCFBF },
-            |m: &mut PGPHEKKPBLD| { &mut m.AFDNFCBCFBF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DLFHABGGHFF",
-            |m: &PGPHEKKPBLD| { &m.DLFHABGGHFF },
-            |m: &mut PGPHEKKPBLD| { &mut m.DLFHABGGHFF },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::NMKNOLPFJDN::NMKNOLPFJDN>(
             "AGLMEDOBMAL",
             PGPHEKKPBLD::has_AGLMEDOBMAL,
             PGPHEKKPBLD::AGLMEDOBMAL,
             PGPHEKKPBLD::mut_AGLMEDOBMAL,
             PGPHEKKPBLD::set_AGLMEDOBMAL,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ratio",
+            |m: &PGPHEKKPBLD| { &m.ratio },
+            |m: &mut PGPHEKKPBLD| { &mut m.ratio },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DLFHABGGHFF",
+            |m: &PGPHEKKPBLD| { &m.DLFHABGGHFF },
+            |m: &mut PGPHEKKPBLD| { &mut m.DLFHABGGHFF },
         ));
         oneofs.push(pgphekkpbld::JMPNIHHAMPH::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PGPHEKKPBLD>(
@@ -138,14 +138,14 @@ impl ::protobuf::Message for PGPHEKKPBLD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.AFDNFCBCFBF = is.read_uint32()?;
-                },
-                88 => {
-                    self.DLFHABGGHFF = is.read_uint32()?;
-                },
-                66 => {
+                74 => {
                     self.JMPNIHHAMPH = ::std::option::Option::Some(pgphekkpbld::JMPNIHHAMPH::AGLMEDOBMAL(is.read_message()?));
+                },
+                96 => {
+                    self.ratio = is.read_uint32()?;
+                },
+                104 => {
+                    self.DLFHABGGHFF = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -159,11 +159,11 @@ impl ::protobuf::Message for PGPHEKKPBLD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.AFDNFCBCFBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.AFDNFCBCFBF);
+        if self.ratio != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.ratio);
         }
         if self.DLFHABGGHFF != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.DLFHABGGHFF);
+            my_size += ::protobuf::rt::uint32_size(13, self.DLFHABGGHFF);
         }
         if let ::std::option::Option::Some(ref v) = self.JMPNIHHAMPH {
             match v {
@@ -179,16 +179,16 @@ impl ::protobuf::Message for PGPHEKKPBLD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.AFDNFCBCFBF != 0 {
-            os.write_uint32(1, self.AFDNFCBCFBF)?;
+        if self.ratio != 0 {
+            os.write_uint32(12, self.ratio)?;
         }
         if self.DLFHABGGHFF != 0 {
-            os.write_uint32(11, self.DLFHABGGHFF)?;
+            os.write_uint32(13, self.DLFHABGGHFF)?;
         }
         if let ::std::option::Option::Some(ref v) = self.JMPNIHHAMPH {
             match v {
                 &pgphekkpbld::JMPNIHHAMPH::AGLMEDOBMAL(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
                 },
             };
         }
@@ -209,15 +209,15 @@ impl ::protobuf::Message for PGPHEKKPBLD {
     }
 
     fn clear(&mut self) {
-        self.AFDNFCBCFBF = 0;
-        self.DLFHABGGHFF = 0;
         self.JMPNIHHAMPH = ::std::option::Option::None;
+        self.ratio = 0;
+        self.DLFHABGGHFF = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PGPHEKKPBLD {
         static instance: PGPHEKKPBLD = PGPHEKKPBLD {
-            AFDNFCBCFBF: 0,
+            ratio: 0,
             DLFHABGGHFF: 0,
             JMPNIHHAMPH: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -272,11 +272,11 @@ pub mod pgphekkpbld {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PGPHEKKPBLD.proto\x1a\x11NMKNOLPFJDN.proto\"\x92\x01\n\x0bPGPHEKKP\
-    BLD\x12\x20\n\x0bAFDNFCBCFBF\x18\x01\x20\x01(\rR\x0bAFDNFCBCFBF\x12\x20\
-    \n\x0bDLFHABGGHFF\x18\x0b\x20\x01(\rR\x0bDLFHABGGHFF\x120\n\x0bAGLMEDOBM\
-    AL\x18\x08\x20\x01(\x0b2\x0c.NMKNOLPFJDNH\0R\x0bAGLMEDOBMALB\r\n\x0bJMPN\
-    IHHAMPHb\x06proto3\
+    \n\x11PGPHEKKPBLD.proto\x1a\x11NMKNOLPFJDN.proto\"\x86\x01\n\x0bPGPHEKKP\
+    BLD\x120\n\x0bAGLMEDOBMAL\x18\t\x20\x01(\x0b2\x0c.NMKNOLPFJDNH\0R\x0bAGL\
+    MEDOBMAL\x12\x14\n\x05ratio\x18\x0c\x20\x01(\rR\x05ratio\x12\x20\n\x0bDL\
+    FHABGGHFF\x18\r\x20\x01(\rR\x0bDLFHABGGHFFB\r\n\x0bJMPNIHHAMPHb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

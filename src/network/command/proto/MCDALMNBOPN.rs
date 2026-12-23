@@ -29,14 +29,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 pub enum MCDALMNBOPN {
     // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_NLCDGIPGFDJ)
     MCDALMNBOPN_NLCDGIPGFDJ = 0,
-    // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_MILEDLJLOLB)
-    MCDALMNBOPN_MILEDLJLOLB = 10240,
-    // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_OECHKGOOIGO)
-    MCDALMNBOPN_OECHKGOOIGO = 10224,
     // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_CENNKIJAKGG)
-    MCDALMNBOPN_CENNKIJAKGG = 10235,
+    MCDALMNBOPN_CENNKIJAKGG = 10226,
+    // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_MILEDLJLOLB)
+    MCDALMNBOPN_MILEDLJLOLB = 10232,
+    // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_OAKCFHPAJGO)
+    MCDALMNBOPN_OAKCFHPAJGO = 10234,
+    // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_OECHKGOOIGO)
+    MCDALMNBOPN_OECHKGOOIGO = 10238,
     // @@protoc_insertion_point(enum_value:MCDALMNBOPN.MCDALMNBOPN_GIMNLMPIJOA)
-    MCDALMNBOPN_GIMNLMPIJOA = 10228,
+    MCDALMNBOPN_GIMNLMPIJOA = 10239,
 }
 
 impl ::protobuf::Enum for MCDALMNBOPN {
@@ -49,10 +51,11 @@ impl ::protobuf::Enum for MCDALMNBOPN {
     fn from_i32(value: i32) -> ::std::option::Option<MCDALMNBOPN> {
         match value {
             0 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_NLCDGIPGFDJ),
-            10240 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB),
-            10224 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO),
-            10235 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_CENNKIJAKGG),
-            10228 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_GIMNLMPIJOA),
+            10226 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_CENNKIJAKGG),
+            10232 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB),
+            10234 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_OAKCFHPAJGO),
+            10238 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO),
+            10239 => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_GIMNLMPIJOA),
             _ => ::std::option::Option::None
         }
     }
@@ -60,9 +63,10 @@ impl ::protobuf::Enum for MCDALMNBOPN {
     fn from_str(str: &str) -> ::std::option::Option<MCDALMNBOPN> {
         match str {
             "MCDALMNBOPN_NLCDGIPGFDJ" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_NLCDGIPGFDJ),
-            "MCDALMNBOPN_MILEDLJLOLB" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB),
-            "MCDALMNBOPN_OECHKGOOIGO" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO),
             "MCDALMNBOPN_CENNKIJAKGG" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_CENNKIJAKGG),
+            "MCDALMNBOPN_MILEDLJLOLB" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB),
+            "MCDALMNBOPN_OAKCFHPAJGO" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_OAKCFHPAJGO),
+            "MCDALMNBOPN_OECHKGOOIGO" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO),
             "MCDALMNBOPN_GIMNLMPIJOA" => ::std::option::Option::Some(MCDALMNBOPN::MCDALMNBOPN_GIMNLMPIJOA),
             _ => ::std::option::Option::None
         }
@@ -70,9 +74,10 @@ impl ::protobuf::Enum for MCDALMNBOPN {
 
     const VALUES: &'static [MCDALMNBOPN] = &[
         MCDALMNBOPN::MCDALMNBOPN_NLCDGIPGFDJ,
-        MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB,
-        MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO,
         MCDALMNBOPN::MCDALMNBOPN_CENNKIJAKGG,
+        MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB,
+        MCDALMNBOPN::MCDALMNBOPN_OAKCFHPAJGO,
+        MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO,
         MCDALMNBOPN::MCDALMNBOPN_GIMNLMPIJOA,
     ];
 }
@@ -86,10 +91,11 @@ impl ::protobuf::EnumFull for MCDALMNBOPN {
     fn descriptor(&self) -> ::protobuf::reflect::EnumValueDescriptor {
         let index = match self {
             MCDALMNBOPN::MCDALMNBOPN_NLCDGIPGFDJ => 0,
-            MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB => 1,
-            MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO => 2,
-            MCDALMNBOPN::MCDALMNBOPN_CENNKIJAKGG => 3,
-            MCDALMNBOPN::MCDALMNBOPN_GIMNLMPIJOA => 4,
+            MCDALMNBOPN::MCDALMNBOPN_CENNKIJAKGG => 1,
+            MCDALMNBOPN::MCDALMNBOPN_MILEDLJLOLB => 2,
+            MCDALMNBOPN::MCDALMNBOPN_OAKCFHPAJGO => 3,
+            MCDALMNBOPN::MCDALMNBOPN_OECHKGOOIGO => 4,
+            MCDALMNBOPN::MCDALMNBOPN_GIMNLMPIJOA => 5,
         };
         Self::enum_descriptor().value_by_index(index)
     }
@@ -108,11 +114,11 @@ impl MCDALMNBOPN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11MCDALMNBOPN.proto*\xa2\x01\n\x0bMCDALMNBOPN\x12\x1b\n\x17MCDALMNBO\
-    PN_NLCDGIPGFDJ\x10\0\x12\x1c\n\x17MCDALMNBOPN_MILEDLJLOLB\x10\x80P\x12\
-    \x1c\n\x17MCDALMNBOPN_OECHKGOOIGO\x10\xf0O\x12\x1c\n\x17MCDALMNBOPN_CENN\
-    KIJAKGG\x10\xfbO\x12\x1c\n\x17MCDALMNBOPN_GIMNLMPIJOA\x10\xf4Ob\x06proto\
-    3\
+    \n\x11MCDALMNBOPN.proto*\xc0\x01\n\x0bMCDALMNBOPN\x12\x1b\n\x17MCDALMNBO\
+    PN_NLCDGIPGFDJ\x10\0\x12\x1c\n\x17MCDALMNBOPN_CENNKIJAKGG\x10\xf2O\x12\
+    \x1c\n\x17MCDALMNBOPN_MILEDLJLOLB\x10\xf8O\x12\x1c\n\x17MCDALMNBOPN_OAKC\
+    FHPAJGO\x10\xfaO\x12\x1c\n\x17MCDALMNBOPN_OECHKGOOIGO\x10\xfeO\x12\x1c\n\
+    \x17MCDALMNBOPN_GIMNLMPIJOA\x10\xffOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

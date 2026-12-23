@@ -79,7 +79,7 @@ impl ::protobuf::Message for DKFJLHHDFKO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                8 => {
                     self.avatar_type = is.read_enum_or_unknown()?;
                 },
                 48 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for DKFJLHHDFKO {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
-            my_size += ::protobuf::rt::int32_size(3, self.avatar_type.value());
+            my_size += ::protobuf::rt::int32_size(1, self.avatar_type.value());
         }
         if self.id != 0 {
             my_size += ::protobuf::rt::uint32_size(6, self.id);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for DKFJLHHDFKO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.avatar_type != ::protobuf::EnumOrUnknown::new(super::AvatarType::AvatarType::AvatarType_None) {
-            os.write_enum(3, ::protobuf::EnumOrUnknown::value(&self.avatar_type))?;
+            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.avatar_type))?;
         }
         if self.id != 0 {
             os.write_uint32(6, self.id)?;
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for DKFJLHHDFKO {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DKFJLHHDFKO.proto\x1a\x10AvatarType.proto\"K\n\x0bDKFJLHHDFKO\x12,\
-    \n\x0bavatar_type\x18\x03\x20\x01(\x0e2\x0b.AvatarTypeR\navatarType\x12\
+    \n\x0bavatar_type\x18\x01\x20\x01(\x0e2\x0b.AvatarTypeR\navatarType\x12\
     \x0e\n\x02id\x18\x06\x20\x01(\rR\x02idb\x06proto3\
 ";
 

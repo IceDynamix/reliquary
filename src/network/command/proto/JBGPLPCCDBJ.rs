@@ -32,8 +32,8 @@ pub struct JBGPLPCCDBJ {
     pub GBJPBAHGBPO: u32,
     // @@protoc_insertion_point(field:JBGPLPCCDBJ.NMFGIBMHNKI)
     pub NMFGIBMHNKI: u32,
-    // @@protoc_insertion_point(field:JBGPLPCCDBJ.MINCCILIJNN)
-    pub MINCCILIJNN: u32,
+    // @@protoc_insertion_point(field:JBGPLPCCDBJ.percent)
+    pub percent: u32,
     // special fields
     // @@protoc_insertion_point(special_field:JBGPLPCCDBJ.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,9 +64,9 @@ impl JBGPLPCCDBJ {
             |m: &mut JBGPLPCCDBJ| { &mut m.NMFGIBMHNKI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MINCCILIJNN",
-            |m: &JBGPLPCCDBJ| { &m.MINCCILIJNN },
-            |m: &mut JBGPLPCCDBJ| { &mut m.MINCCILIJNN },
+            "percent",
+            |m: &JBGPLPCCDBJ| { &m.percent },
+            |m: &mut JBGPLPCCDBJ| { &mut m.percent },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JBGPLPCCDBJ>(
             "JBGPLPCCDBJ",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for JBGPLPCCDBJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                8 => {
                     self.GBJPBAHGBPO = is.read_uint32()?;
                 },
-                88 => {
+                64 => {
                     self.NMFGIBMHNKI = is.read_uint32()?;
                 },
-                120 => {
-                    self.MINCCILIJNN = is.read_uint32()?;
+                72 => {
+                    self.percent = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for JBGPLPCCDBJ {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.GBJPBAHGBPO != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.GBJPBAHGBPO);
+            my_size += ::protobuf::rt::uint32_size(1, self.GBJPBAHGBPO);
         }
         if self.NMFGIBMHNKI != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.NMFGIBMHNKI);
+            my_size += ::protobuf::rt::uint32_size(8, self.NMFGIBMHNKI);
         }
-        if self.MINCCILIJNN != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.MINCCILIJNN);
+        if self.percent != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.percent);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for JBGPLPCCDBJ {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.GBJPBAHGBPO != 0 {
-            os.write_uint32(9, self.GBJPBAHGBPO)?;
+            os.write_uint32(1, self.GBJPBAHGBPO)?;
         }
         if self.NMFGIBMHNKI != 0 {
-            os.write_uint32(11, self.NMFGIBMHNKI)?;
+            os.write_uint32(8, self.NMFGIBMHNKI)?;
         }
-        if self.MINCCILIJNN != 0 {
-            os.write_uint32(15, self.MINCCILIJNN)?;
+        if self.percent != 0 {
+            os.write_uint32(9, self.percent)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,7 +150,7 @@ impl ::protobuf::Message for JBGPLPCCDBJ {
     fn clear(&mut self) {
         self.GBJPBAHGBPO = 0;
         self.NMFGIBMHNKI = 0;
-        self.MINCCILIJNN = 0;
+        self.percent = 0;
         self.special_fields.clear();
     }
 
@@ -158,7 +158,7 @@ impl ::protobuf::Message for JBGPLPCCDBJ {
         static instance: JBGPLPCCDBJ = JBGPLPCCDBJ {
             GBJPBAHGBPO: 0,
             NMFGIBMHNKI: 0,
-            MINCCILIJNN: 0,
+            percent: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for JBGPLPCCDBJ {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11JBGPLPCCDBJ.proto\"s\n\x0bJBGPLPCCDBJ\x12\x20\n\x0bGBJPBAHGBPO\x18\
-    \t\x20\x01(\rR\x0bGBJPBAHGBPO\x12\x20\n\x0bNMFGIBMHNKI\x18\x0b\x20\x01(\
-    \rR\x0bNMFGIBMHNKI\x12\x20\n\x0bMINCCILIJNN\x18\x0f\x20\x01(\rR\x0bMINCC\
-    ILIJNNb\x06proto3\
+    \n\x11JBGPLPCCDBJ.proto\"k\n\x0bJBGPLPCCDBJ\x12\x20\n\x0bGBJPBAHGBPO\x18\
+    \x01\x20\x01(\rR\x0bGBJPBAHGBPO\x12\x20\n\x0bNMFGIBMHNKI\x18\x08\x20\x01\
+    (\rR\x0bNMFGIBMHNKI\x12\x18\n\x07percent\x18\t\x20\x01(\rR\x07percentb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

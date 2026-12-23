@@ -30,14 +30,14 @@ pub struct GHBICGMEFPL {
     // message fields
     // @@protoc_insertion_point(field:GHBICGMEFPL.exp)
     pub exp: u32,
-    // @@protoc_insertion_point(field:GHBICGMEFPL.LICLEEICAOE)
-    pub LICLEEICAOE: ::std::vec::Vec<super::POPJNEHGMIH::POPJNEHGMIH>,
-    // @@protoc_insertion_point(field:GHBICGMEFPL.APGDJGPGGMO)
-    pub APGDJGPGGMO: u32,
     // @@protoc_insertion_point(field:GHBICGMEFPL.promotion)
     pub promotion: u32,
     // @@protoc_insertion_point(field:GHBICGMEFPL.EKKHLMEKJMK)
     pub EKKHLMEKJMK: u32,
+    // @@protoc_insertion_point(field:GHBICGMEFPL.LICLEEICAOE)
+    pub LICLEEICAOE: ::std::vec::Vec<super::POPJNEHGMIH::POPJNEHGMIH>,
+    // @@protoc_insertion_point(field:GHBICGMEFPL.APGDJGPGGMO)
+    pub APGDJGPGGMO: u32,
     // @@protoc_insertion_point(field:GHBICGMEFPL.sp_bar)
     pub sp_bar: ::protobuf::MessageField<super::SpBarInfo::SpBarInfo>,
     // special fields
@@ -64,16 +64,6 @@ impl GHBICGMEFPL {
             |m: &GHBICGMEFPL| { &m.exp },
             |m: &mut GHBICGMEFPL| { &mut m.exp },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LICLEEICAOE",
-            |m: &GHBICGMEFPL| { &m.LICLEEICAOE },
-            |m: &mut GHBICGMEFPL| { &mut m.LICLEEICAOE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "APGDJGPGGMO",
-            |m: &GHBICGMEFPL| { &m.APGDJGPGGMO },
-            |m: &mut GHBICGMEFPL| { &mut m.APGDJGPGGMO },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "promotion",
             |m: &GHBICGMEFPL| { &m.promotion },
@@ -83,6 +73,16 @@ impl GHBICGMEFPL {
             "EKKHLMEKJMK",
             |m: &GHBICGMEFPL| { &m.EKKHLMEKJMK },
             |m: &mut GHBICGMEFPL| { &mut m.EKKHLMEKJMK },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "LICLEEICAOE",
+            |m: &GHBICGMEFPL| { &m.LICLEEICAOE },
+            |m: &mut GHBICGMEFPL| { &mut m.LICLEEICAOE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "APGDJGPGGMO",
+            |m: &GHBICGMEFPL| { &m.APGDJGPGGMO },
+            |m: &mut GHBICGMEFPL| { &mut m.APGDJGPGGMO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::SpBarInfo::SpBarInfo>(
             "sp_bar",
@@ -110,19 +110,19 @@ impl ::protobuf::Message for GHBICGMEFPL {
                 8 => {
                     self.exp = is.read_uint32()?;
                 },
-                58 => {
-                    self.LICLEEICAOE.push(is.read_message()?);
-                },
-                64 => {
-                    self.APGDJGPGGMO = is.read_uint32()?;
-                },
-                88 => {
+                16 => {
                     self.promotion = is.read_uint32()?;
                 },
-                96 => {
+                24 => {
                     self.EKKHLMEKJMK = is.read_uint32()?;
                 },
-                106 => {
+                74 => {
+                    self.LICLEEICAOE.push(is.read_message()?);
+                },
+                104 => {
+                    self.APGDJGPGGMO = is.read_uint32()?;
+                },
+                122 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.sp_bar)?;
                 },
                 tag => {
@@ -140,18 +140,18 @@ impl ::protobuf::Message for GHBICGMEFPL {
         if self.exp != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.exp);
         }
+        if self.promotion != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.promotion);
+        }
+        if self.EKKHLMEKJMK != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.EKKHLMEKJMK);
+        }
         for value in &self.LICLEEICAOE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.APGDJGPGGMO != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.APGDJGPGGMO);
-        }
-        if self.promotion != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.promotion);
-        }
-        if self.EKKHLMEKJMK != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.EKKHLMEKJMK);
+            my_size += ::protobuf::rt::uint32_size(13, self.APGDJGPGGMO);
         }
         if let Some(v) = self.sp_bar.as_ref() {
             let len = v.compute_size();
@@ -166,20 +166,20 @@ impl ::protobuf::Message for GHBICGMEFPL {
         if self.exp != 0 {
             os.write_uint32(1, self.exp)?;
         }
-        for v in &self.LICLEEICAOE {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-        };
-        if self.APGDJGPGGMO != 0 {
-            os.write_uint32(8, self.APGDJGPGGMO)?;
-        }
         if self.promotion != 0 {
-            os.write_uint32(11, self.promotion)?;
+            os.write_uint32(2, self.promotion)?;
         }
         if self.EKKHLMEKJMK != 0 {
-            os.write_uint32(12, self.EKKHLMEKJMK)?;
+            os.write_uint32(3, self.EKKHLMEKJMK)?;
+        }
+        for v in &self.LICLEEICAOE {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+        };
+        if self.APGDJGPGGMO != 0 {
+            os.write_uint32(13, self.APGDJGPGGMO)?;
         }
         if let Some(v) = self.sp_bar.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -199,10 +199,10 @@ impl ::protobuf::Message for GHBICGMEFPL {
 
     fn clear(&mut self) {
         self.exp = 0;
-        self.LICLEEICAOE.clear();
-        self.APGDJGPGGMO = 0;
         self.promotion = 0;
         self.EKKHLMEKJMK = 0;
+        self.LICLEEICAOE.clear();
+        self.APGDJGPGGMO = 0;
         self.sp_bar.clear();
         self.special_fields.clear();
     }
@@ -210,10 +210,10 @@ impl ::protobuf::Message for GHBICGMEFPL {
     fn default_instance() -> &'static GHBICGMEFPL {
         static instance: GHBICGMEFPL = GHBICGMEFPL {
             exp: 0,
-            LICLEEICAOE: ::std::vec::Vec::new(),
-            APGDJGPGGMO: 0,
             promotion: 0,
             EKKHLMEKJMK: 0,
+            LICLEEICAOE: ::std::vec::Vec::new(),
+            APGDJGPGGMO: 0,
             sp_bar: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -241,11 +241,11 @@ impl ::protobuf::reflect::ProtobufValue for GHBICGMEFPL {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GHBICGMEFPL.proto\x1a\x11POPJNEHGMIH.proto\x1a\x0fSpBarInfo.proto\
     \"\xd4\x01\n\x0bGHBICGMEFPL\x12\x10\n\x03exp\x18\x01\x20\x01(\rR\x03exp\
-    \x12.\n\x0bLICLEEICAOE\x18\x07\x20\x03(\x0b2\x0c.POPJNEHGMIHR\x0bLICLEEI\
-    CAOE\x12\x20\n\x0bAPGDJGPGGMO\x18\x08\x20\x01(\rR\x0bAPGDJGPGGMO\x12\x1c\
-    \n\tpromotion\x18\x0b\x20\x01(\rR\tpromotion\x12\x20\n\x0bEKKHLMEKJMK\
-    \x18\x0c\x20\x01(\rR\x0bEKKHLMEKJMK\x12!\n\x06sp_bar\x18\r\x20\x01(\x0b2\
-    \n.SpBarInfoR\x05spBarb\x06proto3\
+    \x12\x1c\n\tpromotion\x18\x02\x20\x01(\rR\tpromotion\x12\x20\n\x0bEKKHLM\
+    EKJMK\x18\x03\x20\x01(\rR\x0bEKKHLMEKJMK\x12.\n\x0bLICLEEICAOE\x18\t\x20\
+    \x03(\x0b2\x0c.POPJNEHGMIHR\x0bLICLEEICAOE\x12\x20\n\x0bAPGDJGPGGMO\x18\
+    \r\x20\x01(\rR\x0bAPGDJGPGGMO\x12!\n\x06sp_bar\x18\x0f\x20\x01(\x0b2\n.S\
+    pBarInfoR\x05spBarb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

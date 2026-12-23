@@ -79,7 +79,7 @@ impl ::protobuf::Message for MonopolyCheatDiceScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
+                48 => {
                     self.retcode = is.read_uint32()?;
                 },
                 88 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for MonopolyCheatDiceScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
         if self.LAGNINIKEAE != 0 {
             my_size += ::protobuf::rt::uint32_size(11, self.LAGNINIKEAE);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for MonopolyCheatDiceScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(6, self.retcode)?;
         }
         if self.LAGNINIKEAE != 0 {
             os.write_uint32(11, self.LAGNINIKEAE)?;
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for MonopolyCheatDiceScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1cMonopolyCheatDiceScRsp.proto\"T\n\x16MonopolyCheatDiceScRsp\x12\
-    \x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\x12\x20\n\x0bLAGNINIKEAE\
-    \x18\x0b\x20\x01(\rR\x0bLAGNINIKEAEb\x06proto3\
+    \x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12\x20\n\x0bLAGNINIKEA\
+    E\x18\x0b\x20\x01(\rR\x0bLAGNINIKEAEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

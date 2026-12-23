@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HODMAGEMEJD {
     // message fields
-    // @@protoc_insertion_point(field:HODMAGEMEJD.IHHKFADNADN)
-    pub IHHKFADNADN: u32,
     // @@protoc_insertion_point(field:HODMAGEMEJD.BJDCACBLEBN)
     pub BJDCACBLEBN: u32,
+    // @@protoc_insertion_point(field:HODMAGEMEJD.IHHKFADNADN)
+    pub IHHKFADNADN: u32,
     // @@protoc_insertion_point(field:HODMAGEMEJD.total_progress)
     pub total_progress: u32,
     // special fields
@@ -54,14 +54,14 @@ impl HODMAGEMEJD {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IHHKFADNADN",
-            |m: &HODMAGEMEJD| { &m.IHHKFADNADN },
-            |m: &mut HODMAGEMEJD| { &mut m.IHHKFADNADN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BJDCACBLEBN",
             |m: &HODMAGEMEJD| { &m.BJDCACBLEBN },
             |m: &mut HODMAGEMEJD| { &mut m.BJDCACBLEBN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IHHKFADNADN",
+            |m: &HODMAGEMEJD| { &m.IHHKFADNADN },
+            |m: &mut HODMAGEMEJD| { &mut m.IHHKFADNADN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "total_progress",
@@ -86,11 +86,11 @@ impl ::protobuf::Message for HODMAGEMEJD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                16 => {
+                    self.BJDCACBLEBN = is.read_uint32()?;
+                },
                 40 => {
                     self.IHHKFADNADN = is.read_uint32()?;
-                },
-                88 => {
-                    self.BJDCACBLEBN = is.read_uint32()?;
                 },
                 120 => {
                     self.total_progress = is.read_uint32()?;
@@ -107,11 +107,11 @@ impl ::protobuf::Message for HODMAGEMEJD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.BJDCACBLEBN != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.BJDCACBLEBN);
+        }
         if self.IHHKFADNADN != 0 {
             my_size += ::protobuf::rt::uint32_size(5, self.IHHKFADNADN);
-        }
-        if self.BJDCACBLEBN != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.BJDCACBLEBN);
         }
         if self.total_progress != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.total_progress);
@@ -122,11 +122,11 @@ impl ::protobuf::Message for HODMAGEMEJD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.BJDCACBLEBN != 0 {
+            os.write_uint32(2, self.BJDCACBLEBN)?;
+        }
         if self.IHHKFADNADN != 0 {
             os.write_uint32(5, self.IHHKFADNADN)?;
-        }
-        if self.BJDCACBLEBN != 0 {
-            os.write_uint32(11, self.BJDCACBLEBN)?;
         }
         if self.total_progress != 0 {
             os.write_uint32(15, self.total_progress)?;
@@ -148,16 +148,16 @@ impl ::protobuf::Message for HODMAGEMEJD {
     }
 
     fn clear(&mut self) {
-        self.IHHKFADNADN = 0;
         self.BJDCACBLEBN = 0;
+        self.IHHKFADNADN = 0;
         self.total_progress = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HODMAGEMEJD {
         static instance: HODMAGEMEJD = HODMAGEMEJD {
-            IHHKFADNADN: 0,
             BJDCACBLEBN: 0,
+            IHHKFADNADN: 0,
             total_progress: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for HODMAGEMEJD {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HODMAGEMEJD.proto\"x\n\x0bHODMAGEMEJD\x12\x20\n\x0bIHHKFADNADN\x18\
-    \x05\x20\x01(\rR\x0bIHHKFADNADN\x12\x20\n\x0bBJDCACBLEBN\x18\x0b\x20\x01\
-    (\rR\x0bBJDCACBLEBN\x12%\n\x0etotal_progress\x18\x0f\x20\x01(\rR\rtotalP\
+    \n\x11HODMAGEMEJD.proto\"x\n\x0bHODMAGEMEJD\x12\x20\n\x0bBJDCACBLEBN\x18\
+    \x02\x20\x01(\rR\x0bBJDCACBLEBN\x12\x20\n\x0bIHHKFADNADN\x18\x05\x20\x01\
+    (\rR\x0bIHHKFADNADN\x12%\n\x0etotal_progress\x18\x0f\x20\x01(\rR\rtotalP\
     rogressb\x06proto3\
 ";
 

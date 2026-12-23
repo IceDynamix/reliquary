@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetAiPamChatInfoScRsp {
     // message fields
-    // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.OKCIPPLKGCD)
-    pub OKCIPPLKGCD: bool,
-    // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.AGANFJKBFMA)
-    pub AGANFJKBFMA: bool,
     // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.BJLHDBPPILI)
-    pub BJLHDBPPILI: ::std::vec::Vec<super::FAIFDBLLGKK::FAIFDBLLGKK>,
     // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.JKIHICLOPKM)
     pub JKIHICLOPKM: u32,
+    // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.AGANFJKBFMA)
+    pub AGANFJKBFMA: bool,
+    // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.BJLHDBPPILI)
+    pub BJLHDBPPILI: ::std::vec::Vec<super::FAIFDBLLGKK::FAIFDBLLGKK>,
     // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.LOCNGFLCENG)
     pub LOCNGFLCENG: bool,
     // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.ACFENKABBKK)
     pub ACFENKABBKK: ::std::string::String,
+    // @@protoc_insertion_point(field:GetAiPamChatInfoScRsp.OKCIPPLKGCD)
+    pub OKCIPPLKGCD: bool,
     // special fields
     // @@protoc_insertion_point(special_field:GetAiPamChatInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -62,29 +62,24 @@ impl GetAiPamChatInfoScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OKCIPPLKGCD",
-            |m: &GetAiPamChatInfoScRsp| { &m.OKCIPPLKGCD },
-            |m: &mut GetAiPamChatInfoScRsp| { &mut m.OKCIPPLKGCD },
+            "retcode",
+            |m: &GetAiPamChatInfoScRsp| { &m.retcode },
+            |m: &mut GetAiPamChatInfoScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "JKIHICLOPKM",
+            |m: &GetAiPamChatInfoScRsp| { &m.JKIHICLOPKM },
+            |m: &mut GetAiPamChatInfoScRsp| { &mut m.JKIHICLOPKM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "AGANFJKBFMA",
             |m: &GetAiPamChatInfoScRsp| { &m.AGANFJKBFMA },
             |m: &mut GetAiPamChatInfoScRsp| { &mut m.AGANFJKBFMA },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetAiPamChatInfoScRsp| { &m.retcode },
-            |m: &mut GetAiPamChatInfoScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BJLHDBPPILI",
             |m: &GetAiPamChatInfoScRsp| { &m.BJLHDBPPILI },
             |m: &mut GetAiPamChatInfoScRsp| { &mut m.BJLHDBPPILI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JKIHICLOPKM",
-            |m: &GetAiPamChatInfoScRsp| { &m.JKIHICLOPKM },
-            |m: &mut GetAiPamChatInfoScRsp| { &mut m.JKIHICLOPKM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LOCNGFLCENG",
@@ -95,6 +90,11 @@ impl GetAiPamChatInfoScRsp {
             "ACFENKABBKK",
             |m: &GetAiPamChatInfoScRsp| { &m.ACFENKABBKK },
             |m: &mut GetAiPamChatInfoScRsp| { &mut m.ACFENKABBKK },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "OKCIPPLKGCD",
+            |m: &GetAiPamChatInfoScRsp| { &m.OKCIPPLKGCD },
+            |m: &mut GetAiPamChatInfoScRsp| { &mut m.OKCIPPLKGCD },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetAiPamChatInfoScRsp>(
             "GetAiPamChatInfoScRsp",
@@ -115,25 +115,25 @@ impl ::protobuf::Message for GetAiPamChatInfoScRsp {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.OKCIPPLKGCD = is.read_bool()?;
-                },
-                16 => {
-                    self.AGANFJKBFMA = is.read_bool()?;
-                },
-                24 => {
                     self.retcode = is.read_uint32()?;
                 },
-                50 => {
-                    self.BJLHDBPPILI.push(is.read_message()?);
-                },
-                56 => {
+                16 => {
                     self.JKIHICLOPKM = is.read_uint32()?;
                 },
-                80 => {
+                48 => {
+                    self.AGANFJKBFMA = is.read_bool()?;
+                },
+                90 => {
+                    self.BJLHDBPPILI.push(is.read_message()?);
+                },
+                96 => {
                     self.LOCNGFLCENG = is.read_bool()?;
                 },
-                114 => {
+                106 => {
                     self.ACFENKABBKK = is.read_string()?;
+                },
+                120 => {
+                    self.OKCIPPLKGCD = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -147,27 +147,27 @@ impl ::protobuf::Message for GetAiPamChatInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.OKCIPPLKGCD != false {
-            my_size += 1 + 1;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
+        }
+        if self.JKIHICLOPKM != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.JKIHICLOPKM);
         }
         if self.AGANFJKBFMA != false {
             my_size += 1 + 1;
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
         }
         for value in &self.BJLHDBPPILI {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.JKIHICLOPKM != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.JKIHICLOPKM);
-        }
         if self.LOCNGFLCENG != false {
             my_size += 1 + 1;
         }
         if !self.ACFENKABBKK.is_empty() {
-            my_size += ::protobuf::rt::string_size(14, &self.ACFENKABBKK);
+            my_size += ::protobuf::rt::string_size(13, &self.ACFENKABBKK);
+        }
+        if self.OKCIPPLKGCD != false {
+            my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -175,26 +175,26 @@ impl ::protobuf::Message for GetAiPamChatInfoScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.OKCIPPLKGCD != false {
-            os.write_bool(1, self.OKCIPPLKGCD)?;
+        if self.retcode != 0 {
+            os.write_uint32(1, self.retcode)?;
+        }
+        if self.JKIHICLOPKM != 0 {
+            os.write_uint32(2, self.JKIHICLOPKM)?;
         }
         if self.AGANFJKBFMA != false {
-            os.write_bool(2, self.AGANFJKBFMA)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
+            os.write_bool(6, self.AGANFJKBFMA)?;
         }
         for v in &self.BJLHDBPPILI {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         };
-        if self.JKIHICLOPKM != 0 {
-            os.write_uint32(7, self.JKIHICLOPKM)?;
-        }
         if self.LOCNGFLCENG != false {
-            os.write_bool(10, self.LOCNGFLCENG)?;
+            os.write_bool(12, self.LOCNGFLCENG)?;
         }
         if !self.ACFENKABBKK.is_empty() {
-            os.write_string(14, &self.ACFENKABBKK)?;
+            os.write_string(13, &self.ACFENKABBKK)?;
+        }
+        if self.OKCIPPLKGCD != false {
+            os.write_bool(15, self.OKCIPPLKGCD)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -213,25 +213,25 @@ impl ::protobuf::Message for GetAiPamChatInfoScRsp {
     }
 
     fn clear(&mut self) {
-        self.OKCIPPLKGCD = false;
-        self.AGANFJKBFMA = false;
         self.retcode = 0;
-        self.BJLHDBPPILI.clear();
         self.JKIHICLOPKM = 0;
+        self.AGANFJKBFMA = false;
+        self.BJLHDBPPILI.clear();
         self.LOCNGFLCENG = false;
         self.ACFENKABBKK.clear();
+        self.OKCIPPLKGCD = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetAiPamChatInfoScRsp {
         static instance: GetAiPamChatInfoScRsp = GetAiPamChatInfoScRsp {
-            OKCIPPLKGCD: false,
-            AGANFJKBFMA: false,
             retcode: 0,
-            BJLHDBPPILI: ::std::vec::Vec::new(),
             JKIHICLOPKM: 0,
+            AGANFJKBFMA: false,
+            BJLHDBPPILI: ::std::vec::Vec::new(),
             LOCNGFLCENG: false,
             ACFENKABBKK: ::std::string::String::new(),
+            OKCIPPLKGCD: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -257,13 +257,13 @@ impl ::protobuf::reflect::ProtobufValue for GetAiPamChatInfoScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bGetAiPamChatInfoScRsp.proto\x1a\x11FAIFDBLLGKK.proto\"\x8b\x02\n\
-    \x15GetAiPamChatInfoScRsp\x12\x20\n\x0bOKCIPPLKGCD\x18\x01\x20\x01(\x08R\
-    \x0bOKCIPPLKGCD\x12\x20\n\x0bAGANFJKBFMA\x18\x02\x20\x01(\x08R\x0bAGANFJ\
-    KBFMA\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12.\n\x0bBJLH\
-    DBPPILI\x18\x06\x20\x03(\x0b2\x0c.FAIFDBLLGKKR\x0bBJLHDBPPILI\x12\x20\n\
-    \x0bJKIHICLOPKM\x18\x07\x20\x01(\rR\x0bJKIHICLOPKM\x12\x20\n\x0bLOCNGFLC\
-    ENG\x18\n\x20\x01(\x08R\x0bLOCNGFLCENG\x12\x20\n\x0bACFENKABBKK\x18\x0e\
-    \x20\x01(\tR\x0bACFENKABBKKb\x06proto3\
+    \x15GetAiPamChatInfoScRsp\x12\x18\n\x07retcode\x18\x01\x20\x01(\rR\x07re\
+    tcode\x12\x20\n\x0bJKIHICLOPKM\x18\x02\x20\x01(\rR\x0bJKIHICLOPKM\x12\
+    \x20\n\x0bAGANFJKBFMA\x18\x06\x20\x01(\x08R\x0bAGANFJKBFMA\x12.\n\x0bBJL\
+    HDBPPILI\x18\x0b\x20\x03(\x0b2\x0c.FAIFDBLLGKKR\x0bBJLHDBPPILI\x12\x20\n\
+    \x0bLOCNGFLCENG\x18\x0c\x20\x01(\x08R\x0bLOCNGFLCENG\x12\x20\n\x0bACFENK\
+    ABBKK\x18\r\x20\x01(\tR\x0bACFENKABBKK\x12\x20\n\x0bOKCIPPLKGCD\x18\x0f\
+    \x20\x01(\x08R\x0bOKCIPPLKGCDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

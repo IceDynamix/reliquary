@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct CMHFBLDNPGB {
     // message fields
+    // @@protoc_insertion_point(field:CMHFBLDNPGB.is_new_record)
+    pub is_new_record: bool,
     // @@protoc_insertion_point(field:CMHFBLDNPGB.LENMCGCGBOA)
     pub LENMCGCGBOA: u32,
-    // @@protoc_insertion_point(field:CMHFBLDNPGB.ODLCDAGDNDE)
-    pub ODLCDAGDNDE: bool,
     // @@protoc_insertion_point(field:CMHFBLDNPGB.retcode)
     pub retcode: u32,
     // special fields
@@ -54,14 +54,14 @@ impl CMHFBLDNPGB {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_new_record",
+            |m: &CMHFBLDNPGB| { &m.is_new_record },
+            |m: &mut CMHFBLDNPGB| { &mut m.is_new_record },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LENMCGCGBOA",
             |m: &CMHFBLDNPGB| { &m.LENMCGCGBOA },
             |m: &mut CMHFBLDNPGB| { &mut m.LENMCGCGBOA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ODLCDAGDNDE",
-            |m: &CMHFBLDNPGB| { &m.ODLCDAGDNDE },
-            |m: &mut CMHFBLDNPGB| { &mut m.ODLCDAGDNDE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for CMHFBLDNPGB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.LENMCGCGBOA = is.read_uint32()?;
-                },
-                72 => {
-                    self.ODLCDAGDNDE = is.read_bool()?;
+                56 => {
+                    self.is_new_record = is.read_bool()?;
                 },
                 80 => {
+                    self.LENMCGCGBOA = is.read_uint32()?;
+                },
+                120 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for CMHFBLDNPGB {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.LENMCGCGBOA != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.LENMCGCGBOA);
-        }
-        if self.ODLCDAGDNDE != false {
+        if self.is_new_record != false {
             my_size += 1 + 1;
         }
+        if self.LENMCGCGBOA != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.LENMCGCGBOA);
+        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for CMHFBLDNPGB {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.LENMCGCGBOA != 0 {
-            os.write_uint32(6, self.LENMCGCGBOA)?;
+        if self.is_new_record != false {
+            os.write_bool(7, self.is_new_record)?;
         }
-        if self.ODLCDAGDNDE != false {
-            os.write_bool(9, self.ODLCDAGDNDE)?;
+        if self.LENMCGCGBOA != 0 {
+            os.write_uint32(10, self.LENMCGCGBOA)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(15, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for CMHFBLDNPGB {
     }
 
     fn clear(&mut self) {
+        self.is_new_record = false;
         self.LENMCGCGBOA = 0;
-        self.ODLCDAGDNDE = false;
         self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CMHFBLDNPGB {
         static instance: CMHFBLDNPGB = CMHFBLDNPGB {
+            is_new_record: false,
             LENMCGCGBOA: 0,
-            ODLCDAGDNDE: false,
             retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for CMHFBLDNPGB {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CMHFBLDNPGB.proto\"k\n\x0bCMHFBLDNPGB\x12\x20\n\x0bLENMCGCGBOA\x18\
-    \x06\x20\x01(\rR\x0bLENMCGCGBOA\x12\x20\n\x0bODLCDAGDNDE\x18\t\x20\x01(\
-    \x08R\x0bODLCDAGDNDE\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcodeb\
+    \n\x11CMHFBLDNPGB.proto\"m\n\x0bCMHFBLDNPGB\x12\"\n\ris_new_record\x18\
+    \x07\x20\x01(\x08R\x0bisNewRecord\x12\x20\n\x0bLENMCGCGBOA\x18\n\x20\x01\
+    (\rR\x0bLENMCGCGBOA\x12\x18\n\x07retcode\x18\x0f\x20\x01(\rR\x07retcodeb\
     \x06proto3\
 ";
 

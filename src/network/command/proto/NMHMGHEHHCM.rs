@@ -79,10 +79,10 @@ impl ::protobuf::Message for NMHMGHEHHCM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                56 => {
                     self.ALAJJMKOMML = is.read_bool()?;
                 },
-                72 => {
+                80 => {
                     self.PNHGLNPDFEA = is.read_uint32()?;
                 },
                 tag => {
@@ -101,7 +101,7 @@ impl ::protobuf::Message for NMHMGHEHHCM {
             my_size += 1 + 1;
         }
         if self.PNHGLNPDFEA != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.PNHGLNPDFEA);
+            my_size += ::protobuf::rt::uint32_size(10, self.PNHGLNPDFEA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for NMHMGHEHHCM {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.ALAJJMKOMML != false {
-            os.write_bool(5, self.ALAJJMKOMML)?;
+            os.write_bool(7, self.ALAJJMKOMML)?;
         }
         if self.PNHGLNPDFEA != 0 {
-            os.write_uint32(9, self.PNHGLNPDFEA)?;
+            os.write_uint32(10, self.PNHGLNPDFEA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for NMHMGHEHHCM {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NMHMGHEHHCM.proto\"Q\n\x0bNMHMGHEHHCM\x12\x20\n\x0bALAJJMKOMML\x18\
-    \x05\x20\x01(\x08R\x0bALAJJMKOMML\x12\x20\n\x0bPNHGLNPDFEA\x18\t\x20\x01\
+    \x07\x20\x01(\x08R\x0bALAJJMKOMML\x12\x20\n\x0bPNHGLNPDFEA\x18\n\x20\x01\
     (\rR\x0bPNHGLNPDFEAb\x06proto3\
 ";
 

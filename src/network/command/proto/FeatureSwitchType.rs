@@ -187,16 +187,16 @@ pub enum FeatureSwitchType {
     FeatureSwitchType_FeatureSwitchHipplenEffect = 80,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchReplayPerformance)
     FeatureSwitchType_FeatureSwitchReplayPerformance = 81,
-    // @@protoc_insertion_point(enum_value:FeatureSwitchType.H_99f7731e)
-    H_99f7731e = 82,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchGridFightRef)
+    FeatureSwitchType_FeatureSwitchGridFightRef = 82,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchRelicBox)
     FeatureSwitchType_FeatureSwitchRelicBox = 83,
-    // @@protoc_insertion_point(enum_value:FeatureSwitchType.H_0b61bd3c)
-    H_0b61bd3c = 84,
-    // @@protoc_insertion_point(enum_value:FeatureSwitchType.H_f6cc5b0c)
-    H_f6cc5b0c = 85,
-    // @@protoc_insertion_point(enum_value:FeatureSwitchType.H_a3e4cb64)
-    H_a3e4cb64 = 86,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchGridFightStartGamePlay)
+    FeatureSwitchType_FeatureSwitchGridFightStartGamePlay = 84,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchGridFightBanAugment)
+    FeatureSwitchType_FeatureSwitchGridFightBanAugment = 85,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff)
+    FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff = 86,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchBanGotoPage)
     FeatureSwitchType_FeatureSwitchBanGotoPage = 87,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchReportSensitiveWordCheck)
@@ -209,8 +209,8 @@ pub enum FeatureSwitchType {
     FeatureSwitchType_FeatureSwitchBattleCheckPass = 91,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle)
     FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle = 92,
-    // @@protoc_insertion_point(enum_value:FeatureSwitchType.H_7aa16ebb)
-    H_7aa16ebb = 93,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchGridFightFormationName)
+    FeatureSwitchType_FeatureSwitchGridFightFormationName = 93,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchSocialPlay)
     FeatureSwitchType_FeatureSwitchSocialPlay = 94,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchRelicPresetPlanName)
@@ -223,8 +223,26 @@ pub enum FeatureSwitchType {
     FeatureSwitchType_FeatureSwitchChooseDelivery = 98,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchUnlockContentPackage)
     FeatureSwitchType_FeatureSwitchUnlockContentPackage = 99,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.EFJLHDDBCKK)
+    EFJLHDDBCKK = 100,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.MIKHGHEBBHJ)
+    MIKHGHEBBHJ = 101,
     // @@protoc_insertion_point(enum_value:FeatureSwitchType.FeatureSwitchType_FeatureSwitchAcceleratePerformance)
     FeatureSwitchType_FeatureSwitchAcceleratePerformance = 102,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.BLOHGFCFEEL_NFNEBINBIBO)
+    BLOHGFCFEEL_NFNEBINBIBO = 104,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.BLOHGFCFEEL_PGOLFCJDGII)
+    BLOHGFCFEEL_PGOLFCJDGII = 105,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.BLOHGFCFEEL_CIHMEJDKEHK)
+    BLOHGFCFEEL_CIHMEJDKEHK = 106,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.BLOHGFCFEEL_MGENIBAMDPC)
+    BLOHGFCFEEL_MGENIBAMDPC = 107,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.BLOHGFCFEEL_OLOKBGLMBNF)
+    BLOHGFCFEEL_OLOKBGLMBNF = 108,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.GLKNKEIKKEA)
+    GLKNKEIKKEA = 109,
+    // @@protoc_insertion_point(enum_value:FeatureSwitchType.BLOHGFCFEEL_MNCHBPDNAFC)
+    BLOHGFCFEEL_MNCHBPDNAFC = 110,
 }
 
 impl ::protobuf::Enum for FeatureSwitchType {
@@ -316,25 +334,34 @@ impl ::protobuf::Enum for FeatureSwitchType {
             79 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplen),
             80 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplenEffect),
             81 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchReplayPerformance),
-            82 => ::std::option::Option::Some(FeatureSwitchType::H_99f7731e),
+            82 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightRef),
             83 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicBox),
-            84 => ::std::option::Option::Some(FeatureSwitchType::H_0b61bd3c),
-            85 => ::std::option::Option::Some(FeatureSwitchType::H_f6cc5b0c),
-            86 => ::std::option::Option::Some(FeatureSwitchType::H_a3e4cb64),
+            84 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightStartGamePlay),
+            85 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanAugment),
+            86 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff),
             87 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchBanGotoPage),
             88 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchReportSensitiveWordCheck),
             89 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchAvatarSkinId),
             90 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchAiPam),
             91 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchBattleCheckPass),
             92 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle),
-            93 => ::std::option::Option::Some(FeatureSwitchType::H_7aa16ebb),
+            93 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightFormationName),
             94 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchSocialPlay),
             95 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicPresetPlanName),
             96 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchOutfitPreview),
             97 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchRogueProcessorQueueCutting),
             98 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchChooseDelivery),
             99 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchUnlockContentPackage),
+            100 => ::std::option::Option::Some(FeatureSwitchType::EFJLHDDBCKK),
+            101 => ::std::option::Option::Some(FeatureSwitchType::MIKHGHEBBHJ),
             102 => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchAcceleratePerformance),
+            104 => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_NFNEBINBIBO),
+            105 => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_PGOLFCJDGII),
+            106 => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_CIHMEJDKEHK),
+            107 => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_MGENIBAMDPC),
+            108 => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_OLOKBGLMBNF),
+            109 => ::std::option::Option::Some(FeatureSwitchType::GLKNKEIKKEA),
+            110 => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_MNCHBPDNAFC),
             _ => ::std::option::Option::None
         }
     }
@@ -421,25 +448,34 @@ impl ::protobuf::Enum for FeatureSwitchType {
             "FeatureSwitchType_FeatureSwitchHipplen" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplen),
             "FeatureSwitchType_FeatureSwitchHipplenEffect" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplenEffect),
             "FeatureSwitchType_FeatureSwitchReplayPerformance" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchReplayPerformance),
-            "H_99f7731e" => ::std::option::Option::Some(FeatureSwitchType::H_99f7731e),
+            "FeatureSwitchType_FeatureSwitchGridFightRef" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightRef),
             "FeatureSwitchType_FeatureSwitchRelicBox" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicBox),
-            "H_0b61bd3c" => ::std::option::Option::Some(FeatureSwitchType::H_0b61bd3c),
-            "H_f6cc5b0c" => ::std::option::Option::Some(FeatureSwitchType::H_f6cc5b0c),
-            "H_a3e4cb64" => ::std::option::Option::Some(FeatureSwitchType::H_a3e4cb64),
+            "FeatureSwitchType_FeatureSwitchGridFightStartGamePlay" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightStartGamePlay),
+            "FeatureSwitchType_FeatureSwitchGridFightBanAugment" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanAugment),
+            "FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff),
             "FeatureSwitchType_FeatureSwitchBanGotoPage" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchBanGotoPage),
             "FeatureSwitchType_FeatureSwitchReportSensitiveWordCheck" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchReportSensitiveWordCheck),
             "FeatureSwitchType_FeatureSwitchAvatarSkinId" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchAvatarSkinId),
             "FeatureSwitchType_FeatureSwitchAiPam" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchAiPam),
             "FeatureSwitchType_FeatureSwitchBattleCheckPass" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchBattleCheckPass),
             "FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle),
-            "H_7aa16ebb" => ::std::option::Option::Some(FeatureSwitchType::H_7aa16ebb),
+            "FeatureSwitchType_FeatureSwitchGridFightFormationName" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightFormationName),
             "FeatureSwitchType_FeatureSwitchSocialPlay" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchSocialPlay),
             "FeatureSwitchType_FeatureSwitchRelicPresetPlanName" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicPresetPlanName),
             "FeatureSwitchType_FeatureSwitchOutfitPreview" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchOutfitPreview),
             "FeatureSwitchType_FeatureSwitchRogueProcessorQueueCutting" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchRogueProcessorQueueCutting),
             "FeatureSwitchType_FeatureSwitchChooseDelivery" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchChooseDelivery),
             "FeatureSwitchType_FeatureSwitchUnlockContentPackage" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchUnlockContentPackage),
+            "EFJLHDDBCKK" => ::std::option::Option::Some(FeatureSwitchType::EFJLHDDBCKK),
+            "MIKHGHEBBHJ" => ::std::option::Option::Some(FeatureSwitchType::MIKHGHEBBHJ),
             "FeatureSwitchType_FeatureSwitchAcceleratePerformance" => ::std::option::Option::Some(FeatureSwitchType::FeatureSwitchType_FeatureSwitchAcceleratePerformance),
+            "BLOHGFCFEEL_NFNEBINBIBO" => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_NFNEBINBIBO),
+            "BLOHGFCFEEL_PGOLFCJDGII" => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_PGOLFCJDGII),
+            "BLOHGFCFEEL_CIHMEJDKEHK" => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_CIHMEJDKEHK),
+            "BLOHGFCFEEL_MGENIBAMDPC" => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_MGENIBAMDPC),
+            "BLOHGFCFEEL_OLOKBGLMBNF" => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_OLOKBGLMBNF),
+            "GLKNKEIKKEA" => ::std::option::Option::Some(FeatureSwitchType::GLKNKEIKKEA),
+            "BLOHGFCFEEL_MNCHBPDNAFC" => ::std::option::Option::Some(FeatureSwitchType::BLOHGFCFEEL_MNCHBPDNAFC),
             _ => ::std::option::Option::None
         }
     }
@@ -525,25 +561,34 @@ impl ::protobuf::Enum for FeatureSwitchType {
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplen,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplenEffect,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchReplayPerformance,
-        FeatureSwitchType::H_99f7731e,
+        FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightRef,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicBox,
-        FeatureSwitchType::H_0b61bd3c,
-        FeatureSwitchType::H_f6cc5b0c,
-        FeatureSwitchType::H_a3e4cb64,
+        FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightStartGamePlay,
+        FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanAugment,
+        FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchBanGotoPage,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchReportSensitiveWordCheck,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchAvatarSkinId,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchAiPam,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchBattleCheckPass,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle,
-        FeatureSwitchType::H_7aa16ebb,
+        FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightFormationName,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchSocialPlay,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicPresetPlanName,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchOutfitPreview,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchRogueProcessorQueueCutting,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchChooseDelivery,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchUnlockContentPackage,
+        FeatureSwitchType::EFJLHDDBCKK,
+        FeatureSwitchType::MIKHGHEBBHJ,
         FeatureSwitchType::FeatureSwitchType_FeatureSwitchAcceleratePerformance,
+        FeatureSwitchType::BLOHGFCFEEL_NFNEBINBIBO,
+        FeatureSwitchType::BLOHGFCFEEL_PGOLFCJDGII,
+        FeatureSwitchType::BLOHGFCFEEL_CIHMEJDKEHK,
+        FeatureSwitchType::BLOHGFCFEEL_MGENIBAMDPC,
+        FeatureSwitchType::BLOHGFCFEEL_OLOKBGLMBNF,
+        FeatureSwitchType::GLKNKEIKKEA,
+        FeatureSwitchType::BLOHGFCFEEL_MNCHBPDNAFC,
     ];
 }
 
@@ -635,25 +680,34 @@ impl ::protobuf::EnumFull for FeatureSwitchType {
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplen => 77,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchHipplenEffect => 78,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchReplayPerformance => 79,
-            FeatureSwitchType::H_99f7731e => 80,
+            FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightRef => 80,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicBox => 81,
-            FeatureSwitchType::H_0b61bd3c => 82,
-            FeatureSwitchType::H_f6cc5b0c => 83,
-            FeatureSwitchType::H_a3e4cb64 => 84,
+            FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightStartGamePlay => 82,
+            FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanAugment => 83,
+            FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff => 84,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchBanGotoPage => 85,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchReportSensitiveWordCheck => 86,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchAvatarSkinId => 87,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchAiPam => 88,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchBattleCheckPass => 89,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle => 90,
-            FeatureSwitchType::H_7aa16ebb => 91,
+            FeatureSwitchType::FeatureSwitchType_FeatureSwitchGridFightFormationName => 91,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchSocialPlay => 92,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchRelicPresetPlanName => 93,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchOutfitPreview => 94,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchRogueProcessorQueueCutting => 95,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchChooseDelivery => 96,
             FeatureSwitchType::FeatureSwitchType_FeatureSwitchUnlockContentPackage => 97,
-            FeatureSwitchType::FeatureSwitchType_FeatureSwitchAcceleratePerformance => 98,
+            FeatureSwitchType::EFJLHDDBCKK => 98,
+            FeatureSwitchType::MIKHGHEBBHJ => 99,
+            FeatureSwitchType::FeatureSwitchType_FeatureSwitchAcceleratePerformance => 100,
+            FeatureSwitchType::BLOHGFCFEEL_NFNEBINBIBO => 101,
+            FeatureSwitchType::BLOHGFCFEEL_PGOLFCJDGII => 102,
+            FeatureSwitchType::BLOHGFCFEEL_CIHMEJDKEHK => 103,
+            FeatureSwitchType::BLOHGFCFEEL_MGENIBAMDPC => 104,
+            FeatureSwitchType::BLOHGFCFEEL_OLOKBGLMBNF => 105,
+            FeatureSwitchType::GLKNKEIKKEA => 106,
+            FeatureSwitchType::BLOHGFCFEEL_MNCHBPDNAFC => 107,
         };
         Self::enum_descriptor().value_by_index(index)
     }
@@ -672,7 +726,7 @@ impl FeatureSwitchType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x17FeatureSwitchType.proto*\xf7%\n\x11FeatureSwitchType\x12'\n#Featur\
+    \n\x17FeatureSwitchType.proto*\xa2)\n\x11FeatureSwitchType\x12'\n#Featur\
     eSwitchType_FeatureSwitchNone\x10\0\x12'\n#FeatureSwitchType_FeatureSwit\
     chShop\x10\x01\x12-\n)FeatureSwitchType_FeatureSwitchLineupName\x10\x02\
     \x12/\n+FeatureSwitchType_FeatureSwitchRechargeShop\x10\x03\x12+\n'Featu\
@@ -737,21 +791,28 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     atureSwitchType_FeatureSwitchElfRestaurant\x10M\x125\n1FeatureSwitchType\
     _FeatureSwitchBattleTimeoutLegal\x10N\x12*\n&FeatureSwitchType_FeatureSw\
     itchHipplen\x10O\x120\n,FeatureSwitchType_FeatureSwitchHipplenEffect\x10\
-    P\x124\n0FeatureSwitchType_FeatureSwitchReplayPerformance\x10Q\x12\x0e\n\
-    \nH_99f7731e\x10R\x12+\n'FeatureSwitchType_FeatureSwitchRelicBox\x10S\
-    \x12\x0e\n\nH_0b61bd3c\x10T\x12\x0e\n\nH_f6cc5b0c\x10U\x12\x0e\n\nH_a3e4\
-    cb64\x10V\x12.\n*FeatureSwitchType_FeatureSwitchBanGotoPage\x10W\x12;\n7\
-    FeatureSwitchType_FeatureSwitchReportSensitiveWordCheck\x10X\x12/\n+Feat\
-    ureSwitchType_FeatureSwitchAvatarSkinId\x10Y\x12(\n$FeatureSwitchType_Fe\
-    atureSwitchAiPam\x10Z\x122\n.FeatureSwitchType_FeatureSwitchBattleCheckP\
-    ass\x10[\x126\n2FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle\x10\\\
-    \x12\x0e\n\nH_7aa16ebb\x10]\x12-\n)FeatureSwitchType_FeatureSwitchSocial\
-    Play\x10^\x126\n2FeatureSwitchType_FeatureSwitchRelicPresetPlanName\x10_\
-    \x120\n,FeatureSwitchType_FeatureSwitchOutfitPreview\x10`\x12=\n9Feature\
-    SwitchType_FeatureSwitchRogueProcessorQueueCutting\x10a\x121\n-FeatureSw\
-    itchType_FeatureSwitchChooseDelivery\x10b\x127\n3FeatureSwitchType_Featu\
-    reSwitchUnlockContentPackage\x10c\x128\n4FeatureSwitchType_FeatureSwitch\
-    AcceleratePerformance\x10fb\x06proto3\
+    P\x124\n0FeatureSwitchType_FeatureSwitchReplayPerformance\x10Q\x12/\n+Fe\
+    atureSwitchType_FeatureSwitchGridFightRef\x10R\x12+\n'FeatureSwitchType_\
+    FeatureSwitchRelicBox\x10S\x129\n5FeatureSwitchType_FeatureSwitchGridFig\
+    htStartGamePlay\x10T\x126\n2FeatureSwitchType_FeatureSwitchGridFightBanA\
+    ugment\x10U\x129\n5FeatureSwitchType_FeatureSwitchGridFightBanPortalBuff\
+    \x10V\x12.\n*FeatureSwitchType_FeatureSwitchBanGotoPage\x10W\x12;\n7Feat\
+    ureSwitchType_FeatureSwitchReportSensitiveWordCheck\x10X\x12/\n+FeatureS\
+    witchType_FeatureSwitchAvatarSkinId\x10Y\x12(\n$FeatureSwitchType_Featur\
+    eSwitchAiPam\x10Z\x122\n.FeatureSwitchType_FeatureSwitchBattleCheckPass\
+    \x10[\x126\n2FeatureSwitchType_FeatureSwitchIdleLiveCustomTitle\x10\\\
+    \x129\n5FeatureSwitchType_FeatureSwitchGridFightFormationName\x10]\x12-\
+    \n)FeatureSwitchType_FeatureSwitchSocialPlay\x10^\x126\n2FeatureSwitchTy\
+    pe_FeatureSwitchRelicPresetPlanName\x10_\x120\n,FeatureSwitchType_Featur\
+    eSwitchOutfitPreview\x10`\x12=\n9FeatureSwitchType_FeatureSwitchRoguePro\
+    cessorQueueCutting\x10a\x121\n-FeatureSwitchType_FeatureSwitchChooseDeli\
+    very\x10b\x127\n3FeatureSwitchType_FeatureSwitchUnlockContentPackage\x10\
+    c\x12\x0f\n\x0bEFJLHDDBCKK\x10d\x12\x0f\n\x0bMIKHGHEBBHJ\x10e\x128\n4Fea\
+    tureSwitchType_FeatureSwitchAcceleratePerformance\x10f\x12\x1b\n\x17BLOH\
+    GFCFEEL_NFNEBINBIBO\x10h\x12\x1b\n\x17BLOHGFCFEEL_PGOLFCJDGII\x10i\x12\
+    \x1b\n\x17BLOHGFCFEEL_CIHMEJDKEHK\x10j\x12\x1b\n\x17BLOHGFCFEEL_MGENIBAM\
+    DPC\x10k\x12\x1b\n\x17BLOHGFCFEEL_OLOKBGLMBNF\x10l\x12\x0f\n\x0bGLKNKEIK\
+    KEA\x10m\x12\x1b\n\x17BLOHGFCFEEL_MNCHBPDNAFC\x10nb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

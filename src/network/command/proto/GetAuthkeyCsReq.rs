@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetAuthkeyCsReq {
     // message fields
-    // @@protoc_insertion_point(field:GetAuthkeyCsReq.auth_appid)
-    pub auth_appid: ::std::string::String,
-    // @@protoc_insertion_point(field:GetAuthkeyCsReq.authkey_ver)
-    pub authkey_ver: u32,
     // @@protoc_insertion_point(field:GetAuthkeyCsReq.sign_type)
     pub sign_type: u32,
+    // @@protoc_insertion_point(field:GetAuthkeyCsReq.authkey_ver)
+    pub authkey_ver: u32,
+    // @@protoc_insertion_point(field:GetAuthkeyCsReq.auth_appid)
+    pub auth_appid: ::std::string::String,
     // special fields
     // @@protoc_insertion_point(special_field:GetAuthkeyCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl GetAuthkeyCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "auth_appid",
-            |m: &GetAuthkeyCsReq| { &m.auth_appid },
-            |m: &mut GetAuthkeyCsReq| { &mut m.auth_appid },
+            "sign_type",
+            |m: &GetAuthkeyCsReq| { &m.sign_type },
+            |m: &mut GetAuthkeyCsReq| { &mut m.sign_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "authkey_ver",
@@ -64,9 +64,9 @@ impl GetAuthkeyCsReq {
             |m: &mut GetAuthkeyCsReq| { &mut m.authkey_ver },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "sign_type",
-            |m: &GetAuthkeyCsReq| { &m.sign_type },
-            |m: &mut GetAuthkeyCsReq| { &mut m.sign_type },
+            "auth_appid",
+            |m: &GetAuthkeyCsReq| { &m.auth_appid },
+            |m: &mut GetAuthkeyCsReq| { &mut m.auth_appid },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetAuthkeyCsReq>(
             "GetAuthkeyCsReq",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for GetAuthkeyCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                74 => {
-                    self.auth_appid = is.read_string()?;
+                8 => {
+                    self.sign_type = is.read_uint32()?;
                 },
-                104 => {
+                16 => {
                     self.authkey_ver = is.read_uint32()?;
                 },
-                112 => {
-                    self.sign_type = is.read_uint32()?;
+                122 => {
+                    self.auth_appid = is.read_string()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for GetAuthkeyCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if !self.auth_appid.is_empty() {
-            my_size += ::protobuf::rt::string_size(9, &self.auth_appid);
+        if self.sign_type != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.sign_type);
         }
         if self.authkey_ver != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.authkey_ver);
+            my_size += ::protobuf::rt::uint32_size(2, self.authkey_ver);
         }
-        if self.sign_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.sign_type);
+        if !self.auth_appid.is_empty() {
+            my_size += ::protobuf::rt::string_size(15, &self.auth_appid);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for GetAuthkeyCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if !self.auth_appid.is_empty() {
-            os.write_string(9, &self.auth_appid)?;
+        if self.sign_type != 0 {
+            os.write_uint32(1, self.sign_type)?;
         }
         if self.authkey_ver != 0 {
-            os.write_uint32(13, self.authkey_ver)?;
+            os.write_uint32(2, self.authkey_ver)?;
         }
-        if self.sign_type != 0 {
-            os.write_uint32(14, self.sign_type)?;
+        if !self.auth_appid.is_empty() {
+            os.write_string(15, &self.auth_appid)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for GetAuthkeyCsReq {
     }
 
     fn clear(&mut self) {
-        self.auth_appid.clear();
-        self.authkey_ver = 0;
         self.sign_type = 0;
+        self.authkey_ver = 0;
+        self.auth_appid.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetAuthkeyCsReq {
         static instance: GetAuthkeyCsReq = GetAuthkeyCsReq {
-            auth_appid: ::std::string::String::new(),
-            authkey_ver: 0,
             sign_type: 0,
+            authkey_ver: 0,
+            auth_appid: ::std::string::String::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for GetAuthkeyCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x15GetAuthkeyCsReq.proto\"n\n\x0fGetAuthkeyCsReq\x12\x1d\n\nauth_appi\
-    d\x18\t\x20\x01(\tR\tauthAppid\x12\x1f\n\x0bauthkey_ver\x18\r\x20\x01(\r\
-    R\nauthkeyVer\x12\x1b\n\tsign_type\x18\x0e\x20\x01(\rR\x08signTypeb\x06p\
-    roto3\
+    \n\x15GetAuthkeyCsReq.proto\"n\n\x0fGetAuthkeyCsReq\x12\x1b\n\tsign_type\
+    \x18\x01\x20\x01(\rR\x08signType\x12\x1f\n\x0bauthkey_ver\x18\x02\x20\
+    \x01(\rR\nauthkeyVer\x12\x1d\n\nauth_appid\x18\x0f\x20\x01(\tR\tauthAppi\
+    db\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

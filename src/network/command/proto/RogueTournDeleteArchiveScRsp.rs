@@ -82,7 +82,7 @@ impl ::protobuf::Message for RogueTournDeleteArchiveScRsp {
                 24 => {
                     self.NPHAJEKCBKF = is.read_uint32()?;
                 },
-                88 => {
+                72 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -101,7 +101,7 @@ impl ::protobuf::Message for RogueTournDeleteArchiveScRsp {
             my_size += ::protobuf::rt::uint32_size(3, self.NPHAJEKCBKF);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -113,7 +113,7 @@ impl ::protobuf::Message for RogueTournDeleteArchiveScRsp {
             os.write_uint32(3, self.NPHAJEKCBKF)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(11, self.retcode)?;
+            os.write_uint32(9, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for RogueTournDeleteArchiveScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\"RogueTournDeleteArchiveScRsp.proto\"Z\n\x1cRogueTournDeleteArchiveSc\
     Rsp\x12\x20\n\x0bNPHAJEKCBKF\x18\x03\x20\x01(\rR\x0bNPHAJEKCBKF\x12\x18\
-    \n\x07retcode\x18\x0b\x20\x01(\rR\x07retcodeb\x06proto3\
+    \n\x07retcode\x18\t\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

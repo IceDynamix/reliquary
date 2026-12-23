@@ -79,10 +79,10 @@ impl ::protobuf::Message for ANHJKLLEKKB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                88 => {
+                64 => {
                     self.type_ = is.read_uint32()?;
                 },
-                120 => {
+                80 => {
                     self.value = is.read_int32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for ANHJKLLEKKB {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.type_ != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.type_);
+            my_size += ::protobuf::rt::uint32_size(8, self.type_);
         }
         if self.value != 0 {
-            my_size += ::protobuf::rt::int32_size(15, self.value);
+            my_size += ::protobuf::rt::int32_size(10, self.value);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for ANHJKLLEKKB {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.type_ != 0 {
-            os.write_uint32(11, self.type_)?;
+            os.write_uint32(8, self.type_)?;
         }
         if self.value != 0 {
-            os.write_int32(15, self.value)?;
+            os.write_int32(10, self.value)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,8 +165,8 @@ impl ::protobuf::reflect::ProtobufValue for ANHJKLLEKKB {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ANHJKLLEKKB.proto\"7\n\x0bANHJKLLEKKB\x12\x12\n\x04type\x18\x0b\
-    \x20\x01(\rR\x04type\x12\x14\n\x05value\x18\x0f\x20\x01(\x05R\x05valueb\
+    \n\x11ANHJKLLEKKB.proto\"7\n\x0bANHJKLLEKKB\x12\x12\n\x04type\x18\x08\
+    \x20\x01(\rR\x04type\x12\x14\n\x05value\x18\n\x20\x01(\x05R\x05valueb\
     \x06proto3\
 ";
 

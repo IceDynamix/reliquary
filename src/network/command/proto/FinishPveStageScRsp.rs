@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FinishPveStageScRsp {
     // message fields
-    // @@protoc_insertion_point(field:FinishPveStageScRsp.is_win)
-    pub is_win: bool,
     // @@protoc_insertion_point(field:FinishPveStageScRsp.retcode)
     pub retcode: u32,
     // @@protoc_insertion_point(field:FinishPveStageScRsp.MPDHNFNCIEA)
     pub MPDHNFNCIEA: u32,
+    // @@protoc_insertion_point(field:FinishPveStageScRsp.is_win)
+    pub is_win: bool,
     // @@protoc_insertion_point(field:FinishPveStageScRsp.reward)
     pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // special fields
@@ -56,11 +56,6 @@ impl FinishPveStageScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_win",
-            |m: &FinishPveStageScRsp| { &m.is_win },
-            |m: &mut FinishPveStageScRsp| { &mut m.is_win },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &FinishPveStageScRsp| { &m.retcode },
             |m: &mut FinishPveStageScRsp| { &mut m.retcode },
@@ -69,6 +64,11 @@ impl FinishPveStageScRsp {
             "MPDHNFNCIEA",
             |m: &FinishPveStageScRsp| { &m.MPDHNFNCIEA },
             |m: &mut FinishPveStageScRsp| { &mut m.MPDHNFNCIEA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_win",
+            |m: &FinishPveStageScRsp| { &m.is_win },
+            |m: &mut FinishPveStageScRsp| { &mut m.is_win },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "reward",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for FinishPveStageScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
-                    self.is_win = is.read_bool()?;
-                },
-                80 => {
+                16 => {
                     self.retcode = is.read_uint32()?;
                 },
-                88 => {
+                32 => {
                     self.MPDHNFNCIEA = is.read_uint32()?;
                 },
-                122 => {
+                48 => {
+                    self.is_win = is.read_bool()?;
+                },
+                106 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
                 tag => {
@@ -117,14 +117,14 @@ impl ::protobuf::Message for FinishPveStageScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.is_win != false {
-            my_size += 1 + 1;
-        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
         }
         if self.MPDHNFNCIEA != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.MPDHNFNCIEA);
+            my_size += ::protobuf::rt::uint32_size(4, self.MPDHNFNCIEA);
+        }
+        if self.is_win != false {
+            my_size += 1 + 1;
         }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
@@ -136,17 +136,17 @@ impl ::protobuf::Message for FinishPveStageScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.is_win != false {
-            os.write_bool(9, self.is_win)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(2, self.retcode)?;
         }
         if self.MPDHNFNCIEA != 0 {
-            os.write_uint32(11, self.MPDHNFNCIEA)?;
+            os.write_uint32(4, self.MPDHNFNCIEA)?;
+        }
+        if self.is_win != false {
+            os.write_bool(6, self.is_win)?;
         }
         if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for FinishPveStageScRsp {
     }
 
     fn clear(&mut self) {
-        self.is_win = false;
         self.retcode = 0;
         self.MPDHNFNCIEA = 0;
+        self.is_win = false;
         self.reward.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FinishPveStageScRsp {
         static instance: FinishPveStageScRsp = FinishPveStageScRsp {
-            is_win: false,
             retcode: 0,
             MPDHNFNCIEA: 0,
+            is_win: false,
             reward: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for FinishPveStageScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x19FinishPveStageScRsp.proto\x1a\x0eItemList.proto\"\x8b\x01\n\x13Fin\
-    ishPveStageScRsp\x12\x15\n\x06is_win\x18\t\x20\x01(\x08R\x05isWin\x12\
-    \x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\x12\x20\n\x0bMPDHNFNCIEA\
-    \x18\x0b\x20\x01(\rR\x0bMPDHNFNCIEA\x12!\n\x06reward\x18\x0f\x20\x01(\
-    \x0b2\t.ItemListR\x06rewardb\x06proto3\
+    ishPveStageScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\x12\
+    \x20\n\x0bMPDHNFNCIEA\x18\x04\x20\x01(\rR\x0bMPDHNFNCIEA\x12\x15\n\x06is\
+    _win\x18\x06\x20\x01(\x08R\x05isWin\x12!\n\x06reward\x18\r\x20\x01(\x0b2\
+    \t.ItemListR\x06rewardb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

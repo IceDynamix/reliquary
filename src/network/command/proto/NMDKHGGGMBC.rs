@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct NMDKHGGGMBC {
     // message fields
-    // @@protoc_insertion_point(field:NMDKHGGGMBC.HCBADDHNIDG)
-    pub HCBADDHNIDG: u32,
-    // @@protoc_insertion_point(field:NMDKHGGGMBC.HMIOHPIMLCE)
-    pub HMIOHPIMLCE: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:NMDKHGGGMBC.max_level)
+    pub max_level: u32,
     // @@protoc_insertion_point(field:NMDKHGGGMBC.AFEMBLFCCCH)
     pub AFEMBLFCCCH: u32,
-    // @@protoc_insertion_point(field:NMDKHGGGMBC.level)
-    pub level: u32,
     // @@protoc_insertion_point(field:NMDKHGGGMBC.exp)
     pub exp: u32,
+    // @@protoc_insertion_point(field:NMDKHGGGMBC.HMIOHPIMLCE)
+    pub HMIOHPIMLCE: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:NMDKHGGGMBC.level)
+    pub level: u32,
     // special fields
     // @@protoc_insertion_point(special_field:NMDKHGGGMBC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,14 +58,9 @@ impl NMDKHGGGMBC {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HCBADDHNIDG",
-            |m: &NMDKHGGGMBC| { &m.HCBADDHNIDG },
-            |m: &mut NMDKHGGGMBC| { &mut m.HCBADDHNIDG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HMIOHPIMLCE",
-            |m: &NMDKHGGGMBC| { &m.HMIOHPIMLCE },
-            |m: &mut NMDKHGGGMBC| { &mut m.HMIOHPIMLCE },
+            "max_level",
+            |m: &NMDKHGGGMBC| { &m.max_level },
+            |m: &mut NMDKHGGGMBC| { &mut m.max_level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "AFEMBLFCCCH",
@@ -73,14 +68,19 @@ impl NMDKHGGGMBC {
             |m: &mut NMDKHGGGMBC| { &mut m.AFEMBLFCCCH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &NMDKHGGGMBC| { &m.level },
-            |m: &mut NMDKHGGGMBC| { &mut m.level },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "exp",
             |m: &NMDKHGGGMBC| { &m.exp },
             |m: &mut NMDKHGGGMBC| { &mut m.exp },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "HMIOHPIMLCE",
+            |m: &NMDKHGGGMBC| { &m.HMIOHPIMLCE },
+            |m: &mut NMDKHGGGMBC| { &mut m.HMIOHPIMLCE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "level",
+            |m: &NMDKHGGGMBC| { &m.level },
+            |m: &mut NMDKHGGGMBC| { &mut m.level },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<NMDKHGGGMBC>(
             "NMDKHGGGMBC",
@@ -100,23 +100,23 @@ impl ::protobuf::Message for NMDKHGGGMBC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.HCBADDHNIDG = is.read_uint32()?;
+                16 => {
+                    self.max_level = is.read_uint32()?;
                 },
-                42 => {
-                    is.read_repeated_packed_uint32_into(&mut self.HMIOHPIMLCE)?;
-                },
-                40 => {
-                    self.HMIOHPIMLCE.push(is.read_uint32()?);
-                },
-                48 => {
+                24 => {
                     self.AFEMBLFCCCH = is.read_uint32()?;
                 },
-                80 => {
-                    self.level = is.read_uint32()?;
-                },
-                120 => {
+                40 => {
                     self.exp = is.read_uint32()?;
+                },
+                74 => {
+                    is.read_repeated_packed_uint32_into(&mut self.HMIOHPIMLCE)?;
+                },
+                72 => {
+                    self.HMIOHPIMLCE.push(is.read_uint32()?);
+                },
+                104 => {
+                    self.level = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -130,18 +130,18 @@ impl ::protobuf::Message for NMDKHGGGMBC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.HCBADDHNIDG != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.HCBADDHNIDG);
+        if self.max_level != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.max_level);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.HMIOHPIMLCE);
         if self.AFEMBLFCCCH != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.AFEMBLFCCCH);
-        }
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.level);
+            my_size += ::protobuf::rt::uint32_size(3, self.AFEMBLFCCCH);
         }
         if self.exp != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.exp);
+            my_size += ::protobuf::rt::uint32_size(5, self.exp);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.HMIOHPIMLCE);
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.level);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,18 +149,18 @@ impl ::protobuf::Message for NMDKHGGGMBC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.HCBADDHNIDG != 0 {
-            os.write_uint32(1, self.HCBADDHNIDG)?;
+        if self.max_level != 0 {
+            os.write_uint32(2, self.max_level)?;
         }
-        os.write_repeated_packed_uint32(5, &self.HMIOHPIMLCE)?;
         if self.AFEMBLFCCCH != 0 {
-            os.write_uint32(6, self.AFEMBLFCCCH)?;
-        }
-        if self.level != 0 {
-            os.write_uint32(10, self.level)?;
+            os.write_uint32(3, self.AFEMBLFCCCH)?;
         }
         if self.exp != 0 {
-            os.write_uint32(15, self.exp)?;
+            os.write_uint32(5, self.exp)?;
+        }
+        os.write_repeated_packed_uint32(9, &self.HMIOHPIMLCE)?;
+        if self.level != 0 {
+            os.write_uint32(13, self.level)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -179,21 +179,21 @@ impl ::protobuf::Message for NMDKHGGGMBC {
     }
 
     fn clear(&mut self) {
-        self.HCBADDHNIDG = 0;
-        self.HMIOHPIMLCE.clear();
+        self.max_level = 0;
         self.AFEMBLFCCCH = 0;
-        self.level = 0;
         self.exp = 0;
+        self.HMIOHPIMLCE.clear();
+        self.level = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static NMDKHGGGMBC {
         static instance: NMDKHGGGMBC = NMDKHGGGMBC {
-            HCBADDHNIDG: 0,
-            HMIOHPIMLCE: ::std::vec::Vec::new(),
+            max_level: 0,
             AFEMBLFCCCH: 0,
-            level: 0,
             exp: 0,
+            HMIOHPIMLCE: ::std::vec::Vec::new(),
+            level: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -218,11 +218,11 @@ impl ::protobuf::reflect::ProtobufValue for NMDKHGGGMBC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11NMDKHGGGMBC.proto\"\x9b\x01\n\x0bNMDKHGGGMBC\x12\x20\n\x0bHCBADDHN\
-    IDG\x18\x01\x20\x01(\rR\x0bHCBADDHNIDG\x12\x20\n\x0bHMIOHPIMLCE\x18\x05\
-    \x20\x03(\rR\x0bHMIOHPIMLCE\x12\x20\n\x0bAFEMBLFCCCH\x18\x06\x20\x01(\rR\
-    \x0bAFEMBLFCCCH\x12\x14\n\x05level\x18\n\x20\x01(\rR\x05level\x12\x10\n\
-    \x03exp\x18\x0f\x20\x01(\rR\x03expb\x06proto3\
+    \n\x11NMDKHGGGMBC.proto\"\x96\x01\n\x0bNMDKHGGGMBC\x12\x1b\n\tmax_level\
+    \x18\x02\x20\x01(\rR\x08maxLevel\x12\x20\n\x0bAFEMBLFCCCH\x18\x03\x20\
+    \x01(\rR\x0bAFEMBLFCCCH\x12\x10\n\x03exp\x18\x05\x20\x01(\rR\x03exp\x12\
+    \x20\n\x0bHMIOHPIMLCE\x18\t\x20\x03(\rR\x0bHMIOHPIMLCE\x12\x14\n\x05leve\
+    l\x18\r\x20\x01(\rR\x05levelb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

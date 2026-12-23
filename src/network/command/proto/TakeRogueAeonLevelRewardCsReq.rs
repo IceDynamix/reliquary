@@ -79,10 +79,10 @@ impl ::protobuf::Message for TakeRogueAeonLevelRewardCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                88 => {
+                24 => {
                     self.level = is.read_uint32()?;
                 },
-                96 => {
+                88 => {
                     self.AFEMBLFCCCH = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for TakeRogueAeonLevelRewardCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.level);
+            my_size += ::protobuf::rt::uint32_size(3, self.level);
         }
         if self.AFEMBLFCCCH != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.AFEMBLFCCCH);
+            my_size += ::protobuf::rt::uint32_size(11, self.AFEMBLFCCCH);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for TakeRogueAeonLevelRewardCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.level != 0 {
-            os.write_uint32(11, self.level)?;
+            os.write_uint32(3, self.level)?;
         }
         if self.AFEMBLFCCCH != 0 {
-            os.write_uint32(12, self.AFEMBLFCCCH)?;
+            os.write_uint32(11, self.AFEMBLFCCCH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for TakeRogueAeonLevelRewardCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n#TakeRogueAeonLevelRewardCsReq.proto\"W\n\x1dTakeRogueAeonLevelRewardC\
-    sReq\x12\x14\n\x05level\x18\x0b\x20\x01(\rR\x05level\x12\x20\n\x0bAFEMBL\
-    FCCCH\x18\x0c\x20\x01(\rR\x0bAFEMBLFCCCHb\x06proto3\
+    sReq\x12\x14\n\x05level\x18\x03\x20\x01(\rR\x05level\x12\x20\n\x0bAFEMBL\
+    FCCCH\x18\x0b\x20\x01(\rR\x0bAFEMBLFCCCHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

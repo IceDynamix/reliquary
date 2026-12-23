@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FateRinStartChallengeFightCsReq {
     // message fields
-    // @@protoc_insertion_point(field:FateRinStartChallengeFightCsReq.CCOOCEEAKFI)
-    pub CCOOCEEAKFI: u32,
-    // @@protoc_insertion_point(field:FateRinStartChallengeFightCsReq.KLFBKKMEGFF)
-    pub KLFBKKMEGFF: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:FateRinStartChallengeFightCsReq.EPJCGCAMFDP)
+    pub EPJCGCAMFDP: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:FateRinStartChallengeFightCsReq.LCICMEPLFGE)
+    pub LCICMEPLFGE: u32,
     // special fields
     // @@protoc_insertion_point(special_field:FateRinStartChallengeFightCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl FateRinStartChallengeFightCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CCOOCEEAKFI",
-            |m: &FateRinStartChallengeFightCsReq| { &m.CCOOCEEAKFI },
-            |m: &mut FateRinStartChallengeFightCsReq| { &mut m.CCOOCEEAKFI },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "KLFBKKMEGFF",
-            |m: &FateRinStartChallengeFightCsReq| { &m.KLFBKKMEGFF },
-            |m: &mut FateRinStartChallengeFightCsReq| { &mut m.KLFBKKMEGFF },
+            "EPJCGCAMFDP",
+            |m: &FateRinStartChallengeFightCsReq| { &m.EPJCGCAMFDP },
+            |m: &mut FateRinStartChallengeFightCsReq| { &mut m.EPJCGCAMFDP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LCICMEPLFGE",
+            |m: &FateRinStartChallengeFightCsReq| { &m.LCICMEPLFGE },
+            |m: &mut FateRinStartChallengeFightCsReq| { &mut m.LCICMEPLFGE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FateRinStartChallengeFightCsReq>(
             "FateRinStartChallengeFightCsReq",
@@ -79,14 +79,14 @@ impl ::protobuf::Message for FateRinStartChallengeFightCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.CCOOCEEAKFI = is.read_uint32()?;
+                10 => {
+                    is.read_repeated_packed_uint32_into(&mut self.EPJCGCAMFDP)?;
                 },
-                50 => {
-                    is.read_repeated_packed_uint32_into(&mut self.KLFBKKMEGFF)?;
+                8 => {
+                    self.EPJCGCAMFDP.push(is.read_uint32()?);
                 },
-                48 => {
-                    self.KLFBKKMEGFF.push(is.read_uint32()?);
+                104 => {
+                    self.LCICMEPLFGE = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -100,20 +100,20 @@ impl ::protobuf::Message for FateRinStartChallengeFightCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CCOOCEEAKFI != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.CCOOCEEAKFI);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.EPJCGCAMFDP);
+        if self.LCICMEPLFGE != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.LCICMEPLFGE);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.KLFBKKMEGFF);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CCOOCEEAKFI != 0 {
-            os.write_uint32(3, self.CCOOCEEAKFI)?;
+        os.write_repeated_packed_uint32(1, &self.EPJCGCAMFDP)?;
+        if self.LCICMEPLFGE != 0 {
+            os.write_uint32(13, self.LCICMEPLFGE)?;
         }
-        os.write_repeated_packed_uint32(6, &self.KLFBKKMEGFF)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -131,15 +131,15 @@ impl ::protobuf::Message for FateRinStartChallengeFightCsReq {
     }
 
     fn clear(&mut self) {
-        self.CCOOCEEAKFI = 0;
-        self.KLFBKKMEGFF.clear();
+        self.EPJCGCAMFDP.clear();
+        self.LCICMEPLFGE = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FateRinStartChallengeFightCsReq {
         static instance: FateRinStartChallengeFightCsReq = FateRinStartChallengeFightCsReq {
-            CCOOCEEAKFI: 0,
-            KLFBKKMEGFF: ::std::vec::Vec::new(),
+            EPJCGCAMFDP: ::std::vec::Vec::new(),
+            LCICMEPLFGE: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,8 +165,8 @@ impl ::protobuf::reflect::ProtobufValue for FateRinStartChallengeFightCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n%FateRinStartChallengeFightCsReq.proto\"e\n\x1fFateRinStartChallengeFi\
-    ghtCsReq\x12\x20\n\x0bCCOOCEEAKFI\x18\x03\x20\x01(\rR\x0bCCOOCEEAKFI\x12\
-    \x20\n\x0bKLFBKKMEGFF\x18\x06\x20\x03(\rR\x0bKLFBKKMEGFFb\x06proto3\
+    ghtCsReq\x12\x20\n\x0bEPJCGCAMFDP\x18\x01\x20\x03(\rR\x0bEPJCGCAMFDP\x12\
+    \x20\n\x0bLCICMEPLFGE\x18\r\x20\x01(\rR\x0bLCICMEPLFGEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

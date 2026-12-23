@@ -30,8 +30,8 @@ pub struct JGCMGAMHDHM {
     // message fields
     // @@protoc_insertion_point(field:JGCMGAMHDHM.PGGDEHKKINP)
     pub PGGDEHKKINP: u32,
-    // @@protoc_insertion_point(field:JGCMGAMHDHM.EDOGNFCCGPF)
-    pub EDOGNFCCGPF: u32,
+    // @@protoc_insertion_point(field:JGCMGAMHDHM.HGKBJMGGPGL)
+    pub HGKBJMGGPGL: u32,
     // special fields
     // @@protoc_insertion_point(special_field:JGCMGAMHDHM.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl JGCMGAMHDHM {
             |m: &mut JGCMGAMHDHM| { &mut m.PGGDEHKKINP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EDOGNFCCGPF",
-            |m: &JGCMGAMHDHM| { &m.EDOGNFCCGPF },
-            |m: &mut JGCMGAMHDHM| { &mut m.EDOGNFCCGPF },
+            "HGKBJMGGPGL",
+            |m: &JGCMGAMHDHM| { &m.HGKBJMGGPGL },
+            |m: &mut JGCMGAMHDHM| { &mut m.HGKBJMGGPGL },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JGCMGAMHDHM>(
             "JGCMGAMHDHM",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for JGCMGAMHDHM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                24 => {
                     self.PGGDEHKKINP = is.read_uint32()?;
                 },
-                56 => {
-                    self.EDOGNFCCGPF = is.read_uint32()?;
+                40 => {
+                    self.HGKBJMGGPGL = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -98,10 +98,10 @@ impl ::protobuf::Message for JGCMGAMHDHM {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.PGGDEHKKINP != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.PGGDEHKKINP);
+            my_size += ::protobuf::rt::uint32_size(3, self.PGGDEHKKINP);
         }
-        if self.EDOGNFCCGPF != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.EDOGNFCCGPF);
+        if self.HGKBJMGGPGL != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.HGKBJMGGPGL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for JGCMGAMHDHM {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.PGGDEHKKINP != 0 {
-            os.write_uint32(5, self.PGGDEHKKINP)?;
+            os.write_uint32(3, self.PGGDEHKKINP)?;
         }
-        if self.EDOGNFCCGPF != 0 {
-            os.write_uint32(7, self.EDOGNFCCGPF)?;
+        if self.HGKBJMGGPGL != 0 {
+            os.write_uint32(5, self.HGKBJMGGPGL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for JGCMGAMHDHM {
 
     fn clear(&mut self) {
         self.PGGDEHKKINP = 0;
-        self.EDOGNFCCGPF = 0;
+        self.HGKBJMGGPGL = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JGCMGAMHDHM {
         static instance: JGCMGAMHDHM = JGCMGAMHDHM {
             PGGDEHKKINP: 0,
-            EDOGNFCCGPF: 0,
+            HGKBJMGGPGL: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for JGCMGAMHDHM {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JGCMGAMHDHM.proto\"Q\n\x0bJGCMGAMHDHM\x12\x20\n\x0bPGGDEHKKINP\x18\
-    \x05\x20\x01(\rR\x0bPGGDEHKKINP\x12\x20\n\x0bEDOGNFCCGPF\x18\x07\x20\x01\
-    (\rR\x0bEDOGNFCCGPFb\x06proto3\
+    \x03\x20\x01(\rR\x0bPGGDEHKKINP\x12\x20\n\x0bHGKBJMGGPGL\x18\x05\x20\x01\
+    (\rR\x0bHGKBJMGGPGLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

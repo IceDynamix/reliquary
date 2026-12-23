@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LKHAJCACPBH {
     // message fields
-    // @@protoc_insertion_point(field:LKHAJCACPBH.MOCLKEPPIGA)
-    pub MOCLKEPPIGA: bool,
     // @@protoc_insertion_point(field:LKHAJCACPBH.OKGGFNJJLNG)
     pub OKGGFNJJLNG: u32,
+    // @@protoc_insertion_point(field:LKHAJCACPBH.MOCLKEPPIGA)
+    pub MOCLKEPPIGA: bool,
     // @@protoc_insertion_point(field:LKHAJCACPBH.NDAHDHKGNBG)
     pub NDAHDHKGNBG: u32,
     // special fields
@@ -54,14 +54,14 @@ impl LKHAJCACPBH {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MOCLKEPPIGA",
-            |m: &LKHAJCACPBH| { &m.MOCLKEPPIGA },
-            |m: &mut LKHAJCACPBH| { &mut m.MOCLKEPPIGA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OKGGFNJJLNG",
             |m: &LKHAJCACPBH| { &m.OKGGFNJJLNG },
             |m: &mut LKHAJCACPBH| { &mut m.OKGGFNJJLNG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MOCLKEPPIGA",
+            |m: &LKHAJCACPBH| { &m.MOCLKEPPIGA },
+            |m: &mut LKHAJCACPBH| { &mut m.MOCLKEPPIGA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NDAHDHKGNBG",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for LKHAJCACPBH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.MOCLKEPPIGA = is.read_bool()?;
-                },
-                64 => {
+                24 => {
                     self.OKGGFNJJLNG = is.read_uint32()?;
                 },
-                72 => {
+                56 => {
+                    self.MOCLKEPPIGA = is.read_bool()?;
+                },
+                104 => {
                     self.NDAHDHKGNBG = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for LKHAJCACPBH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.OKGGFNJJLNG != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.OKGGFNJJLNG);
+        }
         if self.MOCLKEPPIGA != false {
             my_size += 1 + 1;
         }
-        if self.OKGGFNJJLNG != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.OKGGFNJJLNG);
-        }
         if self.NDAHDHKGNBG != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.NDAHDHKGNBG);
+            my_size += ::protobuf::rt::uint32_size(13, self.NDAHDHKGNBG);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for LKHAJCACPBH {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.MOCLKEPPIGA != false {
-            os.write_bool(1, self.MOCLKEPPIGA)?;
-        }
         if self.OKGGFNJJLNG != 0 {
-            os.write_uint32(8, self.OKGGFNJJLNG)?;
+            os.write_uint32(3, self.OKGGFNJJLNG)?;
+        }
+        if self.MOCLKEPPIGA != false {
+            os.write_bool(7, self.MOCLKEPPIGA)?;
         }
         if self.NDAHDHKGNBG != 0 {
-            os.write_uint32(9, self.NDAHDHKGNBG)?;
+            os.write_uint32(13, self.NDAHDHKGNBG)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for LKHAJCACPBH {
     }
 
     fn clear(&mut self) {
-        self.MOCLKEPPIGA = false;
         self.OKGGFNJJLNG = 0;
+        self.MOCLKEPPIGA = false;
         self.NDAHDHKGNBG = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LKHAJCACPBH {
         static instance: LKHAJCACPBH = LKHAJCACPBH {
-            MOCLKEPPIGA: false,
             OKGGFNJJLNG: 0,
+            MOCLKEPPIGA: false,
             NDAHDHKGNBG: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for LKHAJCACPBH {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11LKHAJCACPBH.proto\"s\n\x0bLKHAJCACPBH\x12\x20\n\x0bMOCLKEPPIGA\x18\
-    \x01\x20\x01(\x08R\x0bMOCLKEPPIGA\x12\x20\n\x0bOKGGFNJJLNG\x18\x08\x20\
-    \x01(\rR\x0bOKGGFNJJLNG\x12\x20\n\x0bNDAHDHKGNBG\x18\t\x20\x01(\rR\x0bND\
-    AHDHKGNBGb\x06proto3\
+    \n\x11LKHAJCACPBH.proto\"s\n\x0bLKHAJCACPBH\x12\x20\n\x0bOKGGFNJJLNG\x18\
+    \x03\x20\x01(\rR\x0bOKGGFNJJLNG\x12\x20\n\x0bMOCLKEPPIGA\x18\x07\x20\x01\
+    (\x08R\x0bMOCLKEPPIGA\x12\x20\n\x0bNDAHDHKGNBG\x18\r\x20\x01(\rR\x0bNDAH\
+    DHKGNBGb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

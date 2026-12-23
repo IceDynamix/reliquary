@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OIJHAJAIFFH {
     // message fields
-    // @@protoc_insertion_point(field:OIJHAJAIFFH.pos_index)
-    pub pos_index: u32,
+    // @@protoc_insertion_point(field:OIJHAJAIFFH.pos)
+    pub pos: u32,
     // @@protoc_insertion_point(field:OIJHAJAIFFH.role_id)
     pub role_id: u32,
     // @@protoc_insertion_point(field:OIJHAJAIFFH.role_star)
     pub role_star: u32,
-    // @@protoc_insertion_point(field:OIJHAJAIFFH.H_7250b503)
-    pub H_7250b503: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:OIJHAJAIFFH.H_c6d28428)
-    pub H_c6d28428: ::std::collections::HashMap<::std::string::String, u32>,
+    // @@protoc_insertion_point(field:OIJHAJAIFFH.grid_fight_item_list)
+    pub grid_fight_item_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:OIJHAJAIFFH.grid_fight_value_init_component)
+    pub grid_fight_value_init_component: ::std::collections::HashMap<::std::string::String, u32>,
     // special fields
     // @@protoc_insertion_point(special_field:OIJHAJAIFFH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,9 +58,9 @@ impl OIJHAJAIFFH {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "pos_index",
-            |m: &OIJHAJAIFFH| { &m.pos_index },
-            |m: &mut OIJHAJAIFFH| { &mut m.pos_index },
+            "pos",
+            |m: &OIJHAJAIFFH| { &m.pos },
+            |m: &mut OIJHAJAIFFH| { &mut m.pos },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "role_id",
@@ -73,14 +73,14 @@ impl OIJHAJAIFFH {
             |m: &mut OIJHAJAIFFH| { &mut m.role_star },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "H_7250b503",
-            |m: &OIJHAJAIFFH| { &m.H_7250b503 },
-            |m: &mut OIJHAJAIFFH| { &mut m.H_7250b503 },
+            "grid_fight_item_list",
+            |m: &OIJHAJAIFFH| { &m.grid_fight_item_list },
+            |m: &mut OIJHAJAIFFH| { &mut m.grid_fight_item_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "H_c6d28428",
-            |m: &OIJHAJAIFFH| { &m.H_c6d28428 },
-            |m: &mut OIJHAJAIFFH| { &mut m.H_c6d28428 },
+            "grid_fight_value_init_component",
+            |m: &OIJHAJAIFFH| { &m.grid_fight_value_init_component },
+            |m: &mut OIJHAJAIFFH| { &mut m.grid_fight_value_init_component },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<OIJHAJAIFFH>(
             "OIJHAJAIFFH",
@@ -101,7 +101,7 @@ impl ::protobuf::Message for OIJHAJAIFFH {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.pos_index = is.read_uint32()?;
+                    self.pos = is.read_uint32()?;
                 },
                 16 => {
                     self.role_id = is.read_uint32()?;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for OIJHAJAIFFH {
                     self.role_star = is.read_uint32()?;
                 },
                 34 => {
-                    is.read_repeated_packed_uint32_into(&mut self.H_7250b503)?;
+                    is.read_repeated_packed_uint32_into(&mut self.grid_fight_item_list)?;
                 },
                 32 => {
-                    self.H_7250b503.push(is.read_uint32()?);
+                    self.grid_fight_item_list.push(is.read_uint32()?);
                 },
                 42 => {
                     let len = is.read_raw_varint32()?;
@@ -128,7 +128,7 @@ impl ::protobuf::Message for OIJHAJAIFFH {
                         };
                     }
                     is.pop_limit(old_limit);
-                    self.H_c6d28428.insert(key, value);
+                    self.grid_fight_value_init_component.insert(key, value);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -142,8 +142,8 @@ impl ::protobuf::Message for OIJHAJAIFFH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.pos_index != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.pos_index);
+        if self.pos != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.pos);
         }
         if self.role_id != 0 {
             my_size += ::protobuf::rt::uint32_size(2, self.role_id);
@@ -151,8 +151,8 @@ impl ::protobuf::Message for OIJHAJAIFFH {
         if self.role_star != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.role_star);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.H_7250b503);
-        for (k, v) in &self.H_c6d28428 {
+        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.grid_fight_item_list);
+        for (k, v) in &self.grid_fight_value_init_component {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::string_size(1, &k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
@@ -164,8 +164,8 @@ impl ::protobuf::Message for OIJHAJAIFFH {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.pos_index != 0 {
-            os.write_uint32(1, self.pos_index)?;
+        if self.pos != 0 {
+            os.write_uint32(1, self.pos)?;
         }
         if self.role_id != 0 {
             os.write_uint32(2, self.role_id)?;
@@ -173,8 +173,8 @@ impl ::protobuf::Message for OIJHAJAIFFH {
         if self.role_star != 0 {
             os.write_uint32(3, self.role_star)?;
         }
-        os.write_repeated_packed_uint32(4, &self.H_7250b503)?;
-        for (k, v) in &self.H_c6d28428 {
+        os.write_repeated_packed_uint32(4, &self.grid_fight_item_list)?;
+        for (k, v) in &self.grid_fight_value_init_component {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::string_size(1, &k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
@@ -200,11 +200,11 @@ impl ::protobuf::Message for OIJHAJAIFFH {
     }
 
     fn clear(&mut self) {
-        self.pos_index = 0;
+        self.pos = 0;
         self.role_id = 0;
         self.role_star = 0;
-        self.H_7250b503.clear();
-        self.H_c6d28428.clear();
+        self.grid_fight_item_list.clear();
+        self.grid_fight_value_init_component.clear();
         self.special_fields.clear();
     }
 
@@ -232,13 +232,14 @@ impl ::protobuf::reflect::ProtobufValue for OIJHAJAIFFH {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OIJHAJAIFFH.proto\"\xf9\x01\n\x0bOIJHAJAIFFH\x12\x1b\n\tpos_index\
-    \x18\x01\x20\x01(\rR\x08posIndex\x12\x17\n\x07role_id\x18\x02\x20\x01(\r\
-    R\x06roleId\x12\x1b\n\trole_star\x18\x03\x20\x01(\rR\x08roleStar\x12\x1d\
-    \n\nH_7250b503\x18\x04\x20\x03(\rR\tH7250b503\x12:\n\nH_c6d28428\x18\x05\
-    \x20\x03(\x0b2\x1b.OIJHAJAIFFH.HC6d28428EntryR\tHC6d28428\x1a<\n\x0eHC6d\
-    28428Entry\x12\x10\n\x03key\x18\x01\x20\x01(\tR\x03key\x12\x14\n\x05valu\
-    e\x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06proto3\
+    \n\x11OIJHAJAIFFH.proto\"\xcb\x02\n\x0bOIJHAJAIFFH\x12\x10\n\x03pos\x18\
+    \x01\x20\x01(\rR\x03pos\x12\x17\n\x07role_id\x18\x02\x20\x01(\rR\x06role\
+    Id\x12\x1b\n\trole_star\x18\x03\x20\x01(\rR\x08roleStar\x12/\n\x14grid_f\
+    ight_item_list\x18\x04\x20\x03(\rR\x11gridFightItemList\x12s\n\x1fgrid_f\
+    ight_value_init_component\x18\x05\x20\x03(\x0b2-.OIJHAJAIFFH.GridFightVa\
+    lueInitComponentEntryR\x1bgridFightValueInitComponent\x1aN\n\x20GridFigh\
+    tValueInitComponentEntry\x12\x10\n\x03key\x18\x01\x20\x01(\tR\x03key\x12\
+    \x14\n\x05value\x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

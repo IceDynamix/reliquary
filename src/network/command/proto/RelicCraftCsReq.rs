@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RelicCraftCsReq {
     // message fields
-    // @@protoc_insertion_point(field:RelicCraftCsReq.compose_relic_id)
-    pub compose_relic_id: u32,
-    // @@protoc_insertion_point(field:RelicCraftCsReq.main_affix_id)
-    pub main_affix_id: u32,
+    // @@protoc_insertion_point(field:RelicCraftCsReq.GFCILBNJLEK)
+    pub GFCILBNJLEK: u32,
+    // @@protoc_insertion_point(field:RelicCraftCsReq.main_affix_i_d)
+    pub main_affix_i_d: u32,
     // @@protoc_insertion_point(field:RelicCraftCsReq.BPNFCLMHFAO)
     pub BPNFCLMHFAO: ::std::vec::Vec<super::KVP::KVP>,
     // special fields
@@ -54,14 +54,14 @@ impl RelicCraftCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "compose_relic_id",
-            |m: &RelicCraftCsReq| { &m.compose_relic_id },
-            |m: &mut RelicCraftCsReq| { &mut m.compose_relic_id },
+            "GFCILBNJLEK",
+            |m: &RelicCraftCsReq| { &m.GFCILBNJLEK },
+            |m: &mut RelicCraftCsReq| { &mut m.GFCILBNJLEK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "main_affix_id",
-            |m: &RelicCraftCsReq| { &m.main_affix_id },
-            |m: &mut RelicCraftCsReq| { &mut m.main_affix_id },
+            "main_affix_i_d",
+            |m: &RelicCraftCsReq| { &m.main_affix_i_d },
+            |m: &mut RelicCraftCsReq| { &mut m.main_affix_i_d },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BPNFCLMHFAO",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for RelicCraftCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.compose_relic_id = is.read_uint32()?;
+                16 => {
+                    self.GFCILBNJLEK = is.read_uint32()?;
                 },
-                40 => {
-                    self.main_affix_id = is.read_uint32()?;
+                64 => {
+                    self.main_affix_i_d = is.read_uint32()?;
                 },
-                122 => {
+                114 => {
                     self.BPNFCLMHFAO.push(is.read_message()?);
                 },
                 tag => {
@@ -107,11 +107,11 @@ impl ::protobuf::Message for RelicCraftCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.compose_relic_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.compose_relic_id);
+        if self.GFCILBNJLEK != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.GFCILBNJLEK);
         }
-        if self.main_affix_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.main_affix_id);
+        if self.main_affix_i_d != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.main_affix_i_d);
         }
         for value in &self.BPNFCLMHFAO {
             let len = value.compute_size();
@@ -123,14 +123,14 @@ impl ::protobuf::Message for RelicCraftCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.compose_relic_id != 0 {
-            os.write_uint32(3, self.compose_relic_id)?;
+        if self.GFCILBNJLEK != 0 {
+            os.write_uint32(2, self.GFCILBNJLEK)?;
         }
-        if self.main_affix_id != 0 {
-            os.write_uint32(5, self.main_affix_id)?;
+        if self.main_affix_i_d != 0 {
+            os.write_uint32(8, self.main_affix_i_d)?;
         }
         for v in &self.BPNFCLMHFAO {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for RelicCraftCsReq {
     }
 
     fn clear(&mut self) {
-        self.compose_relic_id = 0;
-        self.main_affix_id = 0;
+        self.GFCILBNJLEK = 0;
+        self.main_affix_i_d = 0;
         self.BPNFCLMHFAO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RelicCraftCsReq {
         static instance: RelicCraftCsReq = RelicCraftCsReq {
-            compose_relic_id: 0,
-            main_affix_id: 0,
+            GFCILBNJLEK: 0,
+            main_affix_i_d: 0,
             BPNFCLMHFAO: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,10 +184,10 @@ impl ::protobuf::reflect::ProtobufValue for RelicCraftCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x15RelicCraftCsReq.proto\x1a\tKVP.proto\"\x87\x01\n\x0fRelicCraftCsRe\
-    q\x12(\n\x10compose_relic_id\x18\x03\x20\x01(\rR\x0ecomposeRelicId\x12\"\
-    \n\rmain_affix_id\x18\x05\x20\x01(\rR\x0bmainAffixId\x12&\n\x0bBPNFCLMHF\
-    AO\x18\x0f\x20\x03(\x0b2\x04.KVPR\x0bBPNFCLMHFAOb\x06proto3\
+    \n\x15RelicCraftCsReq.proto\x1a\tKVP.proto\"\x80\x01\n\x0fRelicCraftCsRe\
+    q\x12\x20\n\x0bGFCILBNJLEK\x18\x02\x20\x01(\rR\x0bGFCILBNJLEK\x12#\n\x0e\
+    main_affix_i_d\x18\x08\x20\x01(\rR\x0bmainAffixID\x12&\n\x0bBPNFCLMHFAO\
+    \x18\x0e\x20\x03(\x0b2\x04.KVPR\x0bBPNFCLMHFAOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

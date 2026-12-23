@@ -28,20 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GNOBLNOCEHA {
     // message fields
-    // @@protoc_insertion_point(field:GNOBLNOCEHA.FNNEPMAPOOF)
-    pub FNNEPMAPOOF: ::std::vec::Vec<super::FMBACDOFCAL::FMBACDOFCAL>,
-    // @@protoc_insertion_point(field:GNOBLNOCEHA.GAACGAMLFDN)
-    pub GAACGAMLFDN: u32,
-    // @@protoc_insertion_point(field:GNOBLNOCEHA.JGEHHFCJOCL)
-    pub JGEHHFCJOCL: u32,
-    // @@protoc_insertion_point(field:GNOBLNOCEHA.GOIIFKKGGBJ)
-    pub GOIIFKKGGBJ: u32,
-    // @@protoc_insertion_point(field:GNOBLNOCEHA.HJIOELDCANJ)
-    pub HJIOELDCANJ: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GNOBLNOCEHA.GLKHAHHNPPA)
-    pub GLKHAHHNPPA: u32,
+    // @@protoc_insertion_point(field:GNOBLNOCEHA.IJCOONGGKNF)
+    pub IJCOONGGKNF: bool,
     // @@protoc_insertion_point(field:GNOBLNOCEHA.DKEIDONNDCJ)
     pub DKEIDONNDCJ: ::std::vec::Vec<super::OGEIHMPCFKA::OGEIHMPCFKA>,
+    // @@protoc_insertion_point(field:GNOBLNOCEHA.GLKHAHHNPPA)
+    pub GLKHAHHNPPA: u32,
+    // @@protoc_insertion_point(field:GNOBLNOCEHA.HJIOELDCANJ)
+    pub HJIOELDCANJ: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GNOBLNOCEHA.GAACGAMLFDN)
+    pub GAACGAMLFDN: u32,
+    // @@protoc_insertion_point(field:GNOBLNOCEHA.GOIIFKKGGBJ)
+    pub GOIIFKKGGBJ: u32,
+    // @@protoc_insertion_point(field:GNOBLNOCEHA.FNNEPMAPOOF)
+    pub FNNEPMAPOOF: ::std::vec::Vec<super::FMBACDOFCAL::FMBACDOFCAL>,
+    // @@protoc_insertion_point(field:GNOBLNOCEHA.JGEHHFCJOCL)
+    pub JGEHHFCJOCL: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GNOBLNOCEHA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,32 +61,17 @@ impl GNOBLNOCEHA {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(7);
+        let mut fields = ::std::vec::Vec::with_capacity(8);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "FNNEPMAPOOF",
-            |m: &GNOBLNOCEHA| { &m.FNNEPMAPOOF },
-            |m: &mut GNOBLNOCEHA| { &mut m.FNNEPMAPOOF },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GAACGAMLFDN",
-            |m: &GNOBLNOCEHA| { &m.GAACGAMLFDN },
-            |m: &mut GNOBLNOCEHA| { &mut m.GAACGAMLFDN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JGEHHFCJOCL",
-            |m: &GNOBLNOCEHA| { &m.JGEHHFCJOCL },
-            |m: &mut GNOBLNOCEHA| { &mut m.JGEHHFCJOCL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GOIIFKKGGBJ",
-            |m: &GNOBLNOCEHA| { &m.GOIIFKKGGBJ },
-            |m: &mut GNOBLNOCEHA| { &mut m.GOIIFKKGGBJ },
+            "IJCOONGGKNF",
+            |m: &GNOBLNOCEHA| { &m.IJCOONGGKNF },
+            |m: &mut GNOBLNOCEHA| { &mut m.IJCOONGGKNF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HJIOELDCANJ",
-            |m: &GNOBLNOCEHA| { &m.HJIOELDCANJ },
-            |m: &mut GNOBLNOCEHA| { &mut m.HJIOELDCANJ },
+            "DKEIDONNDCJ",
+            |m: &GNOBLNOCEHA| { &m.DKEIDONNDCJ },
+            |m: &mut GNOBLNOCEHA| { &mut m.DKEIDONNDCJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GLKHAHHNPPA",
@@ -92,9 +79,29 @@ impl GNOBLNOCEHA {
             |m: &mut GNOBLNOCEHA| { &mut m.GLKHAHHNPPA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "DKEIDONNDCJ",
-            |m: &GNOBLNOCEHA| { &m.DKEIDONNDCJ },
-            |m: &mut GNOBLNOCEHA| { &mut m.DKEIDONNDCJ },
+            "HJIOELDCANJ",
+            |m: &GNOBLNOCEHA| { &m.HJIOELDCANJ },
+            |m: &mut GNOBLNOCEHA| { &mut m.HJIOELDCANJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GAACGAMLFDN",
+            |m: &GNOBLNOCEHA| { &m.GAACGAMLFDN },
+            |m: &mut GNOBLNOCEHA| { &mut m.GAACGAMLFDN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GOIIFKKGGBJ",
+            |m: &GNOBLNOCEHA| { &m.GOIIFKKGGBJ },
+            |m: &mut GNOBLNOCEHA| { &mut m.GOIIFKKGGBJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "FNNEPMAPOOF",
+            |m: &GNOBLNOCEHA| { &m.FNNEPMAPOOF },
+            |m: &mut GNOBLNOCEHA| { &mut m.FNNEPMAPOOF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "JGEHHFCJOCL",
+            |m: &GNOBLNOCEHA| { &m.JGEHHFCJOCL },
+            |m: &mut GNOBLNOCEHA| { &mut m.JGEHHFCJOCL },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GNOBLNOCEHA>(
             "GNOBLNOCEHA",
@@ -114,29 +121,32 @@ impl ::protobuf::Message for GNOBLNOCEHA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    self.FNNEPMAPOOF.push(is.read_message()?);
+                8 => {
+                    self.IJCOONGGKNF = is.read_bool()?;
                 },
-                16 => {
-                    self.GAACGAMLFDN = is.read_uint32()?;
+                34 => {
+                    self.DKEIDONNDCJ.push(is.read_message()?);
                 },
-                64 => {
-                    self.JGEHHFCJOCL = is.read_uint32()?;
-                },
-                72 => {
-                    self.GOIIFKKGGBJ = is.read_uint32()?;
-                },
-                82 => {
-                    is.read_repeated_packed_uint32_into(&mut self.HJIOELDCANJ)?;
-                },
-                80 => {
-                    self.HJIOELDCANJ.push(is.read_uint32()?);
-                },
-                88 => {
+                56 => {
                     self.GLKHAHHNPPA = is.read_uint32()?;
                 },
-                106 => {
-                    self.DKEIDONNDCJ.push(is.read_message()?);
+                66 => {
+                    is.read_repeated_packed_uint32_into(&mut self.HJIOELDCANJ)?;
+                },
+                64 => {
+                    self.HJIOELDCANJ.push(is.read_uint32()?);
+                },
+                80 => {
+                    self.GAACGAMLFDN = is.read_uint32()?;
+                },
+                88 => {
+                    self.GOIIFKKGGBJ = is.read_uint32()?;
+                },
+                98 => {
+                    self.FNNEPMAPOOF.push(is.read_message()?);
+                },
+                112 => {
+                    self.JGEHHFCJOCL = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -150,52 +160,58 @@ impl ::protobuf::Message for GNOBLNOCEHA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.FNNEPMAPOOF {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        if self.GAACGAMLFDN != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.GAACGAMLFDN);
-        }
-        if self.JGEHHFCJOCL != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.JGEHHFCJOCL);
-        }
-        if self.GOIIFKKGGBJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.GOIIFKKGGBJ);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.HJIOELDCANJ);
-        if self.GLKHAHHNPPA != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.GLKHAHHNPPA);
+        if self.IJCOONGGKNF != false {
+            my_size += 1 + 1;
         }
         for value in &self.DKEIDONNDCJ {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.GLKHAHHNPPA != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.GLKHAHHNPPA);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.HJIOELDCANJ);
+        if self.GAACGAMLFDN != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.GAACGAMLFDN);
+        }
+        if self.GOIIFKKGGBJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.GOIIFKKGGBJ);
+        }
+        for value in &self.FNNEPMAPOOF {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        if self.JGEHHFCJOCL != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.JGEHHFCJOCL);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.FNNEPMAPOOF {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-        };
-        if self.GAACGAMLFDN != 0 {
-            os.write_uint32(2, self.GAACGAMLFDN)?;
-        }
-        if self.JGEHHFCJOCL != 0 {
-            os.write_uint32(8, self.JGEHHFCJOCL)?;
-        }
-        if self.GOIIFKKGGBJ != 0 {
-            os.write_uint32(9, self.GOIIFKKGGBJ)?;
-        }
-        os.write_repeated_packed_uint32(10, &self.HJIOELDCANJ)?;
-        if self.GLKHAHHNPPA != 0 {
-            os.write_uint32(11, self.GLKHAHHNPPA)?;
+        if self.IJCOONGGKNF != false {
+            os.write_bool(1, self.IJCOONGGKNF)?;
         }
         for v in &self.DKEIDONNDCJ {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         };
+        if self.GLKHAHHNPPA != 0 {
+            os.write_uint32(7, self.GLKHAHHNPPA)?;
+        }
+        os.write_repeated_packed_uint32(8, &self.HJIOELDCANJ)?;
+        if self.GAACGAMLFDN != 0 {
+            os.write_uint32(10, self.GAACGAMLFDN)?;
+        }
+        if self.GOIIFKKGGBJ != 0 {
+            os.write_uint32(11, self.GOIIFKKGGBJ)?;
+        }
+        for v in &self.FNNEPMAPOOF {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        };
+        if self.JGEHHFCJOCL != 0 {
+            os.write_uint32(14, self.JGEHHFCJOCL)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -213,25 +229,27 @@ impl ::protobuf::Message for GNOBLNOCEHA {
     }
 
     fn clear(&mut self) {
-        self.FNNEPMAPOOF.clear();
-        self.GAACGAMLFDN = 0;
-        self.JGEHHFCJOCL = 0;
-        self.GOIIFKKGGBJ = 0;
-        self.HJIOELDCANJ.clear();
-        self.GLKHAHHNPPA = 0;
+        self.IJCOONGGKNF = false;
         self.DKEIDONNDCJ.clear();
+        self.GLKHAHHNPPA = 0;
+        self.HJIOELDCANJ.clear();
+        self.GAACGAMLFDN = 0;
+        self.GOIIFKKGGBJ = 0;
+        self.FNNEPMAPOOF.clear();
+        self.JGEHHFCJOCL = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GNOBLNOCEHA {
         static instance: GNOBLNOCEHA = GNOBLNOCEHA {
-            FNNEPMAPOOF: ::std::vec::Vec::new(),
-            GAACGAMLFDN: 0,
-            JGEHHFCJOCL: 0,
-            GOIIFKKGGBJ: 0,
-            HJIOELDCANJ: ::std::vec::Vec::new(),
-            GLKHAHHNPPA: 0,
+            IJCOONGGKNF: false,
             DKEIDONNDCJ: ::std::vec::Vec::new(),
+            GLKHAHHNPPA: 0,
+            HJIOELDCANJ: ::std::vec::Vec::new(),
+            GAACGAMLFDN: 0,
+            GOIIFKKGGBJ: 0,
+            FNNEPMAPOOF: ::std::vec::Vec::new(),
+            JGEHHFCJOCL: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -257,13 +275,14 @@ impl ::protobuf::reflect::ProtobufValue for GNOBLNOCEHA {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GNOBLNOCEHA.proto\x1a\x11FMBACDOFCAL.proto\x1a\x11OGEIHMPCFKA.prot\
-    o\"\x97\x02\n\x0bGNOBLNOCEHA\x12.\n\x0bFNNEPMAPOOF\x18\x01\x20\x03(\x0b2\
-    \x0c.FMBACDOFCALR\x0bFNNEPMAPOOF\x12\x20\n\x0bGAACGAMLFDN\x18\x02\x20\
-    \x01(\rR\x0bGAACGAMLFDN\x12\x20\n\x0bJGEHHFCJOCL\x18\x08\x20\x01(\rR\x0b\
-    JGEHHFCJOCL\x12\x20\n\x0bGOIIFKKGGBJ\x18\t\x20\x01(\rR\x0bGOIIFKKGGBJ\
-    \x12\x20\n\x0bHJIOELDCANJ\x18\n\x20\x03(\rR\x0bHJIOELDCANJ\x12\x20\n\x0b\
-    GLKHAHHNPPA\x18\x0b\x20\x01(\rR\x0bGLKHAHHNPPA\x12.\n\x0bDKEIDONNDCJ\x18\
-    \r\x20\x03(\x0b2\x0c.OGEIHMPCFKAR\x0bDKEIDONNDCJb\x06proto3\
+    o\"\xb9\x02\n\x0bGNOBLNOCEHA\x12\x20\n\x0bIJCOONGGKNF\x18\x01\x20\x01(\
+    \x08R\x0bIJCOONGGKNF\x12.\n\x0bDKEIDONNDCJ\x18\x04\x20\x03(\x0b2\x0c.OGE\
+    IHMPCFKAR\x0bDKEIDONNDCJ\x12\x20\n\x0bGLKHAHHNPPA\x18\x07\x20\x01(\rR\
+    \x0bGLKHAHHNPPA\x12\x20\n\x0bHJIOELDCANJ\x18\x08\x20\x03(\rR\x0bHJIOELDC\
+    ANJ\x12\x20\n\x0bGAACGAMLFDN\x18\n\x20\x01(\rR\x0bGAACGAMLFDN\x12\x20\n\
+    \x0bGOIIFKKGGBJ\x18\x0b\x20\x01(\rR\x0bGOIIFKKGGBJ\x12.\n\x0bFNNEPMAPOOF\
+    \x18\x0c\x20\x03(\x0b2\x0c.FMBACDOFCALR\x0bFNNEPMAPOOF\x12\x20\n\x0bJGEH\
+    HFCJOCL\x18\x0e\x20\x01(\rR\x0bJGEHHFCJOCLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

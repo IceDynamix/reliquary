@@ -27,12 +27,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
 // @@protoc_insertion_point(enum:TutorialFinishType)
 pub enum TutorialFinishType {
-    // @@protoc_insertion_point(enum_value:TutorialFinishType.TutorialFinishType_None)
-    TutorialFinishType_None = 0,
-    // @@protoc_insertion_point(enum_value:TutorialFinishType.TutorialFinishType_Manual)
-    TutorialFinishType_Manual = 1,
-    // @@protoc_insertion_point(enum_value:TutorialFinishType.TutorialFinishType_Automatic)
-    TutorialFinishType_Automatic = 2,
+    // @@protoc_insertion_point(enum_value:TutorialFinishType.TutorialFinishType_NLCDGIPGFDJ)
+    TutorialFinishType_NLCDGIPGFDJ = 0,
+    // @@protoc_insertion_point(enum_value:TutorialFinishType.TutorialFinishType_CNPNACJBHJG)
+    TutorialFinishType_CNPNACJBHJG = 1,
+    // @@protoc_insertion_point(enum_value:TutorialFinishType.TutorialFinishType_NNAIDJINDHO)
+    TutorialFinishType_NNAIDJINDHO = 2,
 }
 
 impl ::protobuf::Enum for TutorialFinishType {
@@ -44,26 +44,26 @@ impl ::protobuf::Enum for TutorialFinishType {
 
     fn from_i32(value: i32) -> ::std::option::Option<TutorialFinishType> {
         match value {
-            0 => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_None),
-            1 => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_Manual),
-            2 => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_Automatic),
+            0 => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_NLCDGIPGFDJ),
+            1 => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_CNPNACJBHJG),
+            2 => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_NNAIDJINDHO),
             _ => ::std::option::Option::None
         }
     }
 
     fn from_str(str: &str) -> ::std::option::Option<TutorialFinishType> {
         match str {
-            "TutorialFinishType_None" => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_None),
-            "TutorialFinishType_Manual" => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_Manual),
-            "TutorialFinishType_Automatic" => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_Automatic),
+            "TutorialFinishType_NLCDGIPGFDJ" => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_NLCDGIPGFDJ),
+            "TutorialFinishType_CNPNACJBHJG" => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_CNPNACJBHJG),
+            "TutorialFinishType_NNAIDJINDHO" => ::std::option::Option::Some(TutorialFinishType::TutorialFinishType_NNAIDJINDHO),
             _ => ::std::option::Option::None
         }
     }
 
     const VALUES: &'static [TutorialFinishType] = &[
-        TutorialFinishType::TutorialFinishType_None,
-        TutorialFinishType::TutorialFinishType_Manual,
-        TutorialFinishType::TutorialFinishType_Automatic,
+        TutorialFinishType::TutorialFinishType_NLCDGIPGFDJ,
+        TutorialFinishType::TutorialFinishType_CNPNACJBHJG,
+        TutorialFinishType::TutorialFinishType_NNAIDJINDHO,
     ];
 }
 
@@ -81,7 +81,7 @@ impl ::protobuf::EnumFull for TutorialFinishType {
 
 impl ::std::default::Default for TutorialFinishType {
     fn default() -> Self {
-        TutorialFinishType::TutorialFinishType_None
+        TutorialFinishType::TutorialFinishType_NLCDGIPGFDJ
     }
 }
 
@@ -92,9 +92,10 @@ impl TutorialFinishType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x18TutorialFinishType.proto*r\n\x12TutorialFinishType\x12\x1b\n\x17Tu\
-    torialFinishType_None\x10\0\x12\x1d\n\x19TutorialFinishType_Manual\x10\
-    \x01\x12\x20\n\x1cTutorialFinishType_Automatic\x10\x02b\x06proto3\
+    \n\x18TutorialFinishType.proto*\x80\x01\n\x12TutorialFinishType\x12\"\n\
+    \x1eTutorialFinishType_NLCDGIPGFDJ\x10\0\x12\"\n\x1eTutorialFinishType_C\
+    NPNACJBHJG\x10\x01\x12\"\n\x1eTutorialFinishType_NNAIDJINDHO\x10\x02b\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

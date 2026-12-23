@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HDCJJFDLHIO {
     // message fields
-    // @@protoc_insertion_point(field:HDCJJFDLHIO.BANBECDCDHG)
-    pub BANBECDCDHG: ::std::collections::HashMap<u32, u32>,
     // @@protoc_insertion_point(field:HDCJJFDLHIO.POJGKJENENA)
     pub POJGKJENENA: ::std::vec::Vec<super::JHCEEAPHHGK::JHCEEAPHHGK>,
+    // @@protoc_insertion_point(field:HDCJJFDLHIO.additional_properties)
+    pub additional_properties: ::std::collections::HashMap<u32, u32>,
     // special fields
     // @@protoc_insertion_point(special_field:HDCJJFDLHIO.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl HDCJJFDLHIO {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "BANBECDCDHG",
-            |m: &HDCJJFDLHIO| { &m.BANBECDCDHG },
-            |m: &mut HDCJJFDLHIO| { &mut m.BANBECDCDHG },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "POJGKJENENA",
             |m: &HDCJJFDLHIO| { &m.POJGKJENENA },
             |m: &mut HDCJJFDLHIO| { &mut m.POJGKJENENA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "additional_properties",
+            |m: &HDCJJFDLHIO| { &m.additional_properties },
+            |m: &mut HDCJJFDLHIO| { &mut m.additional_properties },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HDCJJFDLHIO>(
             "HDCJJFDLHIO",
@@ -79,6 +79,9 @@ impl ::protobuf::Message for HDCJJFDLHIO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                10 => {
+                    self.POJGKJENENA.push(is.read_message()?);
+                },
                 18 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
@@ -92,10 +95,7 @@ impl ::protobuf::Message for HDCJJFDLHIO {
                         };
                     }
                     is.pop_limit(old_limit);
-                    self.BANBECDCDHG.insert(key, value);
-                },
-                26 => {
-                    self.POJGKJENENA.push(is.read_message()?);
+                    self.additional_properties.insert(key, value);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -109,15 +109,15 @@ impl ::protobuf::Message for HDCJJFDLHIO {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for (k, v) in &self.BANBECDCDHG {
+        for value in &self.POJGKJENENA {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        for (k, v) in &self.additional_properties {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
-        };
-        for value in &self.POJGKJENENA {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -125,7 +125,10 @@ impl ::protobuf::Message for HDCJJFDLHIO {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for (k, v) in &self.BANBECDCDHG {
+        for v in &self.POJGKJENENA {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+        };
+        for (k, v) in &self.additional_properties {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
@@ -133,9 +136,6 @@ impl ::protobuf::Message for HDCJJFDLHIO {
             os.write_raw_varint32(entry_size as u32)?;
             os.write_uint32(1, *k)?;
             os.write_uint32(2, *v)?;
-        };
-        for v in &self.POJGKJENENA {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -154,8 +154,8 @@ impl ::protobuf::Message for HDCJJFDLHIO {
     }
 
     fn clear(&mut self) {
-        self.BANBECDCDHG.clear();
         self.POJGKJENENA.clear();
+        self.additional_properties.clear();
         self.special_fields.clear();
     }
 
@@ -183,12 +183,12 @@ impl ::protobuf::reflect::ProtobufValue for HDCJJFDLHIO {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HDCJJFDLHIO.proto\x1a\x11JHCEEAPHHGK.proto\"\xbe\x01\n\x0bHDCJJFDL\
-    HIO\x12?\n\x0bBANBECDCDHG\x18\x02\x20\x03(\x0b2\x1d.HDCJJFDLHIO.BANBECDC\
-    DHGEntryR\x0bBANBECDCDHG\x12.\n\x0bPOJGKJENENA\x18\x03\x20\x03(\x0b2\x0c\
-    .JHCEEAPHHGKR\x0bPOJGKJENENA\x1a>\n\x10BANBECDCDHGEntry\x12\x10\n\x03key\
-    \x18\x01\x20\x01(\rR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\rR\x05va\
-    lue:\x028\x01b\x06proto3\
+    \n\x11HDCJJFDLHIO.proto\x1a\x11JHCEEAPHHGK.proto\"\xe3\x01\n\x0bHDCJJFDL\
+    HIO\x12.\n\x0bPOJGKJENENA\x18\x01\x20\x03(\x0b2\x0c.JHCEEAPHHGKR\x0bPOJG\
+    KJENENA\x12[\n\x15additional_properties\x18\x02\x20\x03(\x0b2&.HDCJJFDLH\
+    IO.AdditionalPropertiesEntryR\x14additionalProperties\x1aG\n\x19Addition\
+    alPropertiesEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12\x14\n\
+    \x05value\x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

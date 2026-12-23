@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct CycleScoreRewardTakeRewardCsReq {
     // message fields
-    // @@protoc_insertion_point(field:CycleScoreRewardTakeRewardCsReq.JKCEBHFIENI)
-    pub JKCEBHFIENI: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:CycleScoreRewardTakeRewardCsReq.LLJHJADNDKB)
+    pub LLJHJADNDKB: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:CycleScoreRewardTakeRewardCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl CycleScoreRewardTakeRewardCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "JKCEBHFIENI",
-            |m: &CycleScoreRewardTakeRewardCsReq| { &m.JKCEBHFIENI },
-            |m: &mut CycleScoreRewardTakeRewardCsReq| { &mut m.JKCEBHFIENI },
+            "LLJHJADNDKB",
+            |m: &CycleScoreRewardTakeRewardCsReq| { &m.LLJHJADNDKB },
+            |m: &mut CycleScoreRewardTakeRewardCsReq| { &mut m.LLJHJADNDKB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CycleScoreRewardTakeRewardCsReq>(
             "CycleScoreRewardTakeRewardCsReq",
@@ -72,11 +72,11 @@ impl ::protobuf::Message for CycleScoreRewardTakeRewardCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                58 => {
-                    is.read_repeated_packed_uint32_into(&mut self.JKCEBHFIENI)?;
+                18 => {
+                    is.read_repeated_packed_uint32_into(&mut self.LLJHJADNDKB)?;
                 },
-                56 => {
-                    self.JKCEBHFIENI.push(is.read_uint32()?);
+                16 => {
+                    self.LLJHJADNDKB.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -90,14 +90,14 @@ impl ::protobuf::Message for CycleScoreRewardTakeRewardCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.JKCEBHFIENI);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.LLJHJADNDKB);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(7, &self.JKCEBHFIENI)?;
+        os.write_repeated_packed_uint32(2, &self.LLJHJADNDKB)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -115,13 +115,13 @@ impl ::protobuf::Message for CycleScoreRewardTakeRewardCsReq {
     }
 
     fn clear(&mut self) {
-        self.JKCEBHFIENI.clear();
+        self.LLJHJADNDKB.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CycleScoreRewardTakeRewardCsReq {
         static instance: CycleScoreRewardTakeRewardCsReq = CycleScoreRewardTakeRewardCsReq {
-            JKCEBHFIENI: ::std::vec::Vec::new(),
+            LLJHJADNDKB: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,7 +147,7 @@ impl ::protobuf::reflect::ProtobufValue for CycleScoreRewardTakeRewardCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n%CycleScoreRewardTakeRewardCsReq.proto\"C\n\x1fCycleScoreRewardTakeRew\
-    ardCsReq\x12\x20\n\x0bJKCEBHFIENI\x18\x07\x20\x03(\rR\x0bJKCEBHFIENIb\
+    ardCsReq\x12\x20\n\x0bLLJHJADNDKB\x18\x02\x20\x03(\rR\x0bLLJHJADNDKBb\
     \x06proto3\
 ";
 

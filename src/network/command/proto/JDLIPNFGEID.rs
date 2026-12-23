@@ -82,7 +82,7 @@ impl ::protobuf::Message for JDLIPNFGEID {
                 24 => {
                     self.avatar_id = is.read_uint32()?;
                 },
-                64 => {
+                104 => {
                     self.avatar_type = is.read_uint32()?;
                 },
                 tag => {
@@ -101,7 +101,7 @@ impl ::protobuf::Message for JDLIPNFGEID {
             my_size += ::protobuf::rt::uint32_size(3, self.avatar_id);
         }
         if self.avatar_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.avatar_type);
+            my_size += ::protobuf::rt::uint32_size(13, self.avatar_type);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -113,7 +113,7 @@ impl ::protobuf::Message for JDLIPNFGEID {
             os.write_uint32(3, self.avatar_id)?;
         }
         if self.avatar_type != 0 {
-            os.write_uint32(8, self.avatar_type)?;
+            os.write_uint32(13, self.avatar_type)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for JDLIPNFGEID {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JDLIPNFGEID.proto\"K\n\x0bJDLIPNFGEID\x12\x1b\n\tavatar_id\x18\x03\
-    \x20\x01(\rR\x08avatarId\x12\x1f\n\x0bavatar_type\x18\x08\x20\x01(\rR\na\
-    vatarTypeb\x06proto3\
+    \x20\x01(\rR\x08avatarId\x12\x1f\n\x0bavatar_type\x18\r\x20\x01(\rR\nava\
+    tarTypeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

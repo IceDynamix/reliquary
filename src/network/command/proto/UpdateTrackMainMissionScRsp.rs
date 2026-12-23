@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct UpdateTrackMainMissionScRsp {
     // message fields
-    // @@protoc_insertion_point(field:UpdateTrackMainMissionScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:UpdateTrackMainMissionScRsp.track_mission_id)
     pub track_mission_id: u32,
+    // @@protoc_insertion_point(field:UpdateTrackMainMissionScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:UpdateTrackMainMissionScRsp.prev_track_mission_id)
     pub prev_track_mission_id: u32,
     // special fields
@@ -54,14 +54,14 @@ impl UpdateTrackMainMissionScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &UpdateTrackMainMissionScRsp| { &m.retcode },
-            |m: &mut UpdateTrackMainMissionScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "track_mission_id",
             |m: &UpdateTrackMainMissionScRsp| { &m.track_mission_id },
             |m: &mut UpdateTrackMainMissionScRsp| { &mut m.track_mission_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &UpdateTrackMainMissionScRsp| { &m.retcode },
+            |m: &mut UpdateTrackMainMissionScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "prev_track_mission_id",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for UpdateTrackMainMissionScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                48 => {
+                24 => {
                     self.track_mission_id = is.read_uint32()?;
                 },
-                72 => {
+                48 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                112 => {
                     self.prev_track_mission_id = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for UpdateTrackMainMissionScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
-        }
         if self.track_mission_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.track_mission_id);
+            my_size += ::protobuf::rt::uint32_size(3, self.track_mission_id);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
         if self.prev_track_mission_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.prev_track_mission_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.prev_track_mission_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for UpdateTrackMainMissionScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
-        }
         if self.track_mission_id != 0 {
-            os.write_uint32(6, self.track_mission_id)?;
+            os.write_uint32(3, self.track_mission_id)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(6, self.retcode)?;
         }
         if self.prev_track_mission_id != 0 {
-            os.write_uint32(9, self.prev_track_mission_id)?;
+            os.write_uint32(14, self.prev_track_mission_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for UpdateTrackMainMissionScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
         self.track_mission_id = 0;
+        self.retcode = 0;
         self.prev_track_mission_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static UpdateTrackMainMissionScRsp {
         static instance: UpdateTrackMainMissionScRsp = UpdateTrackMainMissionScRsp {
-            retcode: 0,
             track_mission_id: 0,
+            retcode: 0,
             prev_track_mission_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for UpdateTrackMainMissionScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!UpdateTrackMainMissionScRsp.proto\"\x94\x01\n\x1bUpdateTrackMainMissi\
-    onScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\x12(\n\x10tr\
-    ack_mission_id\x18\x06\x20\x01(\rR\x0etrackMissionId\x121\n\x15prev_trac\
-    k_mission_id\x18\t\x20\x01(\rR\x12prevTrackMissionIdb\x06proto3\
+    onScRsp\x12(\n\x10track_mission_id\x18\x03\x20\x01(\rR\x0etrackMissionId\
+    \x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x121\n\x15prev_trac\
+    k_mission_id\x18\x0e\x20\x01(\rR\x12prevTrackMissionIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

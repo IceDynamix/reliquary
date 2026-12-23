@@ -48,78 +48,78 @@ impl EBGAMBKHDBO {
         ::std::default::Default::default()
     }
 
-    // .EBGAMBKHDBO.BEGIDCPIPBG.MDNMHBPMJFD id_list = 197;
+    // .ECGOMGJIBEP GGBGEJIIKFN = 1189;
 
-    pub fn id_list(&self) -> &ebgambkhdbo::begidcpipbg::MDNMHBPMJFD {
+    pub fn GGBGEJIIKFN(&self) -> &super::ECGOMGJIBEP::ECGOMGJIBEP {
         match self.AELHFLGJMJN {
-            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(ref v)) => v,
-            _ => <ebgambkhdbo::begidcpipbg::MDNMHBPMJFD as ::protobuf::Message>::default_instance(),
+            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(ref v)) => v,
+            _ => <super::ECGOMGJIBEP::ECGOMGJIBEP as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_id_list(&mut self) {
+    pub fn clear_GGBGEJIIKFN(&mut self) {
         self.AELHFLGJMJN = ::std::option::Option::None;
     }
 
-    pub fn has_id_list(&self) -> bool {
+    pub fn has_GGBGEJIIKFN(&self) -> bool {
         match self.AELHFLGJMJN {
-            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(..)) => true,
+            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_id_list(&mut self, v: ebgambkhdbo::begidcpipbg::MDNMHBPMJFD) {
-        self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(v))
+    pub fn set_GGBGEJIIKFN(&mut self, v: super::ECGOMGJIBEP::ECGOMGJIBEP) {
+        self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_id_list(&mut self) -> &mut ebgambkhdbo::begidcpipbg::MDNMHBPMJFD {
-        if let ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(_)) = self.AELHFLGJMJN {
+    pub fn mut_GGBGEJIIKFN(&mut self) -> &mut super::ECGOMGJIBEP::ECGOMGJIBEP {
+        if let ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(_)) = self.AELHFLGJMJN {
         } else {
-            self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(ebgambkhdbo::begidcpipbg::MDNMHBPMJFD::new()));
+            self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(super::ECGOMGJIBEP::ECGOMGJIBEP::new()));
         }
         match self.AELHFLGJMJN {
-            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(ref mut v)) => v,
+            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_id_list(&mut self) -> ebgambkhdbo::begidcpipbg::MDNMHBPMJFD {
-        if self.has_id_list() {
+    pub fn take_GGBGEJIIKFN(&mut self) -> super::ECGOMGJIBEP::ECGOMGJIBEP {
+        if self.has_GGBGEJIIKFN() {
             match self.AELHFLGJMJN.take() {
-                ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(v)) => v,
+                ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(v)) => v,
                 _ => panic!(),
             }
         } else {
-            ebgambkhdbo::begidcpipbg::MDNMHBPMJFD::new()
+            super::ECGOMGJIBEP::ECGOMGJIBEP::new()
         }
     }
 
-    // bool is_get_all = 1571;
+    // bool NLIHHAKFEDB = 1685;
 
-    pub fn is_get_all(&self) -> bool {
+    pub fn NLIHHAKFEDB(&self) -> bool {
         match self.AELHFLGJMJN {
-            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IsGetAll(v)) => v,
+            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::NLIHHAKFEDB(v)) => v,
             _ => false,
         }
     }
 
-    pub fn clear_is_get_all(&mut self) {
+    pub fn clear_NLIHHAKFEDB(&mut self) {
         self.AELHFLGJMJN = ::std::option::Option::None;
     }
 
-    pub fn has_is_get_all(&self) -> bool {
+    pub fn has_NLIHHAKFEDB(&self) -> bool {
         match self.AELHFLGJMJN {
-            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IsGetAll(..)) => true,
+            ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::NLIHHAKFEDB(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_is_get_all(&mut self, v: bool) {
-        self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IsGetAll(v))
+    pub fn set_NLIHHAKFEDB(&mut self, v: bool) {
+        self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::NLIHHAKFEDB(v))
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
@@ -130,18 +130,18 @@ impl EBGAMBKHDBO {
             |m: &EBGAMBKHDBO| { &m.type_ },
             |m: &mut EBGAMBKHDBO| { &mut m.type_ },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, ebgambkhdbo::begidcpipbg::MDNMHBPMJFD>(
-            "id_list",
-            EBGAMBKHDBO::has_id_list,
-            EBGAMBKHDBO::id_list,
-            EBGAMBKHDBO::mut_id_list,
-            EBGAMBKHDBO::set_id_list,
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ECGOMGJIBEP::ECGOMGJIBEP>(
+            "GGBGEJIIKFN",
+            EBGAMBKHDBO::has_GGBGEJIIKFN,
+            EBGAMBKHDBO::GGBGEJIIKFN,
+            EBGAMBKHDBO::mut_GGBGEJIIKFN,
+            EBGAMBKHDBO::set_GGBGEJIIKFN,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "is_get_all",
-            EBGAMBKHDBO::has_is_get_all,
-            EBGAMBKHDBO::is_get_all,
-            EBGAMBKHDBO::set_is_get_all,
+            "NLIHHAKFEDB",
+            EBGAMBKHDBO::has_NLIHHAKFEDB,
+            EBGAMBKHDBO::NLIHHAKFEDB,
+            EBGAMBKHDBO::set_NLIHHAKFEDB,
         ));
         oneofs.push(ebgambkhdbo::AELHFLGJMJN::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EBGAMBKHDBO>(
@@ -162,14 +162,14 @@ impl ::protobuf::Message for EBGAMBKHDBO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
+                8 => {
                     self.type_ = is.read_uint32()?;
                 },
-                1578 => {
-                    self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IdList(is.read_message()?));
+                9514 => {
+                    self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(is.read_message()?));
                 },
-                12568 => {
-                    self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::IsGetAll(is.read_bool()?));
+                13480 => {
+                    self.AELHFLGJMJN = ::std::option::Option::Some(ebgambkhdbo::AELHFLGJMJN::NLIHHAKFEDB(is.read_bool()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -184,15 +184,15 @@ impl ::protobuf::Message for EBGAMBKHDBO {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.type_ != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.type_);
+            my_size += ::protobuf::rt::uint32_size(1, self.type_);
         }
         if let ::std::option::Option::Some(ref v) = self.AELHFLGJMJN {
             match v {
-                &ebgambkhdbo::AELHFLGJMJN::IdList(ref v) => {
+                &ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &ebgambkhdbo::AELHFLGJMJN::IsGetAll(v) => {
+                &ebgambkhdbo::AELHFLGJMJN::NLIHHAKFEDB(v) => {
                     my_size += 2 + 1;
                 },
             };
@@ -204,15 +204,15 @@ impl ::protobuf::Message for EBGAMBKHDBO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.type_ != 0 {
-            os.write_uint32(7, self.type_)?;
+            os.write_uint32(1, self.type_)?;
         }
         if let ::std::option::Option::Some(ref v) = self.AELHFLGJMJN {
             match v {
-                &ebgambkhdbo::AELHFLGJMJN::IdList(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(197, v, os)?;
+                &ebgambkhdbo::AELHFLGJMJN::GGBGEJIIKFN(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(1189, v, os)?;
                 },
-                &ebgambkhdbo::AELHFLGJMJN::IsGetAll(v) => {
-                    os.write_bool(1571, v)?;
+                &ebgambkhdbo::AELHFLGJMJN::NLIHHAKFEDB(v) => {
+                    os.write_bool(1685, v)?;
                 },
             };
         }
@@ -273,10 +273,10 @@ pub mod ebgambkhdbo {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:EBGAMBKHDBO.AELHFLGJMJN)
     pub enum AELHFLGJMJN {
-        // @@protoc_insertion_point(oneof_field:EBGAMBKHDBO.id_list)
-        IdList(begidcpipbg::MDNMHBPMJFD),
-        // @@protoc_insertion_point(oneof_field:EBGAMBKHDBO.is_get_all)
-        IsGetAll(bool),
+        // @@protoc_insertion_point(oneof_field:EBGAMBKHDBO.GGBGEJIIKFN)
+        GGBGEJIIKFN(super::super::ECGOMGJIBEP::ECGOMGJIBEP),
+        // @@protoc_insertion_point(oneof_field:EBGAMBKHDBO.NLIHHAKFEDB)
+        NLIHHAKFEDB(bool),
     }
 
     impl ::protobuf::Oneof for AELHFLGJMJN {
@@ -294,241 +294,14 @@ pub mod ebgambkhdbo {
             ::protobuf::reflect::GeneratedOneofDescriptorData::new::<AELHFLGJMJN>("AELHFLGJMJN")
         }
     }
-    // @@protoc_insertion_point(message:EBGAMBKHDBO.BEGIDCPIPBG)
-    #[derive(PartialEq,Clone,Default,Debug)]
-    pub struct BEGIDCPIPBG {
-        // special fields
-        // @@protoc_insertion_point(special_field:EBGAMBKHDBO.BEGIDCPIPBG.special_fields)
-        pub special_fields: ::protobuf::SpecialFields,
-    }
-
-    impl<'a> ::std::default::Default for &'a BEGIDCPIPBG {
-        fn default() -> &'a BEGIDCPIPBG {
-            <BEGIDCPIPBG as ::protobuf::Message>::default_instance()
-        }
-    }
-
-    impl BEGIDCPIPBG {
-        pub fn new() -> BEGIDCPIPBG {
-            ::std::default::Default::default()
-        }
-
-        pub(in super) fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-            let mut fields = ::std::vec::Vec::with_capacity(0);
-            let mut oneofs = ::std::vec::Vec::with_capacity(0);
-            ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BEGIDCPIPBG>(
-                "EBGAMBKHDBO.BEGIDCPIPBG",
-                fields,
-                oneofs,
-            )
-        }
-    }
-
-    impl ::protobuf::Message for BEGIDCPIPBG {
-        const NAME: &'static str = "BEGIDCPIPBG";
-
-        fn is_initialized(&self) -> bool {
-            true
-        }
-
-        fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
-            while let Some(tag) = is.read_raw_tag_or_eof()? {
-                match tag {
-                    tag => {
-                        ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
-                    },
-                };
-            }
-            ::std::result::Result::Ok(())
-        }
-
-        // Compute sizes of nested messages
-        #[allow(unused_variables)]
-        fn compute_size(&self) -> u64 {
-            let mut my_size = 0;
-            my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
-            self.special_fields.cached_size().set(my_size as u32);
-            my_size
-        }
-
-        fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-            os.write_unknown_fields(self.special_fields.unknown_fields())?;
-            ::std::result::Result::Ok(())
-        }
-
-        fn special_fields(&self) -> &::protobuf::SpecialFields {
-            &self.special_fields
-        }
-
-        fn mut_special_fields(&mut self) -> &mut ::protobuf::SpecialFields {
-            &mut self.special_fields
-        }
-
-        fn new() -> BEGIDCPIPBG {
-            BEGIDCPIPBG::new()
-        }
-
-        fn clear(&mut self) {
-            self.special_fields.clear();
-        }
-
-        fn default_instance() -> &'static BEGIDCPIPBG {
-            static instance: BEGIDCPIPBG = BEGIDCPIPBG {
-                special_fields: ::protobuf::SpecialFields::new(),
-            };
-            &instance
-        }
-    }
-
-    impl ::protobuf::MessageFull for BEGIDCPIPBG {
-        fn descriptor() -> ::protobuf::reflect::MessageDescriptor {
-            static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::MessageDescriptor> = ::protobuf::rt::Lazy::new();
-            descriptor.get(|| super::file_descriptor().message_by_package_relative_name("EBGAMBKHDBO.BEGIDCPIPBG").unwrap()).clone()
-        }
-    }
-
-    impl ::std::fmt::Display for BEGIDCPIPBG {
-        fn fmt(&self, f: &mut ::std::fmt::Formatter<'_>) -> ::std::fmt::Result {
-            ::protobuf::text_format::fmt(self, f)
-        }
-    }
-
-    impl ::protobuf::reflect::ProtobufValue for BEGIDCPIPBG {
-        type RuntimeType = ::protobuf::reflect::rt::RuntimeTypeMessage<Self>;
-    }
-
-    /// Nested message and enums of message `BEGIDCPIPBG`
-    pub mod begidcpipbg {
-        // @@protoc_insertion_point(message:EBGAMBKHDBO.BEGIDCPIPBG.MDNMHBPMJFD)
-        #[derive(PartialEq,Clone,Default,Debug)]
-        pub struct MDNMHBPMJFD {
-            // message fields
-            // @@protoc_insertion_point(field:EBGAMBKHDBO.BEGIDCPIPBG.MDNMHBPMJFD.IAJHCHOJHNN)
-            pub IAJHCHOJHNN: ::std::vec::Vec<u32>,
-            // special fields
-            // @@protoc_insertion_point(special_field:EBGAMBKHDBO.BEGIDCPIPBG.MDNMHBPMJFD.special_fields)
-            pub special_fields: ::protobuf::SpecialFields,
-        }
-
-        impl<'a> ::std::default::Default for &'a MDNMHBPMJFD {
-            fn default() -> &'a MDNMHBPMJFD {
-                <MDNMHBPMJFD as ::protobuf::Message>::default_instance()
-            }
-        }
-
-        impl MDNMHBPMJFD {
-            pub fn new() -> MDNMHBPMJFD {
-                ::std::default::Default::default()
-            }
-
-            pub(in super::super) fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-                let mut fields = ::std::vec::Vec::with_capacity(1);
-                let mut oneofs = ::std::vec::Vec::with_capacity(0);
-                fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-                    "IAJHCHOJHNN",
-                    |m: &MDNMHBPMJFD| { &m.IAJHCHOJHNN },
-                    |m: &mut MDNMHBPMJFD| { &mut m.IAJHCHOJHNN },
-                ));
-                ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MDNMHBPMJFD>(
-                    "EBGAMBKHDBO.BEGIDCPIPBG.MDNMHBPMJFD",
-                    fields,
-                    oneofs,
-                )
-            }
-        }
-
-        impl ::protobuf::Message for MDNMHBPMJFD {
-            const NAME: &'static str = "MDNMHBPMJFD";
-
-            fn is_initialized(&self) -> bool {
-                true
-            }
-
-            fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
-                while let Some(tag) = is.read_raw_tag_or_eof()? {
-                    match tag {
-                        18 => {
-                            is.read_repeated_packed_uint32_into(&mut self.IAJHCHOJHNN)?;
-                        },
-                        16 => {
-                            self.IAJHCHOJHNN.push(is.read_uint32()?);
-                        },
-                        tag => {
-                            ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
-                        },
-                    };
-                }
-                ::std::result::Result::Ok(())
-            }
-
-            // Compute sizes of nested messages
-            #[allow(unused_variables)]
-            fn compute_size(&self) -> u64 {
-                let mut my_size = 0;
-                my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.IAJHCHOJHNN);
-                my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
-                self.special_fields.cached_size().set(my_size as u32);
-                my_size
-            }
-
-            fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-                os.write_repeated_packed_uint32(2, &self.IAJHCHOJHNN)?;
-                os.write_unknown_fields(self.special_fields.unknown_fields())?;
-                ::std::result::Result::Ok(())
-            }
-
-            fn special_fields(&self) -> &::protobuf::SpecialFields {
-                &self.special_fields
-            }
-
-            fn mut_special_fields(&mut self) -> &mut ::protobuf::SpecialFields {
-                &mut self.special_fields
-            }
-
-            fn new() -> MDNMHBPMJFD {
-                MDNMHBPMJFD::new()
-            }
-
-            fn clear(&mut self) {
-                self.IAJHCHOJHNN.clear();
-                self.special_fields.clear();
-            }
-
-            fn default_instance() -> &'static MDNMHBPMJFD {
-                static instance: MDNMHBPMJFD = MDNMHBPMJFD {
-                    IAJHCHOJHNN: ::std::vec::Vec::new(),
-                    special_fields: ::protobuf::SpecialFields::new(),
-                };
-                &instance
-            }
-        }
-
-        impl ::protobuf::MessageFull for MDNMHBPMJFD {
-            fn descriptor() -> ::protobuf::reflect::MessageDescriptor {
-                static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::MessageDescriptor> = ::protobuf::rt::Lazy::new();
-                descriptor.get(|| super::super::file_descriptor().message_by_package_relative_name("EBGAMBKHDBO.BEGIDCPIPBG.MDNMHBPMJFD").unwrap()).clone()
-            }
-        }
-
-        impl ::std::fmt::Display for MDNMHBPMJFD {
-            fn fmt(&self, f: &mut ::std::fmt::Formatter<'_>) -> ::std::fmt::Result {
-                ::protobuf::text_format::fmt(self, f)
-            }
-        }
-
-        impl ::protobuf::reflect::ProtobufValue for MDNMHBPMJFD {
-            type RuntimeType = ::protobuf::reflect::rt::RuntimeTypeMessage<Self>;
-        }
-    }
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11EBGAMBKHDBO.proto\"\xd3\x01\n\x0bEBGAMBKHDBO\x12\x12\n\x04type\x18\
-    \x07\x20\x01(\rR\x04type\x12@\n\x07id_list\x18\xc5\x01\x20\x01(\x0b2$.EB\
-    GAMBKHDBO.BEGIDCPIPBG.MDNMHBPMJFDH\0R\x06idList\x12\x1f\n\nis_get_all\
-    \x18\xa3\x0c\x20\x01(\x08H\0R\x08isGetAll\x1a>\n\x0bBEGIDCPIPBG\x1a/\n\
-    \x0bMDNMHBPMJFD\x12\x20\n\x0bIAJHCHOJHNN\x18\x02\x20\x03(\rR\x0bIAJHCHOJ\
-    HNNB\r\n\x0bAELHFLGJMJNb\x06proto3\
+    \n\x11EBGAMBKHDBO.proto\x1a\x11ECGOMGJIBEP.proto\"\x88\x01\n\x0bEBGAMBKH\
+    DBO\x12\x12\n\x04type\x18\x01\x20\x01(\rR\x04type\x121\n\x0bGGBGEJIIKFN\
+    \x18\xa5\t\x20\x01(\x0b2\x0c.ECGOMGJIBEPH\0R\x0bGGBGEJIIKFN\x12#\n\x0bNL\
+    IHHAKFEDB\x18\x95\r\x20\x01(\x08H\0R\x0bNLIHHAKFEDBB\r\n\x0bAELHFLGJMJNb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -545,11 +318,10 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     static file_descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::FileDescriptor> = ::protobuf::rt::Lazy::new();
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
-            let mut deps = ::std::vec::Vec::with_capacity(0);
-            let mut messages = ::std::vec::Vec::with_capacity(3);
+            let mut deps = ::std::vec::Vec::with_capacity(1);
+            deps.push(super::ECGOMGJIBEP::file_descriptor().clone());
+            let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(EBGAMBKHDBO::generated_message_descriptor_data());
-            messages.push(ebgambkhdbo::BEGIDCPIPBG::generated_message_descriptor_data());
-            messages.push(ebgambkhdbo::begidcpipbg::MDNMHBPMJFD::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);
             ::protobuf::reflect::GeneratedFileDescriptor::new_generated(
                 file_descriptor_proto(),

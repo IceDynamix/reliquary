@@ -28,22 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GKHGFCBMLBL {
     // message fields
-    // @@protoc_insertion_point(field:GKHGFCBMLBL.LHPNJLBPACA)
-    pub LHPNJLBPACA: ::protobuf::MessageField<super::ItemList::ItemList>,
-    // @@protoc_insertion_point(field:GKHGFCBMLBL.MHPHDCFKMLF)
-    pub MHPHDCFKMLF: u32,
-    // @@protoc_insertion_point(field:GKHGFCBMLBL.is_win)
-    pub is_win: bool,
-    // @@protoc_insertion_point(field:GKHGFCBMLBL.score_id)
-    pub score_id: u32,
     // @@protoc_insertion_point(field:GKHGFCBMLBL.record_info)
     pub record_info: ::protobuf::MessageField<super::KCOEJJKGNIG::KCOEJJKGNIG>,
-    // @@protoc_insertion_point(field:GKHGFCBMLBL.GEBGGMAGDJB)
-    pub GEBGGMAGDJB: u32,
+    // @@protoc_insertion_point(field:GKHGFCBMLBL.LHPNJLBPACA)
+    pub LHPNJLBPACA: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:GKHGFCBMLBL.GMIIMAHLIJF)
     pub GMIIMAHLIJF: u32,
     // @@protoc_insertion_point(field:GKHGFCBMLBL.GHCBFCIGIBF)
     pub GHCBFCIGIBF: u32,
+    // @@protoc_insertion_point(field:GKHGFCBMLBL.score_id)
+    pub score_id: u32,
+    // @@protoc_insertion_point(field:GKHGFCBMLBL.GEBGGMAGDJB)
+    pub GEBGGMAGDJB: u32,
+    // @@protoc_insertion_point(field:GKHGFCBMLBL.is_win)
+    pub is_win: bool,
+    // @@protoc_insertion_point(field:GKHGFCBMLBL.MHPHDCFKMLF)
+    pub MHPHDCFKMLF: u32,
     // @@protoc_insertion_point(field:GKHGFCBMLBL.HEOMALBNJLL)
     pub HEOMALBNJLL: u32,
     // @@protoc_insertion_point(field:GKHGFCBMLBL.area_id)
@@ -67,35 +67,15 @@ impl GKHGFCBMLBL {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(10);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
-            "LHPNJLBPACA",
-            |m: &GKHGFCBMLBL| { &m.LHPNJLBPACA },
-            |m: &mut GKHGFCBMLBL| { &mut m.LHPNJLBPACA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MHPHDCFKMLF",
-            |m: &GKHGFCBMLBL| { &m.MHPHDCFKMLF },
-            |m: &mut GKHGFCBMLBL| { &mut m.MHPHDCFKMLF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_win",
-            |m: &GKHGFCBMLBL| { &m.is_win },
-            |m: &mut GKHGFCBMLBL| { &mut m.is_win },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "score_id",
-            |m: &GKHGFCBMLBL| { &m.score_id },
-            |m: &mut GKHGFCBMLBL| { &mut m.score_id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KCOEJJKGNIG::KCOEJJKGNIG>(
             "record_info",
             |m: &GKHGFCBMLBL| { &m.record_info },
             |m: &mut GKHGFCBMLBL| { &mut m.record_info },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GEBGGMAGDJB",
-            |m: &GKHGFCBMLBL| { &m.GEBGGMAGDJB },
-            |m: &mut GKHGFCBMLBL| { &mut m.GEBGGMAGDJB },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
+            "LHPNJLBPACA",
+            |m: &GKHGFCBMLBL| { &m.LHPNJLBPACA },
+            |m: &mut GKHGFCBMLBL| { &mut m.LHPNJLBPACA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GMIIMAHLIJF",
@@ -106,6 +86,26 @@ impl GKHGFCBMLBL {
             "GHCBFCIGIBF",
             |m: &GKHGFCBMLBL| { &m.GHCBFCIGIBF },
             |m: &mut GKHGFCBMLBL| { &mut m.GHCBFCIGIBF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "score_id",
+            |m: &GKHGFCBMLBL| { &m.score_id },
+            |m: &mut GKHGFCBMLBL| { &mut m.score_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GEBGGMAGDJB",
+            |m: &GKHGFCBMLBL| { &m.GEBGGMAGDJB },
+            |m: &mut GKHGFCBMLBL| { &mut m.GEBGGMAGDJB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_win",
+            |m: &GKHGFCBMLBL| { &m.is_win },
+            |m: &mut GKHGFCBMLBL| { &mut m.is_win },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MHPHDCFKMLF",
+            |m: &GKHGFCBMLBL| { &m.MHPHDCFKMLF },
+            |m: &mut GKHGFCBMLBL| { &mut m.MHPHDCFKMLF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HEOMALBNJLL",
@@ -136,33 +136,33 @@ impl ::protobuf::Message for GKHGFCBMLBL {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 18 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.record_info)?;
+                },
+                26 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.LHPNJLBPACA)?;
                 },
-                24 => {
-                    self.MHPHDCFKMLF = is.read_uint32()?;
+                56 => {
+                    self.GMIIMAHLIJF = is.read_uint32()?;
                 },
-                40 => {
-                    self.is_win = is.read_bool()?;
+                64 => {
+                    self.GHCBFCIGIBF = is.read_uint32()?;
                 },
-                48 => {
+                80 => {
                     self.score_id = is.read_uint32()?;
-                },
-                66 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.record_info)?;
                 },
                 88 => {
                     self.GEBGGMAGDJB = is.read_uint32()?;
                 },
-                96 => {
-                    self.GMIIMAHLIJF = is.read_uint32()?;
-                },
                 104 => {
-                    self.GHCBFCIGIBF = is.read_uint32()?;
+                    self.is_win = is.read_bool()?;
                 },
-                11152 => {
+                112 => {
+                    self.MHPHDCFKMLF = is.read_uint32()?;
+                },
+                3968 => {
                     self.HEOMALBNJLL = is.read_uint32()?;
                 },
-                12408 => {
+                11560 => {
                     self.area_id = is.read_uint32()?;
                 },
                 tag => {
@@ -177,37 +177,37 @@ impl ::protobuf::Message for GKHGFCBMLBL {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.LHPNJLBPACA.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.MHPHDCFKMLF != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.MHPHDCFKMLF);
-        }
-        if self.is_win != false {
-            my_size += 1 + 1;
-        }
-        if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.score_id);
-        }
         if let Some(v) = self.record_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if let Some(v) = self.LHPNJLBPACA.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.GMIIMAHLIJF != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.GMIIMAHLIJF);
+        }
+        if self.GHCBFCIGIBF != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.GHCBFCIGIBF);
+        }
+        if self.score_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.score_id);
+        }
         if self.GEBGGMAGDJB != 0 {
             my_size += ::protobuf::rt::uint32_size(11, self.GEBGGMAGDJB);
         }
-        if self.GMIIMAHLIJF != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.GMIIMAHLIJF);
+        if self.is_win != false {
+            my_size += 1 + 1;
         }
-        if self.GHCBFCIGIBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.GHCBFCIGIBF);
+        if self.MHPHDCFKMLF != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.MHPHDCFKMLF);
         }
         if self.HEOMALBNJLL != 0 {
-            my_size += ::protobuf::rt::uint32_size(1394, self.HEOMALBNJLL);
+            my_size += ::protobuf::rt::uint32_size(496, self.HEOMALBNJLL);
         }
         if self.area_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1551, self.area_id);
+            my_size += ::protobuf::rt::uint32_size(1445, self.area_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -215,35 +215,35 @@ impl ::protobuf::Message for GKHGFCBMLBL {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.LHPNJLBPACA.as_ref() {
+        if let Some(v) = self.record_info.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
-        if self.MHPHDCFKMLF != 0 {
-            os.write_uint32(3, self.MHPHDCFKMLF)?;
+        if let Some(v) = self.LHPNJLBPACA.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
-        if self.is_win != false {
-            os.write_bool(5, self.is_win)?;
+        if self.GMIIMAHLIJF != 0 {
+            os.write_uint32(7, self.GMIIMAHLIJF)?;
+        }
+        if self.GHCBFCIGIBF != 0 {
+            os.write_uint32(8, self.GHCBFCIGIBF)?;
         }
         if self.score_id != 0 {
-            os.write_uint32(6, self.score_id)?;
-        }
-        if let Some(v) = self.record_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            os.write_uint32(10, self.score_id)?;
         }
         if self.GEBGGMAGDJB != 0 {
             os.write_uint32(11, self.GEBGGMAGDJB)?;
         }
-        if self.GMIIMAHLIJF != 0 {
-            os.write_uint32(12, self.GMIIMAHLIJF)?;
+        if self.is_win != false {
+            os.write_bool(13, self.is_win)?;
         }
-        if self.GHCBFCIGIBF != 0 {
-            os.write_uint32(13, self.GHCBFCIGIBF)?;
+        if self.MHPHDCFKMLF != 0 {
+            os.write_uint32(14, self.MHPHDCFKMLF)?;
         }
         if self.HEOMALBNJLL != 0 {
-            os.write_uint32(1394, self.HEOMALBNJLL)?;
+            os.write_uint32(496, self.HEOMALBNJLL)?;
         }
         if self.area_id != 0 {
-            os.write_uint32(1551, self.area_id)?;
+            os.write_uint32(1445, self.area_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -262,14 +262,14 @@ impl ::protobuf::Message for GKHGFCBMLBL {
     }
 
     fn clear(&mut self) {
-        self.LHPNJLBPACA.clear();
-        self.MHPHDCFKMLF = 0;
-        self.is_win = false;
-        self.score_id = 0;
         self.record_info.clear();
-        self.GEBGGMAGDJB = 0;
+        self.LHPNJLBPACA.clear();
         self.GMIIMAHLIJF = 0;
         self.GHCBFCIGIBF = 0;
+        self.score_id = 0;
+        self.GEBGGMAGDJB = 0;
+        self.is_win = false;
+        self.MHPHDCFKMLF = 0;
         self.HEOMALBNJLL = 0;
         self.area_id = 0;
         self.special_fields.clear();
@@ -277,14 +277,14 @@ impl ::protobuf::Message for GKHGFCBMLBL {
 
     fn default_instance() -> &'static GKHGFCBMLBL {
         static instance: GKHGFCBMLBL = GKHGFCBMLBL {
-            LHPNJLBPACA: ::protobuf::MessageField::none(),
-            MHPHDCFKMLF: 0,
-            is_win: false,
-            score_id: 0,
             record_info: ::protobuf::MessageField::none(),
-            GEBGGMAGDJB: 0,
+            LHPNJLBPACA: ::protobuf::MessageField::none(),
             GMIIMAHLIJF: 0,
             GHCBFCIGIBF: 0,
+            score_id: 0,
+            GEBGGMAGDJB: 0,
+            is_win: false,
+            MHPHDCFKMLF: 0,
             HEOMALBNJLL: 0,
             area_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -312,15 +312,15 @@ impl ::protobuf::reflect::ProtobufValue for GKHGFCBMLBL {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GKHGFCBMLBL.proto\x1a\x0eItemList.proto\x1a\x11KCOEJJKGNIG.proto\"\
-    \xe0\x02\n\x0bGKHGFCBMLBL\x12+\n\x0bLHPNJLBPACA\x18\x02\x20\x01(\x0b2\t.\
-    ItemListR\x0bLHPNJLBPACA\x12\x20\n\x0bMHPHDCFKMLF\x18\x03\x20\x01(\rR\
-    \x0bMHPHDCFKMLF\x12\x15\n\x06is_win\x18\x05\x20\x01(\x08R\x05isWin\x12\
-    \x19\n\x08score_id\x18\x06\x20\x01(\rR\x07scoreId\x12-\n\x0brecord_info\
-    \x18\x08\x20\x01(\x0b2\x0c.KCOEJJKGNIGR\nrecordInfo\x12\x20\n\x0bGEBGGMA\
-    GDJB\x18\x0b\x20\x01(\rR\x0bGEBGGMAGDJB\x12\x20\n\x0bGMIIMAHLIJF\x18\x0c\
-    \x20\x01(\rR\x0bGMIIMAHLIJF\x12\x20\n\x0bGHCBFCIGIBF\x18\r\x20\x01(\rR\
-    \x0bGHCBFCIGIBF\x12!\n\x0bHEOMALBNJLL\x18\xf2\n\x20\x01(\rR\x0bHEOMALBNJ\
-    LL\x12\x18\n\x07area_id\x18\x8f\x0c\x20\x01(\rR\x06areaIdb\x06proto3\
+    \xe0\x02\n\x0bGKHGFCBMLBL\x12-\n\x0brecord_info\x18\x02\x20\x01(\x0b2\
+    \x0c.KCOEJJKGNIGR\nrecordInfo\x12+\n\x0bLHPNJLBPACA\x18\x03\x20\x01(\x0b\
+    2\t.ItemListR\x0bLHPNJLBPACA\x12\x20\n\x0bGMIIMAHLIJF\x18\x07\x20\x01(\r\
+    R\x0bGMIIMAHLIJF\x12\x20\n\x0bGHCBFCIGIBF\x18\x08\x20\x01(\rR\x0bGHCBFCI\
+    GIBF\x12\x19\n\x08score_id\x18\n\x20\x01(\rR\x07scoreId\x12\x20\n\x0bGEB\
+    GGMAGDJB\x18\x0b\x20\x01(\rR\x0bGEBGGMAGDJB\x12\x15\n\x06is_win\x18\r\
+    \x20\x01(\x08R\x05isWin\x12\x20\n\x0bMHPHDCFKMLF\x18\x0e\x20\x01(\rR\x0b\
+    MHPHDCFKMLF\x12!\n\x0bHEOMALBNJLL\x18\xf0\x03\x20\x01(\rR\x0bHEOMALBNJLL\
+    \x12\x18\n\x07area_id\x18\xa5\x0b\x20\x01(\rR\x06areaIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

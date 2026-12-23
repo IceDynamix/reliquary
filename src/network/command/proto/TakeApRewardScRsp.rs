@@ -86,10 +86,10 @@ impl ::protobuf::Message for TakeApRewardScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                56 => {
                     self.retcode = is.read_uint32()?;
                 },
-                66 => {
+                98 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
                 120 => {
@@ -108,7 +108,7 @@ impl ::protobuf::Message for TakeApRewardScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
         }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
@@ -124,10 +124,10 @@ impl ::protobuf::Message for TakeApRewardScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
+            os.write_uint32(7, self.retcode)?;
         }
         if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         if self.level != 0 {
             os.write_uint32(15, self.level)?;
@@ -185,8 +185,8 @@ impl ::protobuf::reflect::ProtobufValue for TakeApRewardScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x17TakeApRewardScRsp.proto\x1a\x0eItemList.proto\"f\n\x11TakeApReward\
-    ScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\x12!\n\x06rewa\
-    rd\x18\x08\x20\x01(\x0b2\t.ItemListR\x06reward\x12\x14\n\x05level\x18\
+    ScRsp\x12\x18\n\x07retcode\x18\x07\x20\x01(\rR\x07retcode\x12!\n\x06rewa\
+    rd\x18\x0c\x20\x01(\x0b2\t.ItemListR\x06reward\x12\x14\n\x05level\x18\
     \x0f\x20\x01(\rR\x05levelb\x06proto3\
 ";
 

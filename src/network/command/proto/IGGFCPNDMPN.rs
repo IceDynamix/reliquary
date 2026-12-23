@@ -45,7 +45,32 @@ impl IGGFCPNDMPN {
         ::std::default::Default::default()
     }
 
-    // .LJGKDEKCHPJ AONEJBHFKMO = 3;
+    // uint32 BKJFBHANFLC = 14;
+
+    pub fn BKJFBHANFLC(&self) -> u32 {
+        match self.BNJPPHJNKHF {
+            ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_BKJFBHANFLC(&mut self) {
+        self.BNJPPHJNKHF = ::std::option::Option::None;
+    }
+
+    pub fn has_BKJFBHANFLC(&self) -> bool {
+        match self.BNJPPHJNKHF {
+            ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_BKJFBHANFLC(&mut self, v: u32) {
+        self.BNJPPHJNKHF = ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(v))
+    }
+
+    // .LJGKDEKCHPJ AONEJBHFKMO = 15;
 
     pub fn AONEJBHFKMO(&self) -> &super::LJGKDEKCHPJ::LJGKDEKCHPJ {
         match self.BNJPPHJNKHF {
@@ -94,46 +119,21 @@ impl IGGFCPNDMPN {
         }
     }
 
-    // uint32 BKJFBHANFLC = 9;
-
-    pub fn BKJFBHANFLC(&self) -> u32 {
-        match self.BNJPPHJNKHF {
-            ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_BKJFBHANFLC(&mut self) {
-        self.BNJPPHJNKHF = ::std::option::Option::None;
-    }
-
-    pub fn has_BKJFBHANFLC(&self) -> bool {
-        match self.BNJPPHJNKHF {
-            ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_BKJFBHANFLC(&mut self, v: u32) {
-        self.BNJPPHJNKHF = ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(v))
-    }
-
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "BKJFBHANFLC",
+            IGGFCPNDMPN::has_BKJFBHANFLC,
+            IGGFCPNDMPN::BKJFBHANFLC,
+            IGGFCPNDMPN::set_BKJFBHANFLC,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LJGKDEKCHPJ::LJGKDEKCHPJ>(
             "AONEJBHFKMO",
             IGGFCPNDMPN::has_AONEJBHFKMO,
             IGGFCPNDMPN::AONEJBHFKMO,
             IGGFCPNDMPN::mut_AONEJBHFKMO,
             IGGFCPNDMPN::set_AONEJBHFKMO,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "BKJFBHANFLC",
-            IGGFCPNDMPN::has_BKJFBHANFLC,
-            IGGFCPNDMPN::BKJFBHANFLC,
-            IGGFCPNDMPN::set_BKJFBHANFLC,
         ));
         oneofs.push(iggfcpndmpn::BNJPPHJNKHF::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<IGGFCPNDMPN>(
@@ -154,11 +154,11 @@ impl ::protobuf::Message for IGGFCPNDMPN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    self.BNJPPHJNKHF = ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::AONEJBHFKMO(is.read_message()?));
-                },
-                72 => {
+                112 => {
                     self.BNJPPHJNKHF = ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(is.read_uint32()?));
+                },
+                122 => {
+                    self.BNJPPHJNKHF = ::std::option::Option::Some(iggfcpndmpn::BNJPPHJNKHF::AONEJBHFKMO(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -174,12 +174,12 @@ impl ::protobuf::Message for IGGFCPNDMPN {
         let mut my_size = 0;
         if let ::std::option::Option::Some(ref v) = self.BNJPPHJNKHF {
             match v {
+                &iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(v) => {
+                    my_size += ::protobuf::rt::uint32_size(14, v);
+                },
                 &iggfcpndmpn::BNJPPHJNKHF::AONEJBHFKMO(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(v) => {
-                    my_size += ::protobuf::rt::uint32_size(9, v);
                 },
             };
         }
@@ -191,11 +191,11 @@ impl ::protobuf::Message for IGGFCPNDMPN {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let ::std::option::Option::Some(ref v) = self.BNJPPHJNKHF {
             match v {
-                &iggfcpndmpn::BNJPPHJNKHF::AONEJBHFKMO(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-                },
                 &iggfcpndmpn::BNJPPHJNKHF::BKJFBHANFLC(v) => {
-                    os.write_uint32(9, v)?;
+                    os.write_uint32(14, v)?;
+                },
+                &iggfcpndmpn::BNJPPHJNKHF::AONEJBHFKMO(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
                 },
             };
         }
@@ -254,10 +254,10 @@ pub mod iggfcpndmpn {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:IGGFCPNDMPN.BNJPPHJNKHF)
     pub enum BNJPPHJNKHF {
-        // @@protoc_insertion_point(oneof_field:IGGFCPNDMPN.AONEJBHFKMO)
-        AONEJBHFKMO(super::super::LJGKDEKCHPJ::LJGKDEKCHPJ),
         // @@protoc_insertion_point(oneof_field:IGGFCPNDMPN.BKJFBHANFLC)
         BKJFBHANFLC(u32),
+        // @@protoc_insertion_point(oneof_field:IGGFCPNDMPN.AONEJBHFKMO)
+        AONEJBHFKMO(super::super::LJGKDEKCHPJ::LJGKDEKCHPJ),
     }
 
     impl ::protobuf::Oneof for BNJPPHJNKHF {
@@ -279,9 +279,9 @@ pub mod iggfcpndmpn {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11IGGFCPNDMPN.proto\x1a\x11LJGKDEKCHPJ.proto\"r\n\x0bIGGFCPNDMPN\x12\
-    0\n\x0bAONEJBHFKMO\x18\x03\x20\x01(\x0b2\x0c.LJGKDEKCHPJH\0R\x0bAONEJBHF\
-    KMO\x12\"\n\x0bBKJFBHANFLC\x18\t\x20\x01(\rH\0R\x0bBKJFBHANFLCB\r\n\x0bB\
-    NJPPHJNKHFb\x06proto3\
+    \"\n\x0bBKJFBHANFLC\x18\x0e\x20\x01(\rH\0R\x0bBKJFBHANFLC\x120\n\x0bAONE\
+    JBHFKMO\x18\x0f\x20\x01(\x0b2\x0c.LJGKDEKCHPJH\0R\x0bAONEJBHFKMOB\r\n\
+    \x0bBNJPPHJNKHFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

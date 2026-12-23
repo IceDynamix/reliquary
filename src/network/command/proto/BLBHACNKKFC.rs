@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BLBHACNKKFC {
     // message fields
-    // @@protoc_insertion_point(field:BLBHACNKKFC.JJMAINNIJKO)
-    pub JJMAINNIJKO: bool,
+    // @@protoc_insertion_point(field:BLBHACNKKFC.is_friend)
+    pub is_friend: bool,
+    // @@protoc_insertion_point(field:BLBHACNKKFC.EECIJBLGLNG)
+    pub EECIJBLGLNG: u32,
     // @@protoc_insertion_point(field:BLBHACNKKFC.LEHIGGFKPMN)
     pub LEHIGGFKPMN: u32,
     // @@protoc_insertion_point(field:BLBHACNKKFC.GALOHJONKCG)
     pub GALOHJONKCG: i32,
-    // @@protoc_insertion_point(field:BLBHACNKKFC.EECIJBLGLNG)
-    pub EECIJBLGLNG: u32,
     // @@protoc_insertion_point(field:BLBHACNKKFC.is_win)
     pub is_win: bool,
     // special fields
@@ -58,9 +58,14 @@ impl BLBHACNKKFC {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JJMAINNIJKO",
-            |m: &BLBHACNKKFC| { &m.JJMAINNIJKO },
-            |m: &mut BLBHACNKKFC| { &mut m.JJMAINNIJKO },
+            "is_friend",
+            |m: &BLBHACNKKFC| { &m.is_friend },
+            |m: &mut BLBHACNKKFC| { &mut m.is_friend },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EECIJBLGLNG",
+            |m: &BLBHACNKKFC| { &m.EECIJBLGLNG },
+            |m: &mut BLBHACNKKFC| { &mut m.EECIJBLGLNG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LEHIGGFKPMN",
@@ -71,11 +76,6 @@ impl BLBHACNKKFC {
             "GALOHJONKCG",
             |m: &BLBHACNKKFC| { &m.GALOHJONKCG },
             |m: &mut BLBHACNKKFC| { &mut m.GALOHJONKCG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EECIJBLGLNG",
-            |m: &BLBHACNKKFC| { &m.EECIJBLGLNG },
-            |m: &mut BLBHACNKKFC| { &mut m.EECIJBLGLNG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "is_win",
@@ -100,19 +100,19 @@ impl ::protobuf::Message for BLBHACNKKFC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.JJMAINNIJKO = is.read_bool()?;
+                8 => {
+                    self.is_friend = is.read_bool()?;
                 },
-                40 => {
-                    self.LEHIGGFKPMN = is.read_uint32()?;
-                },
-                48 => {
-                    self.GALOHJONKCG = is.read_int32()?;
-                },
-                96 => {
+                24 => {
                     self.EECIJBLGLNG = is.read_uint32()?;
                 },
+                72 => {
+                    self.LEHIGGFKPMN = is.read_uint32()?;
+                },
                 104 => {
+                    self.GALOHJONKCG = is.read_int32()?;
+                },
+                120 => {
                     self.is_win = is.read_bool()?;
                 },
                 tag => {
@@ -127,17 +127,17 @@ impl ::protobuf::Message for BLBHACNKKFC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.JJMAINNIJKO != false {
+        if self.is_friend != false {
             my_size += 1 + 1;
         }
+        if self.EECIJBLGLNG != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.EECIJBLGLNG);
+        }
         if self.LEHIGGFKPMN != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.LEHIGGFKPMN);
+            my_size += ::protobuf::rt::uint32_size(9, self.LEHIGGFKPMN);
         }
         if self.GALOHJONKCG != 0 {
-            my_size += ::protobuf::rt::int32_size(6, self.GALOHJONKCG);
-        }
-        if self.EECIJBLGLNG != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.EECIJBLGLNG);
+            my_size += ::protobuf::rt::int32_size(13, self.GALOHJONKCG);
         }
         if self.is_win != false {
             my_size += 1 + 1;
@@ -148,20 +148,20 @@ impl ::protobuf::Message for BLBHACNKKFC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.JJMAINNIJKO != false {
-            os.write_bool(4, self.JJMAINNIJKO)?;
-        }
-        if self.LEHIGGFKPMN != 0 {
-            os.write_uint32(5, self.LEHIGGFKPMN)?;
-        }
-        if self.GALOHJONKCG != 0 {
-            os.write_int32(6, self.GALOHJONKCG)?;
+        if self.is_friend != false {
+            os.write_bool(1, self.is_friend)?;
         }
         if self.EECIJBLGLNG != 0 {
-            os.write_uint32(12, self.EECIJBLGLNG)?;
+            os.write_uint32(3, self.EECIJBLGLNG)?;
+        }
+        if self.LEHIGGFKPMN != 0 {
+            os.write_uint32(9, self.LEHIGGFKPMN)?;
+        }
+        if self.GALOHJONKCG != 0 {
+            os.write_int32(13, self.GALOHJONKCG)?;
         }
         if self.is_win != false {
-            os.write_bool(13, self.is_win)?;
+            os.write_bool(15, self.is_win)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -180,20 +180,20 @@ impl ::protobuf::Message for BLBHACNKKFC {
     }
 
     fn clear(&mut self) {
-        self.JJMAINNIJKO = false;
+        self.is_friend = false;
+        self.EECIJBLGLNG = 0;
         self.LEHIGGFKPMN = 0;
         self.GALOHJONKCG = 0;
-        self.EECIJBLGLNG = 0;
         self.is_win = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BLBHACNKKFC {
         static instance: BLBHACNKKFC = BLBHACNKKFC {
-            JJMAINNIJKO: false,
+            is_friend: false,
+            EECIJBLGLNG: 0,
             LEHIGGFKPMN: 0,
             GALOHJONKCG: 0,
-            EECIJBLGLNG: 0,
             is_win: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -219,11 +219,11 @@ impl ::protobuf::reflect::ProtobufValue for BLBHACNKKFC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BLBHACNKKFC.proto\"\xac\x01\n\x0bBLBHACNKKFC\x12\x20\n\x0bJJMAINNI\
-    JKO\x18\x04\x20\x01(\x08R\x0bJJMAINNIJKO\x12\x20\n\x0bLEHIGGFKPMN\x18\
-    \x05\x20\x01(\rR\x0bLEHIGGFKPMN\x12\x20\n\x0bGALOHJONKCG\x18\x06\x20\x01\
-    (\x05R\x0bGALOHJONKCG\x12\x20\n\x0bEECIJBLGLNG\x18\x0c\x20\x01(\rR\x0bEE\
-    CIJBLGLNG\x12\x15\n\x06is_win\x18\r\x20\x01(\x08R\x05isWinb\x06proto3\
+    \n\x11BLBHACNKKFC.proto\"\xa7\x01\n\x0bBLBHACNKKFC\x12\x1b\n\tis_friend\
+    \x18\x01\x20\x01(\x08R\x08isFriend\x12\x20\n\x0bEECIJBLGLNG\x18\x03\x20\
+    \x01(\rR\x0bEECIJBLGLNG\x12\x20\n\x0bLEHIGGFKPMN\x18\t\x20\x01(\rR\x0bLE\
+    HIGGFKPMN\x12\x20\n\x0bGALOHJONKCG\x18\r\x20\x01(\x05R\x0bGALOHJONKCG\
+    \x12\x15\n\x06is_win\x18\x0f\x20\x01(\x08R\x05isWinb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

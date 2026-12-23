@@ -86,13 +86,13 @@ impl ::protobuf::Message for OMJGKNJKHCH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
                     self.JOCCAPDMHGB = is.read_int32()?;
                 },
-                24 => {
+                96 => {
                     self.IGNACLJKFGO = is.read_uint32()?;
                 },
-                96 => {
+                112 => {
                     self.NGIBKCODMAL = is.read_int32()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for OMJGKNJKHCH {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.JOCCAPDMHGB != 0 {
-            my_size += ::protobuf::rt::int32_size(1, self.JOCCAPDMHGB);
+            my_size += ::protobuf::rt::int32_size(2, self.JOCCAPDMHGB);
         }
         if self.IGNACLJKFGO != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.IGNACLJKFGO);
+            my_size += ::protobuf::rt::uint32_size(12, self.IGNACLJKFGO);
         }
         if self.NGIBKCODMAL != 0 {
-            my_size += ::protobuf::rt::int32_size(12, self.NGIBKCODMAL);
+            my_size += ::protobuf::rt::int32_size(14, self.NGIBKCODMAL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for OMJGKNJKHCH {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.JOCCAPDMHGB != 0 {
-            os.write_int32(1, self.JOCCAPDMHGB)?;
+            os.write_int32(2, self.JOCCAPDMHGB)?;
         }
         if self.IGNACLJKFGO != 0 {
-            os.write_uint32(3, self.IGNACLJKFGO)?;
+            os.write_uint32(12, self.IGNACLJKFGO)?;
         }
         if self.NGIBKCODMAL != 0 {
-            os.write_int32(12, self.NGIBKCODMAL)?;
+            os.write_int32(14, self.NGIBKCODMAL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,8 +184,8 @@ impl ::protobuf::reflect::ProtobufValue for OMJGKNJKHCH {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OMJGKNJKHCH.proto\"s\n\x0bOMJGKNJKHCH\x12\x20\n\x0bJOCCAPDMHGB\x18\
-    \x01\x20\x01(\x05R\x0bJOCCAPDMHGB\x12\x20\n\x0bIGNACLJKFGO\x18\x03\x20\
-    \x01(\rR\x0bIGNACLJKFGO\x12\x20\n\x0bNGIBKCODMAL\x18\x0c\x20\x01(\x05R\
+    \x02\x20\x01(\x05R\x0bJOCCAPDMHGB\x12\x20\n\x0bIGNACLJKFGO\x18\x0c\x20\
+    \x01(\rR\x0bIGNACLJKFGO\x12\x20\n\x0bNGIBKCODMAL\x18\x0e\x20\x01(\x05R\
     \x0bNGIBKCODMALb\x06proto3\
 ";
 

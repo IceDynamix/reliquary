@@ -79,10 +79,10 @@ impl ::protobuf::Message for PICDJHEPJLC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                64 => {
                     self.LEGCBILEEHK = is.read_uint32()?;
                 },
-                106 => {
+                82 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -110,7 +110,7 @@ impl ::protobuf::Message for PICDJHEPJLC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LEGCBILEEHK != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.LEGCBILEEHK);
+            my_size += ::protobuf::rt::uint32_size(8, self.LEGCBILEEHK);
         }
         for (k, v) in &self.PCDFIOCMJFE {
             let mut entry_size = 0;
@@ -125,13 +125,13 @@ impl ::protobuf::Message for PICDJHEPJLC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LEGCBILEEHK != 0 {
-            os.write_uint32(5, self.LEGCBILEEHK)?;
+            os.write_uint32(8, self.LEGCBILEEHK)?;
         }
         for (k, v) in &self.PCDFIOCMJFE {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
-            os.write_raw_varint32(106)?; // Tag.
+            os.write_raw_varint32(82)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_uint32(1, *k)?;
             os.write_uint32(2, *v)?;
@@ -183,7 +183,7 @@ impl ::protobuf::reflect::ProtobufValue for PICDJHEPJLC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PICDJHEPJLC.proto\"\xb0\x01\n\x0bPICDJHEPJLC\x12\x20\n\x0bLEGCBILE\
-    EHK\x18\x05\x20\x01(\rR\x0bLEGCBILEEHK\x12?\n\x0bPCDFIOCMJFE\x18\r\x20\
+    EHK\x18\x08\x20\x01(\rR\x0bLEGCBILEEHK\x12?\n\x0bPCDFIOCMJFE\x18\n\x20\
     \x03(\x0b2\x1d.PICDJHEPJLC.PCDFIOCMJFEEntryR\x0bPCDFIOCMJFE\x1a>\n\x10PC\
     DFIOCMJFEEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12\x14\n\x05\
     value\x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06proto3\

@@ -79,16 +79,16 @@ impl ::protobuf::Message for FJJHCDGNDPD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                58 => {
                     is.read_repeated_packed_uint32_into(&mut self.JJOJFFAOEDI)?;
                 },
-                24 => {
+                56 => {
                     self.JJOJFFAOEDI.push(is.read_uint32()?);
                 },
-                90 => {
+                106 => {
                     is.read_repeated_packed_uint32_into(&mut self.ACCKECIHCGJ)?;
                 },
-                88 => {
+                104 => {
                     self.ACCKECIHCGJ.push(is.read_uint32()?);
                 },
                 tag => {
@@ -103,16 +103,16 @@ impl ::protobuf::Message for FJJHCDGNDPD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.JJOJFFAOEDI);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.ACCKECIHCGJ);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.JJOJFFAOEDI);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.ACCKECIHCGJ);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(3, &self.JJOJFFAOEDI)?;
-        os.write_repeated_packed_uint32(11, &self.ACCKECIHCGJ)?;
+        os.write_repeated_packed_uint32(7, &self.JJOJFFAOEDI)?;
+        os.write_repeated_packed_uint32(13, &self.ACCKECIHCGJ)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -164,8 +164,8 @@ impl ::protobuf::reflect::ProtobufValue for FJJHCDGNDPD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FJJHCDGNDPD.proto\"Q\n\x0bFJJHCDGNDPD\x12\x20\n\x0bJJOJFFAOEDI\x18\
-    \x03\x20\x03(\rR\x0bJJOJFFAOEDI\x12\x20\n\x0bACCKECIHCGJ\x18\x0b\x20\x03\
-    (\rR\x0bACCKECIHCGJb\x06proto3\
+    \x07\x20\x03(\rR\x0bJJOJFFAOEDI\x12\x20\n\x0bACCKECIHCGJ\x18\r\x20\x03(\
+    \rR\x0bACCKECIHCGJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

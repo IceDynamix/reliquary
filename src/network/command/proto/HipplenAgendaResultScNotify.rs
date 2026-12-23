@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HipplenAgendaResultScNotify {
     // message fields
-    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.NEMFNENACNB)
-    pub NEMFNENACNB: ::std::vec::Vec<super::AFEDHCKDDFA::AFEDHCKDDFA>,
-    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.JMKHOIMEFFM)
-    pub JMKHOIMEFFM: ::protobuf::MessageField<super::GEFEDOAOKNO::GEFEDOAOKNO>,
-    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.HIGHKDBJNIM)
-    pub HIGHKDBJNIM: ::protobuf::MessageField<super::BNJAIHINJIK::BNJAIHINJIK>,
-    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.GPDEDJIHMGB)
-    pub GPDEDJIHMGB: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.CPFFAGAHJMH)
-    pub CPFFAGAHJMH: bool,
     // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.FEJPEALIKHE)
     pub FEJPEALIKHE: ::protobuf::MessageField<super::LKFFMLJMGOB::LKFFMLJMGOB>,
-    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.H_0b0e9102)
-    pub H_0b0e9102: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.HIGHKDBJNIM)
+    pub HIGHKDBJNIM: ::protobuf::MessageField<super::BNJAIHINJIK::BNJAIHINJIK>,
+    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.grid_fight_trait_info)
+    pub grid_fight_trait_info: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.NEMFNENACNB)
+    pub NEMFNENACNB: ::std::vec::Vec<super::AFEDHCKDDFA::AFEDHCKDDFA>,
+    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.CPFFAGAHJMH)
+    pub CPFFAGAHJMH: bool,
+    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.JMKHOIMEFFM)
+    pub JMKHOIMEFFM: ::protobuf::MessageField<super::GEFEDOAOKNO::GEFEDOAOKNO>,
+    // @@protoc_insertion_point(field:HipplenAgendaResultScNotify.GPDEDJIHMGB)
+    pub GPDEDJIHMGB: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:HipplenAgendaResultScNotify.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,15 +61,10 @@ impl HipplenAgendaResultScNotify {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "NEMFNENACNB",
-            |m: &HipplenAgendaResultScNotify| { &m.NEMFNENACNB },
-            |m: &mut HipplenAgendaResultScNotify| { &mut m.NEMFNENACNB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GEFEDOAOKNO::GEFEDOAOKNO>(
-            "JMKHOIMEFFM",
-            |m: &HipplenAgendaResultScNotify| { &m.JMKHOIMEFFM },
-            |m: &mut HipplenAgendaResultScNotify| { &mut m.JMKHOIMEFFM },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LKFFMLJMGOB::LKFFMLJMGOB>(
+            "FEJPEALIKHE",
+            |m: &HipplenAgendaResultScNotify| { &m.FEJPEALIKHE },
+            |m: &mut HipplenAgendaResultScNotify| { &mut m.FEJPEALIKHE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BNJAIHINJIK::BNJAIHINJIK>(
             "HIGHKDBJNIM",
@@ -77,24 +72,29 @@ impl HipplenAgendaResultScNotify {
             |m: &mut HipplenAgendaResultScNotify| { &mut m.HIGHKDBJNIM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "GPDEDJIHMGB",
-            |m: &HipplenAgendaResultScNotify| { &m.GPDEDJIHMGB },
-            |m: &mut HipplenAgendaResultScNotify| { &mut m.GPDEDJIHMGB },
+            "grid_fight_trait_info",
+            |m: &HipplenAgendaResultScNotify| { &m.grid_fight_trait_info },
+            |m: &mut HipplenAgendaResultScNotify| { &mut m.grid_fight_trait_info },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "NEMFNENACNB",
+            |m: &HipplenAgendaResultScNotify| { &m.NEMFNENACNB },
+            |m: &mut HipplenAgendaResultScNotify| { &mut m.NEMFNENACNB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CPFFAGAHJMH",
             |m: &HipplenAgendaResultScNotify| { &m.CPFFAGAHJMH },
             |m: &mut HipplenAgendaResultScNotify| { &mut m.CPFFAGAHJMH },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LKFFMLJMGOB::LKFFMLJMGOB>(
-            "FEJPEALIKHE",
-            |m: &HipplenAgendaResultScNotify| { &m.FEJPEALIKHE },
-            |m: &mut HipplenAgendaResultScNotify| { &mut m.FEJPEALIKHE },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GEFEDOAOKNO::GEFEDOAOKNO>(
+            "JMKHOIMEFFM",
+            |m: &HipplenAgendaResultScNotify| { &m.JMKHOIMEFFM },
+            |m: &mut HipplenAgendaResultScNotify| { &mut m.JMKHOIMEFFM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "H_0b0e9102",
-            |m: &HipplenAgendaResultScNotify| { &m.H_0b0e9102 },
-            |m: &mut HipplenAgendaResultScNotify| { &mut m.H_0b0e9102 },
+            "GPDEDJIHMGB",
+            |m: &HipplenAgendaResultScNotify| { &m.GPDEDJIHMGB },
+            |m: &mut HipplenAgendaResultScNotify| { &mut m.GPDEDJIHMGB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HipplenAgendaResultScNotify>(
             "HipplenAgendaResultScNotify",
@@ -114,32 +114,32 @@ impl ::protobuf::Message for HipplenAgendaResultScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    self.NEMFNENACNB.push(is.read_message()?);
-                },
                 26 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JMKHOIMEFFM)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.FEJPEALIKHE)?;
                 },
                 34 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.HIGHKDBJNIM)?;
                 },
-                42 => {
-                    is.read_repeated_packed_uint32_into(&mut self.GPDEDJIHMGB)?;
-                },
-                40 => {
-                    self.GPDEDJIHMGB.push(is.read_uint32()?);
+                50 => {
+                    is.read_repeated_packed_uint32_into(&mut self.grid_fight_trait_info)?;
                 },
                 48 => {
+                    self.grid_fight_trait_info.push(is.read_uint32()?);
+                },
+                58 => {
+                    self.NEMFNENACNB.push(is.read_message()?);
+                },
+                72 => {
                     self.CPFFAGAHJMH = is.read_bool()?;
                 },
-                82 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.FEJPEALIKHE)?;
+                114 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JMKHOIMEFFM)?;
                 },
-                90 => {
-                    is.read_repeated_packed_uint32_into(&mut self.H_0b0e9102)?;
+                122 => {
+                    is.read_repeated_packed_uint32_into(&mut self.GPDEDJIHMGB)?;
                 },
-                88 => {
-                    self.H_0b0e9102.push(is.read_uint32()?);
+                120 => {
+                    self.GPDEDJIHMGB.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -153,11 +153,7 @@ impl ::protobuf::Message for HipplenAgendaResultScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.NEMFNENACNB {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        if let Some(v) = self.JMKHOIMEFFM.as_ref() {
+        if let Some(v) = self.FEJPEALIKHE.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -165,38 +161,42 @@ impl ::protobuf::Message for HipplenAgendaResultScNotify {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.GPDEDJIHMGB);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.grid_fight_trait_info);
+        for value in &self.NEMFNENACNB {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         if self.CPFFAGAHJMH != false {
             my_size += 1 + 1;
         }
-        if let Some(v) = self.FEJPEALIKHE.as_ref() {
+        if let Some(v) = self.JMKHOIMEFFM.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.H_0b0e9102);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.GPDEDJIHMGB);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.NEMFNENACNB {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-        };
-        if let Some(v) = self.JMKHOIMEFFM.as_ref() {
+        if let Some(v) = self.FEJPEALIKHE.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
         if let Some(v) = self.HIGHKDBJNIM.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
-        os.write_repeated_packed_uint32(5, &self.GPDEDJIHMGB)?;
+        os.write_repeated_packed_uint32(6, &self.grid_fight_trait_info)?;
+        for v in &self.NEMFNENACNB {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        };
         if self.CPFFAGAHJMH != false {
-            os.write_bool(6, self.CPFFAGAHJMH)?;
+            os.write_bool(9, self.CPFFAGAHJMH)?;
         }
-        if let Some(v) = self.FEJPEALIKHE.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        if let Some(v) = self.JMKHOIMEFFM.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
-        os.write_repeated_packed_uint32(11, &self.H_0b0e9102)?;
+        os.write_repeated_packed_uint32(15, &self.GPDEDJIHMGB)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -214,25 +214,25 @@ impl ::protobuf::Message for HipplenAgendaResultScNotify {
     }
 
     fn clear(&mut self) {
-        self.NEMFNENACNB.clear();
-        self.JMKHOIMEFFM.clear();
-        self.HIGHKDBJNIM.clear();
-        self.GPDEDJIHMGB.clear();
-        self.CPFFAGAHJMH = false;
         self.FEJPEALIKHE.clear();
-        self.H_0b0e9102.clear();
+        self.HIGHKDBJNIM.clear();
+        self.grid_fight_trait_info.clear();
+        self.NEMFNENACNB.clear();
+        self.CPFFAGAHJMH = false;
+        self.JMKHOIMEFFM.clear();
+        self.GPDEDJIHMGB.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HipplenAgendaResultScNotify {
         static instance: HipplenAgendaResultScNotify = HipplenAgendaResultScNotify {
-            NEMFNENACNB: ::std::vec::Vec::new(),
-            JMKHOIMEFFM: ::protobuf::MessageField::none(),
-            HIGHKDBJNIM: ::protobuf::MessageField::none(),
-            GPDEDJIHMGB: ::std::vec::Vec::new(),
-            CPFFAGAHJMH: false,
             FEJPEALIKHE: ::protobuf::MessageField::none(),
-            H_0b0e9102: ::std::vec::Vec::new(),
+            HIGHKDBJNIM: ::protobuf::MessageField::none(),
+            grid_fight_trait_info: ::std::vec::Vec::new(),
+            NEMFNENACNB: ::std::vec::Vec::new(),
+            CPFFAGAHJMH: false,
+            JMKHOIMEFFM: ::protobuf::MessageField::none(),
+            GPDEDJIHMGB: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -258,15 +258,15 @@ impl ::protobuf::reflect::ProtobufValue for HipplenAgendaResultScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!HipplenAgendaResultScNotify.proto\x1a\x11AFEDHCKDDFA.proto\x1a\x11BNJ\
-    AIHINJIK.proto\x1a\x11GEFEDOAOKNO.proto\x1a\x11LKFFMLJMGOB.proto\"\xc0\
-    \x02\n\x1bHipplenAgendaResultScNotify\x12.\n\x0bNEMFNENACNB\x18\x01\x20\
-    \x03(\x0b2\x0c.AFEDHCKDDFAR\x0bNEMFNENACNB\x12.\n\x0bJMKHOIMEFFM\x18\x03\
-    \x20\x01(\x0b2\x0c.GEFEDOAOKNOR\x0bJMKHOIMEFFM\x12.\n\x0bHIGHKDBJNIM\x18\
-    \x04\x20\x01(\x0b2\x0c.BNJAIHINJIKR\x0bHIGHKDBJNIM\x12\x20\n\x0bGPDEDJIH\
-    MGB\x18\x05\x20\x03(\rR\x0bGPDEDJIHMGB\x12\x20\n\x0bCPFFAGAHJMH\x18\x06\
-    \x20\x01(\x08R\x0bCPFFAGAHJMH\x12.\n\x0bFEJPEALIKHE\x18\n\x20\x01(\x0b2\
-    \x0c.LKFFMLJMGOBR\x0bFEJPEALIKHE\x12\x1d\n\nH_0b0e9102\x18\x0b\x20\x03(\
-    \rR\tH0b0e9102b\x06proto3\
+    AIHINJIK.proto\x1a\x11GEFEDOAOKNO.proto\x1a\x11LKFFMLJMGOB.proto\"\xd4\
+    \x02\n\x1bHipplenAgendaResultScNotify\x12.\n\x0bFEJPEALIKHE\x18\x03\x20\
+    \x01(\x0b2\x0c.LKFFMLJMGOBR\x0bFEJPEALIKHE\x12.\n\x0bHIGHKDBJNIM\x18\x04\
+    \x20\x01(\x0b2\x0c.BNJAIHINJIKR\x0bHIGHKDBJNIM\x121\n\x15grid_fight_trai\
+    t_info\x18\x06\x20\x03(\rR\x12gridFightTraitInfo\x12.\n\x0bNEMFNENACNB\
+    \x18\x07\x20\x03(\x0b2\x0c.AFEDHCKDDFAR\x0bNEMFNENACNB\x12\x20\n\x0bCPFF\
+    AGAHJMH\x18\t\x20\x01(\x08R\x0bCPFFAGAHJMH\x12.\n\x0bJMKHOIMEFFM\x18\x0e\
+    \x20\x01(\x0b2\x0c.GEFEDOAOKNOR\x0bJMKHOIMEFFM\x12\x20\n\x0bGPDEDJIHMGB\
+    \x18\x0f\x20\x03(\rR\x0bGPDEDJIHMGBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -79,10 +79,10 @@ impl ::protobuf::Message for BKAHEDAHNHL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                32 => {
                     self.gold = is.read_uint32()?;
                 },
-                96 => {
+                112 => {
                     self.NBFJHDJBLCF = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for BKAHEDAHNHL {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.gold != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.gold);
+            my_size += ::protobuf::rt::uint32_size(4, self.gold);
         }
         if self.NBFJHDJBLCF != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.NBFJHDJBLCF);
+            my_size += ::protobuf::rt::uint32_size(14, self.NBFJHDJBLCF);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for BKAHEDAHNHL {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.gold != 0 {
-            os.write_uint32(9, self.gold)?;
+            os.write_uint32(4, self.gold)?;
         }
         if self.NBFJHDJBLCF != 0 {
-            os.write_uint32(12, self.NBFJHDJBLCF)?;
+            os.write_uint32(14, self.NBFJHDJBLCF)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for BKAHEDAHNHL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BKAHEDAHNHL.proto\"C\n\x0bBKAHEDAHNHL\x12\x12\n\x04gold\x18\t\x20\
-    \x01(\rR\x04gold\x12\x20\n\x0bNBFJHDJBLCF\x18\x0c\x20\x01(\rR\x0bNBFJHDJ\
-    BLCFb\x06proto3\
+    \n\x11BKAHEDAHNHL.proto\"C\n\x0bBKAHEDAHNHL\x12\x12\n\x04gold\x18\x04\
+    \x20\x01(\rR\x04gold\x12\x20\n\x0bNBFJHDJBLCF\x18\x0e\x20\x01(\rR\x0bNBF\
+    JHDJBLCFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

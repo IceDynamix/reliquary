@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FateShopRefreshGoodsScRsp {
     // message fields
-    // @@protoc_insertion_point(field:FateShopRefreshGoodsScRsp.PNMNPFGCFBJ)
-    pub PNMNPFGCFBJ: bool,
     // @@protoc_insertion_point(field:FateShopRefreshGoodsScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:FateShopRefreshGoodsScRsp.PNMNPFGCFBJ)
+    pub PNMNPFGCFBJ: bool,
     // @@protoc_insertion_point(field:FateShopRefreshGoodsScRsp.OGDKJPDFFAI)
     pub OGDKJPDFFAI: ::std::vec::Vec<super::JDAIOFEPGCC::JDAIOFEPGCC>,
     // special fields
@@ -54,14 +54,14 @@ impl FateShopRefreshGoodsScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PNMNPFGCFBJ",
-            |m: &FateShopRefreshGoodsScRsp| { &m.PNMNPFGCFBJ },
-            |m: &mut FateShopRefreshGoodsScRsp| { &mut m.PNMNPFGCFBJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &FateShopRefreshGoodsScRsp| { &m.retcode },
             |m: &mut FateShopRefreshGoodsScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "PNMNPFGCFBJ",
+            |m: &FateShopRefreshGoodsScRsp| { &m.PNMNPFGCFBJ },
+            |m: &mut FateShopRefreshGoodsScRsp| { &mut m.PNMNPFGCFBJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "OGDKJPDFFAI",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for FateShopRefreshGoodsScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.PNMNPFGCFBJ = is.read_bool()?;
-                },
-                80 => {
+                24 => {
                     self.retcode = is.read_uint32()?;
                 },
-                90 => {
+                32 => {
+                    self.PNMNPFGCFBJ = is.read_bool()?;
+                },
+                82 => {
                     self.OGDKJPDFFAI.push(is.read_message()?);
                 },
                 tag => {
@@ -107,11 +107,11 @@ impl ::protobuf::Message for FateShopRefreshGoodsScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+        }
         if self.PNMNPFGCFBJ != false {
             my_size += 1 + 1;
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
         }
         for value in &self.OGDKJPDFFAI {
             let len = value.compute_size();
@@ -123,14 +123,14 @@ impl ::protobuf::Message for FateShopRefreshGoodsScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.PNMNPFGCFBJ != false {
-            os.write_bool(5, self.PNMNPFGCFBJ)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(3, self.retcode)?;
+        }
+        if self.PNMNPFGCFBJ != false {
+            os.write_bool(4, self.PNMNPFGCFBJ)?;
         }
         for v in &self.OGDKJPDFFAI {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for FateShopRefreshGoodsScRsp {
     }
 
     fn clear(&mut self) {
-        self.PNMNPFGCFBJ = false;
         self.retcode = 0;
+        self.PNMNPFGCFBJ = false;
         self.OGDKJPDFFAI.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FateShopRefreshGoodsScRsp {
         static instance: FateShopRefreshGoodsScRsp = FateShopRefreshGoodsScRsp {
-            PNMNPFGCFBJ: false,
             retcode: 0,
+            PNMNPFGCFBJ: false,
             OGDKJPDFFAI: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -185,10 +185,10 @@ impl ::protobuf::reflect::ProtobufValue for FateShopRefreshGoodsScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1fFateShopRefreshGoodsScRsp.proto\x1a\x11JDAIOFEPGCC.proto\"\x87\x01\
-    \n\x19FateShopRefreshGoodsScRsp\x12\x20\n\x0bPNMNPFGCFBJ\x18\x05\x20\x01\
-    (\x08R\x0bPNMNPFGCFBJ\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\
-    \x12.\n\x0bOGDKJPDFFAI\x18\x0b\x20\x03(\x0b2\x0c.JDAIOFEPGCCR\x0bOGDKJPD\
-    FFAIb\x06proto3\
+    \n\x19FateShopRefreshGoodsScRsp\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\
+    \x07retcode\x12\x20\n\x0bPNMNPFGCFBJ\x18\x04\x20\x01(\x08R\x0bPNMNPFGCFB\
+    J\x12.\n\x0bOGDKJPDFFAI\x18\n\x20\x03(\x0b2\x0c.JDAIOFEPGCCR\x0bOGDKJPDF\
+    FAIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DOCMDCPJIEH {
     // message fields
+    // @@protoc_insertion_point(field:DOCMDCPJIEH.star_num)
+    pub star_num: u32,
     // @@protoc_insertion_point(field:DOCMDCPJIEH.BHEJCEJHLIB)
     pub BHEJCEJHLIB: u32,
-    // @@protoc_insertion_point(field:DOCMDCPJIEH.MHIJJHMGHFN)
-    pub MHIJJHMGHFN: u32,
     // special fields
     // @@protoc_insertion_point(special_field:DOCMDCPJIEH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl DOCMDCPJIEH {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "star_num",
+            |m: &DOCMDCPJIEH| { &m.star_num },
+            |m: &mut DOCMDCPJIEH| { &mut m.star_num },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BHEJCEJHLIB",
             |m: &DOCMDCPJIEH| { &m.BHEJCEJHLIB },
             |m: &mut DOCMDCPJIEH| { &mut m.BHEJCEJHLIB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MHIJJHMGHFN",
-            |m: &DOCMDCPJIEH| { &m.MHIJJHMGHFN },
-            |m: &mut DOCMDCPJIEH| { &mut m.MHIJJHMGHFN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DOCMDCPJIEH>(
             "DOCMDCPJIEH",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for DOCMDCPJIEH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.BHEJCEJHLIB = is.read_uint32()?;
+                40 => {
+                    self.star_num = is.read_uint32()?;
                 },
-                112 => {
-                    self.MHIJJHMGHFN = is.read_uint32()?;
+                56 => {
+                    self.BHEJCEJHLIB = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for DOCMDCPJIEH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BHEJCEJHLIB != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.BHEJCEJHLIB);
+        if self.star_num != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.star_num);
         }
-        if self.MHIJJHMGHFN != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.MHIJJHMGHFN);
+        if self.BHEJCEJHLIB != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.BHEJCEJHLIB);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for DOCMDCPJIEH {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BHEJCEJHLIB != 0 {
-            os.write_uint32(6, self.BHEJCEJHLIB)?;
+        if self.star_num != 0 {
+            os.write_uint32(5, self.star_num)?;
         }
-        if self.MHIJJHMGHFN != 0 {
-            os.write_uint32(14, self.MHIJJHMGHFN)?;
+        if self.BHEJCEJHLIB != 0 {
+            os.write_uint32(7, self.BHEJCEJHLIB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for DOCMDCPJIEH {
     }
 
     fn clear(&mut self) {
+        self.star_num = 0;
         self.BHEJCEJHLIB = 0;
-        self.MHIJJHMGHFN = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DOCMDCPJIEH {
         static instance: DOCMDCPJIEH = DOCMDCPJIEH {
+            star_num: 0,
             BHEJCEJHLIB: 0,
-            MHIJJHMGHFN: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for DOCMDCPJIEH {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DOCMDCPJIEH.proto\"Q\n\x0bDOCMDCPJIEH\x12\x20\n\x0bBHEJCEJHLIB\x18\
-    \x06\x20\x01(\rR\x0bBHEJCEJHLIB\x12\x20\n\x0bMHIJJHMGHFN\x18\x0e\x20\x01\
-    (\rR\x0bMHIJJHMGHFNb\x06proto3\
+    \n\x11DOCMDCPJIEH.proto\"J\n\x0bDOCMDCPJIEH\x12\x19\n\x08star_num\x18\
+    \x05\x20\x01(\rR\x07starNum\x12\x20\n\x0bBHEJCEJHLIB\x18\x07\x20\x01(\rR\
+    \x0bBHEJCEJHLIBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

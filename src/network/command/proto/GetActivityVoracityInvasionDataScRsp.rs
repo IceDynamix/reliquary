@@ -30,14 +30,14 @@ pub struct GetActivityVoracityInvasionDataScRsp {
     // message fields
     // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.LOPGJCDNLJF)
     pub LOPGJCDNLJF: u64,
-    // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.logout_time)
-    pub logout_time: i64,
-    // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.JKFLIHPNDHE)
-    pub JKFLIHPNDHE: f64,
-    // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.score_id)
-    pub score_id: u32,
     // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.JKFLIHPNDHE)
+    pub JKFLIHPNDHE: f64,
+    // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.score)
+    pub score: u32,
+    // @@protoc_insertion_point(field:GetActivityVoracityInvasionDataScRsp.LBEGAHHDKBE)
+    pub LBEGAHHDKBE: i64,
     // special fields
     // @@protoc_insertion_point(special_field:GetActivityVoracityInvasionDataScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,9 +63,9 @@ impl GetActivityVoracityInvasionDataScRsp {
             |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.LOPGJCDNLJF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "logout_time",
-            |m: &GetActivityVoracityInvasionDataScRsp| { &m.logout_time },
-            |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.logout_time },
+            "retcode",
+            |m: &GetActivityVoracityInvasionDataScRsp| { &m.retcode },
+            |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JKFLIHPNDHE",
@@ -73,14 +73,14 @@ impl GetActivityVoracityInvasionDataScRsp {
             |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.JKFLIHPNDHE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "score_id",
-            |m: &GetActivityVoracityInvasionDataScRsp| { &m.score_id },
-            |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.score_id },
+            "score",
+            |m: &GetActivityVoracityInvasionDataScRsp| { &m.score },
+            |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.score },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetActivityVoracityInvasionDataScRsp| { &m.retcode },
-            |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.retcode },
+            "LBEGAHHDKBE",
+            |m: &GetActivityVoracityInvasionDataScRsp| { &m.LBEGAHHDKBE },
+            |m: &mut GetActivityVoracityInvasionDataScRsp| { &mut m.LBEGAHHDKBE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetActivityVoracityInvasionDataScRsp>(
             "GetActivityVoracityInvasionDataScRsp",
@@ -103,17 +103,17 @@ impl ::protobuf::Message for GetActivityVoracityInvasionDataScRsp {
                 24 => {
                     self.LOPGJCDNLJF = is.read_uint64()?;
                 },
-                64 => {
-                    self.logout_time = is.read_int64()?;
+                48 => {
+                    self.retcode = is.read_uint32()?;
                 },
-                97 => {
+                65 => {
                     self.JKFLIHPNDHE = is.read_double()?;
                 },
-                112 => {
-                    self.score_id = is.read_uint32()?;
+                80 => {
+                    self.score = is.read_uint32()?;
                 },
-                120 => {
-                    self.retcode = is.read_uint32()?;
+                88 => {
+                    self.LBEGAHHDKBE = is.read_int64()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -130,17 +130,17 @@ impl ::protobuf::Message for GetActivityVoracityInvasionDataScRsp {
         if self.LOPGJCDNLJF != 0 {
             my_size += ::protobuf::rt::uint64_size(3, self.LOPGJCDNLJF);
         }
-        if self.logout_time != 0 {
-            my_size += ::protobuf::rt::int64_size(8, self.logout_time);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
         if self.JKFLIHPNDHE != 0. {
             my_size += 1 + 8;
         }
-        if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.score_id);
+        if self.score != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.score);
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
+        if self.LBEGAHHDKBE != 0 {
+            my_size += ::protobuf::rt::int64_size(11, self.LBEGAHHDKBE);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -151,17 +151,17 @@ impl ::protobuf::Message for GetActivityVoracityInvasionDataScRsp {
         if self.LOPGJCDNLJF != 0 {
             os.write_uint64(3, self.LOPGJCDNLJF)?;
         }
-        if self.logout_time != 0 {
-            os.write_int64(8, self.logout_time)?;
+        if self.retcode != 0 {
+            os.write_uint32(6, self.retcode)?;
         }
         if self.JKFLIHPNDHE != 0. {
-            os.write_double(12, self.JKFLIHPNDHE)?;
+            os.write_double(8, self.JKFLIHPNDHE)?;
         }
-        if self.score_id != 0 {
-            os.write_uint32(14, self.score_id)?;
+        if self.score != 0 {
+            os.write_uint32(10, self.score)?;
         }
-        if self.retcode != 0 {
-            os.write_uint32(15, self.retcode)?;
+        if self.LBEGAHHDKBE != 0 {
+            os.write_int64(11, self.LBEGAHHDKBE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,20 +181,20 @@ impl ::protobuf::Message for GetActivityVoracityInvasionDataScRsp {
 
     fn clear(&mut self) {
         self.LOPGJCDNLJF = 0;
-        self.logout_time = 0;
-        self.JKFLIHPNDHE = 0.;
-        self.score_id = 0;
         self.retcode = 0;
+        self.JKFLIHPNDHE = 0.;
+        self.score = 0;
+        self.LBEGAHHDKBE = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetActivityVoracityInvasionDataScRsp {
         static instance: GetActivityVoracityInvasionDataScRsp = GetActivityVoracityInvasionDataScRsp {
             LOPGJCDNLJF: 0,
-            logout_time: 0,
-            JKFLIHPNDHE: 0.,
-            score_id: 0,
             retcode: 0,
+            JKFLIHPNDHE: 0.,
+            score: 0,
+            LBEGAHHDKBE: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -219,12 +219,12 @@ impl ::protobuf::reflect::ProtobufValue for GetActivityVoracityInvasionDataScRsp
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n*GetActivityVoracityInvasionDataScRsp.proto\"\xc0\x01\n$GetActivityVor\
+    \n*GetActivityVoracityInvasionDataScRsp.proto\"\xbc\x01\n$GetActivityVor\
     acityInvasionDataScRsp\x12\x20\n\x0bLOPGJCDNLJF\x18\x03\x20\x01(\x04R\
-    \x0bLOPGJCDNLJF\x12\x1f\n\x0blogout_time\x18\x08\x20\x01(\x03R\nlogoutTi\
-    me\x12\x20\n\x0bJKFLIHPNDHE\x18\x0c\x20\x01(\x01R\x0bJKFLIHPNDHE\x12\x19\
-    \n\x08score_id\x18\x0e\x20\x01(\rR\x07scoreId\x12\x18\n\x07retcode\x18\
-    \x0f\x20\x01(\rR\x07retcodeb\x06proto3\
+    \x0bLOPGJCDNLJF\x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12\
+    \x20\n\x0bJKFLIHPNDHE\x18\x08\x20\x01(\x01R\x0bJKFLIHPNDHE\x12\x14\n\x05\
+    score\x18\n\x20\x01(\rR\x05score\x12\x20\n\x0bLBEGAHHDKBE\x18\x0b\x20\
+    \x01(\x03R\x0bLBEGAHHDKBEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -32,10 +32,10 @@ pub struct GetSystemDataRsp {
     pub DGFNLDBFLAJ: ::protobuf::MessageField<super::PDEIEDGCOBA::PDEIEDGCOBA>,
     // @@protoc_insertion_point(field:GetSystemDataRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:GetSystemDataRsp.avatar_list)
-    pub avatar_list: ::std::vec::Vec<super::NPIJFFFFKBK::NPIJFFFFKBK>,
     // @@protoc_insertion_point(field:GetSystemDataRsp.KCNEKEGGAGG)
     pub KCNEKEGGAGG: ::std::vec::Vec<super::PKENAGKIECB::PKENAGKIECB>,
+    // @@protoc_insertion_point(field:GetSystemDataRsp.avatar_list)
+    pub avatar_list: ::std::vec::Vec<super::DiceCombatAvatar::DiceCombatAvatar>,
     // @@protoc_insertion_point(field:GetSystemDataRsp.OHFIIBEIPJE)
     pub OHFIIBEIPJE: ::std::vec::Vec<u32>,
     // special fields
@@ -68,14 +68,14 @@ impl GetSystemDataRsp {
             |m: &mut GetSystemDataRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "avatar_list",
-            |m: &GetSystemDataRsp| { &m.avatar_list },
-            |m: &mut GetSystemDataRsp| { &mut m.avatar_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "KCNEKEGGAGG",
             |m: &GetSystemDataRsp| { &m.KCNEKEGGAGG },
             |m: &mut GetSystemDataRsp| { &mut m.KCNEKEGGAGG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "avatar_list",
+            |m: &GetSystemDataRsp| { &m.avatar_list },
+            |m: &mut GetSystemDataRsp| { &mut m.avatar_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "OHFIIBEIPJE",
@@ -100,22 +100,22 @@ impl ::protobuf::Message for GetSystemDataRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                34 => {
+                26 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.DGFNLDBFLAJ)?;
                 },
-                56 => {
+                48 => {
                     self.retcode = is.read_uint32()?;
                 },
-                90 => {
-                    self.avatar_list.push(is.read_message()?);
-                },
-                114 => {
+                66 => {
                     self.KCNEKEGGAGG.push(is.read_message()?);
                 },
-                122 => {
+                74 => {
+                    self.avatar_list.push(is.read_message()?);
+                },
+                82 => {
                     is.read_repeated_packed_uint32_into(&mut self.OHFIIBEIPJE)?;
                 },
-                120 => {
+                80 => {
                     self.OHFIIBEIPJE.push(is.read_uint32()?);
                 },
                 tag => {
@@ -135,17 +135,17 @@ impl ::protobuf::Message for GetSystemDataRsp {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
-        for value in &self.avatar_list {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
         for value in &self.KCNEKEGGAGG {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.OHFIIBEIPJE);
+        for value in &self.avatar_list {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.OHFIIBEIPJE);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -153,18 +153,18 @@ impl ::protobuf::Message for GetSystemDataRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.DGFNLDBFLAJ.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(7, self.retcode)?;
+            os.write_uint32(6, self.retcode)?;
         }
-        for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
-        };
         for v in &self.KCNEKEGGAGG {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
-        os.write_repeated_packed_uint32(15, &self.OHFIIBEIPJE)?;
+        for v in &self.avatar_list {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+        };
+        os.write_repeated_packed_uint32(10, &self.OHFIIBEIPJE)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -184,8 +184,8 @@ impl ::protobuf::Message for GetSystemDataRsp {
     fn clear(&mut self) {
         self.DGFNLDBFLAJ.clear();
         self.retcode = 0;
-        self.avatar_list.clear();
         self.KCNEKEGGAGG.clear();
+        self.avatar_list.clear();
         self.OHFIIBEIPJE.clear();
         self.special_fields.clear();
     }
@@ -194,8 +194,8 @@ impl ::protobuf::Message for GetSystemDataRsp {
         static instance: GetSystemDataRsp = GetSystemDataRsp {
             DGFNLDBFLAJ: ::protobuf::MessageField::none(),
             retcode: 0,
-            avatar_list: ::std::vec::Vec::new(),
             KCNEKEGGAGG: ::std::vec::Vec::new(),
+            avatar_list: ::std::vec::Vec::new(),
             OHFIIBEIPJE: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -221,13 +221,13 @@ impl ::protobuf::reflect::ProtobufValue for GetSystemDataRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x16GetSystemDataRsp.proto\x1a\x11NPIJFFFFKBK.proto\x1a\x11PDEIEDGCOBA\
-    .proto\x1a\x11PKENAGKIECB.proto\"\xdd\x01\n\x10GetSystemDataRsp\x12.\n\
-    \x0bDGFNLDBFLAJ\x18\x04\x20\x01(\x0b2\x0c.PDEIEDGCOBAR\x0bDGFNLDBFLAJ\
-    \x12\x18\n\x07retcode\x18\x07\x20\x01(\rR\x07retcode\x12-\n\x0bavatar_li\
-    st\x18\x0b\x20\x03(\x0b2\x0c.NPIJFFFFKBKR\navatarList\x12.\n\x0bKCNEKEGG\
-    AGG\x18\x0e\x20\x03(\x0b2\x0c.PKENAGKIECBR\x0bKCNEKEGGAGG\x12\x20\n\x0bO\
-    HFIIBEIPJE\x18\x0f\x20\x03(\rR\x0bOHFIIBEIPJEb\x06proto3\
+    \n\x16GetSystemDataRsp.proto\x1a\x16DiceCombatAvatar.proto\x1a\x11PDEIED\
+    GCOBA.proto\x1a\x11PKENAGKIECB.proto\"\xe2\x01\n\x10GetSystemDataRsp\x12\
+    .\n\x0bDGFNLDBFLAJ\x18\x03\x20\x01(\x0b2\x0c.PDEIEDGCOBAR\x0bDGFNLDBFLAJ\
+    \x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12.\n\x0bKCNEKEGGA\
+    GG\x18\x08\x20\x03(\x0b2\x0c.PKENAGKIECBR\x0bKCNEKEGGAGG\x122\n\x0bavata\
+    r_list\x18\t\x20\x03(\x0b2\x11.DiceCombatAvatarR\navatarList\x12\x20\n\
+    \x0bOHFIIBEIPJE\x18\n\x20\x03(\rR\x0bOHFIIBEIPJEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -245,7 +245,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(3);
-            deps.push(super::NPIJFFFFKBK::file_descriptor().clone());
+            deps.push(super::DiceCombatAvatar::file_descriptor().clone());
             deps.push(super::PDEIEDGCOBA::file_descriptor().clone());
             deps.push(super::PKENAGKIECB::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);

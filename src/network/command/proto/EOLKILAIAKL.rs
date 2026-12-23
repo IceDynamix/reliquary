@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EOLKILAIAKL {
     // message fields
-    // @@protoc_insertion_point(field:EOLKILAIAKL.BJHHJDCGFPO)
-    pub BJHHJDCGFPO: ::std::vec::Vec<super::KVP::KVP>,
-    // @@protoc_insertion_point(field:EOLKILAIAKL.JKNPMIMBGML)
-    pub JKNPMIMBGML: bool,
+    // @@protoc_insertion_point(field:EOLKILAIAKL.PAPMELCOCEP)
+    pub PAPMELCOCEP: bool,
+    // @@protoc_insertion_point(field:EOLKILAIAKL.KBMPMGHEKKA)
+    pub KBMPMGHEKKA: ::std::vec::Vec<super::KVP::KVP>,
     // special fields
     // @@protoc_insertion_point(special_field:EOLKILAIAKL.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl EOLKILAIAKL {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BJHHJDCGFPO",
-            |m: &EOLKILAIAKL| { &m.BJHHJDCGFPO },
-            |m: &mut EOLKILAIAKL| { &mut m.BJHHJDCGFPO },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JKNPMIMBGML",
-            |m: &EOLKILAIAKL| { &m.JKNPMIMBGML },
-            |m: &mut EOLKILAIAKL| { &mut m.JKNPMIMBGML },
+            "PAPMELCOCEP",
+            |m: &EOLKILAIAKL| { &m.PAPMELCOCEP },
+            |m: &mut EOLKILAIAKL| { &mut m.PAPMELCOCEP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "KBMPMGHEKKA",
+            |m: &EOLKILAIAKL| { &m.KBMPMGHEKKA },
+            |m: &mut EOLKILAIAKL| { &mut m.KBMPMGHEKKA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EOLKILAIAKL>(
             "EOLKILAIAKL",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for EOLKILAIAKL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    self.BJHHJDCGFPO.push(is.read_message()?);
+                8 => {
+                    self.PAPMELCOCEP = is.read_bool()?;
                 },
-                64 => {
-                    self.JKNPMIMBGML = is.read_bool()?;
+                26 => {
+                    self.KBMPMGHEKKA.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,25 +97,25 @@ impl ::protobuf::Message for EOLKILAIAKL {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.BJHHJDCGFPO {
+        if self.PAPMELCOCEP != false {
+            my_size += 1 + 1;
+        }
+        for value in &self.KBMPMGHEKKA {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.JKNPMIMBGML != false {
-            my_size += 1 + 1;
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.BJHHJDCGFPO {
+        if self.PAPMELCOCEP != false {
+            os.write_bool(1, self.PAPMELCOCEP)?;
+        }
+        for v in &self.KBMPMGHEKKA {
             ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         };
-        if self.JKNPMIMBGML != false {
-            os.write_bool(8, self.JKNPMIMBGML)?;
-        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -133,15 +133,15 @@ impl ::protobuf::Message for EOLKILAIAKL {
     }
 
     fn clear(&mut self) {
-        self.BJHHJDCGFPO.clear();
-        self.JKNPMIMBGML = false;
+        self.PAPMELCOCEP = false;
+        self.KBMPMGHEKKA.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EOLKILAIAKL {
         static instance: EOLKILAIAKL = EOLKILAIAKL {
-            BJHHJDCGFPO: ::std::vec::Vec::new(),
-            JKNPMIMBGML: false,
+            PAPMELCOCEP: false,
+            KBMPMGHEKKA: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,9 +166,9 @@ impl ::protobuf::reflect::ProtobufValue for EOLKILAIAKL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11EOLKILAIAKL.proto\x1a\tKVP.proto\"W\n\x0bEOLKILAIAKL\x12&\n\x0bBJH\
-    HJDCGFPO\x18\x03\x20\x03(\x0b2\x04.KVPR\x0bBJHHJDCGFPO\x12\x20\n\x0bJKNP\
-    MIMBGML\x18\x08\x20\x01(\x08R\x0bJKNPMIMBGMLb\x06proto3\
+    \n\x11EOLKILAIAKL.proto\x1a\tKVP.proto\"W\n\x0bEOLKILAIAKL\x12\x20\n\x0b\
+    PAPMELCOCEP\x18\x01\x20\x01(\x08R\x0bPAPMELCOCEP\x12&\n\x0bKBMPMGHEKKA\
+    \x18\x03\x20\x03(\x0b2\x04.KVPR\x0bKBMPMGHEKKAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

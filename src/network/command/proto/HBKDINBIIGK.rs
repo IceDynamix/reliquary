@@ -79,10 +79,10 @@ impl ::protobuf::Message for HBKDINBIIGK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                56 => {
                     self.MLKBOBIEAPL = is.read_bool()?;
                 },
-                104 => {
+                96 => {
                     self.OBPJLMEMFHA = is.read_uint32()?;
                 },
                 tag => {
@@ -101,7 +101,7 @@ impl ::protobuf::Message for HBKDINBIIGK {
             my_size += 1 + 1;
         }
         if self.OBPJLMEMFHA != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.OBPJLMEMFHA);
+            my_size += ::protobuf::rt::uint32_size(12, self.OBPJLMEMFHA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for HBKDINBIIGK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.MLKBOBIEAPL != false {
-            os.write_bool(1, self.MLKBOBIEAPL)?;
+            os.write_bool(7, self.MLKBOBIEAPL)?;
         }
         if self.OBPJLMEMFHA != 0 {
-            os.write_uint32(13, self.OBPJLMEMFHA)?;
+            os.write_uint32(12, self.OBPJLMEMFHA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for HBKDINBIIGK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11HBKDINBIIGK.proto\"Q\n\x0bHBKDINBIIGK\x12\x20\n\x0bMLKBOBIEAPL\x18\
-    \x01\x20\x01(\x08R\x0bMLKBOBIEAPL\x12\x20\n\x0bOBPJLMEMFHA\x18\r\x20\x01\
-    (\rR\x0bOBPJLMEMFHAb\x06proto3\
+    \x07\x20\x01(\x08R\x0bMLKBOBIEAPL\x12\x20\n\x0bOBPJLMEMFHA\x18\x0c\x20\
+    \x01(\rR\x0bOBPJLMEMFHAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ALLFGCIALIJ {
     // message fields
-    // @@protoc_insertion_point(field:ALLFGCIALIJ.H_37e3a39e)
-    pub H_37e3a39e: ::std::vec::Vec<super::EMHEOJNCGFH::EMHEOJNCGFH>,
+    // @@protoc_insertion_point(field:ALLFGCIALIJ.grid_fight_equipment_list)
+    pub grid_fight_equipment_list: ::std::vec::Vec<super::EMHEOJNCGFH::EMHEOJNCGFH>,
     // @@protoc_insertion_point(field:ALLFGCIALIJ.JNBIALMKFCL)
     pub JNBIALMKFCL: u32,
     // special fields
@@ -52,9 +52,9 @@ impl ALLFGCIALIJ {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "H_37e3a39e",
-            |m: &ALLFGCIALIJ| { &m.H_37e3a39e },
-            |m: &mut ALLFGCIALIJ| { &mut m.H_37e3a39e },
+            "grid_fight_equipment_list",
+            |m: &ALLFGCIALIJ| { &m.grid_fight_equipment_list },
+            |m: &mut ALLFGCIALIJ| { &mut m.grid_fight_equipment_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JNBIALMKFCL",
@@ -79,10 +79,10 @@ impl ::protobuf::Message for ALLFGCIALIJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                66 => {
-                    self.H_37e3a39e.push(is.read_message()?);
+                34 => {
+                    self.grid_fight_equipment_list.push(is.read_message()?);
                 },
-                112 => {
+                104 => {
                     self.JNBIALMKFCL = is.read_uint32()?;
                 },
                 tag => {
@@ -97,12 +97,12 @@ impl ::protobuf::Message for ALLFGCIALIJ {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.H_37e3a39e {
+        for value in &self.grid_fight_equipment_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.JNBIALMKFCL != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.JNBIALMKFCL);
+            my_size += ::protobuf::rt::uint32_size(13, self.JNBIALMKFCL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,11 +110,11 @@ impl ::protobuf::Message for ALLFGCIALIJ {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.H_37e3a39e {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+        for v in &self.grid_fight_equipment_list {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         };
         if self.JNBIALMKFCL != 0 {
-            os.write_uint32(14, self.JNBIALMKFCL)?;
+            os.write_uint32(13, self.JNBIALMKFCL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for ALLFGCIALIJ {
     }
 
     fn clear(&mut self) {
-        self.H_37e3a39e.clear();
+        self.grid_fight_equipment_list.clear();
         self.JNBIALMKFCL = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ALLFGCIALIJ {
         static instance: ALLFGCIALIJ = ALLFGCIALIJ {
-            H_37e3a39e: ::std::vec::Vec::new(),
+            grid_fight_equipment_list: ::std::vec::Vec::new(),
             JNBIALMKFCL: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -166,9 +166,10 @@ impl ::protobuf::reflect::ProtobufValue for ALLFGCIALIJ {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ALLFGCIALIJ.proto\x1a\x11EMHEOJNCGFH.proto\"\\\n\x0bALLFGCIALIJ\
-    \x12+\n\nH_37e3a39e\x18\x08\x20\x03(\x0b2\x0c.EMHEOJNCGFHR\tH37e3a39e\
-    \x12\x20\n\x0bJNBIALMKFCL\x18\x0e\x20\x01(\rR\x0bJNBIALMKFCLb\x06proto3\
+    \n\x11ALLFGCIALIJ.proto\x1a\x11EMHEOJNCGFH.proto\"x\n\x0bALLFGCIALIJ\x12\
+    G\n\x19grid_fight_equipment_list\x18\x04\x20\x03(\x0b2\x0c.EMHEOJNCGFHR\
+    \x16gridFightEquipmentList\x12\x20\n\x0bJNBIALMKFCL\x18\r\x20\x01(\rR\
+    \x0bJNBIALMKFCLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

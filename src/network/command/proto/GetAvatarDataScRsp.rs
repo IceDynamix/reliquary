@@ -32,22 +32,22 @@ pub struct GetAvatarDataScRsp {
     pub JFAADMONJNF: u32,
     // @@protoc_insertion_point(field:GetAvatarDataScRsp.basic_type_id_list)
     pub basic_type_id_list: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GetAvatarDataScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:GetAvatarDataScRsp.player_outfit_data)
-    pub player_outfit_data: ::protobuf::MessageField<super::CJLCPMDGIBO::CJLCPMDGIBO>,
-    // @@protoc_insertion_point(field:GetAvatarDataScRsp.avatar_path_data_info_list)
-    pub avatar_path_data_info_list: ::std::vec::Vec<super::AvatarPathData::AvatarPathData>,
-    // @@protoc_insertion_point(field:GetAvatarDataScRsp.avatar_list)
-    pub avatar_list: ::std::vec::Vec<super::Avatar::Avatar>,
     // @@protoc_insertion_point(field:GetAvatarDataScRsp.JBFBEOLOHJN)
     pub JBFBEOLOHJN: ::std::vec::Vec<super::KVP::KVP>,
-    // @@protoc_insertion_point(field:GetAvatarDataScRsp.PILOAFIMCGK)
-    pub PILOAFIMCGK: ::std::vec::Vec<::protobuf::EnumOrUnknown<super::CFMDKNCDDAL::CFMDKNCDDAL>>,
+    // @@protoc_insertion_point(field:GetAvatarDataScRsp.DHKFCDAGHDM)
+    pub DHKFCDAGHDM: ::protobuf::MessageField<super::CJLCPMDGIBO::CJLCPMDGIBO>,
+    // @@protoc_insertion_point(field:GetAvatarDataScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:GetAvatarDataScRsp.skin_list)
     pub skin_list: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GetAvatarDataScRsp.is_get_all)
     pub is_get_all: bool,
+    // @@protoc_insertion_point(field:GetAvatarDataScRsp.PILOAFIMCGK)
+    pub PILOAFIMCGK: ::std::vec::Vec<::protobuf::EnumOrUnknown<super::CFMDKNCDDAL::CFMDKNCDDAL>>,
+    // @@protoc_insertion_point(field:GetAvatarDataScRsp.avatar_list)
+    pub avatar_list: ::std::vec::Vec<super::Avatar::Avatar>,
+    // @@protoc_insertion_point(field:GetAvatarDataScRsp.avatar_path_data_info_list)
+    pub avatar_path_data_info_list: ::std::vec::Vec<super::AvatarPathData::AvatarPathData>,
     // special fields
     // @@protoc_insertion_point(special_field:GetAvatarDataScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -77,35 +77,20 @@ impl GetAvatarDataScRsp {
             |m: &GetAvatarDataScRsp| { &m.basic_type_id_list },
             |m: &mut GetAvatarDataScRsp| { &mut m.basic_type_id_list },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetAvatarDataScRsp| { &m.retcode },
-            |m: &mut GetAvatarDataScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CJLCPMDGIBO::CJLCPMDGIBO>(
-            "player_outfit_data",
-            |m: &GetAvatarDataScRsp| { &m.player_outfit_data },
-            |m: &mut GetAvatarDataScRsp| { &mut m.player_outfit_data },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "avatar_path_data_info_list",
-            |m: &GetAvatarDataScRsp| { &m.avatar_path_data_info_list },
-            |m: &mut GetAvatarDataScRsp| { &mut m.avatar_path_data_info_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "avatar_list",
-            |m: &GetAvatarDataScRsp| { &m.avatar_list },
-            |m: &mut GetAvatarDataScRsp| { &mut m.avatar_list },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "JBFBEOLOHJN",
             |m: &GetAvatarDataScRsp| { &m.JBFBEOLOHJN },
             |m: &mut GetAvatarDataScRsp| { &mut m.JBFBEOLOHJN },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "PILOAFIMCGK",
-            |m: &GetAvatarDataScRsp| { &m.PILOAFIMCGK },
-            |m: &mut GetAvatarDataScRsp| { &mut m.PILOAFIMCGK },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CJLCPMDGIBO::CJLCPMDGIBO>(
+            "DHKFCDAGHDM",
+            |m: &GetAvatarDataScRsp| { &m.DHKFCDAGHDM },
+            |m: &mut GetAvatarDataScRsp| { &mut m.DHKFCDAGHDM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetAvatarDataScRsp| { &m.retcode },
+            |m: &mut GetAvatarDataScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "skin_list",
@@ -116,6 +101,21 @@ impl GetAvatarDataScRsp {
             "is_get_all",
             |m: &GetAvatarDataScRsp| { &m.is_get_all },
             |m: &mut GetAvatarDataScRsp| { &mut m.is_get_all },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "PILOAFIMCGK",
+            |m: &GetAvatarDataScRsp| { &m.PILOAFIMCGK },
+            |m: &mut GetAvatarDataScRsp| { &mut m.PILOAFIMCGK },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "avatar_list",
+            |m: &GetAvatarDataScRsp| { &m.avatar_list },
+            |m: &mut GetAvatarDataScRsp| { &mut m.avatar_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "avatar_path_data_info_list",
+            |m: &GetAvatarDataScRsp| { &m.avatar_path_data_info_list },
+            |m: &mut GetAvatarDataScRsp| { &mut m.avatar_path_data_info_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetAvatarDataScRsp>(
             "GetAvatarDataScRsp",
@@ -144,20 +144,23 @@ impl ::protobuf::Message for GetAvatarDataScRsp {
                 16 => {
                     self.basic_type_id_list.push(is.read_uint32()?);
                 },
-                24 => {
+                26 => {
+                    self.JBFBEOLOHJN.push(is.read_message()?);
+                },
+                34 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.DHKFCDAGHDM)?;
+                },
+                40 => {
                     self.retcode = is.read_uint32()?;
                 },
                 50 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.player_outfit_data)?;
+                    is.read_repeated_packed_uint32_into(&mut self.skin_list)?;
                 },
-                58 => {
-                    self.avatar_path_data_info_list.push(is.read_message()?);
+                48 => {
+                    self.skin_list.push(is.read_uint32()?);
                 },
-                66 => {
-                    self.avatar_list.push(is.read_message()?);
-                },
-                74 => {
-                    self.JBFBEOLOHJN.push(is.read_message()?);
+                56 => {
+                    self.is_get_all = is.read_bool()?;
                 },
                 88 => {
                     self.PILOAFIMCGK.push(is.read_enum_or_unknown()?);
@@ -166,13 +169,10 @@ impl ::protobuf::Message for GetAvatarDataScRsp {
                     ::protobuf::rt::read_repeated_packed_enum_or_unknown_into(is, &mut self.PILOAFIMCGK)?
                 },
                 114 => {
-                    is.read_repeated_packed_uint32_into(&mut self.skin_list)?;
+                    self.avatar_list.push(is.read_message()?);
                 },
-                112 => {
-                    self.skin_list.push(is.read_uint32()?);
-                },
-                120 => {
-                    self.is_get_all = is.read_bool()?;
+                122 => {
+                    self.avatar_path_data_info_list.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -190,30 +190,30 @@ impl ::protobuf::Message for GetAvatarDataScRsp {
             my_size += ::protobuf::rt::uint32_size(1, self.JFAADMONJNF);
         }
         my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.basic_type_id_list);
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
-        }
-        if let Some(v) = self.player_outfit_data.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        for value in &self.avatar_path_data_info_list {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        for value in &self.avatar_list {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
         for value in &self.JBFBEOLOHJN {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(11, &self.PILOAFIMCGK);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.skin_list);
+        if let Some(v) = self.DHKFCDAGHDM.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.skin_list);
         if self.is_get_all != false {
             my_size += 1 + 1;
         }
+        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(11, &self.PILOAFIMCGK);
+        for value in &self.avatar_list {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        for value in &self.avatar_path_data_info_list {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -224,26 +224,26 @@ impl ::protobuf::Message for GetAvatarDataScRsp {
             os.write_uint32(1, self.JFAADMONJNF)?;
         }
         os.write_repeated_packed_uint32(2, &self.basic_type_id_list)?;
-        if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
-        }
-        if let Some(v) = self.player_outfit_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
-        }
-        for v in &self.avatar_path_data_info_list {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-        };
-        for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
-        };
         for v in &self.JBFBEOLOHJN {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         };
-        os.write_repeated_packed_enum_or_unknown(11, &self.PILOAFIMCGK)?;
-        os.write_repeated_packed_uint32(14, &self.skin_list)?;
-        if self.is_get_all != false {
-            os.write_bool(15, self.is_get_all)?;
+        if let Some(v) = self.DHKFCDAGHDM.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
+        if self.retcode != 0 {
+            os.write_uint32(5, self.retcode)?;
+        }
+        os.write_repeated_packed_uint32(6, &self.skin_list)?;
+        if self.is_get_all != false {
+            os.write_bool(7, self.is_get_all)?;
+        }
+        os.write_repeated_packed_enum_or_unknown(11, &self.PILOAFIMCGK)?;
+        for v in &self.avatar_list {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+        };
+        for v in &self.avatar_path_data_info_list {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -263,14 +263,14 @@ impl ::protobuf::Message for GetAvatarDataScRsp {
     fn clear(&mut self) {
         self.JFAADMONJNF = 0;
         self.basic_type_id_list.clear();
-        self.retcode = 0;
-        self.player_outfit_data.clear();
-        self.avatar_path_data_info_list.clear();
-        self.avatar_list.clear();
         self.JBFBEOLOHJN.clear();
-        self.PILOAFIMCGK.clear();
+        self.DHKFCDAGHDM.clear();
+        self.retcode = 0;
         self.skin_list.clear();
         self.is_get_all = false;
+        self.PILOAFIMCGK.clear();
+        self.avatar_list.clear();
+        self.avatar_path_data_info_list.clear();
         self.special_fields.clear();
     }
 
@@ -278,14 +278,14 @@ impl ::protobuf::Message for GetAvatarDataScRsp {
         static instance: GetAvatarDataScRsp = GetAvatarDataScRsp {
             JFAADMONJNF: 0,
             basic_type_id_list: ::std::vec::Vec::new(),
-            retcode: 0,
-            player_outfit_data: ::protobuf::MessageField::none(),
-            avatar_path_data_info_list: ::std::vec::Vec::new(),
-            avatar_list: ::std::vec::Vec::new(),
             JBFBEOLOHJN: ::std::vec::Vec::new(),
-            PILOAFIMCGK: ::std::vec::Vec::new(),
+            DHKFCDAGHDM: ::protobuf::MessageField::none(),
+            retcode: 0,
             skin_list: ::std::vec::Vec::new(),
             is_get_all: false,
+            PILOAFIMCGK: ::std::vec::Vec::new(),
+            avatar_list: ::std::vec::Vec::new(),
+            avatar_path_data_info_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -312,17 +312,17 @@ impl ::protobuf::reflect::ProtobufValue for GetAvatarDataScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x18GetAvatarDataScRsp.proto\x1a\x0cAvatar.proto\x1a\x14AvatarPathData\
     .proto\x1a\x11CFMDKNCDDAL.proto\x1a\x11CJLCPMDGIBO.proto\x1a\tKVP.proto\
-    \"\xc3\x03\n\x12GetAvatarDataScRsp\x12\x20\n\x0bJFAADMONJNF\x18\x01\x20\
+    \"\xb7\x03\n\x12GetAvatarDataScRsp\x12\x20\n\x0bJFAADMONJNF\x18\x01\x20\
     \x01(\rR\x0bJFAADMONJNF\x12+\n\x12basic_type_id_list\x18\x02\x20\x03(\rR\
-    \x0fbasicTypeIdList\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\
-    \x12:\n\x12player_outfit_data\x18\x06\x20\x01(\x0b2\x0c.CJLCPMDGIBOR\x10\
-    playerOutfitData\x12K\n\x1aavatar_path_data_info_list\x18\x07\x20\x03(\
-    \x0b2\x0f.AvatarPathDataR\x16avatarPathDataInfoList\x12(\n\x0bavatar_lis\
-    t\x18\x08\x20\x03(\x0b2\x07.AvatarR\navatarList\x12&\n\x0bJBFBEOLOHJN\
-    \x18\t\x20\x03(\x0b2\x04.KVPR\x0bJBFBEOLOHJN\x12.\n\x0bPILOAFIMCGK\x18\
-    \x0b\x20\x03(\x0e2\x0c.CFMDKNCDDALR\x0bPILOAFIMCGK\x12\x1b\n\tskin_list\
-    \x18\x0e\x20\x03(\rR\x08skinList\x12\x1c\n\nis_get_all\x18\x0f\x20\x01(\
-    \x08R\x08isGetAllb\x06proto3\
+    \x0fbasicTypeIdList\x12&\n\x0bJBFBEOLOHJN\x18\x03\x20\x03(\x0b2\x04.KVPR\
+    \x0bJBFBEOLOHJN\x12.\n\x0bDHKFCDAGHDM\x18\x04\x20\x01(\x0b2\x0c.CJLCPMDG\
+    IBOR\x0bDHKFCDAGHDM\x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcode\
+    \x12\x1b\n\tskin_list\x18\x06\x20\x03(\rR\x08skinList\x12\x1c\n\nis_get_\
+    all\x18\x07\x20\x01(\x08R\x08isGetAll\x12.\n\x0bPILOAFIMCGK\x18\x0b\x20\
+    \x03(\x0e2\x0c.CFMDKNCDDALR\x0bPILOAFIMCGK\x12(\n\x0bavatar_list\x18\x0e\
+    \x20\x03(\x0b2\x07.AvatarR\navatarList\x12K\n\x1aavatar_path_data_info_l\
+    ist\x18\x0f\x20\x03(\x0b2\x0f.AvatarPathDataR\x16avatarPathDataInfoListb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

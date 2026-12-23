@@ -79,10 +79,10 @@ impl ::protobuf::Message for SyncRogueStatusScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                64 => {
                     self.status = is.read_enum_or_unknown()?;
                 },
-                112 => {
+                88 => {
                     self.AOBCKABCHGO = is.read_bool()?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for SyncRogueStatusScNotify {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.status != ::protobuf::EnumOrUnknown::new(super::RogueStatus::RogueStatus::RogueStatus_None) {
-            my_size += ::protobuf::rt::int32_size(4, self.status.value());
+            my_size += ::protobuf::rt::int32_size(8, self.status.value());
         }
         if self.AOBCKABCHGO != false {
             my_size += 1 + 1;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for SyncRogueStatusScNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.status != ::protobuf::EnumOrUnknown::new(super::RogueStatus::RogueStatus::RogueStatus_None) {
-            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.status))?;
+            os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
         if self.AOBCKABCHGO != false {
-            os.write_bool(14, self.AOBCKABCHGO)?;
+            os.write_bool(11, self.AOBCKABCHGO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for SyncRogueStatusScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dSyncRogueStatusScNotify.proto\x1a\x11RogueStatus.proto\"a\n\x17Syn\
-    cRogueStatusScNotify\x12$\n\x06status\x18\x04\x20\x01(\x0e2\x0c.RogueSta\
-    tusR\x06status\x12\x20\n\x0bAOBCKABCHGO\x18\x0e\x20\x01(\x08R\x0bAOBCKAB\
+    cRogueStatusScNotify\x12$\n\x06status\x18\x08\x20\x01(\x0e2\x0c.RogueSta\
+    tusR\x06status\x12\x20\n\x0bAOBCKABCHGO\x18\x0b\x20\x01(\x08R\x0bAOBCKAB\
     CHGOb\x06proto3\
 ";
 

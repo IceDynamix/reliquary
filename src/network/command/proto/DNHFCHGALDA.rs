@@ -79,10 +79,10 @@ impl ::protobuf::Message for DNHFCHGALDA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                56 => {
                     self.PEBCBLBLMPH = is.read_uint32()?;
                 },
-                98 => {
+                82 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -110,7 +110,7 @@ impl ::protobuf::Message for DNHFCHGALDA {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.PEBCBLBLMPH != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.PEBCBLBLMPH);
+            my_size += ::protobuf::rt::uint32_size(7, self.PEBCBLBLMPH);
         }
         for (k, v) in &self.NFNAEEMPGKN {
             let mut entry_size = 0;
@@ -125,13 +125,13 @@ impl ::protobuf::Message for DNHFCHGALDA {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.PEBCBLBLMPH != 0 {
-            os.write_uint32(5, self.PEBCBLBLMPH)?;
+            os.write_uint32(7, self.PEBCBLBLMPH)?;
         }
         for (k, v) in &self.NFNAEEMPGKN {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
-            os.write_raw_varint32(98)?; // Tag.
+            os.write_raw_varint32(82)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_uint32(1, *k)?;
             os.write_uint32(2, *v)?;
@@ -183,7 +183,7 @@ impl ::protobuf::reflect::ProtobufValue for DNHFCHGALDA {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DNHFCHGALDA.proto\"\xb0\x01\n\x0bDNHFCHGALDA\x12\x20\n\x0bPEBCBLBL\
-    MPH\x18\x05\x20\x01(\rR\x0bPEBCBLBLMPH\x12?\n\x0bNFNAEEMPGKN\x18\x0c\x20\
+    MPH\x18\x07\x20\x01(\rR\x0bPEBCBLBLMPH\x12?\n\x0bNFNAEEMPGKN\x18\n\x20\
     \x03(\x0b2\x1d.DNHFCHGALDA.NFNAEEMPGKNEntryR\x0bNFNAEEMPGKN\x1a>\n\x10NF\
     NAEEMPGKNEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12\x14\n\x05\
     value\x18\x02\x20\x01(\rR\x05value:\x028\x01b\x06proto3\

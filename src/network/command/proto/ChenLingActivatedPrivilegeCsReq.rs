@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingActivatedPrivilegeCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingActivatedPrivilegeCsReq.ADBGHKBGGJM)
-    pub ADBGHKBGGJM: u32,
+    // @@protoc_insertion_point(field:ChenLingActivatedPrivilegeCsReq.BCJDCONICKP)
+    pub BCJDCONICKP: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ChenLingActivatedPrivilegeCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl ChenLingActivatedPrivilegeCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ADBGHKBGGJM",
-            |m: &ChenLingActivatedPrivilegeCsReq| { &m.ADBGHKBGGJM },
-            |m: &mut ChenLingActivatedPrivilegeCsReq| { &mut m.ADBGHKBGGJM },
+            "BCJDCONICKP",
+            |m: &ChenLingActivatedPrivilegeCsReq| { &m.BCJDCONICKP },
+            |m: &mut ChenLingActivatedPrivilegeCsReq| { &mut m.BCJDCONICKP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingActivatedPrivilegeCsReq>(
             "ChenLingActivatedPrivilegeCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for ChenLingActivatedPrivilegeCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.ADBGHKBGGJM = is.read_uint32()?;
+                40 => {
+                    self.BCJDCONICKP = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for ChenLingActivatedPrivilegeCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.ADBGHKBGGJM != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.ADBGHKBGGJM);
+        if self.BCJDCONICKP != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.BCJDCONICKP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for ChenLingActivatedPrivilegeCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.ADBGHKBGGJM != 0 {
-            os.write_uint32(7, self.ADBGHKBGGJM)?;
+        if self.BCJDCONICKP != 0 {
+            os.write_uint32(5, self.BCJDCONICKP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for ChenLingActivatedPrivilegeCsReq {
     }
 
     fn clear(&mut self) {
-        self.ADBGHKBGGJM = 0;
+        self.BCJDCONICKP = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingActivatedPrivilegeCsReq {
         static instance: ChenLingActivatedPrivilegeCsReq = ChenLingActivatedPrivilegeCsReq {
-            ADBGHKBGGJM: 0,
+            BCJDCONICKP: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for ChenLingActivatedPrivilegeCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n%ChenLingActivatedPrivilegeCsReq.proto\"C\n\x1fChenLingActivatedPrivil\
-    egeCsReq\x12\x20\n\x0bADBGHKBGGJM\x18\x07\x20\x01(\rR\x0bADBGHKBGGJMb\
+    egeCsReq\x12\x20\n\x0bBCJDCONICKP\x18\x05\x20\x01(\rR\x0bBCJDCONICKPb\
     \x06proto3\
 ";
 

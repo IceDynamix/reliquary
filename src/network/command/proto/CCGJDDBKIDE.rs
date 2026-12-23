@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct CCGJDDBKIDE {
     // message fields
-    // @@protoc_insertion_point(field:CCGJDDBKIDE.type)
-    pub type_: ::protobuf::EnumOrUnknown<ccgjddbkide::oakdcenfilp::BBFEFIPJMEB>,
     // @@protoc_insertion_point(field:CCGJDDBKIDE.IMJBFLJPMJB)
     pub IMJBFLJPMJB: u32,
+    // @@protoc_insertion_point(field:CCGJDDBKIDE.type)
+    pub type_: ::protobuf::EnumOrUnknown<super::ADFBLHPMHFC::ADFBLHPMHFC>,
     // special fields
     // @@protoc_insertion_point(special_field:CCGJDDBKIDE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl CCGJDDBKIDE {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "type",
-            |m: &CCGJDDBKIDE| { &m.type_ },
-            |m: &mut CCGJDDBKIDE| { &mut m.type_ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IMJBFLJPMJB",
             |m: &CCGJDDBKIDE| { &m.IMJBFLJPMJB },
             |m: &mut CCGJDDBKIDE| { &mut m.IMJBFLJPMJB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "type",
+            |m: &CCGJDDBKIDE| { &m.type_ },
+            |m: &mut CCGJDDBKIDE| { &mut m.type_ },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CCGJDDBKIDE>(
             "CCGJDDBKIDE",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for CCGJDDBKIDE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
-                    self.type_ = is.read_enum_or_unknown()?;
-                },
-                120 => {
+                24 => {
                     self.IMJBFLJPMJB = is.read_uint32()?;
+                },
+                80 => {
+                    self.type_ = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for CCGJDDBKIDE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.type_ != ::protobuf::EnumOrUnknown::new(ccgjddbkide::oakdcenfilp::BBFEFIPJMEB::BBFEFIPJMEB_OHDJNICJKLK) {
-            my_size += ::protobuf::rt::int32_size(9, self.type_.value());
-        }
         if self.IMJBFLJPMJB != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.IMJBFLJPMJB);
+            my_size += ::protobuf::rt::uint32_size(3, self.IMJBFLJPMJB);
+        }
+        if self.type_ != ::protobuf::EnumOrUnknown::new(super::ADFBLHPMHFC::ADFBLHPMHFC::ADFBLHPMHFC_OHDJNICJKLK) {
+            my_size += ::protobuf::rt::int32_size(10, self.type_.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for CCGJDDBKIDE {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.type_ != ::protobuf::EnumOrUnknown::new(ccgjddbkide::oakdcenfilp::BBFEFIPJMEB::BBFEFIPJMEB_OHDJNICJKLK) {
-            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.type_))?;
-        }
         if self.IMJBFLJPMJB != 0 {
-            os.write_uint32(15, self.IMJBFLJPMJB)?;
+            os.write_uint32(3, self.IMJBFLJPMJB)?;
+        }
+        if self.type_ != ::protobuf::EnumOrUnknown::new(super::ADFBLHPMHFC::ADFBLHPMHFC::ADFBLHPMHFC_OHDJNICJKLK) {
+            os.write_enum(10, ::protobuf::EnumOrUnknown::value(&self.type_))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for CCGJDDBKIDE {
     }
 
     fn clear(&mut self) {
-        self.type_ = ::protobuf::EnumOrUnknown::new(ccgjddbkide::oakdcenfilp::BBFEFIPJMEB::BBFEFIPJMEB_OHDJNICJKLK);
         self.IMJBFLJPMJB = 0;
+        self.type_ = ::protobuf::EnumOrUnknown::new(super::ADFBLHPMHFC::ADFBLHPMHFC::ADFBLHPMHFC_OHDJNICJKLK);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CCGJDDBKIDE {
         static instance: CCGJDDBKIDE = CCGJDDBKIDE {
-            type_: ::protobuf::EnumOrUnknown::from_i32(0),
             IMJBFLJPMJB: 0,
+            type_: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -164,189 +164,10 @@ impl ::protobuf::reflect::ProtobufValue for CCGJDDBKIDE {
     type RuntimeType = ::protobuf::reflect::rt::RuntimeTypeMessage<Self>;
 }
 
-/// Nested message and enums of message `CCGJDDBKIDE`
-pub mod ccgjddbkide {
-    // @@protoc_insertion_point(message:CCGJDDBKIDE.OAKDCENFILP)
-    #[derive(PartialEq,Clone,Default,Debug)]
-    pub struct OAKDCENFILP {
-        // special fields
-        // @@protoc_insertion_point(special_field:CCGJDDBKIDE.OAKDCENFILP.special_fields)
-        pub special_fields: ::protobuf::SpecialFields,
-    }
-
-    impl<'a> ::std::default::Default for &'a OAKDCENFILP {
-        fn default() -> &'a OAKDCENFILP {
-            <OAKDCENFILP as ::protobuf::Message>::default_instance()
-        }
-    }
-
-    impl OAKDCENFILP {
-        pub fn new() -> OAKDCENFILP {
-            ::std::default::Default::default()
-        }
-
-        pub(in super) fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-            let mut fields = ::std::vec::Vec::with_capacity(0);
-            let mut oneofs = ::std::vec::Vec::with_capacity(0);
-            ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<OAKDCENFILP>(
-                "CCGJDDBKIDE.OAKDCENFILP",
-                fields,
-                oneofs,
-            )
-        }
-    }
-
-    impl ::protobuf::Message for OAKDCENFILP {
-        const NAME: &'static str = "OAKDCENFILP";
-
-        fn is_initialized(&self) -> bool {
-            true
-        }
-
-        fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
-            while let Some(tag) = is.read_raw_tag_or_eof()? {
-                match tag {
-                    tag => {
-                        ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
-                    },
-                };
-            }
-            ::std::result::Result::Ok(())
-        }
-
-        // Compute sizes of nested messages
-        #[allow(unused_variables)]
-        fn compute_size(&self) -> u64 {
-            let mut my_size = 0;
-            my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
-            self.special_fields.cached_size().set(my_size as u32);
-            my_size
-        }
-
-        fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-            os.write_unknown_fields(self.special_fields.unknown_fields())?;
-            ::std::result::Result::Ok(())
-        }
-
-        fn special_fields(&self) -> &::protobuf::SpecialFields {
-            &self.special_fields
-        }
-
-        fn mut_special_fields(&mut self) -> &mut ::protobuf::SpecialFields {
-            &mut self.special_fields
-        }
-
-        fn new() -> OAKDCENFILP {
-            OAKDCENFILP::new()
-        }
-
-        fn clear(&mut self) {
-            self.special_fields.clear();
-        }
-
-        fn default_instance() -> &'static OAKDCENFILP {
-            static instance: OAKDCENFILP = OAKDCENFILP {
-                special_fields: ::protobuf::SpecialFields::new(),
-            };
-            &instance
-        }
-    }
-
-    impl ::protobuf::MessageFull for OAKDCENFILP {
-        fn descriptor() -> ::protobuf::reflect::MessageDescriptor {
-            static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::MessageDescriptor> = ::protobuf::rt::Lazy::new();
-            descriptor.get(|| super::file_descriptor().message_by_package_relative_name("CCGJDDBKIDE.OAKDCENFILP").unwrap()).clone()
-        }
-    }
-
-    impl ::std::fmt::Display for OAKDCENFILP {
-        fn fmt(&self, f: &mut ::std::fmt::Formatter<'_>) -> ::std::fmt::Result {
-            ::protobuf::text_format::fmt(self, f)
-        }
-    }
-
-    impl ::protobuf::reflect::ProtobufValue for OAKDCENFILP {
-        type RuntimeType = ::protobuf::reflect::rt::RuntimeTypeMessage<Self>;
-    }
-
-    /// Nested message and enums of message `OAKDCENFILP`
-    pub mod oakdcenfilp {
-        #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
-        // @@protoc_insertion_point(enum:CCGJDDBKIDE.OAKDCENFILP.BBFEFIPJMEB)
-        pub enum BBFEFIPJMEB {
-            // @@protoc_insertion_point(enum_value:CCGJDDBKIDE.OAKDCENFILP.BBFEFIPJMEB.BBFEFIPJMEB_OHDJNICJKLK)
-            BBFEFIPJMEB_OHDJNICJKLK = 0,
-            // @@protoc_insertion_point(enum_value:CCGJDDBKIDE.OAKDCENFILP.BBFEFIPJMEB.BBFEFIPJMEB_NCBOLDFDGNL)
-            BBFEFIPJMEB_NCBOLDFDGNL = 1,
-            // @@protoc_insertion_point(enum_value:CCGJDDBKIDE.OAKDCENFILP.BBFEFIPJMEB.BBFEFIPJMEB_EKGPCJLBINA)
-            BBFEFIPJMEB_EKGPCJLBINA = 2,
-        }
-
-        impl ::protobuf::Enum for BBFEFIPJMEB {
-            const NAME: &'static str = "BBFEFIPJMEB";
-
-            fn value(&self) -> i32 {
-                *self as i32
-            }
-
-            fn from_i32(value: i32) -> ::std::option::Option<BBFEFIPJMEB> {
-                match value {
-                    0 => ::std::option::Option::Some(BBFEFIPJMEB::BBFEFIPJMEB_OHDJNICJKLK),
-                    1 => ::std::option::Option::Some(BBFEFIPJMEB::BBFEFIPJMEB_NCBOLDFDGNL),
-                    2 => ::std::option::Option::Some(BBFEFIPJMEB::BBFEFIPJMEB_EKGPCJLBINA),
-                    _ => ::std::option::Option::None
-                }
-            }
-
-            fn from_str(str: &str) -> ::std::option::Option<BBFEFIPJMEB> {
-                match str {
-                    "BBFEFIPJMEB_OHDJNICJKLK" => ::std::option::Option::Some(BBFEFIPJMEB::BBFEFIPJMEB_OHDJNICJKLK),
-                    "BBFEFIPJMEB_NCBOLDFDGNL" => ::std::option::Option::Some(BBFEFIPJMEB::BBFEFIPJMEB_NCBOLDFDGNL),
-                    "BBFEFIPJMEB_EKGPCJLBINA" => ::std::option::Option::Some(BBFEFIPJMEB::BBFEFIPJMEB_EKGPCJLBINA),
-                    _ => ::std::option::Option::None
-                }
-            }
-
-            const VALUES: &'static [BBFEFIPJMEB] = &[
-                BBFEFIPJMEB::BBFEFIPJMEB_OHDJNICJKLK,
-                BBFEFIPJMEB::BBFEFIPJMEB_NCBOLDFDGNL,
-                BBFEFIPJMEB::BBFEFIPJMEB_EKGPCJLBINA,
-            ];
-        }
-
-        impl ::protobuf::EnumFull for BBFEFIPJMEB {
-            fn enum_descriptor() -> ::protobuf::reflect::EnumDescriptor {
-                static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::EnumDescriptor> = ::protobuf::rt::Lazy::new();
-                descriptor.get(|| super::super::file_descriptor().enum_by_package_relative_name("CCGJDDBKIDE.OAKDCENFILP.BBFEFIPJMEB").unwrap()).clone()
-            }
-
-            fn descriptor(&self) -> ::protobuf::reflect::EnumValueDescriptor {
-                let index = *self as usize;
-                Self::enum_descriptor().value_by_index(index)
-            }
-        }
-
-        impl ::std::default::Default for BBFEFIPJMEB {
-            fn default() -> Self {
-                BBFEFIPJMEB::BBFEFIPJMEB_OHDJNICJKLK
-            }
-        }
-
-        impl BBFEFIPJMEB {
-            pub(in super::super) fn generated_enum_descriptor_data() -> ::protobuf::reflect::GeneratedEnumDescriptorData {
-                ::protobuf::reflect::GeneratedEnumDescriptorData::new::<BBFEFIPJMEB>("CCGJDDBKIDE.OAKDCENFILP.BBFEFIPJMEB")
-            }
-        }
-    }
-}
-
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CCGJDDBKIDE.proto\x1a\x11BBFEFIPJMEB.proto\"\xde\x01\n\x0bCCGJDDBK\
-    IDE\x128\n\x04type\x18\t\x20\x01(\x0e2$.CCGJDDBKIDE.OAKDCENFILP.BBFEFIPJ\
-    MEBR\x04type\x12\x20\n\x0bIMJBFLJPMJB\x18\x0f\x20\x01(\rR\x0bIMJBFLJPMJB\
-    \x1as\n\x0bOAKDCENFILP\"d\n\x0bBBFEFIPJMEB\x12\x1b\n\x17BBFEFIPJMEB_OHDJ\
-    NICJKLK\x10\0\x12\x1b\n\x17BBFEFIPJMEB_NCBOLDFDGNL\x10\x01\x12\x1b\n\x17\
-    BBFEFIPJMEB_EKGPCJLBINA\x10\x02b\x06proto3\
+    \n\x11CCGJDDBKIDE.proto\x1a\x11ADFBLHPMHFC.proto\"Q\n\x0bCCGJDDBKIDE\x12\
+    \x20\n\x0bIMJBFLJPMJB\x18\x03\x20\x01(\rR\x0bIMJBFLJPMJB\x12\x20\n\x04ty\
+    pe\x18\n\x20\x01(\x0e2\x0c.ADFBLHPMHFCR\x04typeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -364,12 +185,10 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::BBFEFIPJMEB::file_descriptor().clone());
-            let mut messages = ::std::vec::Vec::with_capacity(2);
+            deps.push(super::ADFBLHPMHFC::file_descriptor().clone());
+            let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(CCGJDDBKIDE::generated_message_descriptor_data());
-            messages.push(ccgjddbkide::OAKDCENFILP::generated_message_descriptor_data());
-            let mut enums = ::std::vec::Vec::with_capacity(1);
-            enums.push(ccgjddbkide::oakdcenfilp::BBFEFIPJMEB::generated_enum_descriptor_data());
+            let mut enums = ::std::vec::Vec::with_capacity(0);
             ::protobuf::reflect::GeneratedFileDescriptor::new_generated(
                 file_descriptor_proto(),
                 deps,

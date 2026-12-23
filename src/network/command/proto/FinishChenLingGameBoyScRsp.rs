@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FinishChenLingGameBoyScRsp {
     // message fields
-    // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.IJCJBDDGGJF)
-    pub IJCJBDDGGJF: u32,
     // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.BEJCJJCLJHL)
     pub BEJCJJCLJHL: u64,
     // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.DDDGOAEEODC)
     pub DDDGOAEEODC: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.reward)
-    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.HLNODEFLOCF)
     pub HLNODEFLOCF: u64,
+    // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.reward)
+    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
+    // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.IJCJBDDGGJF)
+    pub IJCJBDDGGJF: u32,
     // @@protoc_insertion_point(field:FinishChenLingGameBoyScRsp.retcode)
     pub retcode: u32,
     // special fields
@@ -60,11 +60,6 @@ impl FinishChenLingGameBoyScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IJCJBDDGGJF",
-            |m: &FinishChenLingGameBoyScRsp| { &m.IJCJBDDGGJF },
-            |m: &mut FinishChenLingGameBoyScRsp| { &mut m.IJCJBDDGGJF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BEJCJJCLJHL",
             |m: &FinishChenLingGameBoyScRsp| { &m.BEJCJJCLJHL },
             |m: &mut FinishChenLingGameBoyScRsp| { &mut m.BEJCJJCLJHL },
@@ -74,15 +69,20 @@ impl FinishChenLingGameBoyScRsp {
             |m: &FinishChenLingGameBoyScRsp| { &m.DDDGOAEEODC },
             |m: &mut FinishChenLingGameBoyScRsp| { &mut m.DDDGOAEEODC },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HLNODEFLOCF",
+            |m: &FinishChenLingGameBoyScRsp| { &m.HLNODEFLOCF },
+            |m: &mut FinishChenLingGameBoyScRsp| { &mut m.HLNODEFLOCF },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "reward",
             |m: &FinishChenLingGameBoyScRsp| { &m.reward },
             |m: &mut FinishChenLingGameBoyScRsp| { &mut m.reward },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HLNODEFLOCF",
-            |m: &FinishChenLingGameBoyScRsp| { &m.HLNODEFLOCF },
-            |m: &mut FinishChenLingGameBoyScRsp| { &mut m.HLNODEFLOCF },
+            "IJCJBDDGGJF",
+            |m: &FinishChenLingGameBoyScRsp| { &m.IJCJBDDGGJF },
+            |m: &mut FinishChenLingGameBoyScRsp| { &mut m.IJCJBDDGGJF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
@@ -107,9 +107,6 @@ impl ::protobuf::Message for FinishChenLingGameBoyScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.IJCJBDDGGJF = is.read_uint32()?;
-                },
                 48 => {
                     self.BEJCJJCLJHL = is.read_uint64()?;
                 },
@@ -119,13 +116,16 @@ impl ::protobuf::Message for FinishChenLingGameBoyScRsp {
                 56 => {
                     self.DDDGOAEEODC.push(is.read_uint32()?);
                 },
-                66 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
-                },
-                88 => {
+                72 => {
                     self.HLNODEFLOCF = is.read_uint64()?;
                 },
-                104 => {
+                82 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                },
+                96 => {
+                    self.IJCJBDDGGJF = is.read_uint32()?;
+                },
+                112 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -140,22 +140,22 @@ impl ::protobuf::Message for FinishChenLingGameBoyScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IJCJBDDGGJF != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.IJCJBDDGGJF);
-        }
         if self.BEJCJJCLJHL != 0 {
             my_size += ::protobuf::rt::uint64_size(6, self.BEJCJJCLJHL);
         }
         my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.DDDGOAEEODC);
+        if self.HLNODEFLOCF != 0 {
+            my_size += ::protobuf::rt::uint64_size(9, self.HLNODEFLOCF);
+        }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.HLNODEFLOCF != 0 {
-            my_size += ::protobuf::rt::uint64_size(11, self.HLNODEFLOCF);
+        if self.IJCJBDDGGJF != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.IJCJBDDGGJF);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -163,21 +163,21 @@ impl ::protobuf::Message for FinishChenLingGameBoyScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IJCJBDDGGJF != 0 {
-            os.write_uint32(5, self.IJCJBDDGGJF)?;
-        }
         if self.BEJCJJCLJHL != 0 {
             os.write_uint64(6, self.BEJCJJCLJHL)?;
         }
         os.write_repeated_packed_uint32(7, &self.DDDGOAEEODC)?;
-        if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
-        }
         if self.HLNODEFLOCF != 0 {
-            os.write_uint64(11, self.HLNODEFLOCF)?;
+            os.write_uint64(9, self.HLNODEFLOCF)?;
+        }
+        if let Some(v) = self.reward.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        }
+        if self.IJCJBDDGGJF != 0 {
+            os.write_uint32(12, self.IJCJBDDGGJF)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(13, self.retcode)?;
+            os.write_uint32(14, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -196,22 +196,22 @@ impl ::protobuf::Message for FinishChenLingGameBoyScRsp {
     }
 
     fn clear(&mut self) {
-        self.IJCJBDDGGJF = 0;
         self.BEJCJJCLJHL = 0;
         self.DDDGOAEEODC.clear();
-        self.reward.clear();
         self.HLNODEFLOCF = 0;
+        self.reward.clear();
+        self.IJCJBDDGGJF = 0;
         self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FinishChenLingGameBoyScRsp {
         static instance: FinishChenLingGameBoyScRsp = FinishChenLingGameBoyScRsp {
-            IJCJBDDGGJF: 0,
             BEJCJJCLJHL: 0,
             DDDGOAEEODC: ::std::vec::Vec::new(),
-            reward: ::protobuf::MessageField::none(),
             HLNODEFLOCF: 0,
+            reward: ::protobuf::MessageField::none(),
+            IJCJBDDGGJF: 0,
             retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -238,12 +238,12 @@ impl ::protobuf::reflect::ProtobufValue for FinishChenLingGameBoyScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20FinishChenLingGameBoyScRsp.proto\x1a\x0eItemList.proto\"\xe1\x01\n\
-    \x1aFinishChenLingGameBoyScRsp\x12\x20\n\x0bIJCJBDDGGJF\x18\x05\x20\x01(\
-    \rR\x0bIJCJBDDGGJF\x12\x20\n\x0bBEJCJJCLJHL\x18\x06\x20\x01(\x04R\x0bBEJ\
-    CJJCLJHL\x12\x20\n\x0bDDDGOAEEODC\x18\x07\x20\x03(\rR\x0bDDDGOAEEODC\x12\
-    !\n\x06reward\x18\x08\x20\x01(\x0b2\t.ItemListR\x06reward\x12\x20\n\x0bH\
-    LNODEFLOCF\x18\x0b\x20\x01(\x04R\x0bHLNODEFLOCF\x12\x18\n\x07retcode\x18\
-    \r\x20\x01(\rR\x07retcodeb\x06proto3\
+    \x1aFinishChenLingGameBoyScRsp\x12\x20\n\x0bBEJCJJCLJHL\x18\x06\x20\x01(\
+    \x04R\x0bBEJCJJCLJHL\x12\x20\n\x0bDDDGOAEEODC\x18\x07\x20\x03(\rR\x0bDDD\
+    GOAEEODC\x12\x20\n\x0bHLNODEFLOCF\x18\t\x20\x01(\x04R\x0bHLNODEFLOCF\x12\
+    !\n\x06reward\x18\n\x20\x01(\x0b2\t.ItemListR\x06reward\x12\x20\n\x0bIJC\
+    JBDDGGJF\x18\x0c\x20\x01(\rR\x0bIJCJBDDGGJF\x12\x18\n\x07retcode\x18\x0e\
+    \x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

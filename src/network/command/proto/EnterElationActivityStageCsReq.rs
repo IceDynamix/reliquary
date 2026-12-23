@@ -86,10 +86,10 @@ impl ::protobuf::Message for EnterElationActivityStageCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                42 => {
                     self.fixed_avatar_list.push(is.read_message()?);
                 },
-                34 => {
+                90 => {
                     self.player_selected_avatar_list.push(is.read_message()?);
                 },
                 96 => {
@@ -125,10 +125,10 @@ impl ::protobuf::Message for EnterElationActivityStageCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.fixed_avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         };
         for v in &self.player_selected_avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         };
         if self.level_id != 0 {
             os.write_uint32(12, self.level_id)?;
@@ -187,8 +187,8 @@ impl ::protobuf::reflect::ProtobufValue for EnterElationActivityStageCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$EnterElationActivityStageCsReq.proto\x1a\x1bElationActivityAvatar.pro\
     to\"\xd6\x01\n\x1eEnterElationActivityStageCsReq\x12B\n\x11fixed_avatar_\
-    list\x18\x02\x20\x03(\x0b2\x16.ElationActivityAvatarR\x0ffixedAvatarList\
-    \x12U\n\x1bplayer_selected_avatar_list\x18\x04\x20\x03(\x0b2\x16.Elation\
+    list\x18\x05\x20\x03(\x0b2\x16.ElationActivityAvatarR\x0ffixedAvatarList\
+    \x12U\n\x1bplayer_selected_avatar_list\x18\x0b\x20\x03(\x0b2\x16.Elation\
     ActivityAvatarR\x18playerSelectedAvatarList\x12\x19\n\x08level_id\x18\
     \x0c\x20\x01(\rR\x07levelIdb\x06proto3\
 ";

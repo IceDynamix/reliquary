@@ -79,10 +79,10 @@ impl ::protobuf::Message for AJNKADCOKOL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                96 => {
+                56 => {
                     self.is_win = is.read_bool()?;
                 },
-                112 => {
+                64 => {
                     self.IMGLLIBJAPC = is.read_uint32()?;
                 },
                 tag => {
@@ -101,7 +101,7 @@ impl ::protobuf::Message for AJNKADCOKOL {
             my_size += 1 + 1;
         }
         if self.IMGLLIBJAPC != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.IMGLLIBJAPC);
+            my_size += ::protobuf::rt::uint32_size(8, self.IMGLLIBJAPC);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for AJNKADCOKOL {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.is_win != false {
-            os.write_bool(12, self.is_win)?;
+            os.write_bool(7, self.is_win)?;
         }
         if self.IMGLLIBJAPC != 0 {
-            os.write_uint32(14, self.IMGLLIBJAPC)?;
+            os.write_uint32(8, self.IMGLLIBJAPC)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,8 +165,8 @@ impl ::protobuf::reflect::ProtobufValue for AJNKADCOKOL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11AJNKADCOKOL.proto\"F\n\x0bAJNKADCOKOL\x12\x15\n\x06is_win\x18\x0c\
-    \x20\x01(\x08R\x05isWin\x12\x20\n\x0bIMGLLIBJAPC\x18\x0e\x20\x01(\rR\x0b\
+    \n\x11AJNKADCOKOL.proto\"F\n\x0bAJNKADCOKOL\x12\x15\n\x06is_win\x18\x07\
+    \x20\x01(\x08R\x05isWin\x12\x20\n\x0bIMGLLIBJAPC\x18\x08\x20\x01(\rR\x0b\
     IMGLLIBJAPCb\x06proto3\
 ";
 

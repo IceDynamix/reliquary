@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ClockParkUseBuffCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ClockParkUseBuffCsReq.script_id)
-    pub script_id: u32,
+    // @@protoc_insertion_point(field:ClockParkUseBuffCsReq.ONIAFLNBNPN)
+    pub ONIAFLNBNPN: u64,
+    // @@protoc_insertion_point(field:ClockParkUseBuffCsReq.CNHLAAHDPGA)
+    pub CNHLAAHDPGA: u32,
     // @@protoc_insertion_point(field:ClockParkUseBuffCsReq.JGPHDBDHKKO)
     pub JGPHDBDHKKO: u32,
-    // @@protoc_insertion_point(field:ClockParkUseBuffCsReq.unique_id)
-    pub unique_id: u64,
     // special fields
     // @@protoc_insertion_point(special_field:ClockParkUseBuffCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,19 +54,19 @@ impl ClockParkUseBuffCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "script_id",
-            |m: &ClockParkUseBuffCsReq| { &m.script_id },
-            |m: &mut ClockParkUseBuffCsReq| { &mut m.script_id },
+            "ONIAFLNBNPN",
+            |m: &ClockParkUseBuffCsReq| { &m.ONIAFLNBNPN },
+            |m: &mut ClockParkUseBuffCsReq| { &mut m.ONIAFLNBNPN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CNHLAAHDPGA",
+            |m: &ClockParkUseBuffCsReq| { &m.CNHLAAHDPGA },
+            |m: &mut ClockParkUseBuffCsReq| { &mut m.CNHLAAHDPGA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JGPHDBDHKKO",
             |m: &ClockParkUseBuffCsReq| { &m.JGPHDBDHKKO },
             |m: &mut ClockParkUseBuffCsReq| { &mut m.JGPHDBDHKKO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unique_id",
-            |m: &ClockParkUseBuffCsReq| { &m.unique_id },
-            |m: &mut ClockParkUseBuffCsReq| { &mut m.unique_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ClockParkUseBuffCsReq>(
             "ClockParkUseBuffCsReq",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for ClockParkUseBuffCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.script_id = is.read_uint32()?;
+                16 => {
+                    self.ONIAFLNBNPN = is.read_uint64()?;
                 },
                 72 => {
-                    self.JGPHDBDHKKO = is.read_uint32()?;
+                    self.CNHLAAHDPGA = is.read_uint32()?;
                 },
-                96 => {
-                    self.unique_id = is.read_uint64()?;
+                120 => {
+                    self.JGPHDBDHKKO = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for ClockParkUseBuffCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.script_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.script_id);
+        if self.ONIAFLNBNPN != 0 {
+            my_size += ::protobuf::rt::uint64_size(2, self.ONIAFLNBNPN);
+        }
+        if self.CNHLAAHDPGA != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.CNHLAAHDPGA);
         }
         if self.JGPHDBDHKKO != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.JGPHDBDHKKO);
-        }
-        if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint64_size(12, self.unique_id);
+            my_size += ::protobuf::rt::uint32_size(15, self.JGPHDBDHKKO);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for ClockParkUseBuffCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.script_id != 0 {
-            os.write_uint32(4, self.script_id)?;
+        if self.ONIAFLNBNPN != 0 {
+            os.write_uint64(2, self.ONIAFLNBNPN)?;
+        }
+        if self.CNHLAAHDPGA != 0 {
+            os.write_uint32(9, self.CNHLAAHDPGA)?;
         }
         if self.JGPHDBDHKKO != 0 {
-            os.write_uint32(9, self.JGPHDBDHKKO)?;
-        }
-        if self.unique_id != 0 {
-            os.write_uint64(12, self.unique_id)?;
+            os.write_uint32(15, self.JGPHDBDHKKO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for ClockParkUseBuffCsReq {
     }
 
     fn clear(&mut self) {
-        self.script_id = 0;
+        self.ONIAFLNBNPN = 0;
+        self.CNHLAAHDPGA = 0;
         self.JGPHDBDHKKO = 0;
-        self.unique_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ClockParkUseBuffCsReq {
         static instance: ClockParkUseBuffCsReq = ClockParkUseBuffCsReq {
-            script_id: 0,
+            ONIAFLNBNPN: 0,
+            CNHLAAHDPGA: 0,
             JGPHDBDHKKO: 0,
-            unique_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for ClockParkUseBuffCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1bClockParkUseBuffCsReq.proto\"s\n\x15ClockParkUseBuffCsReq\x12\x1b\
-    \n\tscript_id\x18\x04\x20\x01(\rR\x08scriptId\x12\x20\n\x0bJGPHDBDHKKO\
-    \x18\t\x20\x01(\rR\x0bJGPHDBDHKKO\x12\x1b\n\tunique_id\x18\x0c\x20\x01(\
-    \x04R\x08uniqueIdb\x06proto3\
+    \n\x1bClockParkUseBuffCsReq.proto\"}\n\x15ClockParkUseBuffCsReq\x12\x20\
+    \n\x0bONIAFLNBNPN\x18\x02\x20\x01(\x04R\x0bONIAFLNBNPN\x12\x20\n\x0bCNHL\
+    AAHDPGA\x18\t\x20\x01(\rR\x0bCNHLAAHDPGA\x12\x20\n\x0bJGPHDBDHKKO\x18\
+    \x0f\x20\x01(\rR\x0bJGPHDBDHKKOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

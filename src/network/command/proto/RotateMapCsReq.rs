@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RotateMapCsReq {
     // message fields
-    // @@protoc_insertion_point(field:RotateMapCsReq.motion)
-    pub motion: ::protobuf::MessageField<super::MotionInfo::MotionInfo>,
-    // @@protoc_insertion_point(field:RotateMapCsReq.group_id)
-    pub group_id: u32,
+    // @@protoc_insertion_point(field:RotateMapCsReq.instance_id)
+    pub instance_id: u32,
     // @@protoc_insertion_point(field:RotateMapCsReq.COOOMDKGODF)
     pub COOOMDKGODF: ::protobuf::MessageField<super::RotateMapInfo::RotateMapInfo>,
-    // @@protoc_insertion_point(field:RotateMapCsReq.PCCCKLNCLHB)
-    pub PCCCKLNCLHB: u32,
+    // @@protoc_insertion_point(field:RotateMapCsReq.group_id)
+    pub group_id: u32,
+    // @@protoc_insertion_point(field:RotateMapCsReq.motion)
+    pub motion: ::protobuf::MessageField<super::MotionInfo::MotionInfo>,
     // special fields
     // @@protoc_insertion_point(special_field:RotateMapCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,15 +55,10 @@ impl RotateMapCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MotionInfo::MotionInfo>(
-            "motion",
-            |m: &RotateMapCsReq| { &m.motion },
-            |m: &mut RotateMapCsReq| { &mut m.motion },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "group_id",
-            |m: &RotateMapCsReq| { &m.group_id },
-            |m: &mut RotateMapCsReq| { &mut m.group_id },
+            "instance_id",
+            |m: &RotateMapCsReq| { &m.instance_id },
+            |m: &mut RotateMapCsReq| { &mut m.instance_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::RotateMapInfo::RotateMapInfo>(
             "COOOMDKGODF",
@@ -71,9 +66,14 @@ impl RotateMapCsReq {
             |m: &mut RotateMapCsReq| { &mut m.COOOMDKGODF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PCCCKLNCLHB",
-            |m: &RotateMapCsReq| { &m.PCCCKLNCLHB },
-            |m: &mut RotateMapCsReq| { &mut m.PCCCKLNCLHB },
+            "group_id",
+            |m: &RotateMapCsReq| { &m.group_id },
+            |m: &mut RotateMapCsReq| { &mut m.group_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::MotionInfo::MotionInfo>(
+            "motion",
+            |m: &RotateMapCsReq| { &m.motion },
+            |m: &mut RotateMapCsReq| { &mut m.motion },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RotateMapCsReq>(
             "RotateMapCsReq",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for RotateMapCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.motion)?;
-                },
                 24 => {
-                    self.group_id = is.read_uint32()?;
+                    self.instance_id = is.read_uint32()?;
                 },
                 58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.COOOMDKGODF)?;
                 },
-                80 => {
-                    self.PCCCKLNCLHB = is.read_uint32()?;
+                64 => {
+                    self.group_id = is.read_uint32()?;
+                },
+                114 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.motion)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,19 +117,19 @@ impl ::protobuf::Message for RotateMapCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.motion.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.group_id);
+        if self.instance_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.instance_id);
         }
         if let Some(v) = self.COOOMDKGODF.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.PCCCKLNCLHB != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.PCCCKLNCLHB);
+        if self.group_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.group_id);
+        }
+        if let Some(v) = self.motion.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -137,17 +137,17 @@ impl ::protobuf::Message for RotateMapCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.motion.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        }
-        if self.group_id != 0 {
-            os.write_uint32(3, self.group_id)?;
+        if self.instance_id != 0 {
+            os.write_uint32(3, self.instance_id)?;
         }
         if let Some(v) = self.COOOMDKGODF.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
-        if self.PCCCKLNCLHB != 0 {
-            os.write_uint32(10, self.PCCCKLNCLHB)?;
+        if self.group_id != 0 {
+            os.write_uint32(8, self.group_id)?;
+        }
+        if let Some(v) = self.motion.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,19 +166,19 @@ impl ::protobuf::Message for RotateMapCsReq {
     }
 
     fn clear(&mut self) {
-        self.motion.clear();
-        self.group_id = 0;
+        self.instance_id = 0;
         self.COOOMDKGODF.clear();
-        self.PCCCKLNCLHB = 0;
+        self.group_id = 0;
+        self.motion.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RotateMapCsReq {
         static instance: RotateMapCsReq = RotateMapCsReq {
-            motion: ::protobuf::MessageField::none(),
-            group_id: 0,
+            instance_id: 0,
             COOOMDKGODF: ::protobuf::MessageField::none(),
-            PCCCKLNCLHB: 0,
+            group_id: 0,
+            motion: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for RotateMapCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x14RotateMapCsReq.proto\x1a\x10MotionInfo.proto\x1a\x13RotateMapInfo.\
-    proto\"\xa4\x01\n\x0eRotateMapCsReq\x12#\n\x06motion\x18\x02\x20\x01(\
-    \x0b2\x0b.MotionInfoR\x06motion\x12\x19\n\x08group_id\x18\x03\x20\x01(\r\
-    R\x07groupId\x120\n\x0bCOOOMDKGODF\x18\x07\x20\x01(\x0b2\x0e.RotateMapIn\
-    foR\x0bCOOOMDKGODF\x12\x20\n\x0bPCCCKLNCLHB\x18\n\x20\x01(\rR\x0bPCCCKLN\
-    CLHBb\x06proto3\
+    proto\"\xa3\x01\n\x0eRotateMapCsReq\x12\x1f\n\x0binstance_id\x18\x03\x20\
+    \x01(\rR\ninstanceId\x120\n\x0bCOOOMDKGODF\x18\x07\x20\x01(\x0b2\x0e.Rot\
+    ateMapInfoR\x0bCOOOMDKGODF\x12\x19\n\x08group_id\x18\x08\x20\x01(\rR\x07\
+    groupId\x12#\n\x06motion\x18\x0e\x20\x01(\x0b2\x0b.MotionInfoR\x06motion\
+    b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

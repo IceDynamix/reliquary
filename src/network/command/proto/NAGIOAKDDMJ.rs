@@ -34,8 +34,8 @@ pub struct NAGIOAKDDMJ {
     pub NDMHOKEGOAP: u32,
     // @@protoc_insertion_point(field:NAGIOAKDDMJ.hp)
     pub hp: i32,
-    // @@protoc_insertion_point(field:NAGIOAKDDMJ.COJOIFPPCIJ)
-    pub COJOIFPPCIJ: u32,
+    // @@protoc_insertion_point(field:NAGIOAKDDMJ.atk)
+    pub atk: u32,
     // @@protoc_insertion_point(field:NAGIOAKDDMJ.OLANKLPCBEG)
     pub OLANKLPCBEG: u32,
     // @@protoc_insertion_point(field:NAGIOAKDDMJ.AOLIEDBCNBN)
@@ -75,9 +75,9 @@ impl NAGIOAKDDMJ {
             |m: &mut NAGIOAKDDMJ| { &mut m.hp },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "COJOIFPPCIJ",
-            |m: &NAGIOAKDDMJ| { &m.COJOIFPPCIJ },
-            |m: &mut NAGIOAKDDMJ| { &mut m.COJOIFPPCIJ },
+            "atk",
+            |m: &NAGIOAKDDMJ| { &m.atk },
+            |m: &mut NAGIOAKDDMJ| { &mut m.atk },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OLANKLPCBEG",
@@ -117,7 +117,7 @@ impl ::protobuf::Message for NAGIOAKDDMJ {
                     self.hp = is.read_sint32()?;
                 },
                 32 => {
-                    self.COJOIFPPCIJ = is.read_uint32()?;
+                    self.atk = is.read_uint32()?;
                 },
                 40 => {
                     self.OLANKLPCBEG = is.read_uint32()?;
@@ -149,8 +149,8 @@ impl ::protobuf::Message for NAGIOAKDDMJ {
         if self.hp != 0 {
             my_size += ::protobuf::rt::sint32_size(3, self.hp);
         }
-        if self.COJOIFPPCIJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.COJOIFPPCIJ);
+        if self.atk != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.atk);
         }
         if self.OLANKLPCBEG != 0 {
             my_size += ::protobuf::rt::uint32_size(5, self.OLANKLPCBEG);
@@ -171,8 +171,8 @@ impl ::protobuf::Message for NAGIOAKDDMJ {
         if self.hp != 0 {
             os.write_sint32(3, self.hp)?;
         }
-        if self.COJOIFPPCIJ != 0 {
-            os.write_uint32(4, self.COJOIFPPCIJ)?;
+        if self.atk != 0 {
+            os.write_uint32(4, self.atk)?;
         }
         if self.OLANKLPCBEG != 0 {
             os.write_uint32(5, self.OLANKLPCBEG)?;
@@ -198,7 +198,7 @@ impl ::protobuf::Message for NAGIOAKDDMJ {
         self.KNDIIBJEIDG = 0;
         self.NDMHOKEGOAP = 0;
         self.hp = 0;
-        self.COJOIFPPCIJ = 0;
+        self.atk = 0;
         self.OLANKLPCBEG = 0;
         self.AOLIEDBCNBN.clear();
         self.special_fields.clear();
@@ -209,7 +209,7 @@ impl ::protobuf::Message for NAGIOAKDDMJ {
             KNDIIBJEIDG: 0,
             NDMHOKEGOAP: 0,
             hp: 0,
-            COJOIFPPCIJ: 0,
+            atk: 0,
             OLANKLPCBEG: 0,
             AOLIEDBCNBN: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -236,12 +236,12 @@ impl ::protobuf::reflect::ProtobufValue for NAGIOAKDDMJ {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11NAGIOAKDDMJ.proto\"\xc7\x01\n\x0bNAGIOAKDDMJ\x12\x20\n\x0bKNDIIBJE\
+    \n\x11NAGIOAKDDMJ.proto\"\xb7\x01\n\x0bNAGIOAKDDMJ\x12\x20\n\x0bKNDIIBJE\
     IDG\x18\x01\x20\x01(\rR\x0bKNDIIBJEIDG\x12\x20\n\x0bNDMHOKEGOAP\x18\x02\
     \x20\x01(\rR\x0bNDMHOKEGOAP\x12\x0e\n\x02hp\x18\x03\x20\x01(\x11R\x02hp\
-    \x12\x20\n\x0bCOJOIFPPCIJ\x18\x04\x20\x01(\rR\x0bCOJOIFPPCIJ\x12\x20\n\
-    \x0bOLANKLPCBEG\x18\x05\x20\x01(\rR\x0bOLANKLPCBEG\x12\x20\n\x0bAOLIEDBC\
-    NBN\x18\x06\x20\x03(\rR\x0bAOLIEDBCNBNb\x06proto3\
+    \x12\x10\n\x03atk\x18\x04\x20\x01(\rR\x03atk\x12\x20\n\x0bOLANKLPCBEG\
+    \x18\x05\x20\x01(\rR\x0bOLANKLPCBEG\x12\x20\n\x0bAOLIEDBCNBN\x18\x06\x20\
+    \x03(\rR\x0bAOLIEDBCNBNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

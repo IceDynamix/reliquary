@@ -79,10 +79,10 @@ impl ::protobuf::Message for LHNMDFOPMKN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                50 => {
+                10 => {
                     self.BLDMFDKDJDM = is.read_string()?;
                 },
-                74 => {
+                66 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.return_data)?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for LHNMDFOPMKN {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if !self.BLDMFDKDJDM.is_empty() {
-            my_size += ::protobuf::rt::string_size(6, &self.BLDMFDKDJDM);
+            my_size += ::protobuf::rt::string_size(1, &self.BLDMFDKDJDM);
         }
         if let Some(v) = self.return_data.as_ref() {
             let len = v.compute_size();
@@ -111,10 +111,10 @@ impl ::protobuf::Message for LHNMDFOPMKN {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if !self.BLDMFDKDJDM.is_empty() {
-            os.write_string(6, &self.BLDMFDKDJDM)?;
+            os.write_string(1, &self.BLDMFDKDJDM)?;
         }
         if let Some(v) = self.return_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for LHNMDFOPMKN {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11LHNMDFOPMKN.proto\x1a\x11JFCPFBLKJAB.proto\"^\n\x0bLHNMDFOPMKN\x12\
-    \x20\n\x0bBLDMFDKDJDM\x18\x06\x20\x01(\tR\x0bBLDMFDKDJDM\x12-\n\x0bretur\
-    n_data\x18\t\x20\x01(\x0b2\x0c.JFCPFBLKJABR\nreturnDatab\x06proto3\
+    \x20\n\x0bBLDMFDKDJDM\x18\x01\x20\x01(\tR\x0bBLDMFDKDJDM\x12-\n\x0bretur\
+    n_data\x18\x08\x20\x01(\x0b2\x0c.JFCPFBLKJABR\nreturnDatab\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

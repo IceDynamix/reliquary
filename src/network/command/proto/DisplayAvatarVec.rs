@@ -79,7 +79,7 @@ impl ::protobuf::Message for DisplayAvatarVec {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                50 => {
+                18 => {
                     self.display_avatar_list.push(is.read_message()?);
                 },
                 88 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for DisplayAvatarVec {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.display_avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
         if self.is_display != false {
             os.write_bool(11, self.is_display)?;
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for DisplayAvatarVec {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16DisplayAvatarVec.proto\x1a\x17DisplayAvatarData.proto\"u\n\x10Disp\
-    layAvatarVec\x12B\n\x13display_avatar_list\x18\x06\x20\x03(\x0b2\x12.Dis\
+    layAvatarVec\x12B\n\x13display_avatar_list\x18\x02\x20\x03(\x0b2\x12.Dis\
     playAvatarDataR\x11displayAvatarList\x12\x1d\n\nis_display\x18\x0b\x20\
     \x01(\x08R\tisDisplayb\x06proto3\
 ";

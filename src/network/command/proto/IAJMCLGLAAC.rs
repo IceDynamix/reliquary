@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct IAJMCLGLAAC {
     // message fields
-    // @@protoc_insertion_point(field:IAJMCLGLAAC.PHHMKHNPJJK)
-    pub PHHMKHNPJJK: u32,
     // @@protoc_insertion_point(field:IAJMCLGLAAC.DPHAJPEADAF)
     pub DPHAJPEADAF: u32,
+    // @@protoc_insertion_point(field:IAJMCLGLAAC.PHHMKHNPJJK)
+    pub PHHMKHNPJJK: u32,
     // @@protoc_insertion_point(field:IAJMCLGLAAC.friend_recommend_list)
     pub friend_recommend_list: ::std::vec::Vec<super::FHHGBMIEBOE::FHHGBMIEBOE>,
     // @@protoc_insertion_point(field:IAJMCLGLAAC.PHOKGKFBHJF)
@@ -56,14 +56,14 @@ impl IAJMCLGLAAC {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PHHMKHNPJJK",
-            |m: &IAJMCLGLAAC| { &m.PHHMKHNPJJK },
-            |m: &mut IAJMCLGLAAC| { &mut m.PHHMKHNPJJK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DPHAJPEADAF",
             |m: &IAJMCLGLAAC| { &m.DPHAJPEADAF },
             |m: &mut IAJMCLGLAAC| { &mut m.DPHAJPEADAF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "PHHMKHNPJJK",
+            |m: &IAJMCLGLAAC| { &m.PHHMKHNPJJK },
+            |m: &mut IAJMCLGLAAC| { &mut m.PHHMKHNPJJK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "friend_recommend_list",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for IAJMCLGLAAC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.PHHMKHNPJJK = is.read_uint32()?;
-                },
-                48 => {
+                16 => {
                     self.DPHAJPEADAF = is.read_uint32()?;
                 },
-                74 => {
+                32 => {
+                    self.PHHMKHNPJJK = is.read_uint32()?;
+                },
+                114 => {
                     self.friend_recommend_list.push(is.read_message()?);
                 },
-                88 => {
+                120 => {
                     self.PHOKGKFBHJF = is.read_uint32()?;
                 },
                 tag => {
@@ -117,18 +117,18 @@ impl ::protobuf::Message for IAJMCLGLAAC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.PHHMKHNPJJK != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.PHHMKHNPJJK);
-        }
         if self.DPHAJPEADAF != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.DPHAJPEADAF);
+            my_size += ::protobuf::rt::uint32_size(2, self.DPHAJPEADAF);
+        }
+        if self.PHHMKHNPJJK != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.PHHMKHNPJJK);
         }
         for value in &self.friend_recommend_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.PHOKGKFBHJF != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.PHOKGKFBHJF);
+            my_size += ::protobuf::rt::uint32_size(15, self.PHOKGKFBHJF);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,17 +136,17 @@ impl ::protobuf::Message for IAJMCLGLAAC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.PHHMKHNPJJK != 0 {
-            os.write_uint32(1, self.PHHMKHNPJJK)?;
-        }
         if self.DPHAJPEADAF != 0 {
-            os.write_uint32(6, self.DPHAJPEADAF)?;
+            os.write_uint32(2, self.DPHAJPEADAF)?;
+        }
+        if self.PHHMKHNPJJK != 0 {
+            os.write_uint32(4, self.PHHMKHNPJJK)?;
         }
         for v in &self.friend_recommend_list {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         if self.PHOKGKFBHJF != 0 {
-            os.write_uint32(11, self.PHOKGKFBHJF)?;
+            os.write_uint32(15, self.PHOKGKFBHJF)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,8 +165,8 @@ impl ::protobuf::Message for IAJMCLGLAAC {
     }
 
     fn clear(&mut self) {
-        self.PHHMKHNPJJK = 0;
         self.DPHAJPEADAF = 0;
+        self.PHHMKHNPJJK = 0;
         self.friend_recommend_list.clear();
         self.PHOKGKFBHJF = 0;
         self.special_fields.clear();
@@ -174,8 +174,8 @@ impl ::protobuf::Message for IAJMCLGLAAC {
 
     fn default_instance() -> &'static IAJMCLGLAAC {
         static instance: IAJMCLGLAAC = IAJMCLGLAAC {
-            PHHMKHNPJJK: 0,
             DPHAJPEADAF: 0,
+            PHHMKHNPJJK: 0,
             friend_recommend_list: ::std::vec::Vec::new(),
             PHOKGKFBHJF: 0,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -203,10 +203,11 @@ impl ::protobuf::reflect::ProtobufValue for IAJMCLGLAAC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11IAJMCLGLAAC.proto\x1a\x11FHHGBMIEBOE.proto\"\xb5\x01\n\x0bIAJMCLGL\
-    AAC\x12\x20\n\x0bPHHMKHNPJJK\x18\x01\x20\x01(\rR\x0bPHHMKHNPJJK\x12\x20\
-    \n\x0bDPHAJPEADAF\x18\x06\x20\x01(\rR\x0bDPHAJPEADAF\x12@\n\x15friend_re\
-    commend_list\x18\t\x20\x03(\x0b2\x0c.FHHGBMIEBOER\x13friendRecommendList\
-    \x12\x20\n\x0bPHOKGKFBHJF\x18\x0b\x20\x01(\rR\x0bPHOKGKFBHJFb\x06proto3\
+    AAC\x12\x20\n\x0bDPHAJPEADAF\x18\x02\x20\x01(\rR\x0bDPHAJPEADAF\x12\x20\
+    \n\x0bPHHMKHNPJJK\x18\x04\x20\x01(\rR\x0bPHHMKHNPJJK\x12@\n\x15friend_re\
+    commend_list\x18\x0e\x20\x03(\x0b2\x0c.FHHGBMIEBOER\x13friendRecommendLi\
+    st\x12\x20\n\x0bPHOKGKFBHJF\x18\x0f\x20\x01(\rR\x0bPHOKGKFBHJFb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

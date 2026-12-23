@@ -47,8 +47,8 @@ pub enum PlayingState {
     PlayingState_PlayingRogueMagic = 8,
     // @@protoc_insertion_point(enum_value:PlayingState.PlayingState_PlayingChallengePeak)
     PlayingState_PlayingChallengePeak = 9,
-    // @@protoc_insertion_point(enum_value:PlayingState.H_4a1a91e5)
-    H_4a1a91e5 = 10,
+    // @@protoc_insertion_point(enum_value:PlayingState.PlayingState_PlayingGridFight)
+    PlayingState_PlayingGridFight = 10,
 }
 
 impl ::protobuf::Enum for PlayingState {
@@ -70,7 +70,7 @@ impl ::protobuf::Enum for PlayingState {
             7 => ::std::option::Option::Some(PlayingState::PlayingState_PlayingRogueTourn),
             8 => ::std::option::Option::Some(PlayingState::PlayingState_PlayingRogueMagic),
             9 => ::std::option::Option::Some(PlayingState::PlayingState_PlayingChallengePeak),
-            10 => ::std::option::Option::Some(PlayingState::H_4a1a91e5),
+            10 => ::std::option::Option::Some(PlayingState::PlayingState_PlayingGridFight),
             _ => ::std::option::Option::None
         }
     }
@@ -87,7 +87,7 @@ impl ::protobuf::Enum for PlayingState {
             "PlayingState_PlayingRogueTourn" => ::std::option::Option::Some(PlayingState::PlayingState_PlayingRogueTourn),
             "PlayingState_PlayingRogueMagic" => ::std::option::Option::Some(PlayingState::PlayingState_PlayingRogueMagic),
             "PlayingState_PlayingChallengePeak" => ::std::option::Option::Some(PlayingState::PlayingState_PlayingChallengePeak),
-            "H_4a1a91e5" => ::std::option::Option::Some(PlayingState::H_4a1a91e5),
+            "PlayingState_PlayingGridFight" => ::std::option::Option::Some(PlayingState::PlayingState_PlayingGridFight),
             _ => ::std::option::Option::None
         }
     }
@@ -103,7 +103,7 @@ impl ::protobuf::Enum for PlayingState {
         PlayingState::PlayingState_PlayingRogueTourn,
         PlayingState::PlayingState_PlayingRogueMagic,
         PlayingState::PlayingState_PlayingChallengePeak,
-        PlayingState::H_4a1a91e5,
+        PlayingState::PlayingState_PlayingGridFight,
     ];
 }
 
@@ -132,15 +132,15 @@ impl PlayingState {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x12PlayingState.proto*\x8d\x03\n\x0cPlayingState\x12\x15\n\x11Playing\
+    \n\x12PlayingState.proto*\xa0\x03\n\x0cPlayingState\x12\x15\n\x11Playing\
     State_None\x10\0\x12#\n\x1fPlayingState_PlayingRogueCosmos\x10\x01\x12\"\
     \n\x1ePlayingState_PlayingRogueChess\x10\x02\x12&\n\"PlayingState_Playin\
     gRogueChessNous\x10\x03\x12'\n#PlayingState_PlayingChallengeMemory\x10\
     \x04\x12&\n\"PlayingState_PlayingChallengeStory\x10\x05\x12%\n!PlayingSt\
     ate_PlayingChallengeBoss\x10\x06\x12\"\n\x1ePlayingState_PlayingRogueTou\
     rn\x10\x07\x12\"\n\x1ePlayingState_PlayingRogueMagic\x10\x08\x12%\n!Play\
-    ingState_PlayingChallengePeak\x10\t\x12\x0e\n\nH_4a1a91e5\x10\nb\x06prot\
-    o3\
+    ingState_PlayingChallengePeak\x10\t\x12!\n\x1dPlayingState_PlayingGridFi\
+    ght\x10\nb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

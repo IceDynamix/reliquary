@@ -30,10 +30,10 @@ pub struct SetRogueCollectionScRsp {
     // message fields
     // @@protoc_insertion_point(field:SetRogueCollectionScRsp.DPIKOCFILGP)
     pub DPIKOCFILGP: ::std::vec::Vec<super::NPAJHGDEIDJ::NPAJHGDEIDJ>,
-    // @@protoc_insertion_point(field:SetRogueCollectionScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:SetRogueCollectionScRsp.CEPDOBEIEFG)
     pub CEPDOBEIEFG: ::std::vec::Vec<super::JMJEIBGACMD::JMJEIBGACMD>,
+    // @@protoc_insertion_point(field:SetRogueCollectionScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:SetRogueCollectionScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,15 +58,15 @@ impl SetRogueCollectionScRsp {
             |m: &SetRogueCollectionScRsp| { &m.DPIKOCFILGP },
             |m: &mut SetRogueCollectionScRsp| { &mut m.DPIKOCFILGP },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &SetRogueCollectionScRsp| { &m.retcode },
-            |m: &mut SetRogueCollectionScRsp| { &mut m.retcode },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "CEPDOBEIEFG",
             |m: &SetRogueCollectionScRsp| { &m.CEPDOBEIEFG },
             |m: &mut SetRogueCollectionScRsp| { &mut m.CEPDOBEIEFG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &SetRogueCollectionScRsp| { &m.retcode },
+            |m: &mut SetRogueCollectionScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SetRogueCollectionScRsp>(
             "SetRogueCollectionScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for SetRogueCollectionScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                34 => {
                     self.DPIKOCFILGP.push(is.read_message()?);
                 },
-                48 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                106 => {
+                90 => {
                     self.CEPDOBEIEFG.push(is.read_message()?);
+                },
+                112 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -111,13 +111,13 @@ impl ::protobuf::Message for SetRogueCollectionScRsp {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
-        }
         for value in &self.CEPDOBEIEFG {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -125,14 +125,14 @@ impl ::protobuf::Message for SetRogueCollectionScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.DPIKOCFILGP {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        };
+        for v in &self.CEPDOBEIEFG {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         };
         if self.retcode != 0 {
-            os.write_uint32(6, self.retcode)?;
+            os.write_uint32(14, self.retcode)?;
         }
-        for v in &self.CEPDOBEIEFG {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
-        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -151,16 +151,16 @@ impl ::protobuf::Message for SetRogueCollectionScRsp {
 
     fn clear(&mut self) {
         self.DPIKOCFILGP.clear();
-        self.retcode = 0;
         self.CEPDOBEIEFG.clear();
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SetRogueCollectionScRsp {
         static instance: SetRogueCollectionScRsp = SetRogueCollectionScRsp {
             DPIKOCFILGP: ::std::vec::Vec::new(),
-            retcode: 0,
             CEPDOBEIEFG: ::std::vec::Vec::new(),
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -187,9 +187,9 @@ impl ::protobuf::reflect::ProtobufValue for SetRogueCollectionScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dSetRogueCollectionScRsp.proto\x1a\x11JMJEIBGACMD.proto\x1a\x11NPAJ\
     HGDEIDJ.proto\"\x93\x01\n\x17SetRogueCollectionScRsp\x12.\n\x0bDPIKOCFIL\
-    GP\x18\x02\x20\x03(\x0b2\x0c.NPAJHGDEIDJR\x0bDPIKOCFILGP\x12\x18\n\x07re\
-    tcode\x18\x06\x20\x01(\rR\x07retcode\x12.\n\x0bCEPDOBEIEFG\x18\r\x20\x03\
-    (\x0b2\x0c.JMJEIBGACMDR\x0bCEPDOBEIEFGb\x06proto3\
+    GP\x18\x04\x20\x03(\x0b2\x0c.NPAJHGDEIDJR\x0bDPIKOCFILGP\x12.\n\x0bCEPDO\
+    BEIEFG\x18\x0b\x20\x03(\x0b2\x0c.JMJEIBGACMDR\x0bCEPDOBEIEFG\x12\x18\n\
+    \x07retcode\x18\x0e\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

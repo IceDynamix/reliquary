@@ -30,8 +30,8 @@ pub struct GALCNKIAHNN {
     // message fields
     // @@protoc_insertion_point(field:GALCNKIAHNN.NLGNNDIFGGF)
     pub NLGNNDIFGGF: u32,
-    // @@protoc_insertion_point(field:GALCNKIAHNN.DDCLCNPONOH)
-    pub DDCLCNPONOH: u32,
+    // @@protoc_insertion_point(field:GALCNKIAHNN.add_coin)
+    pub add_coin: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GALCNKIAHNN.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl GALCNKIAHNN {
             |m: &mut GALCNKIAHNN| { &mut m.NLGNNDIFGGF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DDCLCNPONOH",
-            |m: &GALCNKIAHNN| { &m.DDCLCNPONOH },
-            |m: &mut GALCNKIAHNN| { &mut m.DDCLCNPONOH },
+            "add_coin",
+            |m: &GALCNKIAHNN| { &m.add_coin },
+            |m: &mut GALCNKIAHNN| { &mut m.add_coin },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GALCNKIAHNN>(
             "GALCNKIAHNN",
@@ -82,8 +82,8 @@ impl ::protobuf::Message for GALCNKIAHNN {
                 32 => {
                     self.NLGNNDIFGGF = is.read_uint32()?;
                 },
-                64 => {
-                    self.DDCLCNPONOH = is.read_uint32()?;
+                88 => {
+                    self.add_coin = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -100,8 +100,8 @@ impl ::protobuf::Message for GALCNKIAHNN {
         if self.NLGNNDIFGGF != 0 {
             my_size += ::protobuf::rt::uint32_size(4, self.NLGNNDIFGGF);
         }
-        if self.DDCLCNPONOH != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.DDCLCNPONOH);
+        if self.add_coin != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.add_coin);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -112,8 +112,8 @@ impl ::protobuf::Message for GALCNKIAHNN {
         if self.NLGNNDIFGGF != 0 {
             os.write_uint32(4, self.NLGNNDIFGGF)?;
         }
-        if self.DDCLCNPONOH != 0 {
-            os.write_uint32(8, self.DDCLCNPONOH)?;
+        if self.add_coin != 0 {
+            os.write_uint32(11, self.add_coin)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for GALCNKIAHNN {
 
     fn clear(&mut self) {
         self.NLGNNDIFGGF = 0;
-        self.DDCLCNPONOH = 0;
+        self.add_coin = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GALCNKIAHNN {
         static instance: GALCNKIAHNN = GALCNKIAHNN {
             NLGNNDIFGGF: 0,
-            DDCLCNPONOH: 0,
+            add_coin: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for GALCNKIAHNN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GALCNKIAHNN.proto\"Q\n\x0bGALCNKIAHNN\x12\x20\n\x0bNLGNNDIFGGF\x18\
-    \x04\x20\x01(\rR\x0bNLGNNDIFGGF\x12\x20\n\x0bDDCLCNPONOH\x18\x08\x20\x01\
-    (\rR\x0bDDCLCNPONOHb\x06proto3\
+    \n\x11GALCNKIAHNN.proto\"J\n\x0bGALCNKIAHNN\x12\x20\n\x0bNLGNNDIFGGF\x18\
+    \x04\x20\x01(\rR\x0bNLGNNDIFGGF\x12\x19\n\x08add_coin\x18\x0b\x20\x01(\r\
+    R\x07addCoinb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

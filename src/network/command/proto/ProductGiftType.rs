@@ -79,6 +79,14 @@ pub enum ProductGiftType {
     ProductGiftType_ProductGiftReturnSign = 24,
     // @@protoc_insertion_point(enum_value:ProductGiftType.ProductGiftType_ProductGiftExtraValueTicket1)
     ProductGiftType_ProductGiftExtraValueTicket1 = 25,
+    // @@protoc_insertion_point(enum_value:ProductGiftType.IMBPFFMCJDF_LDDPELNENIC)
+    IMBPFFMCJDF_LDDPELNENIC = 26,
+    // @@protoc_insertion_point(enum_value:ProductGiftType.IMBPFFMCJDF_JMPLJGHMGOD)
+    IMBPFFMCJDF_JMPLJGHMGOD = 101,
+    // @@protoc_insertion_point(enum_value:ProductGiftType.IMBPFFMCJDF_DIFOELGDPNL)
+    IMBPFFMCJDF_DIFOELGDPNL = 102,
+    // @@protoc_insertion_point(enum_value:ProductGiftType.IKHBEILLMAH)
+    IKHBEILLMAH = 103,
 }
 
 impl ::protobuf::Enum for ProductGiftType {
@@ -116,6 +124,10 @@ impl ::protobuf::Enum for ProductGiftType {
             23 => ::std::option::Option::Some(ProductGiftType::ProductGiftType_ProductGiftPlayerHeadDecor),
             24 => ::std::option::Option::Some(ProductGiftType::ProductGiftType_ProductGiftReturnSign),
             25 => ::std::option::Option::Some(ProductGiftType::ProductGiftType_ProductGiftExtraValueTicket1),
+            26 => ::std::option::Option::Some(ProductGiftType::IMBPFFMCJDF_LDDPELNENIC),
+            101 => ::std::option::Option::Some(ProductGiftType::IMBPFFMCJDF_JMPLJGHMGOD),
+            102 => ::std::option::Option::Some(ProductGiftType::IMBPFFMCJDF_DIFOELGDPNL),
+            103 => ::std::option::Option::Some(ProductGiftType::IKHBEILLMAH),
             _ => ::std::option::Option::None
         }
     }
@@ -148,6 +160,10 @@ impl ::protobuf::Enum for ProductGiftType {
             "ProductGiftType_ProductGiftPlayerHeadDecor" => ::std::option::Option::Some(ProductGiftType::ProductGiftType_ProductGiftPlayerHeadDecor),
             "ProductGiftType_ProductGiftReturnSign" => ::std::option::Option::Some(ProductGiftType::ProductGiftType_ProductGiftReturnSign),
             "ProductGiftType_ProductGiftExtraValueTicket1" => ::std::option::Option::Some(ProductGiftType::ProductGiftType_ProductGiftExtraValueTicket1),
+            "IMBPFFMCJDF_LDDPELNENIC" => ::std::option::Option::Some(ProductGiftType::IMBPFFMCJDF_LDDPELNENIC),
+            "IMBPFFMCJDF_JMPLJGHMGOD" => ::std::option::Option::Some(ProductGiftType::IMBPFFMCJDF_JMPLJGHMGOD),
+            "IMBPFFMCJDF_DIFOELGDPNL" => ::std::option::Option::Some(ProductGiftType::IMBPFFMCJDF_DIFOELGDPNL),
+            "IKHBEILLMAH" => ::std::option::Option::Some(ProductGiftType::IKHBEILLMAH),
             _ => ::std::option::Option::None
         }
     }
@@ -179,6 +195,10 @@ impl ::protobuf::Enum for ProductGiftType {
         ProductGiftType::ProductGiftType_ProductGiftPlayerHeadDecor,
         ProductGiftType::ProductGiftType_ProductGiftReturnSign,
         ProductGiftType::ProductGiftType_ProductGiftExtraValueTicket1,
+        ProductGiftType::IMBPFFMCJDF_LDDPELNENIC,
+        ProductGiftType::IMBPFFMCJDF_JMPLJGHMGOD,
+        ProductGiftType::IMBPFFMCJDF_DIFOELGDPNL,
+        ProductGiftType::IKHBEILLMAH,
     ];
 }
 
@@ -189,7 +209,38 @@ impl ::protobuf::EnumFull for ProductGiftType {
     }
 
     fn descriptor(&self) -> ::protobuf::reflect::EnumValueDescriptor {
-        let index = *self as usize;
+        let index = match self {
+            ProductGiftType::ProductGiftType_ProductGiftNone => 0,
+            ProductGiftType::ProductGiftType_ProductGiftCoin => 1,
+            ProductGiftType::ProductGiftType_ProductGiftMonthCard => 2,
+            ProductGiftType::ProductGiftType_ProductGiftBp68 => 3,
+            ProductGiftType::ProductGiftType_ProductGiftBp128 => 4,
+            ProductGiftType::ProductGiftType_ProductGiftBp68Upgrade128 => 5,
+            ProductGiftType::ProductGiftType_ProductGiftPointCard => 6,
+            ProductGiftType::ProductGiftType_ProductGiftPsPreOrder1 => 7,
+            ProductGiftType::ProductGiftType_ProductGiftPsPreOrder2 => 8,
+            ProductGiftType::ProductGiftType_ProductGiftGooglePoints100 => 9,
+            ProductGiftType::ProductGiftType_ProductGiftGooglePoints150 => 10,
+            ProductGiftType::ProductGiftType_ProductGiftPsPointCard030 => 11,
+            ProductGiftType::ProductGiftType_ProductGiftPsPointCard050 => 12,
+            ProductGiftType::ProductGiftType_ProductGiftPsPointCard100 => 13,
+            ProductGiftType::ProductGiftType_ProductGiftPsnPlus => 14,
+            ProductGiftType::ProductGiftType_ProductGiftSingle6 => 15,
+            ProductGiftType::ProductGiftType_ProductGiftDailyLogin30 => 16,
+            ProductGiftType::ProductGiftType_ProductGiftAppleGiftCard => 17,
+            ProductGiftType::ProductGiftType_ProductGiftFtcUpGachaTicket1 => 18,
+            ProductGiftType::ProductGiftType_ProductGiftFtcUpGachaTicket10 => 19,
+            ProductGiftType::ProductGiftType_ProductGiftFtcNormalGachaTicket1 => 20,
+            ProductGiftType::ProductGiftType_ProductGiftFtcNormalGachaTicket10 => 21,
+            ProductGiftType::ProductGiftType_ProductGiftTicket10 => 22,
+            ProductGiftType::ProductGiftType_ProductGiftPlayerHeadDecor => 23,
+            ProductGiftType::ProductGiftType_ProductGiftReturnSign => 24,
+            ProductGiftType::ProductGiftType_ProductGiftExtraValueTicket1 => 25,
+            ProductGiftType::IMBPFFMCJDF_LDDPELNENIC => 26,
+            ProductGiftType::IMBPFFMCJDF_JMPLJGHMGOD => 27,
+            ProductGiftType::IMBPFFMCJDF_DIFOELGDPNL => 28,
+            ProductGiftType::IKHBEILLMAH => 29,
+        };
         Self::enum_descriptor().value_by_index(index)
     }
 }
@@ -207,7 +258,7 @@ impl ProductGiftType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x15ProductGiftType.proto*\xa1\t\n\x0fProductGiftType\x12#\n\x1fProduc\
+    \n\x15ProductGiftType.proto*\x89\n\n\x0fProductGiftType\x12#\n\x1fProduc\
     tGiftType_ProductGiftNone\x10\0\x12#\n\x1fProductGiftType_ProductGiftCoi\
     n\x10\x01\x12(\n$ProductGiftType_ProductGiftMonthCard\x10\x02\x12#\n\x1f\
     ProductGiftType_ProductGiftBp68\x10\x03\x12$\n\x20ProductGiftType_Produc\
@@ -227,7 +278,10 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     GiftType_ProductGiftFtcNormalGachaTicket10\x10\x15\x12'\n#ProductGiftTyp\
     e_ProductGiftTicket10\x10\x16\x12.\n*ProductGiftType_ProductGiftPlayerHe\
     adDecor\x10\x17\x12)\n%ProductGiftType_ProductGiftReturnSign\x10\x18\x12\
-    0\n,ProductGiftType_ProductGiftExtraValueTicket1\x10\x19b\x06proto3\
+    0\n,ProductGiftType_ProductGiftExtraValueTicket1\x10\x19\x12\x1b\n\x17IM\
+    BPFFMCJDF_LDDPELNENIC\x10\x1a\x12\x1b\n\x17IMBPFFMCJDF_JMPLJGHMGOD\x10e\
+    \x12\x1b\n\x17IMBPFFMCJDF_DIFOELGDPNL\x10f\x12\x0f\n\x0bIKHBEILLMAH\x10g\
+    b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

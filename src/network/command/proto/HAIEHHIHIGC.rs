@@ -28,12 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HAIEHHIHIGC {
     // message fields
-    // @@protoc_insertion_point(field:HAIEHHIHIGC.JEGBEFMNKIB)
-    pub JEGBEFMNKIB: u32,
+    // @@protoc_insertion_point(field:HAIEHHIHIGC.FMBFAPOCIDF)
+    pub FMBFAPOCIDF: f64,
     // @@protoc_insertion_point(field:HAIEHHIHIGC.NKIIHODEFBP)
     pub NKIIHODEFBP: u32,
-    // @@protoc_insertion_point(field:HAIEHHIHIGC.FMBFAPOCIDF)
-    pub FMBFAPOCIDF: u32,
     // special fields
     // @@protoc_insertion_point(special_field:HAIEHHIHIGC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,22 +49,17 @@ impl HAIEHHIHIGC {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(3);
+        let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JEGBEFMNKIB",
-            |m: &HAIEHHIHIGC| { &m.JEGBEFMNKIB },
-            |m: &mut HAIEHHIHIGC| { &mut m.JEGBEFMNKIB },
+            "FMBFAPOCIDF",
+            |m: &HAIEHHIHIGC| { &m.FMBFAPOCIDF },
+            |m: &mut HAIEHHIHIGC| { &mut m.FMBFAPOCIDF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NKIIHODEFBP",
             |m: &HAIEHHIHIGC| { &m.NKIIHODEFBP },
             |m: &mut HAIEHHIHIGC| { &mut m.NKIIHODEFBP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FMBFAPOCIDF",
-            |m: &HAIEHHIHIGC| { &m.FMBFAPOCIDF },
-            |m: &mut HAIEHHIHIGC| { &mut m.FMBFAPOCIDF },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HAIEHHIHIGC>(
             "HAIEHHIHIGC",
@@ -86,14 +79,11 @@ impl ::protobuf::Message for HAIEHHIHIGC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.JEGBEFMNKIB = is.read_uint32()?;
+                17 => {
+                    self.FMBFAPOCIDF = is.read_double()?;
                 },
-                64 => {
+                104 => {
                     self.NKIIHODEFBP = is.read_uint32()?;
-                },
-                112 => {
-                    self.FMBFAPOCIDF = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +97,11 @@ impl ::protobuf::Message for HAIEHHIHIGC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.JEGBEFMNKIB != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.JEGBEFMNKIB);
+        if self.FMBFAPOCIDF != 0. {
+            my_size += 1 + 8;
         }
         if self.NKIIHODEFBP != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.NKIIHODEFBP);
-        }
-        if self.FMBFAPOCIDF != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.FMBFAPOCIDF);
+            my_size += ::protobuf::rt::uint32_size(13, self.NKIIHODEFBP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +109,11 @@ impl ::protobuf::Message for HAIEHHIHIGC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.JEGBEFMNKIB != 0 {
-            os.write_uint32(7, self.JEGBEFMNKIB)?;
+        if self.FMBFAPOCIDF != 0. {
+            os.write_double(2, self.FMBFAPOCIDF)?;
         }
         if self.NKIIHODEFBP != 0 {
-            os.write_uint32(8, self.NKIIHODEFBP)?;
-        }
-        if self.FMBFAPOCIDF != 0 {
-            os.write_uint32(14, self.FMBFAPOCIDF)?;
+            os.write_uint32(13, self.NKIIHODEFBP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +132,15 @@ impl ::protobuf::Message for HAIEHHIHIGC {
     }
 
     fn clear(&mut self) {
-        self.JEGBEFMNKIB = 0;
+        self.FMBFAPOCIDF = 0.;
         self.NKIIHODEFBP = 0;
-        self.FMBFAPOCIDF = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HAIEHHIHIGC {
         static instance: HAIEHHIHIGC = HAIEHHIHIGC {
-            JEGBEFMNKIB: 0,
+            FMBFAPOCIDF: 0.,
             NKIIHODEFBP: 0,
-            FMBFAPOCIDF: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for HAIEHHIHIGC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HAIEHHIHIGC.proto\"s\n\x0bHAIEHHIHIGC\x12\x20\n\x0bJEGBEFMNKIB\x18\
-    \x07\x20\x01(\rR\x0bJEGBEFMNKIB\x12\x20\n\x0bNKIIHODEFBP\x18\x08\x20\x01\
-    (\rR\x0bNKIIHODEFBP\x12\x20\n\x0bFMBFAPOCIDF\x18\x0e\x20\x01(\rR\x0bFMBF\
-    APOCIDFb\x06proto3\
+    \n\x11HAIEHHIHIGC.proto\"Q\n\x0bHAIEHHIHIGC\x12\x20\n\x0bFMBFAPOCIDF\x18\
+    \x02\x20\x01(\x01R\x0bFMBFAPOCIDF\x12\x20\n\x0bNKIIHODEFBP\x18\r\x20\x01\
+    (\rR\x0bNKIIHODEFBPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

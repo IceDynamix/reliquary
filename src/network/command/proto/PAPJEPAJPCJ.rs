@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PAPJEPAJPCJ {
     // message fields
-    // @@protoc_insertion_point(field:PAPJEPAJPCJ.MJMEEOIEMMM)
-    pub MJMEEOIEMMM: i32,
+    // @@protoc_insertion_point(field:PAPJEPAJPCJ.hash)
+    pub hash: i32,
     // @@protoc_insertion_point(field:PAPJEPAJPCJ.value)
     pub value: ::std::string::String,
     // special fields
@@ -52,9 +52,9 @@ impl PAPJEPAJPCJ {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MJMEEOIEMMM",
-            |m: &PAPJEPAJPCJ| { &m.MJMEEOIEMMM },
-            |m: &mut PAPJEPAJPCJ| { &mut m.MJMEEOIEMMM },
+            "hash",
+            |m: &PAPJEPAJPCJ| { &m.hash },
+            |m: &mut PAPJEPAJPCJ| { &mut m.hash },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "value",
@@ -80,7 +80,7 @@ impl ::protobuf::Message for PAPJEPAJPCJ {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.MJMEEOIEMMM = is.read_int32()?;
+                    self.hash = is.read_int32()?;
                 },
                 18 => {
                     self.value = is.read_string()?;
@@ -97,8 +97,8 @@ impl ::protobuf::Message for PAPJEPAJPCJ {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.MJMEEOIEMMM != 0 {
-            my_size += ::protobuf::rt::int32_size(1, self.MJMEEOIEMMM);
+        if self.hash != 0 {
+            my_size += ::protobuf::rt::int32_size(1, self.hash);
         }
         if !self.value.is_empty() {
             my_size += ::protobuf::rt::string_size(2, &self.value);
@@ -109,8 +109,8 @@ impl ::protobuf::Message for PAPJEPAJPCJ {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.MJMEEOIEMMM != 0 {
-            os.write_int32(1, self.MJMEEOIEMMM)?;
+        if self.hash != 0 {
+            os.write_int32(1, self.hash)?;
         }
         if !self.value.is_empty() {
             os.write_string(2, &self.value)?;
@@ -132,14 +132,14 @@ impl ::protobuf::Message for PAPJEPAJPCJ {
     }
 
     fn clear(&mut self) {
-        self.MJMEEOIEMMM = 0;
+        self.hash = 0;
         self.value.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PAPJEPAJPCJ {
         static instance: PAPJEPAJPCJ = PAPJEPAJPCJ {
-            MJMEEOIEMMM: 0,
+            hash: 0,
             value: ::std::string::String::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for PAPJEPAJPCJ {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PAPJEPAJPCJ.proto\"E\n\x0bPAPJEPAJPCJ\x12\x20\n\x0bMJMEEOIEMMM\x18\
-    \x01\x20\x01(\x05R\x0bMJMEEOIEMMM\x12\x14\n\x05value\x18\x02\x20\x01(\tR\
-    \x05valueb\x06proto3\
+    \n\x11PAPJEPAJPCJ.proto\"7\n\x0bPAPJEPAJPCJ\x12\x12\n\x04hash\x18\x01\
+    \x20\x01(\x05R\x04hash\x12\x14\n\x05value\x18\x02\x20\x01(\tR\x05valueb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

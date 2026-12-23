@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GGFHGKGJOOB {
     // message fields
+    // @@protoc_insertion_point(field:GGFHGKGJOOB.OBHKKOFDEFG)
+    pub OBHKKOFDEFG: ::std::collections::HashMap<u32, u32>,
     // @@protoc_insertion_point(field:GGFHGKGJOOB.MJIGJEGMCML)
     pub MJIGJEGMCML: u32,
     // @@protoc_insertion_point(field:GGFHGKGJOOB.OGDKJPDFFAI)
     pub OGDKJPDFFAI: ::std::vec::Vec<super::AMNAMDLMADK::AMNAMDLMADK>,
-    // @@protoc_insertion_point(field:GGFHGKGJOOB.OBHKKOFDEFG)
-    pub OBHKKOFDEFG: ::std::collections::HashMap<u32, u32>,
     // special fields
     // @@protoc_insertion_point(special_field:GGFHGKGJOOB.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,6 +53,11 @@ impl GGFHGKGJOOB {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
+            "OBHKKOFDEFG",
+            |m: &GGFHGKGJOOB| { &m.OBHKKOFDEFG },
+            |m: &mut GGFHGKGJOOB| { &mut m.OBHKKOFDEFG },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MJIGJEGMCML",
             |m: &GGFHGKGJOOB| { &m.MJIGJEGMCML },
@@ -62,11 +67,6 @@ impl GGFHGKGJOOB {
             "OGDKJPDFFAI",
             |m: &GGFHGKGJOOB| { &m.OGDKJPDFFAI },
             |m: &mut GGFHGKGJOOB| { &mut m.OGDKJPDFFAI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "OBHKKOFDEFG",
-            |m: &GGFHGKGJOOB| { &m.OBHKKOFDEFG },
-            |m: &mut GGFHGKGJOOB| { &mut m.OBHKKOFDEFG },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GGFHGKGJOOB>(
             "GGFHGKGJOOB",
@@ -86,13 +86,7 @@ impl ::protobuf::Message for GGFHGKGJOOB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                88 => {
-                    self.MJIGJEGMCML = is.read_uint32()?;
-                },
-                114 => {
-                    self.OGDKJPDFFAI.push(is.read_message()?);
-                },
-                122 => {
+                66 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -107,6 +101,12 @@ impl ::protobuf::Message for GGFHGKGJOOB {
                     is.pop_limit(old_limit);
                     self.OBHKKOFDEFG.insert(key, value);
                 },
+                88 => {
+                    self.MJIGJEGMCML = is.read_uint32()?;
+                },
+                106 => {
+                    self.OGDKJPDFFAI.push(is.read_message()?);
+                },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
                 },
@@ -119,6 +119,12 @@ impl ::protobuf::Message for GGFHGKGJOOB {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        for (k, v) in &self.OBHKKOFDEFG {
+            let mut entry_size = 0;
+            entry_size += ::protobuf::rt::uint32_size(1, *k);
+            entry_size += ::protobuf::rt::uint32_size(2, *v);
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
+        };
         if self.MJIGJEGMCML != 0 {
             my_size += ::protobuf::rt::uint32_size(11, self.MJIGJEGMCML);
         }
@@ -126,32 +132,26 @@ impl ::protobuf::Message for GGFHGKGJOOB {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for (k, v) in &self.OBHKKOFDEFG {
-            let mut entry_size = 0;
-            entry_size += ::protobuf::rt::uint32_size(1, *k);
-            entry_size += ::protobuf::rt::uint32_size(2, *v);
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
-        };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.MJIGJEGMCML != 0 {
-            os.write_uint32(11, self.MJIGJEGMCML)?;
-        }
-        for v in &self.OGDKJPDFFAI {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
-        };
         for (k, v) in &self.OBHKKOFDEFG {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::uint32_size(2, *v);
-            os.write_raw_varint32(122)?; // Tag.
+            os.write_raw_varint32(66)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_uint32(1, *k)?;
             os.write_uint32(2, *v)?;
+        };
+        if self.MJIGJEGMCML != 0 {
+            os.write_uint32(11, self.MJIGJEGMCML)?;
+        }
+        for v in &self.OGDKJPDFFAI {
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -170,9 +170,9 @@ impl ::protobuf::Message for GGFHGKGJOOB {
     }
 
     fn clear(&mut self) {
+        self.OBHKKOFDEFG.clear();
         self.MJIGJEGMCML = 0;
         self.OGDKJPDFFAI.clear();
-        self.OBHKKOFDEFG.clear();
         self.special_fields.clear();
     }
 
@@ -201,12 +201,12 @@ impl ::protobuf::reflect::ProtobufValue for GGFHGKGJOOB {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GGFHGKGJOOB.proto\x1a\x11AMNAMDLMADK.proto\"\xe0\x01\n\x0bGGFHGKGJ\
-    OOB\x12\x20\n\x0bMJIGJEGMCML\x18\x0b\x20\x01(\rR\x0bMJIGJEGMCML\x12.\n\
-    \x0bOGDKJPDFFAI\x18\x0e\x20\x03(\x0b2\x0c.AMNAMDLMADKR\x0bOGDKJPDFFAI\
-    \x12?\n\x0bOBHKKOFDEFG\x18\x0f\x20\x03(\x0b2\x1d.GGFHGKGJOOB.OBHKKOFDEFG\
-    EntryR\x0bOBHKKOFDEFG\x1a>\n\x10OBHKKOFDEFGEntry\x12\x10\n\x03key\x18\
-    \x01\x20\x01(\rR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\rR\x05value:\
-    \x028\x01b\x06proto3\
+    OOB\x12?\n\x0bOBHKKOFDEFG\x18\x08\x20\x03(\x0b2\x1d.GGFHGKGJOOB.OBHKKOFD\
+    EFGEntryR\x0bOBHKKOFDEFG\x12\x20\n\x0bMJIGJEGMCML\x18\x0b\x20\x01(\rR\
+    \x0bMJIGJEGMCML\x12.\n\x0bOGDKJPDFFAI\x18\r\x20\x03(\x0b2\x0c.AMNAMDLMAD\
+    KR\x0bOGDKJPDFFAI\x1a>\n\x10OBHKKOFDEFGEntry\x12\x10\n\x03key\x18\x01\
+    \x20\x01(\rR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\rR\x05value:\x02\
+    8\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

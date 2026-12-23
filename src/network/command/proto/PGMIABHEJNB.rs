@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PGMIABHEJNB {
     // message fields
-    // @@protoc_insertion_point(field:PGMIABHEJNB.ICCMIEHKDAO)
-    pub ICCMIEHKDAO: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:PGMIABHEJNB.NAENAEGAEAF)
-    pub NAENAEGAEAF: u32,
-    // @@protoc_insertion_point(field:PGMIABHEJNB.ODBKCIBGLLP)
-    pub ODBKCIBGLLP: bool,
+    // @@protoc_insertion_point(field:PGMIABHEJNB.EAGILFBCKJH)
+    pub EAGILFBCKJH: bool,
     // @@protoc_insertion_point(field:PGMIABHEJNB.DAEMEBCKHIK)
     pub DAEMEBCKHIK: u32,
+    // @@protoc_insertion_point(field:PGMIABHEJNB.NAENAEGAEAF)
+    pub NAENAEGAEAF: u32,
+    // @@protoc_insertion_point(field:PGMIABHEJNB.ICCMIEHKDAO)
+    pub ICCMIEHKDAO: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:PGMIABHEJNB.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -55,25 +55,25 @@ impl PGMIABHEJNB {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "ICCMIEHKDAO",
-            |m: &PGMIABHEJNB| { &m.ICCMIEHKDAO },
-            |m: &mut PGMIABHEJNB| { &mut m.ICCMIEHKDAO },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EAGILFBCKJH",
+            |m: &PGMIABHEJNB| { &m.EAGILFBCKJH },
+            |m: &mut PGMIABHEJNB| { &mut m.EAGILFBCKJH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DAEMEBCKHIK",
+            |m: &PGMIABHEJNB| { &m.DAEMEBCKHIK },
+            |m: &mut PGMIABHEJNB| { &mut m.DAEMEBCKHIK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NAENAEGAEAF",
             |m: &PGMIABHEJNB| { &m.NAENAEGAEAF },
             |m: &mut PGMIABHEJNB| { &mut m.NAENAEGAEAF },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ODBKCIBGLLP",
-            |m: &PGMIABHEJNB| { &m.ODBKCIBGLLP },
-            |m: &mut PGMIABHEJNB| { &mut m.ODBKCIBGLLP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DAEMEBCKHIK",
-            |m: &PGMIABHEJNB| { &m.DAEMEBCKHIK },
-            |m: &mut PGMIABHEJNB| { &mut m.DAEMEBCKHIK },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "ICCMIEHKDAO",
+            |m: &PGMIABHEJNB| { &m.ICCMIEHKDAO },
+            |m: &mut PGMIABHEJNB| { &mut m.ICCMIEHKDAO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PGMIABHEJNB>(
             "PGMIABHEJNB",
@@ -93,20 +93,20 @@ impl ::protobuf::Message for PGMIABHEJNB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    is.read_repeated_packed_uint32_into(&mut self.ICCMIEHKDAO)?;
+                32 => {
+                    self.EAGILFBCKJH = is.read_bool()?;
                 },
-                24 => {
-                    self.ICCMIEHKDAO.push(is.read_uint32()?);
+                48 => {
+                    self.DAEMEBCKHIK = is.read_uint32()?;
                 },
-                72 => {
+                88 => {
                     self.NAENAEGAEAF = is.read_uint32()?;
                 },
-                80 => {
-                    self.ODBKCIBGLLP = is.read_bool()?;
+                98 => {
+                    is.read_repeated_packed_uint32_into(&mut self.ICCMIEHKDAO)?;
                 },
-                120 => {
-                    self.DAEMEBCKHIK = is.read_uint32()?;
+                96 => {
+                    self.ICCMIEHKDAO.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,32 +120,32 @@ impl ::protobuf::Message for PGMIABHEJNB {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.ICCMIEHKDAO);
-        if self.NAENAEGAEAF != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.NAENAEGAEAF);
-        }
-        if self.ODBKCIBGLLP != false {
+        if self.EAGILFBCKJH != false {
             my_size += 1 + 1;
         }
         if self.DAEMEBCKHIK != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.DAEMEBCKHIK);
+            my_size += ::protobuf::rt::uint32_size(6, self.DAEMEBCKHIK);
         }
+        if self.NAENAEGAEAF != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.NAENAEGAEAF);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.ICCMIEHKDAO);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(3, &self.ICCMIEHKDAO)?;
-        if self.NAENAEGAEAF != 0 {
-            os.write_uint32(9, self.NAENAEGAEAF)?;
-        }
-        if self.ODBKCIBGLLP != false {
-            os.write_bool(10, self.ODBKCIBGLLP)?;
+        if self.EAGILFBCKJH != false {
+            os.write_bool(4, self.EAGILFBCKJH)?;
         }
         if self.DAEMEBCKHIK != 0 {
-            os.write_uint32(15, self.DAEMEBCKHIK)?;
+            os.write_uint32(6, self.DAEMEBCKHIK)?;
         }
+        if self.NAENAEGAEAF != 0 {
+            os.write_uint32(11, self.NAENAEGAEAF)?;
+        }
+        os.write_repeated_packed_uint32(12, &self.ICCMIEHKDAO)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -163,19 +163,19 @@ impl ::protobuf::Message for PGMIABHEJNB {
     }
 
     fn clear(&mut self) {
-        self.ICCMIEHKDAO.clear();
-        self.NAENAEGAEAF = 0;
-        self.ODBKCIBGLLP = false;
+        self.EAGILFBCKJH = false;
         self.DAEMEBCKHIK = 0;
+        self.NAENAEGAEAF = 0;
+        self.ICCMIEHKDAO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PGMIABHEJNB {
         static instance: PGMIABHEJNB = PGMIABHEJNB {
-            ICCMIEHKDAO: ::std::vec::Vec::new(),
-            NAENAEGAEAF: 0,
-            ODBKCIBGLLP: false,
+            EAGILFBCKJH: false,
             DAEMEBCKHIK: 0,
+            NAENAEGAEAF: 0,
+            ICCMIEHKDAO: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -200,11 +200,11 @@ impl ::protobuf::reflect::ProtobufValue for PGMIABHEJNB {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PGMIABHEJNB.proto\"\x95\x01\n\x0bPGMIABHEJNB\x12\x20\n\x0bICCMIEHK\
-    DAO\x18\x03\x20\x03(\rR\x0bICCMIEHKDAO\x12\x20\n\x0bNAENAEGAEAF\x18\t\
-    \x20\x01(\rR\x0bNAENAEGAEAF\x12\x20\n\x0bODBKCIBGLLP\x18\n\x20\x01(\x08R\
-    \x0bODBKCIBGLLP\x12\x20\n\x0bDAEMEBCKHIK\x18\x0f\x20\x01(\rR\x0bDAEMEBCK\
-    HIKb\x06proto3\
+    \n\x11PGMIABHEJNB.proto\"\x95\x01\n\x0bPGMIABHEJNB\x12\x20\n\x0bEAGILFBC\
+    KJH\x18\x04\x20\x01(\x08R\x0bEAGILFBCKJH\x12\x20\n\x0bDAEMEBCKHIK\x18\
+    \x06\x20\x01(\rR\x0bDAEMEBCKHIK\x12\x20\n\x0bNAENAEGAEAF\x18\x0b\x20\x01\
+    (\rR\x0bNAENAEGAEAF\x12\x20\n\x0bICCMIEHKDAO\x18\x0c\x20\x03(\rR\x0bICCM\
+    IEHKDAOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

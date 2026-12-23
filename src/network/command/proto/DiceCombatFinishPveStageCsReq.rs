@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DiceCombatFinishPveStageCsReq {
     // message fields
-    // @@protoc_insertion_point(field:DiceCombatFinishPveStageCsReq.damage)
-    pub damage: u32,
     // @@protoc_insertion_point(field:DiceCombatFinishPveStageCsReq.is_win)
     pub is_win: bool,
     // @@protoc_insertion_point(field:DiceCombatFinishPveStageCsReq.AINKFEINNAK)
     pub AINKFEINNAK: bool,
     // @@protoc_insertion_point(field:DiceCombatFinishPveStageCsReq.MPDHNFNCIEA)
     pub MPDHNFNCIEA: u32,
+    // @@protoc_insertion_point(field:DiceCombatFinishPveStageCsReq.IMKHIDEBGEB)
+    pub IMKHIDEBGEB: u32,
     // special fields
     // @@protoc_insertion_point(special_field:DiceCombatFinishPveStageCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,11 +56,6 @@ impl DiceCombatFinishPveStageCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "damage",
-            |m: &DiceCombatFinishPveStageCsReq| { &m.damage },
-            |m: &mut DiceCombatFinishPveStageCsReq| { &mut m.damage },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "is_win",
             |m: &DiceCombatFinishPveStageCsReq| { &m.is_win },
             |m: &mut DiceCombatFinishPveStageCsReq| { &mut m.is_win },
@@ -74,6 +69,11 @@ impl DiceCombatFinishPveStageCsReq {
             "MPDHNFNCIEA",
             |m: &DiceCombatFinishPveStageCsReq| { &m.MPDHNFNCIEA },
             |m: &mut DiceCombatFinishPveStageCsReq| { &mut m.MPDHNFNCIEA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IMKHIDEBGEB",
+            |m: &DiceCombatFinishPveStageCsReq| { &m.IMKHIDEBGEB },
+            |m: &mut DiceCombatFinishPveStageCsReq| { &mut m.IMKHIDEBGEB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DiceCombatFinishPveStageCsReq>(
             "DiceCombatFinishPveStageCsReq",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for DiceCombatFinishPveStageCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.damage = is.read_uint32()?;
-                },
                 32 => {
                     self.is_win = is.read_bool()?;
                 },
-                48 => {
+                40 => {
                     self.AINKFEINNAK = is.read_bool()?;
                 },
-                104 => {
+                72 => {
                     self.MPDHNFNCIEA = is.read_uint32()?;
+                },
+                104 => {
+                    self.IMKHIDEBGEB = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,9 +117,6 @@ impl ::protobuf::Message for DiceCombatFinishPveStageCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.damage != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.damage);
-        }
         if self.is_win != false {
             my_size += 1 + 1;
         }
@@ -127,7 +124,10 @@ impl ::protobuf::Message for DiceCombatFinishPveStageCsReq {
             my_size += 1 + 1;
         }
         if self.MPDHNFNCIEA != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.MPDHNFNCIEA);
+            my_size += ::protobuf::rt::uint32_size(9, self.MPDHNFNCIEA);
+        }
+        if self.IMKHIDEBGEB != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.IMKHIDEBGEB);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -135,17 +135,17 @@ impl ::protobuf::Message for DiceCombatFinishPveStageCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.damage != 0 {
-            os.write_uint32(1, self.damage)?;
-        }
         if self.is_win != false {
             os.write_bool(4, self.is_win)?;
         }
         if self.AINKFEINNAK != false {
-            os.write_bool(6, self.AINKFEINNAK)?;
+            os.write_bool(5, self.AINKFEINNAK)?;
         }
         if self.MPDHNFNCIEA != 0 {
-            os.write_uint32(13, self.MPDHNFNCIEA)?;
+            os.write_uint32(9, self.MPDHNFNCIEA)?;
+        }
+        if self.IMKHIDEBGEB != 0 {
+            os.write_uint32(13, self.IMKHIDEBGEB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,19 +164,19 @@ impl ::protobuf::Message for DiceCombatFinishPveStageCsReq {
     }
 
     fn clear(&mut self) {
-        self.damage = 0;
         self.is_win = false;
         self.AINKFEINNAK = false;
         self.MPDHNFNCIEA = 0;
+        self.IMKHIDEBGEB = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DiceCombatFinishPveStageCsReq {
         static instance: DiceCombatFinishPveStageCsReq = DiceCombatFinishPveStageCsReq {
-            damage: 0,
             is_win: false,
             AINKFEINNAK: false,
             MPDHNFNCIEA: 0,
+            IMKHIDEBGEB: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for DiceCombatFinishPveStageCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n#DiceCombatFinishPveStageCsReq.proto\"\x92\x01\n\x1dDiceCombatFinishPv\
-    eStageCsReq\x12\x16\n\x06damage\x18\x01\x20\x01(\rR\x06damage\x12\x15\n\
-    \x06is_win\x18\x04\x20\x01(\x08R\x05isWin\x12\x20\n\x0bAINKFEINNAK\x18\
-    \x06\x20\x01(\x08R\x0bAINKFEINNAK\x12\x20\n\x0bMPDHNFNCIEA\x18\r\x20\x01\
-    (\rR\x0bMPDHNFNCIEAb\x06proto3\
+    \n#DiceCombatFinishPveStageCsReq.proto\"\x9c\x01\n\x1dDiceCombatFinishPv\
+    eStageCsReq\x12\x15\n\x06is_win\x18\x04\x20\x01(\x08R\x05isWin\x12\x20\n\
+    \x0bAINKFEINNAK\x18\x05\x20\x01(\x08R\x0bAINKFEINNAK\x12\x20\n\x0bMPDHNF\
+    NCIEA\x18\t\x20\x01(\rR\x0bMPDHNFNCIEA\x12\x20\n\x0bIMKHIDEBGEB\x18\r\
+    \x20\x01(\rR\x0bIMKHIDEBGEBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

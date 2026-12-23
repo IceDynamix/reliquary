@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SwordTrainingGameSettleScNotify {
     // message fields
+    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.KACAMGJNOOB)
+    pub KACAMGJNOOB: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.BHFHFONGHML)
+    pub BHFHFONGHML: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.turn)
+    pub turn: u32,
+    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.reward)
+    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.CDBGPMABMGM)
     pub CDBGPMABMGM: u32,
     // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.LBNLIJBPKHI)
     pub LBNLIJBPKHI: u32,
-    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.BHFHFONGHML)
-    pub BHFHFONGHML: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.HJPBAJEPAGE)
-    pub HJPBAJEPAGE: u32,
-    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.reward)
-    pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
-    // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.KACAMGJNOOB)
-    pub KACAMGJNOOB: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.reason)
     pub reason: ::protobuf::EnumOrUnknown<super::IPPKHOFKMHM::IPPKHOFKMHM>,
     // @@protoc_insertion_point(field:SwordTrainingGameSettleScNotify.game_story_line_id)
@@ -63,6 +63,26 @@ impl SwordTrainingGameSettleScNotify {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(8);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "KACAMGJNOOB",
+            |m: &SwordTrainingGameSettleScNotify| { &m.KACAMGJNOOB },
+            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.KACAMGJNOOB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "BHFHFONGHML",
+            |m: &SwordTrainingGameSettleScNotify| { &m.BHFHFONGHML },
+            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.BHFHFONGHML },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "turn",
+            |m: &SwordTrainingGameSettleScNotify| { &m.turn },
+            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.turn },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
+            "reward",
+            |m: &SwordTrainingGameSettleScNotify| { &m.reward },
+            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.reward },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CDBGPMABMGM",
             |m: &SwordTrainingGameSettleScNotify| { &m.CDBGPMABMGM },
@@ -72,26 +92,6 @@ impl SwordTrainingGameSettleScNotify {
             "LBNLIJBPKHI",
             |m: &SwordTrainingGameSettleScNotify| { &m.LBNLIJBPKHI },
             |m: &mut SwordTrainingGameSettleScNotify| { &mut m.LBNLIJBPKHI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BHFHFONGHML",
-            |m: &SwordTrainingGameSettleScNotify| { &m.BHFHFONGHML },
-            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.BHFHFONGHML },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HJPBAJEPAGE",
-            |m: &SwordTrainingGameSettleScNotify| { &m.HJPBAJEPAGE },
-            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.HJPBAJEPAGE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
-            "reward",
-            |m: &SwordTrainingGameSettleScNotify| { &m.reward },
-            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.reward },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "KACAMGJNOOB",
-            |m: &SwordTrainingGameSettleScNotify| { &m.KACAMGJNOOB },
-            |m: &mut SwordTrainingGameSettleScNotify| { &mut m.KACAMGJNOOB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "reason",
@@ -121,34 +121,34 @@ impl ::protobuf::Message for SwordTrainingGameSettleScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.CDBGPMABMGM = is.read_uint32()?;
-                },
-                32 => {
-                    self.LBNLIJBPKHI = is.read_uint32()?;
-                },
-                42 => {
-                    is.read_repeated_packed_uint32_into(&mut self.BHFHFONGHML)?;
-                },
-                40 => {
-                    self.BHFHFONGHML.push(is.read_uint32()?);
-                },
-                72 => {
-                    self.HJPBAJEPAGE = is.read_uint32()?;
-                },
-                90 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
-                },
-                98 => {
+                10 => {
                     is.read_repeated_packed_uint32_into(&mut self.KACAMGJNOOB)?;
                 },
-                96 => {
+                8 => {
                     self.KACAMGJNOOB.push(is.read_uint32()?);
                 },
-                112 => {
+                18 => {
+                    is.read_repeated_packed_uint32_into(&mut self.BHFHFONGHML)?;
+                },
+                16 => {
+                    self.BHFHFONGHML.push(is.read_uint32()?);
+                },
+                32 => {
+                    self.turn = is.read_uint32()?;
+                },
+                42 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                },
+                48 => {
+                    self.CDBGPMABMGM = is.read_uint32()?;
+                },
+                72 => {
+                    self.LBNLIJBPKHI = is.read_uint32()?;
+                },
+                80 => {
                     self.reason = is.read_enum_or_unknown()?;
                 },
-                120 => {
+                112 => {
                     self.game_story_line_id = is.read_uint32()?;
                 },
                 tag => {
@@ -163,26 +163,26 @@ impl ::protobuf::Message for SwordTrainingGameSettleScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CDBGPMABMGM != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.CDBGPMABMGM);
-        }
-        if self.LBNLIJBPKHI != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.LBNLIJBPKHI);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.BHFHFONGHML);
-        if self.HJPBAJEPAGE != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.HJPBAJEPAGE);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.KACAMGJNOOB);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.BHFHFONGHML);
+        if self.turn != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.turn);
         }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.KACAMGJNOOB);
+        if self.CDBGPMABMGM != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.CDBGPMABMGM);
+        }
+        if self.LBNLIJBPKHI != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.LBNLIJBPKHI);
+        }
         if self.reason != ::protobuf::EnumOrUnknown::new(super::IPPKHOFKMHM::IPPKHOFKMHM::IPPKHOFKMHM_KLHMFENBDID) {
-            my_size += ::protobuf::rt::int32_size(14, self.reason.value());
+            my_size += ::protobuf::rt::int32_size(10, self.reason.value());
         }
         if self.game_story_line_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.game_story_line_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.game_story_line_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -190,25 +190,25 @@ impl ::protobuf::Message for SwordTrainingGameSettleScNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CDBGPMABMGM != 0 {
-            os.write_uint32(2, self.CDBGPMABMGM)?;
-        }
-        if self.LBNLIJBPKHI != 0 {
-            os.write_uint32(4, self.LBNLIJBPKHI)?;
-        }
-        os.write_repeated_packed_uint32(5, &self.BHFHFONGHML)?;
-        if self.HJPBAJEPAGE != 0 {
-            os.write_uint32(9, self.HJPBAJEPAGE)?;
+        os.write_repeated_packed_uint32(1, &self.KACAMGJNOOB)?;
+        os.write_repeated_packed_uint32(2, &self.BHFHFONGHML)?;
+        if self.turn != 0 {
+            os.write_uint32(4, self.turn)?;
         }
         if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         }
-        os.write_repeated_packed_uint32(12, &self.KACAMGJNOOB)?;
+        if self.CDBGPMABMGM != 0 {
+            os.write_uint32(6, self.CDBGPMABMGM)?;
+        }
+        if self.LBNLIJBPKHI != 0 {
+            os.write_uint32(9, self.LBNLIJBPKHI)?;
+        }
         if self.reason != ::protobuf::EnumOrUnknown::new(super::IPPKHOFKMHM::IPPKHOFKMHM::IPPKHOFKMHM_KLHMFENBDID) {
-            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.reason))?;
+            os.write_enum(10, ::protobuf::EnumOrUnknown::value(&self.reason))?;
         }
         if self.game_story_line_id != 0 {
-            os.write_uint32(15, self.game_story_line_id)?;
+            os.write_uint32(14, self.game_story_line_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -227,12 +227,12 @@ impl ::protobuf::Message for SwordTrainingGameSettleScNotify {
     }
 
     fn clear(&mut self) {
+        self.KACAMGJNOOB.clear();
+        self.BHFHFONGHML.clear();
+        self.turn = 0;
+        self.reward.clear();
         self.CDBGPMABMGM = 0;
         self.LBNLIJBPKHI = 0;
-        self.BHFHFONGHML.clear();
-        self.HJPBAJEPAGE = 0;
-        self.reward.clear();
-        self.KACAMGJNOOB.clear();
         self.reason = ::protobuf::EnumOrUnknown::new(super::IPPKHOFKMHM::IPPKHOFKMHM::IPPKHOFKMHM_KLHMFENBDID);
         self.game_story_line_id = 0;
         self.special_fields.clear();
@@ -240,12 +240,12 @@ impl ::protobuf::Message for SwordTrainingGameSettleScNotify {
 
     fn default_instance() -> &'static SwordTrainingGameSettleScNotify {
         static instance: SwordTrainingGameSettleScNotify = SwordTrainingGameSettleScNotify {
+            KACAMGJNOOB: ::std::vec::Vec::new(),
+            BHFHFONGHML: ::std::vec::Vec::new(),
+            turn: 0,
+            reward: ::protobuf::MessageField::none(),
             CDBGPMABMGM: 0,
             LBNLIJBPKHI: 0,
-            BHFHFONGHML: ::std::vec::Vec::new(),
-            HJPBAJEPAGE: 0,
-            reward: ::protobuf::MessageField::none(),
-            KACAMGJNOOB: ::std::vec::Vec::new(),
             reason: ::protobuf::EnumOrUnknown::from_i32(0),
             game_story_line_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -273,15 +273,14 @@ impl ::protobuf::reflect::ProtobufValue for SwordTrainingGameSettleScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n%SwordTrainingGameSettleScNotify.proto\x1a\x11IPPKHOFKMHM.proto\x1a\
-    \x0eItemList.proto\"\xc1\x02\n\x1fSwordTrainingGameSettleScNotify\x12\
-    \x20\n\x0bCDBGPMABMGM\x18\x02\x20\x01(\rR\x0bCDBGPMABMGM\x12\x20\n\x0bLB\
-    NLIJBPKHI\x18\x04\x20\x01(\rR\x0bLBNLIJBPKHI\x12\x20\n\x0bBHFHFONGHML\
-    \x18\x05\x20\x03(\rR\x0bBHFHFONGHML\x12\x20\n\x0bHJPBAJEPAGE\x18\t\x20\
-    \x01(\rR\x0bHJPBAJEPAGE\x12!\n\x06reward\x18\x0b\x20\x01(\x0b2\t.ItemLis\
-    tR\x06reward\x12\x20\n\x0bKACAMGJNOOB\x18\x0c\x20\x03(\rR\x0bKACAMGJNOOB\
-    \x12$\n\x06reason\x18\x0e\x20\x01(\x0e2\x0c.IPPKHOFKMHMR\x06reason\x12+\
-    \n\x12game_story_line_id\x18\x0f\x20\x01(\rR\x0fgameStoryLineIdb\x06prot\
-    o3\
+    \x0eItemList.proto\"\xb3\x02\n\x1fSwordTrainingGameSettleScNotify\x12\
+    \x20\n\x0bKACAMGJNOOB\x18\x01\x20\x03(\rR\x0bKACAMGJNOOB\x12\x20\n\x0bBH\
+    FHFONGHML\x18\x02\x20\x03(\rR\x0bBHFHFONGHML\x12\x12\n\x04turn\x18\x04\
+    \x20\x01(\rR\x04turn\x12!\n\x06reward\x18\x05\x20\x01(\x0b2\t.ItemListR\
+    \x06reward\x12\x20\n\x0bCDBGPMABMGM\x18\x06\x20\x01(\rR\x0bCDBGPMABMGM\
+    \x12\x20\n\x0bLBNLIJBPKHI\x18\t\x20\x01(\rR\x0bLBNLIJBPKHI\x12$\n\x06rea\
+    son\x18\n\x20\x01(\x0e2\x0c.IPPKHOFKMHMR\x06reason\x12+\n\x12game_story_\
+    line_id\x18\x0e\x20\x01(\rR\x0fgameStoryLineIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

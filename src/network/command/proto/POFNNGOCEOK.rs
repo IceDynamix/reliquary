@@ -32,8 +32,8 @@ pub struct POFNNGOCEOK {
     pub EIKLMFPMJJD: u32,
     // @@protoc_insertion_point(field:POFNNGOCEOK.dice_slot_id)
     pub dice_slot_id: u32,
-    // @@protoc_insertion_point(field:POFNNGOCEOK.KAMOPEEBOHJ)
-    pub KAMOPEEBOHJ: i64,
+    // @@protoc_insertion_point(field:POFNNGOCEOK.expire_time)
+    pub expire_time: i64,
     // special fields
     // @@protoc_insertion_point(special_field:POFNNGOCEOK.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,9 +64,9 @@ impl POFNNGOCEOK {
             |m: &mut POFNNGOCEOK| { &mut m.dice_slot_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KAMOPEEBOHJ",
-            |m: &POFNNGOCEOK| { &m.KAMOPEEBOHJ },
-            |m: &mut POFNNGOCEOK| { &mut m.KAMOPEEBOHJ },
+            "expire_time",
+            |m: &POFNNGOCEOK| { &m.expire_time },
+            |m: &mut POFNNGOCEOK| { &mut m.expire_time },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<POFNNGOCEOK>(
             "POFNNGOCEOK",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for POFNNGOCEOK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                24 => {
                     self.EIKLMFPMJJD = is.read_uint32()?;
                 },
-                56 => {
+                80 => {
                     self.dice_slot_id = is.read_uint32()?;
                 },
-                72 => {
-                    self.KAMOPEEBOHJ = is.read_int64()?;
+                96 => {
+                    self.expire_time = is.read_int64()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for POFNNGOCEOK {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.EIKLMFPMJJD != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.EIKLMFPMJJD);
+            my_size += ::protobuf::rt::uint32_size(3, self.EIKLMFPMJJD);
         }
         if self.dice_slot_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.dice_slot_id);
+            my_size += ::protobuf::rt::uint32_size(10, self.dice_slot_id);
         }
-        if self.KAMOPEEBOHJ != 0 {
-            my_size += ::protobuf::rt::int64_size(9, self.KAMOPEEBOHJ);
+        if self.expire_time != 0 {
+            my_size += ::protobuf::rt::int64_size(12, self.expire_time);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for POFNNGOCEOK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.EIKLMFPMJJD != 0 {
-            os.write_uint32(6, self.EIKLMFPMJJD)?;
+            os.write_uint32(3, self.EIKLMFPMJJD)?;
         }
         if self.dice_slot_id != 0 {
-            os.write_uint32(7, self.dice_slot_id)?;
+            os.write_uint32(10, self.dice_slot_id)?;
         }
-        if self.KAMOPEEBOHJ != 0 {
-            os.write_int64(9, self.KAMOPEEBOHJ)?;
+        if self.expire_time != 0 {
+            os.write_int64(12, self.expire_time)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,7 +150,7 @@ impl ::protobuf::Message for POFNNGOCEOK {
     fn clear(&mut self) {
         self.EIKLMFPMJJD = 0;
         self.dice_slot_id = 0;
-        self.KAMOPEEBOHJ = 0;
+        self.expire_time = 0;
         self.special_fields.clear();
     }
 
@@ -158,7 +158,7 @@ impl ::protobuf::Message for POFNNGOCEOK {
         static instance: POFNNGOCEOK = POFNNGOCEOK {
             EIKLMFPMJJD: 0,
             dice_slot_id: 0,
-            KAMOPEEBOHJ: 0,
+            expire_time: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for POFNNGOCEOK {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11POFNNGOCEOK.proto\"s\n\x0bPOFNNGOCEOK\x12\x20\n\x0bEIKLMFPMJJD\x18\
-    \x06\x20\x01(\rR\x0bEIKLMFPMJJD\x12\x20\n\x0cdice_slot_id\x18\x07\x20\
-    \x01(\rR\ndiceSlotId\x12\x20\n\x0bKAMOPEEBOHJ\x18\t\x20\x01(\x03R\x0bKAM\
-    OPEEBOHJb\x06proto3\
+    \n\x11POFNNGOCEOK.proto\"r\n\x0bPOFNNGOCEOK\x12\x20\n\x0bEIKLMFPMJJD\x18\
+    \x03\x20\x01(\rR\x0bEIKLMFPMJJD\x12\x20\n\x0cdice_slot_id\x18\n\x20\x01(\
+    \rR\ndiceSlotId\x12\x1f\n\x0bexpire_time\x18\x0c\x20\x01(\x03R\nexpireTi\
+    meb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

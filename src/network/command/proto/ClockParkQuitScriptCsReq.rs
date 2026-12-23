@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ClockParkQuitScriptCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ClockParkQuitScriptCsReq.script_id)
-    pub script_id: u32,
+    // @@protoc_insertion_point(field:ClockParkQuitScriptCsReq.CNHLAAHDPGA)
+    pub CNHLAAHDPGA: u32,
     // @@protoc_insertion_point(field:ClockParkQuitScriptCsReq.MHICFGAPPNB)
     pub MHICFGAPPNB: bool,
     // special fields
@@ -52,9 +52,9 @@ impl ClockParkQuitScriptCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "script_id",
-            |m: &ClockParkQuitScriptCsReq| { &m.script_id },
-            |m: &mut ClockParkQuitScriptCsReq| { &mut m.script_id },
+            "CNHLAAHDPGA",
+            |m: &ClockParkQuitScriptCsReq| { &m.CNHLAAHDPGA },
+            |m: &mut ClockParkQuitScriptCsReq| { &mut m.CNHLAAHDPGA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MHICFGAPPNB",
@@ -79,10 +79,10 @@ impl ::protobuf::Message for ClockParkQuitScriptCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.script_id = is.read_uint32()?;
+                96 => {
+                    self.CNHLAAHDPGA = is.read_uint32()?;
                 },
-                56 => {
+                112 => {
                     self.MHICFGAPPNB = is.read_bool()?;
                 },
                 tag => {
@@ -97,8 +97,8 @@ impl ::protobuf::Message for ClockParkQuitScriptCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.script_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.script_id);
+        if self.CNHLAAHDPGA != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.CNHLAAHDPGA);
         }
         if self.MHICFGAPPNB != false {
             my_size += 1 + 1;
@@ -109,11 +109,11 @@ impl ::protobuf::Message for ClockParkQuitScriptCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.script_id != 0 {
-            os.write_uint32(1, self.script_id)?;
+        if self.CNHLAAHDPGA != 0 {
+            os.write_uint32(12, self.CNHLAAHDPGA)?;
         }
         if self.MHICFGAPPNB != false {
-            os.write_bool(7, self.MHICFGAPPNB)?;
+            os.write_bool(14, self.MHICFGAPPNB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,14 +132,14 @@ impl ::protobuf::Message for ClockParkQuitScriptCsReq {
     }
 
     fn clear(&mut self) {
-        self.script_id = 0;
+        self.CNHLAAHDPGA = 0;
         self.MHICFGAPPNB = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ClockParkQuitScriptCsReq {
         static instance: ClockParkQuitScriptCsReq = ClockParkQuitScriptCsReq {
-            script_id: 0,
+            CNHLAAHDPGA: 0,
             MHICFGAPPNB: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for ClockParkQuitScriptCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1eClockParkQuitScriptCsReq.proto\"Y\n\x18ClockParkQuitScriptCsReq\
-    \x12\x1b\n\tscript_id\x18\x01\x20\x01(\rR\x08scriptId\x12\x20\n\x0bMHICF\
-    GAPPNB\x18\x07\x20\x01(\x08R\x0bMHICFGAPPNBb\x06proto3\
+    \n\x1eClockParkQuitScriptCsReq.proto\"^\n\x18ClockParkQuitScriptCsReq\
+    \x12\x20\n\x0bCNHLAAHDPGA\x18\x0c\x20\x01(\rR\x0bCNHLAAHDPGA\x12\x20\n\
+    \x0bMHICFGAPPNB\x18\x0e\x20\x01(\x08R\x0bMHICFGAPPNBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

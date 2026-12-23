@@ -30,14 +30,14 @@ pub struct PCBLIKPEEJA {
     // message fields
     // @@protoc_insertion_point(field:PCBLIKPEEJA.EECIJBLGLNG)
     pub EECIJBLGLNG: u32,
-    // @@protoc_insertion_point(field:PCBLIKPEEJA.APHGAEAPLJF)
-    pub APHGAEAPLJF: ::std::vec::Vec<super::LMLNJFEMOAI::LMLNJFEMOAI>,
+    // @@protoc_insertion_point(field:PCBLIKPEEJA.skill_list)
+    pub skill_list: ::std::vec::Vec<super::LMLNJFEMOAI::LMLNJFEMOAI>,
     // @@protoc_insertion_point(field:PCBLIKPEEJA.DLFHABGGHFF)
     pub DLFHABGGHFF: ::protobuf::EnumOrUnknown<super::TeamTowersGameType::TeamTowersGameType>,
     // @@protoc_insertion_point(field:PCBLIKPEEJA.stage_id)
     pub stage_id: u32,
-    // @@protoc_insertion_point(field:PCBLIKPEEJA.OODDBCJFMJF)
-    pub OODDBCJFMJF: bool,
+    // @@protoc_insertion_point(field:PCBLIKPEEJA.JCKMMMNMLNG)
+    pub JCKMMMNMLNG: bool,
     // special fields
     // @@protoc_insertion_point(special_field:PCBLIKPEEJA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,9 +63,9 @@ impl PCBLIKPEEJA {
             |m: &mut PCBLIKPEEJA| { &mut m.EECIJBLGLNG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "APHGAEAPLJF",
-            |m: &PCBLIKPEEJA| { &m.APHGAEAPLJF },
-            |m: &mut PCBLIKPEEJA| { &mut m.APHGAEAPLJF },
+            "skill_list",
+            |m: &PCBLIKPEEJA| { &m.skill_list },
+            |m: &mut PCBLIKPEEJA| { &mut m.skill_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DLFHABGGHFF",
@@ -78,9 +78,9 @@ impl PCBLIKPEEJA {
             |m: &mut PCBLIKPEEJA| { &mut m.stage_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OODDBCJFMJF",
-            |m: &PCBLIKPEEJA| { &m.OODDBCJFMJF },
-            |m: &mut PCBLIKPEEJA| { &mut m.OODDBCJFMJF },
+            "JCKMMMNMLNG",
+            |m: &PCBLIKPEEJA| { &m.JCKMMMNMLNG },
+            |m: &mut PCBLIKPEEJA| { &mut m.JCKMMMNMLNG },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PCBLIKPEEJA>(
             "PCBLIKPEEJA",
@@ -104,7 +104,7 @@ impl ::protobuf::Message for PCBLIKPEEJA {
                     self.EECIJBLGLNG = is.read_uint32()?;
                 },
                 18 => {
-                    self.APHGAEAPLJF.push(is.read_message()?);
+                    self.skill_list.push(is.read_message()?);
                 },
                 24 => {
                     self.DLFHABGGHFF = is.read_enum_or_unknown()?;
@@ -113,7 +113,7 @@ impl ::protobuf::Message for PCBLIKPEEJA {
                     self.stage_id = is.read_uint32()?;
                 },
                 40 => {
-                    self.OODDBCJFMJF = is.read_bool()?;
+                    self.JCKMMMNMLNG = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -130,7 +130,7 @@ impl ::protobuf::Message for PCBLIKPEEJA {
         if self.EECIJBLGLNG != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.EECIJBLGLNG);
         }
-        for value in &self.APHGAEAPLJF {
+        for value in &self.skill_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -140,7 +140,7 @@ impl ::protobuf::Message for PCBLIKPEEJA {
         if self.stage_id != 0 {
             my_size += ::protobuf::rt::uint32_size(4, self.stage_id);
         }
-        if self.OODDBCJFMJF != false {
+        if self.JCKMMMNMLNG != false {
             my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -152,7 +152,7 @@ impl ::protobuf::Message for PCBLIKPEEJA {
         if self.EECIJBLGLNG != 0 {
             os.write_uint32(1, self.EECIJBLGLNG)?;
         }
-        for v in &self.APHGAEAPLJF {
+        for v in &self.skill_list {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
         if self.DLFHABGGHFF != ::protobuf::EnumOrUnknown::new(super::TeamTowersGameType::TeamTowersGameType::TeamTowersGameType_None) {
@@ -161,8 +161,8 @@ impl ::protobuf::Message for PCBLIKPEEJA {
         if self.stage_id != 0 {
             os.write_uint32(4, self.stage_id)?;
         }
-        if self.OODDBCJFMJF != false {
-            os.write_bool(5, self.OODDBCJFMJF)?;
+        if self.JCKMMMNMLNG != false {
+            os.write_bool(5, self.JCKMMMNMLNG)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -182,20 +182,20 @@ impl ::protobuf::Message for PCBLIKPEEJA {
 
     fn clear(&mut self) {
         self.EECIJBLGLNG = 0;
-        self.APHGAEAPLJF.clear();
+        self.skill_list.clear();
         self.DLFHABGGHFF = ::protobuf::EnumOrUnknown::new(super::TeamTowersGameType::TeamTowersGameType::TeamTowersGameType_None);
         self.stage_id = 0;
-        self.OODDBCJFMJF = false;
+        self.JCKMMMNMLNG = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PCBLIKPEEJA {
         static instance: PCBLIKPEEJA = PCBLIKPEEJA {
             EECIJBLGLNG: 0,
-            APHGAEAPLJF: ::std::vec::Vec::new(),
+            skill_list: ::std::vec::Vec::new(),
             DLFHABGGHFF: ::protobuf::EnumOrUnknown::from_i32(0),
             stage_id: 0,
-            OODDBCJFMJF: false,
+            JCKMMMNMLNG: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -221,12 +221,12 @@ impl ::protobuf::reflect::ProtobufValue for PCBLIKPEEJA {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PCBLIKPEEJA.proto\x1a\x11LMLNJFEMOAI.proto\x1a\x18TeamTowersGameTy\
-    pe.proto\"\xd3\x01\n\x0bPCBLIKPEEJA\x12\x20\n\x0bEECIJBLGLNG\x18\x01\x20\
-    \x01(\rR\x0bEECIJBLGLNG\x12.\n\x0bAPHGAEAPLJF\x18\x02\x20\x03(\x0b2\x0c.\
-    LMLNJFEMOAIR\x0bAPHGAEAPLJF\x125\n\x0bDLFHABGGHFF\x18\x03\x20\x01(\x0e2\
-    \x13.TeamTowersGameTypeR\x0bDLFHABGGHFF\x12\x19\n\x08stage_id\x18\x04\
-    \x20\x01(\rR\x07stageId\x12\x20\n\x0bOODDBCJFMJF\x18\x05\x20\x01(\x08R\
-    \x0bOODDBCJFMJFb\x06proto3\
+    pe.proto\"\xd0\x01\n\x0bPCBLIKPEEJA\x12\x20\n\x0bEECIJBLGLNG\x18\x01\x20\
+    \x01(\rR\x0bEECIJBLGLNG\x12+\n\nskill_list\x18\x02\x20\x03(\x0b2\x0c.LML\
+    NJFEMOAIR\tskillList\x125\n\x0bDLFHABGGHFF\x18\x03\x20\x01(\x0e2\x13.Tea\
+    mTowersGameTypeR\x0bDLFHABGGHFF\x12\x19\n\x08stage_id\x18\x04\x20\x01(\r\
+    R\x07stageId\x12\x20\n\x0bJCKMMMNMLNG\x18\x05\x20\x01(\x08R\x0bJCKMMMNML\
+    NGb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

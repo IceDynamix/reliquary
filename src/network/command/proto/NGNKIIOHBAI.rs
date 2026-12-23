@@ -30,10 +30,10 @@ pub struct NGNKIIOHBAI {
     // message fields
     // @@protoc_insertion_point(field:NGNKIIOHBAI.OLPPMEAMFFO)
     pub OLPPMEAMFFO: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:NGNKIIOHBAI.trait_id)
-    pub trait_id: u32,
     // @@protoc_insertion_point(field:NGNKIIOHBAI.effect_id)
     pub effect_id: u32,
+    // @@protoc_insertion_point(field:NGNKIIOHBAI.trait_id)
+    pub trait_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:NGNKIIOHBAI.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl NGNKIIOHBAI {
             |m: &mut NGNKIIOHBAI| { &mut m.OLPPMEAMFFO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "trait_id",
-            |m: &NGNKIIOHBAI| { &m.trait_id },
-            |m: &mut NGNKIIOHBAI| { &mut m.trait_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "effect_id",
             |m: &NGNKIIOHBAI| { &m.effect_id },
             |m: &mut NGNKIIOHBAI| { &mut m.effect_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "trait_id",
+            |m: &NGNKIIOHBAI| { &m.trait_id },
+            |m: &mut NGNKIIOHBAI| { &mut m.trait_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<NGNKIIOHBAI>(
             "NGNKIIOHBAI",
@@ -86,17 +86,17 @@ impl ::protobuf::Message for NGNKIIOHBAI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                42 => {
+                18 => {
                     is.read_repeated_packed_uint32_into(&mut self.OLPPMEAMFFO)?;
                 },
-                40 => {
+                16 => {
                     self.OLPPMEAMFFO.push(is.read_uint32()?);
                 },
-                56 => {
-                    self.trait_id = is.read_uint32()?;
+                104 => {
+                    self.effect_id = is.read_uint32()?;
                 },
                 120 => {
-                    self.effect_id = is.read_uint32()?;
+                    self.trait_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,12 +110,12 @@ impl ::protobuf::Message for NGNKIIOHBAI {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.OLPPMEAMFFO);
-        if self.trait_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.trait_id);
-        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.OLPPMEAMFFO);
         if self.effect_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.effect_id);
+            my_size += ::protobuf::rt::uint32_size(13, self.effect_id);
+        }
+        if self.trait_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.trait_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,12 +123,12 @@ impl ::protobuf::Message for NGNKIIOHBAI {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(5, &self.OLPPMEAMFFO)?;
-        if self.trait_id != 0 {
-            os.write_uint32(7, self.trait_id)?;
-        }
+        os.write_repeated_packed_uint32(2, &self.OLPPMEAMFFO)?;
         if self.effect_id != 0 {
-            os.write_uint32(15, self.effect_id)?;
+            os.write_uint32(13, self.effect_id)?;
+        }
+        if self.trait_id != 0 {
+            os.write_uint32(15, self.trait_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for NGNKIIOHBAI {
 
     fn clear(&mut self) {
         self.OLPPMEAMFFO.clear();
-        self.trait_id = 0;
         self.effect_id = 0;
+        self.trait_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static NGNKIIOHBAI {
         static instance: NGNKIIOHBAI = NGNKIIOHBAI {
             OLPPMEAMFFO: ::std::vec::Vec::new(),
-            trait_id: 0,
             effect_id: 0,
+            trait_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,8 +183,8 @@ impl ::protobuf::reflect::ProtobufValue for NGNKIIOHBAI {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NGNKIIOHBAI.proto\"g\n\x0bNGNKIIOHBAI\x12\x20\n\x0bOLPPMEAMFFO\x18\
-    \x05\x20\x03(\rR\x0bOLPPMEAMFFO\x12\x19\n\x08trait_id\x18\x07\x20\x01(\r\
-    R\x07traitId\x12\x1b\n\teffect_id\x18\x0f\x20\x01(\rR\x08effectIdb\x06pr\
+    \x02\x20\x03(\rR\x0bOLPPMEAMFFO\x12\x1b\n\teffect_id\x18\r\x20\x01(\rR\
+    \x08effectId\x12\x19\n\x08trait_id\x18\x0f\x20\x01(\rR\x07traitIdb\x06pr\
     oto3\
 ";
 

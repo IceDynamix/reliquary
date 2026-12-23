@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct CJOCDGGCPCN {
     // message fields
-    // @@protoc_insertion_point(field:CJOCDGGCPCN.JNBIIJCAKKB)
-    pub JNBIIJCAKKB: u32,
-    // @@protoc_insertion_point(field:CJOCDGGCPCN.KBNNOPHGGIN)
-    pub KBNNOPHGGIN: bool,
     // @@protoc_insertion_point(field:CJOCDGGCPCN.end_time)
     pub end_time: i64,
+    // @@protoc_insertion_point(field:CJOCDGGCPCN.KBNNOPHGGIN)
+    pub KBNNOPHGGIN: bool,
+    // @@protoc_insertion_point(field:CJOCDGGCPCN.JNBIIJCAKKB)
+    pub JNBIIJCAKKB: u32,
     // @@protoc_insertion_point(field:CJOCDGGCPCN.JDPFPDECPEH)
     pub JDPFPDECPEH: u32,
     // special fields
@@ -56,9 +56,9 @@ impl CJOCDGGCPCN {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JNBIIJCAKKB",
-            |m: &CJOCDGGCPCN| { &m.JNBIIJCAKKB },
-            |m: &mut CJOCDGGCPCN| { &mut m.JNBIIJCAKKB },
+            "end_time",
+            |m: &CJOCDGGCPCN| { &m.end_time },
+            |m: &mut CJOCDGGCPCN| { &mut m.end_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "KBNNOPHGGIN",
@@ -66,9 +66,9 @@ impl CJOCDGGCPCN {
             |m: &mut CJOCDGGCPCN| { &mut m.KBNNOPHGGIN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "end_time",
-            |m: &CJOCDGGCPCN| { &m.end_time },
-            |m: &mut CJOCDGGCPCN| { &mut m.end_time },
+            "JNBIIJCAKKB",
+            |m: &CJOCDGGCPCN| { &m.JNBIIJCAKKB },
+            |m: &mut CJOCDGGCPCN| { &mut m.JNBIIJCAKKB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JDPFPDECPEH",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for CJOCDGGCPCN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.JNBIIJCAKKB = is.read_uint32()?;
-                },
-                16 => {
-                    self.KBNNOPHGGIN = is.read_bool()?;
-                },
-                64 => {
+                40 => {
                     self.end_time = is.read_int64()?;
                 },
-                96 => {
+                48 => {
+                    self.KBNNOPHGGIN = is.read_bool()?;
+                },
+                56 => {
+                    self.JNBIIJCAKKB = is.read_uint32()?;
+                },
+                120 => {
                     self.JDPFPDECPEH = is.read_uint32()?;
                 },
                 tag => {
@@ -117,17 +117,17 @@ impl ::protobuf::Message for CJOCDGGCPCN {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.JNBIIJCAKKB != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.JNBIIJCAKKB);
+        if self.end_time != 0 {
+            my_size += ::protobuf::rt::int64_size(5, self.end_time);
         }
         if self.KBNNOPHGGIN != false {
             my_size += 1 + 1;
         }
-        if self.end_time != 0 {
-            my_size += ::protobuf::rt::int64_size(8, self.end_time);
+        if self.JNBIIJCAKKB != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.JNBIIJCAKKB);
         }
         if self.JDPFPDECPEH != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.JDPFPDECPEH);
+            my_size += ::protobuf::rt::uint32_size(15, self.JDPFPDECPEH);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -135,17 +135,17 @@ impl ::protobuf::Message for CJOCDGGCPCN {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.JNBIIJCAKKB != 0 {
-            os.write_uint32(1, self.JNBIIJCAKKB)?;
+        if self.end_time != 0 {
+            os.write_int64(5, self.end_time)?;
         }
         if self.KBNNOPHGGIN != false {
-            os.write_bool(2, self.KBNNOPHGGIN)?;
+            os.write_bool(6, self.KBNNOPHGGIN)?;
         }
-        if self.end_time != 0 {
-            os.write_int64(8, self.end_time)?;
+        if self.JNBIIJCAKKB != 0 {
+            os.write_uint32(7, self.JNBIIJCAKKB)?;
         }
         if self.JDPFPDECPEH != 0 {
-            os.write_uint32(12, self.JDPFPDECPEH)?;
+            os.write_uint32(15, self.JDPFPDECPEH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,18 +164,18 @@ impl ::protobuf::Message for CJOCDGGCPCN {
     }
 
     fn clear(&mut self) {
-        self.JNBIIJCAKKB = 0;
-        self.KBNNOPHGGIN = false;
         self.end_time = 0;
+        self.KBNNOPHGGIN = false;
+        self.JNBIIJCAKKB = 0;
         self.JDPFPDECPEH = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CJOCDGGCPCN {
         static instance: CJOCDGGCPCN = CJOCDGGCPCN {
-            JNBIIJCAKKB: 0,
-            KBNNOPHGGIN: false,
             end_time: 0,
+            KBNNOPHGGIN: false,
+            JNBIIJCAKKB: 0,
             JDPFPDECPEH: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for CJOCDGGCPCN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CJOCDGGCPCN.proto\"\x8e\x01\n\x0bCJOCDGGCPCN\x12\x20\n\x0bJNBIIJCA\
-    KKB\x18\x01\x20\x01(\rR\x0bJNBIIJCAKKB\x12\x20\n\x0bKBNNOPHGGIN\x18\x02\
-    \x20\x01(\x08R\x0bKBNNOPHGGIN\x12\x19\n\x08end_time\x18\x08\x20\x01(\x03\
-    R\x07endTime\x12\x20\n\x0bJDPFPDECPEH\x18\x0c\x20\x01(\rR\x0bJDPFPDECPEH\
-    b\x06proto3\
+    \n\x11CJOCDGGCPCN.proto\"\x8e\x01\n\x0bCJOCDGGCPCN\x12\x19\n\x08end_time\
+    \x18\x05\x20\x01(\x03R\x07endTime\x12\x20\n\x0bKBNNOPHGGIN\x18\x06\x20\
+    \x01(\x08R\x0bKBNNOPHGGIN\x12\x20\n\x0bJNBIIJCAKKB\x18\x07\x20\x01(\rR\
+    \x0bJNBIIJCAKKB\x12\x20\n\x0bJDPFPDECPEH\x18\x0f\x20\x01(\rR\x0bJDPFPDEC\
+    PEHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

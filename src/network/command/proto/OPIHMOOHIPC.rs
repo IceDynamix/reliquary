@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OPIHMOOHIPC {
     // message fields
+    // @@protoc_insertion_point(field:OPIHMOOHIPC.OLNMGFFJMOJ)
+    pub OLNMGFFJMOJ: bool,
     // @@protoc_insertion_point(field:OPIHMOOHIPC.AINKFEINNAK)
     pub AINKFEINNAK: bool,
     // @@protoc_insertion_point(field:OPIHMOOHIPC.DHJANOFGDNP)
     pub DHJANOFGDNP: u64,
-    // @@protoc_insertion_point(field:OPIHMOOHIPC.OLNMGFFJMOJ)
-    pub OLNMGFFJMOJ: bool,
     // @@protoc_insertion_point(field:OPIHMOOHIPC.damage)
     pub damage: u32,
     // @@protoc_insertion_point(field:OPIHMOOHIPC.IPDDIKPHGPE)
@@ -58,6 +58,11 @@ impl OPIHMOOHIPC {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "OLNMGFFJMOJ",
+            |m: &OPIHMOOHIPC| { &m.OLNMGFFJMOJ },
+            |m: &mut OPIHMOOHIPC| { &mut m.OLNMGFFJMOJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "AINKFEINNAK",
             |m: &OPIHMOOHIPC| { &m.AINKFEINNAK },
             |m: &mut OPIHMOOHIPC| { &mut m.AINKFEINNAK },
@@ -66,11 +71,6 @@ impl OPIHMOOHIPC {
             "DHJANOFGDNP",
             |m: &OPIHMOOHIPC| { &m.DHJANOFGDNP },
             |m: &mut OPIHMOOHIPC| { &mut m.DHJANOFGDNP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OLNMGFFJMOJ",
-            |m: &OPIHMOOHIPC| { &m.OLNMGFFJMOJ },
-            |m: &mut OPIHMOOHIPC| { &mut m.OLNMGFFJMOJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "damage",
@@ -101,18 +101,18 @@ impl ::protobuf::Message for OPIHMOOHIPC {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.AINKFEINNAK = is.read_bool()?;
-                },
-                24 => {
-                    self.DHJANOFGDNP = is.read_uint64()?;
-                },
-                56 => {
                     self.OLNMGFFJMOJ = is.read_bool()?;
                 },
-                64 => {
+                24 => {
+                    self.AINKFEINNAK = is.read_bool()?;
+                },
+                56 => {
+                    self.DHJANOFGDNP = is.read_uint64()?;
+                },
+                80 => {
                     self.damage = is.read_uint32()?;
                 },
-                112 => {
+                120 => {
                     self.IPDDIKPHGPE = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -127,20 +127,20 @@ impl ::protobuf::Message for OPIHMOOHIPC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.OLNMGFFJMOJ != false {
+            my_size += 1 + 1;
+        }
         if self.AINKFEINNAK != false {
             my_size += 1 + 1;
         }
         if self.DHJANOFGDNP != 0 {
-            my_size += ::protobuf::rt::uint64_size(3, self.DHJANOFGDNP);
-        }
-        if self.OLNMGFFJMOJ != false {
-            my_size += 1 + 1;
+            my_size += ::protobuf::rt::uint64_size(7, self.DHJANOFGDNP);
         }
         if self.damage != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.damage);
+            my_size += ::protobuf::rt::uint32_size(10, self.damage);
         }
         if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
-            my_size += ::protobuf::rt::int32_size(14, self.IPDDIKPHGPE.value());
+            my_size += ::protobuf::rt::int32_size(15, self.IPDDIKPHGPE.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -148,20 +148,20 @@ impl ::protobuf::Message for OPIHMOOHIPC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.OLNMGFFJMOJ != false {
+            os.write_bool(1, self.OLNMGFFJMOJ)?;
+        }
         if self.AINKFEINNAK != false {
-            os.write_bool(1, self.AINKFEINNAK)?;
+            os.write_bool(3, self.AINKFEINNAK)?;
         }
         if self.DHJANOFGDNP != 0 {
-            os.write_uint64(3, self.DHJANOFGDNP)?;
-        }
-        if self.OLNMGFFJMOJ != false {
-            os.write_bool(7, self.OLNMGFFJMOJ)?;
+            os.write_uint64(7, self.DHJANOFGDNP)?;
         }
         if self.damage != 0 {
-            os.write_uint32(8, self.damage)?;
+            os.write_uint32(10, self.damage)?;
         }
         if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
-            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.IPDDIKPHGPE))?;
+            os.write_enum(15, ::protobuf::EnumOrUnknown::value(&self.IPDDIKPHGPE))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -180,9 +180,9 @@ impl ::protobuf::Message for OPIHMOOHIPC {
     }
 
     fn clear(&mut self) {
+        self.OLNMGFFJMOJ = false;
         self.AINKFEINNAK = false;
         self.DHJANOFGDNP = 0;
-        self.OLNMGFFJMOJ = false;
         self.damage = 0;
         self.IPDDIKPHGPE = ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE);
         self.special_fields.clear();
@@ -190,9 +190,9 @@ impl ::protobuf::Message for OPIHMOOHIPC {
 
     fn default_instance() -> &'static OPIHMOOHIPC {
         static instance: OPIHMOOHIPC = OPIHMOOHIPC {
+            OLNMGFFJMOJ: false,
             AINKFEINNAK: false,
             DHJANOFGDNP: 0,
-            OLNMGFFJMOJ: false,
             damage: 0,
             IPDDIKPHGPE: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -220,11 +220,11 @@ impl ::protobuf::reflect::ProtobufValue for OPIHMOOHIPC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OPIHMOOHIPC.proto\x1a\x11DILHPBMCOFK.proto\"\xbb\x01\n\x0bOPIHMOOH\
-    IPC\x12\x20\n\x0bAINKFEINNAK\x18\x01\x20\x01(\x08R\x0bAINKFEINNAK\x12\
-    \x20\n\x0bDHJANOFGDNP\x18\x03\x20\x01(\x04R\x0bDHJANOFGDNP\x12\x20\n\x0b\
-    OLNMGFFJMOJ\x18\x07\x20\x01(\x08R\x0bOLNMGFFJMOJ\x12\x16\n\x06damage\x18\
-    \x08\x20\x01(\rR\x06damage\x12.\n\x0bIPDDIKPHGPE\x18\x0e\x20\x01(\x0e2\
-    \x0c.DILHPBMCOFKR\x0bIPDDIKPHGPEb\x06proto3\
+    IPC\x12\x20\n\x0bOLNMGFFJMOJ\x18\x01\x20\x01(\x08R\x0bOLNMGFFJMOJ\x12\
+    \x20\n\x0bAINKFEINNAK\x18\x03\x20\x01(\x08R\x0bAINKFEINNAK\x12\x20\n\x0b\
+    DHJANOFGDNP\x18\x07\x20\x01(\x04R\x0bDHJANOFGDNP\x12\x16\n\x06damage\x18\
+    \n\x20\x01(\rR\x06damage\x12.\n\x0bIPDDIKPHGPE\x18\x0f\x20\x01(\x0e2\x0c\
+    .DILHPBMCOFKR\x0bIPDDIKPHGPEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

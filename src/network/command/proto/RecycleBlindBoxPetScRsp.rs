@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RecycleBlindBoxPetScRsp {
     // message fields
-    // @@protoc_insertion_point(field:RecycleBlindBoxPetScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:RecycleBlindBoxPetScRsp.return_item_list)
-    pub return_item_list: ::protobuf::MessageField<super::ItemList::ItemList>,
     // @@protoc_insertion_point(field:RecycleBlindBoxPetScRsp.KHCNPBLGHOM)
     pub KHCNPBLGHOM: ::std::vec::Vec<u64>,
+    // @@protoc_insertion_point(field:RecycleBlindBoxPetScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:RecycleBlindBoxPetScRsp.KKPHMOIGOMA)
+    pub KKPHMOIGOMA: ::protobuf::MessageField<super::ItemList::ItemList>,
     // special fields
     // @@protoc_insertion_point(special_field:RecycleBlindBoxPetScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,20 +53,20 @@ impl RecycleBlindBoxPetScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "KHCNPBLGHOM",
+            |m: &RecycleBlindBoxPetScRsp| { &m.KHCNPBLGHOM },
+            |m: &mut RecycleBlindBoxPetScRsp| { &mut m.KHCNPBLGHOM },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &RecycleBlindBoxPetScRsp| { &m.retcode },
             |m: &mut RecycleBlindBoxPetScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
-            "return_item_list",
-            |m: &RecycleBlindBoxPetScRsp| { &m.return_item_list },
-            |m: &mut RecycleBlindBoxPetScRsp| { &mut m.return_item_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "KHCNPBLGHOM",
-            |m: &RecycleBlindBoxPetScRsp| { &m.KHCNPBLGHOM },
-            |m: &mut RecycleBlindBoxPetScRsp| { &mut m.KHCNPBLGHOM },
+            "KKPHMOIGOMA",
+            |m: &RecycleBlindBoxPetScRsp| { &m.KKPHMOIGOMA },
+            |m: &mut RecycleBlindBoxPetScRsp| { &mut m.KKPHMOIGOMA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RecycleBlindBoxPetScRsp>(
             "RecycleBlindBoxPetScRsp",
@@ -86,17 +86,17 @@ impl ::protobuf::Message for RecycleBlindBoxPetScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                34 => {
+                    is.read_repeated_packed_uint64_into(&mut self.KHCNPBLGHOM)?;
+                },
+                32 => {
+                    self.KHCNPBLGHOM.push(is.read_uint64()?);
+                },
                 40 => {
                     self.retcode = is.read_uint32()?;
                 },
-                82 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.return_item_list)?;
-                },
-                106 => {
-                    is.read_repeated_packed_uint64_into(&mut self.KHCNPBLGHOM)?;
-                },
-                104 => {
-                    self.KHCNPBLGHOM.push(is.read_uint64()?);
+                114 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KKPHMOIGOMA)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,27 +110,27 @@ impl ::protobuf::Message for RecycleBlindBoxPetScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint64_size(4, &self.KHCNPBLGHOM);
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(5, self.retcode);
         }
-        if let Some(v) = self.return_item_list.as_ref() {
+        if let Some(v) = self.KKPHMOIGOMA.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint64_size(13, &self.KHCNPBLGHOM);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        os.write_repeated_packed_uint64(4, &self.KHCNPBLGHOM)?;
         if self.retcode != 0 {
             os.write_uint32(5, self.retcode)?;
         }
-        if let Some(v) = self.return_item_list.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        if let Some(v) = self.KKPHMOIGOMA.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
-        os.write_repeated_packed_uint64(13, &self.KHCNPBLGHOM)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -148,17 +148,17 @@ impl ::protobuf::Message for RecycleBlindBoxPetScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
-        self.return_item_list.clear();
         self.KHCNPBLGHOM.clear();
+        self.retcode = 0;
+        self.KKPHMOIGOMA.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RecycleBlindBoxPetScRsp {
         static instance: RecycleBlindBoxPetScRsp = RecycleBlindBoxPetScRsp {
-            retcode: 0,
-            return_item_list: ::protobuf::MessageField::none(),
             KHCNPBLGHOM: ::std::vec::Vec::new(),
+            retcode: 0,
+            KKPHMOIGOMA: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,11 +183,11 @@ impl ::protobuf::reflect::ProtobufValue for RecycleBlindBoxPetScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1dRecycleBlindBoxPetScRsp.proto\x1a\x0eItemList.proto\"\x8a\x01\n\
-    \x17RecycleBlindBoxPetScRsp\x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07\
-    retcode\x123\n\x10return_item_list\x18\n\x20\x01(\x0b2\t.ItemListR\x0ere\
-    turnItemList\x12\x20\n\x0bKHCNPBLGHOM\x18\r\x20\x03(\x04R\x0bKHCNPBLGHOM\
-    b\x06proto3\
+    \n\x1dRecycleBlindBoxPetScRsp.proto\x1a\x0eItemList.proto\"\x82\x01\n\
+    \x17RecycleBlindBoxPetScRsp\x12\x20\n\x0bKHCNPBLGHOM\x18\x04\x20\x03(\
+    \x04R\x0bKHCNPBLGHOM\x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcode\
+    \x12+\n\x0bKKPHMOIGOMA\x18\x0e\x20\x01(\x0b2\t.ItemListR\x0bKKPHMOIGOMAb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

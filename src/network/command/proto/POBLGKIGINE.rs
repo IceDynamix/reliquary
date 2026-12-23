@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct POBLGKIGINE {
     // message fields
-    // @@protoc_insertion_point(field:POBLGKIGINE.PLIDNBMCIJH)
-    pub PLIDNBMCIJH: u32,
+    // @@protoc_insertion_point(field:POBLGKIGINE.room_owner_uid)
+    pub room_owner_uid: u32,
     // @@protoc_insertion_point(field:POBLGKIGINE.player_info)
     pub player_info: ::std::vec::Vec<super::JBJNJPAOCDA::JBJNJPAOCDA>,
     // @@protoc_insertion_point(field:POBLGKIGINE.DLKOEIANIMK)
@@ -154,9 +154,9 @@ impl POBLGKIGINE {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PLIDNBMCIJH",
-            |m: &POBLGKIGINE| { &m.PLIDNBMCIJH },
-            |m: &mut POBLGKIGINE| { &mut m.PLIDNBMCIJH },
+            "room_owner_uid",
+            |m: &POBLGKIGINE| { &m.room_owner_uid },
+            |m: &mut POBLGKIGINE| { &mut m.room_owner_uid },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "player_info",
@@ -202,7 +202,7 @@ impl ::protobuf::Message for POBLGKIGINE {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.PLIDNBMCIJH = is.read_uint32()?;
+                    self.room_owner_uid = is.read_uint32()?;
                 },
                 18 => {
                     self.player_info.push(is.read_message()?);
@@ -228,8 +228,8 @@ impl ::protobuf::Message for POBLGKIGINE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.PLIDNBMCIJH != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.PLIDNBMCIJH);
+        if self.room_owner_uid != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.room_owner_uid);
         }
         for value in &self.player_info {
             let len = value.compute_size();
@@ -256,8 +256,8 @@ impl ::protobuf::Message for POBLGKIGINE {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.PLIDNBMCIJH != 0 {
-            os.write_uint32(1, self.PLIDNBMCIJH)?;
+        if self.room_owner_uid != 0 {
+            os.write_uint32(1, self.room_owner_uid)?;
         }
         for v in &self.player_info {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
@@ -292,7 +292,7 @@ impl ::protobuf::Message for POBLGKIGINE {
     }
 
     fn clear(&mut self) {
-        self.PLIDNBMCIJH = 0;
+        self.room_owner_uid = 0;
         self.player_info.clear();
         self.DLKOEIANIMK = 0;
         self.CBCJBNGJPDJ = ::std::option::Option::None;
@@ -302,7 +302,7 @@ impl ::protobuf::Message for POBLGKIGINE {
 
     fn default_instance() -> &'static POBLGKIGINE {
         static instance: POBLGKIGINE = POBLGKIGINE {
-            PLIDNBMCIJH: 0,
+            room_owner_uid: 0,
             player_info: ::std::vec::Vec::new(),
             DLKOEIANIMK: 0,
             CBCJBNGJPDJ: ::std::option::Option::None,
@@ -361,8 +361,8 @@ pub mod poblgkigine {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11POBLGKIGINE.proto\x1a\x11JBJNJPAOCDA.proto\x1a\x11LLKIFBFCMLK.prot\
-    o\x1a\x11PBMDEBCGNMD.proto\"\xf3\x01\n\x0bPOBLGKIGINE\x12\x20\n\x0bPLIDN\
-    BMCIJH\x18\x01\x20\x01(\rR\x0bPLIDNBMCIJH\x12-\n\x0bplayer_info\x18\x02\
+    o\x1a\x11PBMDEBCGNMD.proto\"\xf7\x01\n\x0bPOBLGKIGINE\x12$\n\x0eroom_own\
+    er_uid\x18\x01\x20\x01(\rR\x0croomOwnerUid\x12-\n\x0bplayer_info\x18\x02\
     \x20\x03(\x0b2\x0c.JBJNJPAOCDAR\nplayerInfo\x12\x20\n\x0bDLKOEIANIMK\x18\
     \x03\x20\x01(\rR\x0bDLKOEIANIMK\x120\n\x0bLNMGOFCOMED\x18d\x20\x01(\x0b2\
     \x0c.PBMDEBCGNMDH\0R\x0bLNMGOFCOMED\x120\n\x0bMAGDHGMLLKG\x18e\x20\x01(\

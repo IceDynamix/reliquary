@@ -28,50 +28,50 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PlayerDetailInfo {
     // message fields
-    // @@protoc_insertion_point(field:PlayerDetailInfo.is_banned)
-    pub is_banned: bool,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.DJONELMIFEE)
+    pub DJONELMIFEE: ::std::string::String,
     // @@protoc_insertion_point(field:PlayerDetailInfo.platform)
     pub platform: ::protobuf::EnumOrUnknown<super::PlatformType::PlatformType>,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.uid)
-    pub uid: u32,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.platform_nick)
-    pub platform_nick: ::std::string::String,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.GEJFMBBHNLN)
-    pub GEJFMBBHNLN: u32,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.signature)
-    pub signature: ::std::string::String,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.display_avatar_list)
-    pub display_avatar_list: ::std::vec::Vec<super::DisplayAvatarDetailInfo::DisplayAvatarDetailInfo>,
     // @@protoc_insertion_point(field:PlayerDetailInfo.HCGMAGDFAAO)
     pub HCGMAGDFAAO: u32,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.platform_uuid)
-    pub platform_uuid: ::std::string::String,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.record_info)
+    pub record_info: ::protobuf::MessageField<super::PlayerRecordInfo::PlayerRecordInfo>,
     // @@protoc_insertion_point(field:PlayerDetailInfo.HIEAPDNNNEI)
     pub HIEAPDNNNEI: bool,
     // @@protoc_insertion_point(field:PlayerDetailInfo.nickname)
     pub nickname: ::std::string::String,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.world_level)
-    pub world_level: u32,
     // @@protoc_insertion_point(field:PlayerDetailInfo.level)
     pub level: u32,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.record_info)
-    pub record_info: ::protobuf::MessageField<super::PlayerRecordInfo::PlayerRecordInfo>,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.GEJFMBBHNLN)
+    pub GEJFMBBHNLN: u32,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.display_avatar_list)
+    pub display_avatar_list: ::std::vec::Vec<super::DisplayAvatarDetailInfo::DisplayAvatarDetailInfo>,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.world_level)
+    pub world_level: u32,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.signature)
+    pub signature: ::std::string::String,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.is_banned)
+    pub is_banned: bool,
     // @@protoc_insertion_point(field:PlayerDetailInfo.head_icon)
     pub head_icon: u32,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.AIHNDIAFGPM)
-    pub AIHNDIAFGPM: ::protobuf::MessageField<super::OIIPJFDNPAH::OIIPJFDNPAH>,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.chat_bubble)
-    pub chat_bubble: u32,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.player_outfit_data)
-    pub player_outfit_data: ::protobuf::MessageField<super::CJLCPMDGIBO::CJLCPMDGIBO>,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.assist_avatar_list)
-    pub assist_avatar_list: ::std::vec::Vec<super::DisplayAvatarDetailInfo::DisplayAvatarDetailInfo>,
-    // @@protoc_insertion_point(field:PlayerDetailInfo.gender)
-    pub gender: u32,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.IJKOMIKFKEK)
+    pub IJKOMIKFKEK: ::std::string::String,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.uid)
+    pub uid: u32,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.KINOEHKMFML)
+    pub KINOEHKMFML: u32,
     // @@protoc_insertion_point(field:PlayerDetailInfo.head_frame_info)
     pub head_frame_info: ::protobuf::MessageField<super::HeadFrameInfo::HeadFrameInfo>,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.AIHNDIAFGPM)
+    pub AIHNDIAFGPM: ::protobuf::MessageField<super::OIIPJFDNPAH::OIIPJFDNPAH>,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.DHKFCDAGHDM)
+    pub DHKFCDAGHDM: ::protobuf::MessageField<super::CJLCPMDGIBO::CJLCPMDGIBO>,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.assist_avatar_list)
+    pub assist_avatar_list: ::std::vec::Vec<super::DisplayAvatarDetailInfo::DisplayAvatarDetailInfo>,
     // @@protoc_insertion_point(field:PlayerDetailInfo.BOKLABGLEFL)
     pub BOKLABGLEFL: ::protobuf::MessageField<super::OHKDPNBGPOA::OHKDPNBGPOA>,
+    // @@protoc_insertion_point(field:PlayerDetailInfo.gender)
+    pub gender: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PlayerDetailInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -92,9 +92,9 @@ impl PlayerDetailInfo {
         let mut fields = ::std::vec::Vec::with_capacity(22);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_banned",
-            |m: &PlayerDetailInfo| { &m.is_banned },
-            |m: &mut PlayerDetailInfo| { &mut m.is_banned },
+            "DJONELMIFEE",
+            |m: &PlayerDetailInfo| { &m.DJONELMIFEE },
+            |m: &mut PlayerDetailInfo| { &mut m.DJONELMIFEE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "platform",
@@ -102,39 +102,14 @@ impl PlayerDetailInfo {
             |m: &mut PlayerDetailInfo| { &mut m.platform },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "uid",
-            |m: &PlayerDetailInfo| { &m.uid },
-            |m: &mut PlayerDetailInfo| { &mut m.uid },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "platform_nick",
-            |m: &PlayerDetailInfo| { &m.platform_nick },
-            |m: &mut PlayerDetailInfo| { &mut m.platform_nick },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GEJFMBBHNLN",
-            |m: &PlayerDetailInfo| { &m.GEJFMBBHNLN },
-            |m: &mut PlayerDetailInfo| { &mut m.GEJFMBBHNLN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "signature",
-            |m: &PlayerDetailInfo| { &m.signature },
-            |m: &mut PlayerDetailInfo| { &mut m.signature },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "display_avatar_list",
-            |m: &PlayerDetailInfo| { &m.display_avatar_list },
-            |m: &mut PlayerDetailInfo| { &mut m.display_avatar_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HCGMAGDFAAO",
             |m: &PlayerDetailInfo| { &m.HCGMAGDFAAO },
             |m: &mut PlayerDetailInfo| { &mut m.HCGMAGDFAAO },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "platform_uuid",
-            |m: &PlayerDetailInfo| { &m.platform_uuid },
-            |m: &mut PlayerDetailInfo| { &mut m.platform_uuid },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PlayerRecordInfo::PlayerRecordInfo>(
+            "record_info",
+            |m: &PlayerDetailInfo| { &m.record_info },
+            |m: &mut PlayerDetailInfo| { &mut m.record_info },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "HIEAPDNNNEI",
@@ -147,59 +122,84 @@ impl PlayerDetailInfo {
             |m: &mut PlayerDetailInfo| { &mut m.nickname },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "level",
+            |m: &PlayerDetailInfo| { &m.level },
+            |m: &mut PlayerDetailInfo| { &mut m.level },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GEJFMBBHNLN",
+            |m: &PlayerDetailInfo| { &m.GEJFMBBHNLN },
+            |m: &mut PlayerDetailInfo| { &mut m.GEJFMBBHNLN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "display_avatar_list",
+            |m: &PlayerDetailInfo| { &m.display_avatar_list },
+            |m: &mut PlayerDetailInfo| { &mut m.display_avatar_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "world_level",
             |m: &PlayerDetailInfo| { &m.world_level },
             |m: &mut PlayerDetailInfo| { &mut m.world_level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &PlayerDetailInfo| { &m.level },
-            |m: &mut PlayerDetailInfo| { &mut m.level },
+            "signature",
+            |m: &PlayerDetailInfo| { &m.signature },
+            |m: &mut PlayerDetailInfo| { &mut m.signature },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PlayerRecordInfo::PlayerRecordInfo>(
-            "record_info",
-            |m: &PlayerDetailInfo| { &m.record_info },
-            |m: &mut PlayerDetailInfo| { &mut m.record_info },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_banned",
+            |m: &PlayerDetailInfo| { &m.is_banned },
+            |m: &mut PlayerDetailInfo| { &mut m.is_banned },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "head_icon",
             |m: &PlayerDetailInfo| { &m.head_icon },
             |m: &mut PlayerDetailInfo| { &mut m.head_icon },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OIIPJFDNPAH::OIIPJFDNPAH>(
-            "AIHNDIAFGPM",
-            |m: &PlayerDetailInfo| { &m.AIHNDIAFGPM },
-            |m: &mut PlayerDetailInfo| { &mut m.AIHNDIAFGPM },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IJKOMIKFKEK",
+            |m: &PlayerDetailInfo| { &m.IJKOMIKFKEK },
+            |m: &mut PlayerDetailInfo| { &mut m.IJKOMIKFKEK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "chat_bubble",
-            |m: &PlayerDetailInfo| { &m.chat_bubble },
-            |m: &mut PlayerDetailInfo| { &mut m.chat_bubble },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CJLCPMDGIBO::CJLCPMDGIBO>(
-            "player_outfit_data",
-            |m: &PlayerDetailInfo| { &m.player_outfit_data },
-            |m: &mut PlayerDetailInfo| { &mut m.player_outfit_data },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "assist_avatar_list",
-            |m: &PlayerDetailInfo| { &m.assist_avatar_list },
-            |m: &mut PlayerDetailInfo| { &mut m.assist_avatar_list },
+            "uid",
+            |m: &PlayerDetailInfo| { &m.uid },
+            |m: &mut PlayerDetailInfo| { &mut m.uid },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "gender",
-            |m: &PlayerDetailInfo| { &m.gender },
-            |m: &mut PlayerDetailInfo| { &mut m.gender },
+            "KINOEHKMFML",
+            |m: &PlayerDetailInfo| { &m.KINOEHKMFML },
+            |m: &mut PlayerDetailInfo| { &mut m.KINOEHKMFML },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HeadFrameInfo::HeadFrameInfo>(
             "head_frame_info",
             |m: &PlayerDetailInfo| { &m.head_frame_info },
             |m: &mut PlayerDetailInfo| { &mut m.head_frame_info },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OIIPJFDNPAH::OIIPJFDNPAH>(
+            "AIHNDIAFGPM",
+            |m: &PlayerDetailInfo| { &m.AIHNDIAFGPM },
+            |m: &mut PlayerDetailInfo| { &mut m.AIHNDIAFGPM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CJLCPMDGIBO::CJLCPMDGIBO>(
+            "DHKFCDAGHDM",
+            |m: &PlayerDetailInfo| { &m.DHKFCDAGHDM },
+            |m: &mut PlayerDetailInfo| { &mut m.DHKFCDAGHDM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "assist_avatar_list",
+            |m: &PlayerDetailInfo| { &m.assist_avatar_list },
+            |m: &mut PlayerDetailInfo| { &mut m.assist_avatar_list },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OHKDPNBGPOA::OHKDPNBGPOA>(
             "BOKLABGLEFL",
             |m: &PlayerDetailInfo| { &m.BOKLABGLEFL },
             |m: &mut PlayerDetailInfo| { &mut m.BOKLABGLEFL },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "gender",
+            |m: &PlayerDetailInfo| { &m.gender },
+            |m: &mut PlayerDetailInfo| { &mut m.gender },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlayerDetailInfo>(
             "PlayerDetailInfo",
@@ -219,71 +219,71 @@ impl ::protobuf::Message for PlayerDetailInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.is_banned = is.read_bool()?;
+                10 => {
+                    self.DJONELMIFEE = is.read_string()?;
                 },
                 16 => {
                     self.platform = is.read_enum_or_unknown()?;
                 },
                 24 => {
-                    self.uid = is.read_uint32()?;
-                },
-                34 => {
-                    self.platform_nick = is.read_string()?;
-                },
-                40 => {
-                    self.GEJFMBBHNLN = is.read_uint32()?;
-                },
-                50 => {
-                    self.signature = is.read_string()?;
-                },
-                58 => {
-                    self.display_avatar_list.push(is.read_message()?);
-                },
-                64 => {
                     self.HCGMAGDFAAO = is.read_uint32()?;
                 },
-                74 => {
-                    self.platform_uuid = is.read_string()?;
-                },
-                80 => {
-                    self.HIEAPDNNNEI = is.read_bool()?;
-                },
-                90 => {
-                    self.nickname = is.read_string()?;
-                },
-                96 => {
-                    self.world_level = is.read_uint32()?;
-                },
-                104 => {
-                    self.level = is.read_uint32()?;
-                },
-                114 => {
+                34 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.record_info)?;
                 },
-                120 => {
+                40 => {
+                    self.HIEAPDNNNEI = is.read_bool()?;
+                },
+                50 => {
+                    self.nickname = is.read_string()?;
+                },
+                56 => {
+                    self.level = is.read_uint32()?;
+                },
+                64 => {
+                    self.GEJFMBBHNLN = is.read_uint32()?;
+                },
+                74 => {
+                    self.display_avatar_list.push(is.read_message()?);
+                },
+                80 => {
+                    self.world_level = is.read_uint32()?;
+                },
+                90 => {
+                    self.signature = is.read_string()?;
+                },
+                96 => {
+                    self.is_banned = is.read_bool()?;
+                },
+                104 => {
                     self.head_icon = is.read_uint32()?;
                 },
-                882 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.AIHNDIAFGPM)?;
+                114 => {
+                    self.IJKOMIKFKEK = is.read_string()?;
                 },
-                4216 => {
-                    self.chat_bubble = is.read_uint32()?;
+                120 => {
+                    self.uid = is.read_uint32()?;
                 },
-                7282 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.player_outfit_data)?;
+                6712 => {
+                    self.KINOEHKMFML = is.read_uint32()?;
                 },
-                7322 => {
-                    self.assist_avatar_list.push(is.read_message()?);
-                },
-                8328 => {
-                    self.gender = is.read_uint32()?;
-                },
-                13042 => {
+                6858 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.head_frame_info)?;
                 },
-                13682 => {
+                8354 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.AIHNDIAFGPM)?;
+                },
+                8378 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.DHKFCDAGHDM)?;
+                },
+                9410 => {
+                    self.assist_avatar_list.push(is.read_message()?);
+                },
+                12330 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.BOKLABGLEFL)?;
+                },
+                12696 => {
+                    self.gender = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -297,61 +297,65 @@ impl ::protobuf::Message for PlayerDetailInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.is_banned != false {
-            my_size += 1 + 1;
+        if !self.DJONELMIFEE.is_empty() {
+            my_size += ::protobuf::rt::string_size(1, &self.DJONELMIFEE);
         }
         if self.platform != ::protobuf::EnumOrUnknown::new(super::PlatformType::PlatformType::EDITOR) {
             my_size += ::protobuf::rt::int32_size(2, self.platform.value());
         }
-        if self.uid != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.uid);
-        }
-        if !self.platform_nick.is_empty() {
-            my_size += ::protobuf::rt::string_size(4, &self.platform_nick);
-        }
-        if self.GEJFMBBHNLN != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.GEJFMBBHNLN);
-        }
-        if !self.signature.is_empty() {
-            my_size += ::protobuf::rt::string_size(6, &self.signature);
-        }
-        for value in &self.display_avatar_list {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
         if self.HCGMAGDFAAO != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.HCGMAGDFAAO);
-        }
-        if !self.platform_uuid.is_empty() {
-            my_size += ::protobuf::rt::string_size(9, &self.platform_uuid);
-        }
-        if self.HIEAPDNNNEI != false {
-            my_size += 1 + 1;
-        }
-        if !self.nickname.is_empty() {
-            my_size += ::protobuf::rt::string_size(11, &self.nickname);
-        }
-        if self.world_level != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.world_level);
-        }
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.level);
+            my_size += ::protobuf::rt::uint32_size(3, self.HCGMAGDFAAO);
         }
         if let Some(v) = self.record_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        if self.HIEAPDNNNEI != false {
+            my_size += 1 + 1;
+        }
+        if !self.nickname.is_empty() {
+            my_size += ::protobuf::rt::string_size(6, &self.nickname);
+        }
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.level);
+        }
+        if self.GEJFMBBHNLN != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.GEJFMBBHNLN);
+        }
+        for value in &self.display_avatar_list {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        if self.world_level != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.world_level);
+        }
+        if !self.signature.is_empty() {
+            my_size += ::protobuf::rt::string_size(11, &self.signature);
+        }
+        if self.is_banned != false {
+            my_size += 1 + 1;
+        }
         if self.head_icon != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.head_icon);
+            my_size += ::protobuf::rt::uint32_size(13, self.head_icon);
+        }
+        if !self.IJKOMIKFKEK.is_empty() {
+            my_size += ::protobuf::rt::string_size(14, &self.IJKOMIKFKEK);
+        }
+        if self.uid != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.uid);
+        }
+        if self.KINOEHKMFML != 0 {
+            my_size += ::protobuf::rt::uint32_size(839, self.KINOEHKMFML);
+        }
+        if let Some(v) = self.head_frame_info.as_ref() {
+            let len = v.compute_size();
+            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if let Some(v) = self.AIHNDIAFGPM.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.chat_bubble != 0 {
-            my_size += ::protobuf::rt::uint32_size(527, self.chat_bubble);
-        }
-        if let Some(v) = self.player_outfit_data.as_ref() {
+        if let Some(v) = self.DHKFCDAGHDM.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -359,16 +363,12 @@ impl ::protobuf::Message for PlayerDetailInfo {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.gender != 0 {
-            my_size += ::protobuf::rt::uint32_size(1041, self.gender);
-        }
-        if let Some(v) = self.head_frame_info.as_ref() {
-            let len = v.compute_size();
-            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
         if let Some(v) = self.BOKLABGLEFL.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.gender != 0 {
+            my_size += ::protobuf::rt::uint32_size(1587, self.gender);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -376,71 +376,71 @@ impl ::protobuf::Message for PlayerDetailInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.is_banned != false {
-            os.write_bool(1, self.is_banned)?;
+        if !self.DJONELMIFEE.is_empty() {
+            os.write_string(1, &self.DJONELMIFEE)?;
         }
         if self.platform != ::protobuf::EnumOrUnknown::new(super::PlatformType::PlatformType::EDITOR) {
             os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.platform))?;
         }
-        if self.uid != 0 {
-            os.write_uint32(3, self.uid)?;
-        }
-        if !self.platform_nick.is_empty() {
-            os.write_string(4, &self.platform_nick)?;
-        }
-        if self.GEJFMBBHNLN != 0 {
-            os.write_uint32(5, self.GEJFMBBHNLN)?;
-        }
-        if !self.signature.is_empty() {
-            os.write_string(6, &self.signature)?;
-        }
-        for v in &self.display_avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-        };
         if self.HCGMAGDFAAO != 0 {
-            os.write_uint32(8, self.HCGMAGDFAAO)?;
-        }
-        if !self.platform_uuid.is_empty() {
-            os.write_string(9, &self.platform_uuid)?;
-        }
-        if self.HIEAPDNNNEI != false {
-            os.write_bool(10, self.HIEAPDNNNEI)?;
-        }
-        if !self.nickname.is_empty() {
-            os.write_string(11, &self.nickname)?;
-        }
-        if self.world_level != 0 {
-            os.write_uint32(12, self.world_level)?;
-        }
-        if self.level != 0 {
-            os.write_uint32(13, self.level)?;
+            os.write_uint32(3, self.HCGMAGDFAAO)?;
         }
         if let Some(v) = self.record_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        }
+        if self.HIEAPDNNNEI != false {
+            os.write_bool(5, self.HIEAPDNNNEI)?;
+        }
+        if !self.nickname.is_empty() {
+            os.write_string(6, &self.nickname)?;
+        }
+        if self.level != 0 {
+            os.write_uint32(7, self.level)?;
+        }
+        if self.GEJFMBBHNLN != 0 {
+            os.write_uint32(8, self.GEJFMBBHNLN)?;
+        }
+        for v in &self.display_avatar_list {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+        };
+        if self.world_level != 0 {
+            os.write_uint32(10, self.world_level)?;
+        }
+        if !self.signature.is_empty() {
+            os.write_string(11, &self.signature)?;
+        }
+        if self.is_banned != false {
+            os.write_bool(12, self.is_banned)?;
         }
         if self.head_icon != 0 {
-            os.write_uint32(15, self.head_icon)?;
+            os.write_uint32(13, self.head_icon)?;
         }
-        if let Some(v) = self.AIHNDIAFGPM.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(110, v, os)?;
+        if !self.IJKOMIKFKEK.is_empty() {
+            os.write_string(14, &self.IJKOMIKFKEK)?;
         }
-        if self.chat_bubble != 0 {
-            os.write_uint32(527, self.chat_bubble)?;
+        if self.uid != 0 {
+            os.write_uint32(15, self.uid)?;
         }
-        if let Some(v) = self.player_outfit_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(910, v, os)?;
-        }
-        for v in &self.assist_avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(915, v, os)?;
-        };
-        if self.gender != 0 {
-            os.write_uint32(1041, self.gender)?;
+        if self.KINOEHKMFML != 0 {
+            os.write_uint32(839, self.KINOEHKMFML)?;
         }
         if let Some(v) = self.head_frame_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1630, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(857, v, os)?;
         }
+        if let Some(v) = self.AIHNDIAFGPM.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1044, v, os)?;
+        }
+        if let Some(v) = self.DHKFCDAGHDM.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1047, v, os)?;
+        }
+        for v in &self.assist_avatar_list {
+            ::protobuf::rt::write_message_field_with_cached_size(1176, v, os)?;
+        };
         if let Some(v) = self.BOKLABGLEFL.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1710, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1541, v, os)?;
+        }
+        if self.gender != 0 {
+            os.write_uint32(1587, self.gender)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -459,55 +459,55 @@ impl ::protobuf::Message for PlayerDetailInfo {
     }
 
     fn clear(&mut self) {
-        self.is_banned = false;
+        self.DJONELMIFEE.clear();
         self.platform = ::protobuf::EnumOrUnknown::new(super::PlatformType::PlatformType::EDITOR);
-        self.uid = 0;
-        self.platform_nick.clear();
-        self.GEJFMBBHNLN = 0;
-        self.signature.clear();
-        self.display_avatar_list.clear();
         self.HCGMAGDFAAO = 0;
-        self.platform_uuid.clear();
+        self.record_info.clear();
         self.HIEAPDNNNEI = false;
         self.nickname.clear();
-        self.world_level = 0;
         self.level = 0;
-        self.record_info.clear();
+        self.GEJFMBBHNLN = 0;
+        self.display_avatar_list.clear();
+        self.world_level = 0;
+        self.signature.clear();
+        self.is_banned = false;
         self.head_icon = 0;
-        self.AIHNDIAFGPM.clear();
-        self.chat_bubble = 0;
-        self.player_outfit_data.clear();
-        self.assist_avatar_list.clear();
-        self.gender = 0;
+        self.IJKOMIKFKEK.clear();
+        self.uid = 0;
+        self.KINOEHKMFML = 0;
         self.head_frame_info.clear();
+        self.AIHNDIAFGPM.clear();
+        self.DHKFCDAGHDM.clear();
+        self.assist_avatar_list.clear();
         self.BOKLABGLEFL.clear();
+        self.gender = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlayerDetailInfo {
         static instance: PlayerDetailInfo = PlayerDetailInfo {
-            is_banned: false,
+            DJONELMIFEE: ::std::string::String::new(),
             platform: ::protobuf::EnumOrUnknown::from_i32(0),
-            uid: 0,
-            platform_nick: ::std::string::String::new(),
-            GEJFMBBHNLN: 0,
-            signature: ::std::string::String::new(),
-            display_avatar_list: ::std::vec::Vec::new(),
             HCGMAGDFAAO: 0,
-            platform_uuid: ::std::string::String::new(),
+            record_info: ::protobuf::MessageField::none(),
             HIEAPDNNNEI: false,
             nickname: ::std::string::String::new(),
-            world_level: 0,
             level: 0,
-            record_info: ::protobuf::MessageField::none(),
+            GEJFMBBHNLN: 0,
+            display_avatar_list: ::std::vec::Vec::new(),
+            world_level: 0,
+            signature: ::std::string::String::new(),
+            is_banned: false,
             head_icon: 0,
-            AIHNDIAFGPM: ::protobuf::MessageField::none(),
-            chat_bubble: 0,
-            player_outfit_data: ::protobuf::MessageField::none(),
-            assist_avatar_list: ::std::vec::Vec::new(),
-            gender: 0,
+            IJKOMIKFKEK: ::std::string::String::new(),
+            uid: 0,
+            KINOEHKMFML: 0,
             head_frame_info: ::protobuf::MessageField::none(),
+            AIHNDIAFGPM: ::protobuf::MessageField::none(),
+            DHKFCDAGHDM: ::protobuf::MessageField::none(),
+            assist_avatar_list: ::std::vec::Vec::new(),
             BOKLABGLEFL: ::protobuf::MessageField::none(),
+            gender: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -535,28 +535,28 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16PlayerDetailInfo.proto\x1a\x11CJLCPMDGIBO.proto\x1a\x1dDisplayAvat\
     arDetailInfo.proto\x1a\x13HeadFrameInfo.proto\x1a\x11OHKDPNBGPOA.proto\
     \x1a\x11OIIPJFDNPAH.proto\x1a\x12PlatformType.proto\x1a\x16PlayerRecordI\
-    nfo.proto\"\x83\x07\n\x10PlayerDetailInfo\x12\x1b\n\tis_banned\x18\x01\
-    \x20\x01(\x08R\x08isBanned\x12)\n\x08platform\x18\x02\x20\x01(\x0e2\r.Pl\
-    atformTypeR\x08platform\x12\x10\n\x03uid\x18\x03\x20\x01(\rR\x03uid\x12#\
-    \n\rplatform_nick\x18\x04\x20\x01(\tR\x0cplatformNick\x12\x20\n\x0bGEJFM\
-    BBHNLN\x18\x05\x20\x01(\rR\x0bGEJFMBBHNLN\x12\x1c\n\tsignature\x18\x06\
-    \x20\x01(\tR\tsignature\x12H\n\x13display_avatar_list\x18\x07\x20\x03(\
-    \x0b2\x18.DisplayAvatarDetailInfoR\x11displayAvatarList\x12\x20\n\x0bHCG\
-    MAGDFAAO\x18\x08\x20\x01(\rR\x0bHCGMAGDFAAO\x12#\n\rplatform_uuid\x18\t\
-    \x20\x01(\tR\x0cplatformUuid\x12\x20\n\x0bHIEAPDNNNEI\x18\n\x20\x01(\x08\
-    R\x0bHIEAPDNNNEI\x12\x1a\n\x08nickname\x18\x0b\x20\x01(\tR\x08nickname\
-    \x12\x1f\n\x0bworld_level\x18\x0c\x20\x01(\rR\nworldLevel\x12\x14\n\x05l\
-    evel\x18\r\x20\x01(\rR\x05level\x122\n\x0brecord_info\x18\x0e\x20\x01(\
-    \x0b2\x11.PlayerRecordInfoR\nrecordInfo\x12\x1b\n\thead_icon\x18\x0f\x20\
-    \x01(\rR\x08headIcon\x12.\n\x0bAIHNDIAFGPM\x18n\x20\x01(\x0b2\x0c.OIIPJF\
-    DNPAHR\x0bAIHNDIAFGPM\x12\x20\n\x0bchat_bubble\x18\x8f\x04\x20\x01(\rR\n\
-    chatBubble\x12;\n\x12player_outfit_data\x18\x8e\x07\x20\x01(\x0b2\x0c.CJ\
-    LCPMDGIBOR\x10playerOutfitData\x12G\n\x12assist_avatar_list\x18\x93\x07\
-    \x20\x03(\x0b2\x18.DisplayAvatarDetailInfoR\x10assistAvatarList\x12\x17\
-    \n\x06gender\x18\x91\x08\x20\x01(\rR\x06gender\x127\n\x0fhead_frame_info\
-    \x18\xde\x0c\x20\x01(\x0b2\x0e.HeadFrameInfoR\rheadFrameInfo\x12/\n\x0bB\
-    OKLABGLEFL\x18\xae\r\x20\x01(\x0b2\x0c.OHKDPNBGPOAR\x0bBOKLABGLEFLb\x06p\
-    roto3\
+    nfo.proto\"\xf3\x06\n\x10PlayerDetailInfo\x12\x20\n\x0bDJONELMIFEE\x18\
+    \x01\x20\x01(\tR\x0bDJONELMIFEE\x12)\n\x08platform\x18\x02\x20\x01(\x0e2\
+    \r.PlatformTypeR\x08platform\x12\x20\n\x0bHCGMAGDFAAO\x18\x03\x20\x01(\r\
+    R\x0bHCGMAGDFAAO\x122\n\x0brecord_info\x18\x04\x20\x01(\x0b2\x11.PlayerR\
+    ecordInfoR\nrecordInfo\x12\x20\n\x0bHIEAPDNNNEI\x18\x05\x20\x01(\x08R\
+    \x0bHIEAPDNNNEI\x12\x1a\n\x08nickname\x18\x06\x20\x01(\tR\x08nickname\
+    \x12\x14\n\x05level\x18\x07\x20\x01(\rR\x05level\x12\x20\n\x0bGEJFMBBHNL\
+    N\x18\x08\x20\x01(\rR\x0bGEJFMBBHNLN\x12H\n\x13display_avatar_list\x18\t\
+    \x20\x03(\x0b2\x18.DisplayAvatarDetailInfoR\x11displayAvatarList\x12\x1f\
+    \n\x0bworld_level\x18\n\x20\x01(\rR\nworldLevel\x12\x1c\n\tsignature\x18\
+    \x0b\x20\x01(\tR\tsignature\x12\x1b\n\tis_banned\x18\x0c\x20\x01(\x08R\
+    \x08isBanned\x12\x1b\n\thead_icon\x18\r\x20\x01(\rR\x08headIcon\x12\x20\
+    \n\x0bIJKOMIKFKEK\x18\x0e\x20\x01(\tR\x0bIJKOMIKFKEK\x12\x10\n\x03uid\
+    \x18\x0f\x20\x01(\rR\x03uid\x12!\n\x0bKINOEHKMFML\x18\xc7\x06\x20\x01(\r\
+    R\x0bKINOEHKMFML\x127\n\x0fhead_frame_info\x18\xd9\x06\x20\x01(\x0b2\x0e\
+    .HeadFrameInfoR\rheadFrameInfo\x12/\n\x0bAIHNDIAFGPM\x18\x94\x08\x20\x01\
+    (\x0b2\x0c.OIIPJFDNPAHR\x0bAIHNDIAFGPM\x12/\n\x0bDHKFCDAGHDM\x18\x97\x08\
+    \x20\x01(\x0b2\x0c.CJLCPMDGIBOR\x0bDHKFCDAGHDM\x12G\n\x12assist_avatar_l\
+    ist\x18\x98\t\x20\x03(\x0b2\x18.DisplayAvatarDetailInfoR\x10assistAvatar\
+    List\x12/\n\x0bBOKLABGLEFL\x18\x85\x0c\x20\x01(\x0b2\x0c.OHKDPNBGPOAR\
+    \x0bBOKLABGLEFL\x12\x17\n\x06gender\x18\xb3\x0c\x20\x01(\rR\x06genderb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

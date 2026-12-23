@@ -48,56 +48,7 @@ impl CELLCCKJIGL {
         ::std::default::Default::default()
     }
 
-    // .HIDPFIAALLB NLEOMLNOKCC = 192;
-
-    pub fn NLEOMLNOKCC(&self) -> &super::HIDPFIAALLB::HIDPFIAALLB {
-        match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref v)) => v,
-            _ => <super::HIDPFIAALLB::HIDPFIAALLB as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_NLEOMLNOKCC(&mut self) {
-        self.EBFMCHOOAOG = ::std::option::Option::None;
-    }
-
-    pub fn has_NLEOMLNOKCC(&self) -> bool {
-        match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_NLEOMLNOKCC(&mut self, v: super::HIDPFIAALLB::HIDPFIAALLB) {
-        self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_NLEOMLNOKCC(&mut self) -> &mut super::HIDPFIAALLB::HIDPFIAALLB {
-        if let ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(_)) = self.EBFMCHOOAOG {
-        } else {
-            self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(super::HIDPFIAALLB::HIDPFIAALLB::new()));
-        }
-        match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_NLEOMLNOKCC(&mut self) -> super::HIDPFIAALLB::HIDPFIAALLB {
-        if self.has_NLEOMLNOKCC() {
-            match self.EBFMCHOOAOG.take() {
-                ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::HIDPFIAALLB::HIDPFIAALLB::new()
-        }
-    }
-
-    // .DOIPOJANKGI LFDODCBOFDK = 635;
+    // .DOIPOJANKGI LFDODCBOFDK = 890;
 
     pub fn LFDODCBOFDK(&self) -> &super::DOIPOJANKGI::DOIPOJANKGI {
         match self.EBFMCHOOAOG {
@@ -146,7 +97,7 @@ impl CELLCCKJIGL {
         }
     }
 
-    // .MBDOBECHOJA KNBGBCEBLDF = 649;
+    // .MBDOBECHOJA KNBGBCEBLDF = 1038;
 
     pub fn KNBGBCEBLDF(&self) -> &super::MBDOBECHOJA::MBDOBECHOJA {
         match self.EBFMCHOOAOG {
@@ -195,105 +146,56 @@ impl CELLCCKJIGL {
         }
     }
 
-    // .PLAGFACLPDL NDJKPABPJHO = 760;
+    // .HIDPFIAALLB NLEOMLNOKCC = 1053;
 
-    pub fn NDJKPABPJHO(&self) -> &super::PLAGFACLPDL::PLAGFACLPDL {
+    pub fn NLEOMLNOKCC(&self) -> &super::HIDPFIAALLB::HIDPFIAALLB {
         match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(ref v)) => v,
-            _ => <super::PLAGFACLPDL::PLAGFACLPDL as ::protobuf::Message>::default_instance(),
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref v)) => v,
+            _ => <super::HIDPFIAALLB::HIDPFIAALLB as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_NDJKPABPJHO(&mut self) {
+    pub fn clear_NLEOMLNOKCC(&mut self) {
         self.EBFMCHOOAOG = ::std::option::Option::None;
     }
 
-    pub fn has_NDJKPABPJHO(&self) -> bool {
+    pub fn has_NLEOMLNOKCC(&self) -> bool {
         match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(..)) => true,
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_NDJKPABPJHO(&mut self, v: super::PLAGFACLPDL::PLAGFACLPDL) {
-        self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(v))
+    pub fn set_NLEOMLNOKCC(&mut self, v: super::HIDPFIAALLB::HIDPFIAALLB) {
+        self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_NDJKPABPJHO(&mut self) -> &mut super::PLAGFACLPDL::PLAGFACLPDL {
-        if let ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(_)) = self.EBFMCHOOAOG {
+    pub fn mut_NLEOMLNOKCC(&mut self) -> &mut super::HIDPFIAALLB::HIDPFIAALLB {
+        if let ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(_)) = self.EBFMCHOOAOG {
         } else {
-            self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(super::PLAGFACLPDL::PLAGFACLPDL::new()));
+            self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(super::HIDPFIAALLB::HIDPFIAALLB::new()));
         }
         match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(ref mut v)) => v,
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_NDJKPABPJHO(&mut self) -> super::PLAGFACLPDL::PLAGFACLPDL {
-        if self.has_NDJKPABPJHO() {
+    pub fn take_NLEOMLNOKCC(&mut self) -> super::HIDPFIAALLB::HIDPFIAALLB {
+        if self.has_NLEOMLNOKCC() {
             match self.EBFMCHOOAOG.take() {
-                ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(v)) => v,
+                ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(v)) => v,
                 _ => panic!(),
             }
         } else {
-            super::PLAGFACLPDL::PLAGFACLPDL::new()
+            super::HIDPFIAALLB::HIDPFIAALLB::new()
         }
     }
 
-    // .GFHCKBHCNDF DCCILJIBPNK = 1322;
-
-    pub fn DCCILJIBPNK(&self) -> &super::GFHCKBHCNDF::GFHCKBHCNDF {
-        match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(ref v)) => v,
-            _ => <super::GFHCKBHCNDF::GFHCKBHCNDF as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_DCCILJIBPNK(&mut self) {
-        self.EBFMCHOOAOG = ::std::option::Option::None;
-    }
-
-    pub fn has_DCCILJIBPNK(&self) -> bool {
-        match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_DCCILJIBPNK(&mut self, v: super::GFHCKBHCNDF::GFHCKBHCNDF) {
-        self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_DCCILJIBPNK(&mut self) -> &mut super::GFHCKBHCNDF::GFHCKBHCNDF {
-        if let ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(_)) = self.EBFMCHOOAOG {
-        } else {
-            self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(super::GFHCKBHCNDF::GFHCKBHCNDF::new()));
-        }
-        match self.EBFMCHOOAOG {
-            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_DCCILJIBPNK(&mut self) -> super::GFHCKBHCNDF::GFHCKBHCNDF {
-        if self.has_DCCILJIBPNK() {
-            match self.EBFMCHOOAOG.take() {
-                ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::GFHCKBHCNDF::GFHCKBHCNDF::new()
-        }
-    }
-
-    // .AMBAFEMGGLD FHEOAODACLK = 1397;
+    // .AMBAFEMGGLD FHEOAODACLK = 1517;
 
     pub fn FHEOAODACLK(&self) -> &super::AMBAFEMGGLD::AMBAFEMGGLD {
         match self.EBFMCHOOAOG {
@@ -342,6 +244,104 @@ impl CELLCCKJIGL {
         }
     }
 
+    // .PLAGFACLPDL NDJKPABPJHO = 1925;
+
+    pub fn NDJKPABPJHO(&self) -> &super::PLAGFACLPDL::PLAGFACLPDL {
+        match self.EBFMCHOOAOG {
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(ref v)) => v,
+            _ => <super::PLAGFACLPDL::PLAGFACLPDL as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_NDJKPABPJHO(&mut self) {
+        self.EBFMCHOOAOG = ::std::option::Option::None;
+    }
+
+    pub fn has_NDJKPABPJHO(&self) -> bool {
+        match self.EBFMCHOOAOG {
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_NDJKPABPJHO(&mut self, v: super::PLAGFACLPDL::PLAGFACLPDL) {
+        self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_NDJKPABPJHO(&mut self) -> &mut super::PLAGFACLPDL::PLAGFACLPDL {
+        if let ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(_)) = self.EBFMCHOOAOG {
+        } else {
+            self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(super::PLAGFACLPDL::PLAGFACLPDL::new()));
+        }
+        match self.EBFMCHOOAOG {
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_NDJKPABPJHO(&mut self) -> super::PLAGFACLPDL::PLAGFACLPDL {
+        if self.has_NDJKPABPJHO() {
+            match self.EBFMCHOOAOG.take() {
+                ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::PLAGFACLPDL::PLAGFACLPDL::new()
+        }
+    }
+
+    // .GFHCKBHCNDF DCCILJIBPNK = 2014;
+
+    pub fn DCCILJIBPNK(&self) -> &super::GFHCKBHCNDF::GFHCKBHCNDF {
+        match self.EBFMCHOOAOG {
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(ref v)) => v,
+            _ => <super::GFHCKBHCNDF::GFHCKBHCNDF as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_DCCILJIBPNK(&mut self) {
+        self.EBFMCHOOAOG = ::std::option::Option::None;
+    }
+
+    pub fn has_DCCILJIBPNK(&self) -> bool {
+        match self.EBFMCHOOAOG {
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_DCCILJIBPNK(&mut self, v: super::GFHCKBHCNDF::GFHCKBHCNDF) {
+        self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_DCCILJIBPNK(&mut self) -> &mut super::GFHCKBHCNDF::GFHCKBHCNDF {
+        if let ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(_)) = self.EBFMCHOOAOG {
+        } else {
+            self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(super::GFHCKBHCNDF::GFHCKBHCNDF::new()));
+        }
+        match self.EBFMCHOOAOG {
+            ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_DCCILJIBPNK(&mut self) -> super::GFHCKBHCNDF::GFHCKBHCNDF {
+        if self.has_DCCILJIBPNK() {
+            match self.EBFMCHOOAOG.take() {
+                ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::GFHCKBHCNDF::GFHCKBHCNDF::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
@@ -349,13 +349,6 @@ impl CELLCCKJIGL {
             "NMNKDOOKMPC",
             |m: &CELLCCKJIGL| { &m.NMNKDOOKMPC },
             |m: &mut CELLCCKJIGL| { &mut m.NMNKDOOKMPC },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::HIDPFIAALLB::HIDPFIAALLB>(
-            "NLEOMLNOKCC",
-            CELLCCKJIGL::has_NLEOMLNOKCC,
-            CELLCCKJIGL::NLEOMLNOKCC,
-            CELLCCKJIGL::mut_NLEOMLNOKCC,
-            CELLCCKJIGL::set_NLEOMLNOKCC,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::DOIPOJANKGI::DOIPOJANKGI>(
             "LFDODCBOFDK",
@@ -371,6 +364,20 @@ impl CELLCCKJIGL {
             CELLCCKJIGL::mut_KNBGBCEBLDF,
             CELLCCKJIGL::set_KNBGBCEBLDF,
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::HIDPFIAALLB::HIDPFIAALLB>(
+            "NLEOMLNOKCC",
+            CELLCCKJIGL::has_NLEOMLNOKCC,
+            CELLCCKJIGL::NLEOMLNOKCC,
+            CELLCCKJIGL::mut_NLEOMLNOKCC,
+            CELLCCKJIGL::set_NLEOMLNOKCC,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::AMBAFEMGGLD::AMBAFEMGGLD>(
+            "FHEOAODACLK",
+            CELLCCKJIGL::has_FHEOAODACLK,
+            CELLCCKJIGL::FHEOAODACLK,
+            CELLCCKJIGL::mut_FHEOAODACLK,
+            CELLCCKJIGL::set_FHEOAODACLK,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PLAGFACLPDL::PLAGFACLPDL>(
             "NDJKPABPJHO",
             CELLCCKJIGL::has_NDJKPABPJHO,
@@ -384,13 +391,6 @@ impl CELLCCKJIGL {
             CELLCCKJIGL::DCCILJIBPNK,
             CELLCCKJIGL::mut_DCCILJIBPNK,
             CELLCCKJIGL::set_DCCILJIBPNK,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::AMBAFEMGGLD::AMBAFEMGGLD>(
-            "FHEOAODACLK",
-            CELLCCKJIGL::has_FHEOAODACLK,
-            CELLCCKJIGL::FHEOAODACLK,
-            CELLCCKJIGL::mut_FHEOAODACLK,
-            CELLCCKJIGL::set_FHEOAODACLK,
         ));
         oneofs.push(cellcckjigl::EBFMCHOOAOG::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CELLCCKJIGL>(
@@ -411,26 +411,26 @@ impl ::protobuf::Message for CELLCCKJIGL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                56 => {
                     self.NMNKDOOKMPC = is.read_uint32()?;
                 },
-                1538 => {
-                    self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(is.read_message()?));
-                },
-                5082 => {
+                7122 => {
                     self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::LFDODCBOFDK(is.read_message()?));
                 },
-                5194 => {
+                8306 => {
                     self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::KNBGBCEBLDF(is.read_message()?));
                 },
-                6082 => {
+                8426 => {
+                    self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(is.read_message()?));
+                },
+                12138 => {
+                    self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::FHEOAODACLK(is.read_message()?));
+                },
+                15402 => {
                     self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(is.read_message()?));
                 },
-                10578 => {
+                16114 => {
                     self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(is.read_message()?));
-                },
-                11178 => {
-                    self.EBFMCHOOAOG = ::std::option::Option::Some(cellcckjigl::EBFMCHOOAOG::FHEOAODACLK(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -445,14 +445,10 @@ impl ::protobuf::Message for CELLCCKJIGL {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.NMNKDOOKMPC != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.NMNKDOOKMPC);
+            my_size += ::protobuf::rt::uint32_size(7, self.NMNKDOOKMPC);
         }
         if let ::std::option::Option::Some(ref v) = self.EBFMCHOOAOG {
             match v {
-                &cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &cellcckjigl::EBFMCHOOAOG::LFDODCBOFDK(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -461,15 +457,19 @@ impl ::protobuf::Message for CELLCCKJIGL {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
+                &cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &cellcckjigl::EBFMCHOOAOG::FHEOAODACLK(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
                 &cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &cellcckjigl::EBFMCHOOAOG::FHEOAODACLK(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -482,27 +482,27 @@ impl ::protobuf::Message for CELLCCKJIGL {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.NMNKDOOKMPC != 0 {
-            os.write_uint32(9, self.NMNKDOOKMPC)?;
+            os.write_uint32(7, self.NMNKDOOKMPC)?;
         }
         if let ::std::option::Option::Some(ref v) = self.EBFMCHOOAOG {
             match v {
-                &cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(192, v, os)?;
-                },
                 &cellcckjigl::EBFMCHOOAOG::LFDODCBOFDK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(635, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(890, v, os)?;
                 },
                 &cellcckjigl::EBFMCHOOAOG::KNBGBCEBLDF(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(649, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1038, v, os)?;
                 },
-                &cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(760, v, os)?;
-                },
-                &cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1322, v, os)?;
+                &cellcckjigl::EBFMCHOOAOG::NLEOMLNOKCC(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(1053, v, os)?;
                 },
                 &cellcckjigl::EBFMCHOOAOG::FHEOAODACLK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1397, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1517, v, os)?;
+                },
+                &cellcckjigl::EBFMCHOOAOG::NDJKPABPJHO(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(1925, v, os)?;
+                },
+                &cellcckjigl::EBFMCHOOAOG::DCCILJIBPNK(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(2014, v, os)?;
                 },
             };
         }
@@ -567,18 +567,18 @@ pub mod cellcckjigl {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:CELLCCKJIGL.EBFMCHOOAOG)
     pub enum EBFMCHOOAOG {
-        // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.NLEOMLNOKCC)
-        NLEOMLNOKCC(super::super::HIDPFIAALLB::HIDPFIAALLB),
         // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.LFDODCBOFDK)
         LFDODCBOFDK(super::super::DOIPOJANKGI::DOIPOJANKGI),
         // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.KNBGBCEBLDF)
         KNBGBCEBLDF(super::super::MBDOBECHOJA::MBDOBECHOJA),
+        // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.NLEOMLNOKCC)
+        NLEOMLNOKCC(super::super::HIDPFIAALLB::HIDPFIAALLB),
+        // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.FHEOAODACLK)
+        FHEOAODACLK(super::super::AMBAFEMGGLD::AMBAFEMGGLD),
         // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.NDJKPABPJHO)
         NDJKPABPJHO(super::super::PLAGFACLPDL::PLAGFACLPDL),
         // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.DCCILJIBPNK)
         DCCILJIBPNK(super::super::GFHCKBHCNDF::GFHCKBHCNDF),
-        // @@protoc_insertion_point(oneof_field:CELLCCKJIGL.FHEOAODACLK)
-        FHEOAODACLK(super::super::AMBAFEMGGLD::AMBAFEMGGLD),
     }
 
     impl ::protobuf::Oneof for EBFMCHOOAOG {
@@ -602,14 +602,14 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CELLCCKJIGL.proto\x1a\x11AMBAFEMGGLD.proto\x1a\x11DOIPOJANKGI.prot\
     o\x1a\x11GFHCKBHCNDF.proto\x1a\x11HIDPFIAALLB.proto\x1a\x11MBDOBECHOJA.p\
     roto\x1a\x11PLAGFACLPDL.proto\"\xf0\x02\n\x0bCELLCCKJIGL\x12\x20\n\x0bNM\
-    NKDOOKMPC\x18\t\x20\x01(\rR\x0bNMNKDOOKMPC\x121\n\x0bNLEOMLNOKCC\x18\xc0\
-    \x01\x20\x01(\x0b2\x0c.HIDPFIAALLBH\0R\x0bNLEOMLNOKCC\x121\n\x0bLFDODCBO\
-    FDK\x18\xfb\x04\x20\x01(\x0b2\x0c.DOIPOJANKGIH\0R\x0bLFDODCBOFDK\x121\n\
-    \x0bKNBGBCEBLDF\x18\x89\x05\x20\x01(\x0b2\x0c.MBDOBECHOJAH\0R\x0bKNBGBCE\
-    BLDF\x121\n\x0bNDJKPABPJHO\x18\xf8\x05\x20\x01(\x0b2\x0c.PLAGFACLPDLH\0R\
-    \x0bNDJKPABPJHO\x121\n\x0bDCCILJIBPNK\x18\xaa\n\x20\x01(\x0b2\x0c.GFHCKB\
-    HCNDFH\0R\x0bDCCILJIBPNK\x121\n\x0bFHEOAODACLK\x18\xf5\n\x20\x01(\x0b2\
-    \x0c.AMBAFEMGGLDH\0R\x0bFHEOAODACLKB\r\n\x0bEBFMCHOOAOGb\x06proto3\
+    NKDOOKMPC\x18\x07\x20\x01(\rR\x0bNMNKDOOKMPC\x121\n\x0bLFDODCBOFDK\x18\
+    \xfa\x06\x20\x01(\x0b2\x0c.DOIPOJANKGIH\0R\x0bLFDODCBOFDK\x121\n\x0bKNBG\
+    BCEBLDF\x18\x8e\x08\x20\x01(\x0b2\x0c.MBDOBECHOJAH\0R\x0bKNBGBCEBLDF\x12\
+    1\n\x0bNLEOMLNOKCC\x18\x9d\x08\x20\x01(\x0b2\x0c.HIDPFIAALLBH\0R\x0bNLEO\
+    MLNOKCC\x121\n\x0bFHEOAODACLK\x18\xed\x0b\x20\x01(\x0b2\x0c.AMBAFEMGGLDH\
+    \0R\x0bFHEOAODACLK\x121\n\x0bNDJKPABPJHO\x18\x85\x0f\x20\x01(\x0b2\x0c.P\
+    LAGFACLPDLH\0R\x0bNDJKPABPJHO\x121\n\x0bDCCILJIBPNK\x18\xde\x0f\x20\x01(\
+    \x0b2\x0c.GFHCKBHCNDFH\0R\x0bDCCILJIBPNKB\r\n\x0bEBFMCHOOAOGb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

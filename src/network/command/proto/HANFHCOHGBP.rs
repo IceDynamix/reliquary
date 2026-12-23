@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HANFHCOHGBP {
     // message fields
-    // @@protoc_insertion_point(field:HANFHCOHGBP.area_id)
-    pub area_id: u32,
+    // @@protoc_insertion_point(field:HANFHCOHGBP.BHBJFFMACFD)
+    pub BHBJFFMACFD: u32,
     // @@protoc_insertion_point(field:HANFHCOHGBP.IOFDGOCBIIC)
     pub IOFDGOCBIIC: ::std::vec::Vec<super::ABNBDDCDBCA::ABNBDDCDBCA>,
     // special fields
@@ -52,9 +52,9 @@ impl HANFHCOHGBP {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "area_id",
-            |m: &HANFHCOHGBP| { &m.area_id },
-            |m: &mut HANFHCOHGBP| { &mut m.area_id },
+            "BHBJFFMACFD",
+            |m: &HANFHCOHGBP| { &m.BHBJFFMACFD },
+            |m: &mut HANFHCOHGBP| { &mut m.BHBJFFMACFD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "IOFDGOCBIIC",
@@ -80,7 +80,7 @@ impl ::protobuf::Message for HANFHCOHGBP {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.area_id = is.read_uint32()?;
+                    self.BHBJFFMACFD = is.read_uint32()?;
                 },
                 18 => {
                     self.IOFDGOCBIIC.push(is.read_message()?);
@@ -97,8 +97,8 @@ impl ::protobuf::Message for HANFHCOHGBP {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.area_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.area_id);
+        if self.BHBJFFMACFD != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.BHBJFFMACFD);
         }
         for value in &self.IOFDGOCBIIC {
             let len = value.compute_size();
@@ -110,8 +110,8 @@ impl ::protobuf::Message for HANFHCOHGBP {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.area_id != 0 {
-            os.write_uint32(1, self.area_id)?;
+        if self.BHBJFFMACFD != 0 {
+            os.write_uint32(1, self.BHBJFFMACFD)?;
         }
         for v in &self.IOFDGOCBIIC {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
@@ -133,14 +133,14 @@ impl ::protobuf::Message for HANFHCOHGBP {
     }
 
     fn clear(&mut self) {
-        self.area_id = 0;
+        self.BHBJFFMACFD = 0;
         self.IOFDGOCBIIC.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HANFHCOHGBP {
         static instance: HANFHCOHGBP = HANFHCOHGBP {
-            area_id: 0,
+            BHBJFFMACFD: 0,
             IOFDGOCBIIC: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -166,9 +166,9 @@ impl ::protobuf::reflect::ProtobufValue for HANFHCOHGBP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HANFHCOHGBP.proto\x1a\x11ABNBDDCDBCA.proto\"V\n\x0bHANFHCOHGBP\x12\
-    \x17\n\x07area_id\x18\x01\x20\x01(\rR\x06areaId\x12.\n\x0bIOFDGOCBIIC\
-    \x18\x02\x20\x03(\x0b2\x0c.ABNBDDCDBCAR\x0bIOFDGOCBIICb\x06proto3\
+    \n\x11HANFHCOHGBP.proto\x1a\x11ABNBDDCDBCA.proto\"_\n\x0bHANFHCOHGBP\x12\
+    \x20\n\x0bBHBJFFMACFD\x18\x01\x20\x01(\rR\x0bBHBJFFMACFD\x12.\n\x0bIOFDG\
+    OCBIIC\x18\x02\x20\x03(\x0b2\x0c.ABNBDDCDBCAR\x0bIOFDGOCBIICb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

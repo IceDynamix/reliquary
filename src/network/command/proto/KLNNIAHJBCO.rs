@@ -32,8 +32,8 @@ pub struct KLNNIAHJBCO {
     pub PNIPCNLLKKD: u32,
     // @@protoc_insertion_point(field:KLNNIAHJBCO.OJBJHGBEMJN)
     pub OJBJHGBEMJN: u32,
-    // @@protoc_insertion_point(field:KLNNIAHJBCO.GGMPEGMEHPD)
-    pub GGMPEGMEHPD: ::protobuf::MessageField<super::CBNNMKNBLDI::CBNNMKNBLDI>,
+    // @@protoc_insertion_point(field:KLNNIAHJBCO.equip)
+    pub equip: ::protobuf::MessageField<super::CBNNMKNBLDI::CBNNMKNBLDI>,
     // special fields
     // @@protoc_insertion_point(special_field:KLNNIAHJBCO.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -64,9 +64,9 @@ impl KLNNIAHJBCO {
             |m: &mut KLNNIAHJBCO| { &mut m.OJBJHGBEMJN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CBNNMKNBLDI::CBNNMKNBLDI>(
-            "GGMPEGMEHPD",
-            |m: &KLNNIAHJBCO| { &m.GGMPEGMEHPD },
-            |m: &mut KLNNIAHJBCO| { &mut m.GGMPEGMEHPD },
+            "equip",
+            |m: &KLNNIAHJBCO| { &m.equip },
+            |m: &mut KLNNIAHJBCO| { &mut m.equip },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<KLNNIAHJBCO>(
             "KLNNIAHJBCO",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for KLNNIAHJBCO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                8 => {
                     self.PNIPCNLLKKD = is.read_uint32()?;
                 },
-                64 => {
+                16 => {
                     self.OJBJHGBEMJN = is.read_uint32()?;
                 },
-                106 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GGMPEGMEHPD)?;
+                42 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.equip)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,12 +108,12 @@ impl ::protobuf::Message for KLNNIAHJBCO {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.PNIPCNLLKKD != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.PNIPCNLLKKD);
+            my_size += ::protobuf::rt::uint32_size(1, self.PNIPCNLLKKD);
         }
         if self.OJBJHGBEMJN != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.OJBJHGBEMJN);
+            my_size += ::protobuf::rt::uint32_size(2, self.OJBJHGBEMJN);
         }
-        if let Some(v) = self.GGMPEGMEHPD.as_ref() {
+        if let Some(v) = self.equip.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -124,13 +124,13 @@ impl ::protobuf::Message for KLNNIAHJBCO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.PNIPCNLLKKD != 0 {
-            os.write_uint32(6, self.PNIPCNLLKKD)?;
+            os.write_uint32(1, self.PNIPCNLLKKD)?;
         }
         if self.OJBJHGBEMJN != 0 {
-            os.write_uint32(8, self.OJBJHGBEMJN)?;
+            os.write_uint32(2, self.OJBJHGBEMJN)?;
         }
-        if let Some(v) = self.GGMPEGMEHPD.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+        if let Some(v) = self.equip.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -151,7 +151,7 @@ impl ::protobuf::Message for KLNNIAHJBCO {
     fn clear(&mut self) {
         self.PNIPCNLLKKD = 0;
         self.OJBJHGBEMJN = 0;
-        self.GGMPEGMEHPD.clear();
+        self.equip.clear();
         self.special_fields.clear();
     }
 
@@ -159,7 +159,7 @@ impl ::protobuf::Message for KLNNIAHJBCO {
         static instance: KLNNIAHJBCO = KLNNIAHJBCO {
             PNIPCNLLKKD: 0,
             OJBJHGBEMJN: 0,
-            GGMPEGMEHPD: ::protobuf::MessageField::none(),
+            equip: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,10 +184,10 @@ impl ::protobuf::reflect::ProtobufValue for KLNNIAHJBCO {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11KLNNIAHJBCO.proto\x1a\x11CBNNMKNBLDI.proto\"\x81\x01\n\x0bKLNNIAHJ\
-    BCO\x12\x20\n\x0bPNIPCNLLKKD\x18\x06\x20\x01(\rR\x0bPNIPCNLLKKD\x12\x20\
-    \n\x0bOJBJHGBEMJN\x18\x08\x20\x01(\rR\x0bOJBJHGBEMJN\x12.\n\x0bGGMPEGMEH\
-    PD\x18\r\x20\x01(\x0b2\x0c.CBNNMKNBLDIR\x0bGGMPEGMEHPDb\x06proto3\
+    \n\x11KLNNIAHJBCO.proto\x1a\x11CBNNMKNBLDI.proto\"u\n\x0bKLNNIAHJBCO\x12\
+    \x20\n\x0bPNIPCNLLKKD\x18\x01\x20\x01(\rR\x0bPNIPCNLLKKD\x12\x20\n\x0bOJ\
+    BJHGBEMJN\x18\x02\x20\x01(\rR\x0bOJBJHGBEMJN\x12\"\n\x05equip\x18\x05\
+    \x20\x01(\x0b2\x0c.CBNNMKNBLDIR\x05equipb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

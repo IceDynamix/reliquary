@@ -89,7 +89,7 @@ impl ::protobuf::Message for ChenLingFesLevelResumeScRsp {
                 48 => {
                     self.retcode = is.read_uint32()?;
                 },
-                88 => {
+                80 => {
                     self.FGKPIDLKALL = is.read_uint32()?;
                 },
                 104 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for ChenLingFesLevelResumeScRsp {
             my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
         if self.FGKPIDLKALL != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.FGKPIDLKALL);
+            my_size += ::protobuf::rt::uint32_size(10, self.FGKPIDLKALL);
         }
         if self.level_id != 0 {
             my_size += ::protobuf::rt::uint32_size(13, self.level_id);
@@ -126,7 +126,7 @@ impl ::protobuf::Message for ChenLingFesLevelResumeScRsp {
             os.write_uint32(6, self.retcode)?;
         }
         if self.FGKPIDLKALL != 0 {
-            os.write_uint32(11, self.FGKPIDLKALL)?;
+            os.write_uint32(10, self.FGKPIDLKALL)?;
         }
         if self.level_id != 0 {
             os.write_uint32(13, self.level_id)?;
@@ -185,7 +185,7 @@ impl ::protobuf::reflect::ProtobufValue for ChenLingFesLevelResumeScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!ChenLingFesLevelResumeScRsp.proto\"t\n\x1bChenLingFesLevelResumeScRsp\
     \x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12\x20\n\x0bFGKPID\
-    LKALL\x18\x0b\x20\x01(\rR\x0bFGKPIDLKALL\x12\x19\n\x08level_id\x18\r\x20\
+    LKALL\x18\n\x20\x01(\rR\x0bFGKPIDLKALL\x12\x19\n\x08level_id\x18\r\x20\
     \x01(\rR\x07levelIdb\x06proto3\
 ";
 

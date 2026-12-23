@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct JFNBOEMFIJD {
     // message fields
-    // @@protoc_insertion_point(field:JFNBOEMFIJD.page_type)
-    pub page_type: u32,
+    // @@protoc_insertion_point(field:JFNBOEMFIJD.mode)
+    pub mode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:JFNBOEMFIJD.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl JFNBOEMFIJD {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "page_type",
-            |m: &JFNBOEMFIJD| { &m.page_type },
-            |m: &mut JFNBOEMFIJD| { &mut m.page_type },
+            "mode",
+            |m: &JFNBOEMFIJD| { &m.mode },
+            |m: &mut JFNBOEMFIJD| { &mut m.mode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JFNBOEMFIJD>(
             "JFNBOEMFIJD",
@@ -73,7 +73,7 @@ impl ::protobuf::Message for JFNBOEMFIJD {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.page_type = is.read_uint32()?;
+                    self.mode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for JFNBOEMFIJD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.page_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.page_type);
+        if self.mode != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.mode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for JFNBOEMFIJD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.page_type != 0 {
-            os.write_uint32(1, self.page_type)?;
+        if self.mode != 0 {
+            os.write_uint32(1, self.mode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for JFNBOEMFIJD {
     }
 
     fn clear(&mut self) {
-        self.page_type = 0;
+        self.mode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JFNBOEMFIJD {
         static instance: JFNBOEMFIJD = JFNBOEMFIJD {
-            page_type: 0,
+            mode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for JFNBOEMFIJD {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11JFNBOEMFIJD.proto\"*\n\x0bJFNBOEMFIJD\x12\x1b\n\tpage_type\x18\x01\
-    \x20\x01(\rR\x08pageTypeb\x06proto3\
+    \n\x11JFNBOEMFIJD.proto\"!\n\x0bJFNBOEMFIJD\x12\x12\n\x04mode\x18\x01\
+    \x20\x01(\rR\x04modeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -34,8 +34,8 @@ pub struct SyncRogueCommonActionResultScNotify {
     pub CLGGKLNPLCK: ::std::vec::Vec<super::MAOKMPOELCO::MAOKMPOELCO>,
     // @@protoc_insertion_point(field:SyncRogueCommonActionResultScNotify.DLOJFEEHLIJ)
     pub DLOJFEEHLIJ: u32,
-    // @@protoc_insertion_point(field:SyncRogueCommonActionResultScNotify.BEBEEMKOBNN)
-    pub BEBEEMKOBNN: ::protobuf::EnumOrUnknown<super::DICEONDKEFF::DICEONDKEFF>,
+    // @@protoc_insertion_point(field:SyncRogueCommonActionResultScNotify.display_type)
+    pub display_type: ::protobuf::EnumOrUnknown<super::DICEONDKEFF::DICEONDKEFF>,
     // special fields
     // @@protoc_insertion_point(special_field:SyncRogueCommonActionResultScNotify.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -71,9 +71,9 @@ impl SyncRogueCommonActionResultScNotify {
             |m: &mut SyncRogueCommonActionResultScNotify| { &mut m.DLOJFEEHLIJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BEBEEMKOBNN",
-            |m: &SyncRogueCommonActionResultScNotify| { &m.BEBEEMKOBNN },
-            |m: &mut SyncRogueCommonActionResultScNotify| { &mut m.BEBEEMKOBNN },
+            "display_type",
+            |m: &SyncRogueCommonActionResultScNotify| { &m.display_type },
+            |m: &mut SyncRogueCommonActionResultScNotify| { &mut m.display_type },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SyncRogueCommonActionResultScNotify>(
             "SyncRogueCommonActionResultScNotify",
@@ -93,7 +93,7 @@ impl ::protobuf::Message for SyncRogueCommonActionResultScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                34 => {
+                26 => {
                     self.KCLBFINDGNA.push(is.read_message()?);
                 },
                 50 => {
@@ -102,8 +102,8 @@ impl ::protobuf::Message for SyncRogueCommonActionResultScNotify {
                 88 => {
                     self.DLOJFEEHLIJ = is.read_uint32()?;
                 },
-                120 => {
-                    self.BEBEEMKOBNN = is.read_enum_or_unknown()?;
+                104 => {
+                    self.display_type = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -128,8 +128,8 @@ impl ::protobuf::Message for SyncRogueCommonActionResultScNotify {
         if self.DLOJFEEHLIJ != 0 {
             my_size += ::protobuf::rt::uint32_size(11, self.DLOJFEEHLIJ);
         }
-        if self.BEBEEMKOBNN != ::protobuf::EnumOrUnknown::new(super::DICEONDKEFF::DICEONDKEFF::DICEONDKEFF_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(15, self.BEBEEMKOBNN.value());
+        if self.display_type != ::protobuf::EnumOrUnknown::new(super::DICEONDKEFF::DICEONDKEFF::DICEONDKEFF_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(13, self.display_type.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -138,7 +138,7 @@ impl ::protobuf::Message for SyncRogueCommonActionResultScNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.KCLBFINDGNA {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         };
         for v in &self.CLGGKLNPLCK {
             ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
@@ -146,8 +146,8 @@ impl ::protobuf::Message for SyncRogueCommonActionResultScNotify {
         if self.DLOJFEEHLIJ != 0 {
             os.write_uint32(11, self.DLOJFEEHLIJ)?;
         }
-        if self.BEBEEMKOBNN != ::protobuf::EnumOrUnknown::new(super::DICEONDKEFF::DICEONDKEFF::DICEONDKEFF_NLCDGIPGFDJ) {
-            os.write_enum(15, ::protobuf::EnumOrUnknown::value(&self.BEBEEMKOBNN))?;
+        if self.display_type != ::protobuf::EnumOrUnknown::new(super::DICEONDKEFF::DICEONDKEFF::DICEONDKEFF_NLCDGIPGFDJ) {
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.display_type))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -169,7 +169,7 @@ impl ::protobuf::Message for SyncRogueCommonActionResultScNotify {
         self.KCLBFINDGNA.clear();
         self.CLGGKLNPLCK.clear();
         self.DLOJFEEHLIJ = 0;
-        self.BEBEEMKOBNN = ::protobuf::EnumOrUnknown::new(super::DICEONDKEFF::DICEONDKEFF::DICEONDKEFF_NLCDGIPGFDJ);
+        self.display_type = ::protobuf::EnumOrUnknown::new(super::DICEONDKEFF::DICEONDKEFF::DICEONDKEFF_NLCDGIPGFDJ);
         self.special_fields.clear();
     }
 
@@ -178,7 +178,7 @@ impl ::protobuf::Message for SyncRogueCommonActionResultScNotify {
             KCLBFINDGNA: ::std::vec::Vec::new(),
             CLGGKLNPLCK: ::std::vec::Vec::new(),
             DLOJFEEHLIJ: 0,
-            BEBEEMKOBNN: ::protobuf::EnumOrUnknown::from_i32(0),
+            display_type: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -204,12 +204,12 @@ impl ::protobuf::reflect::ProtobufValue for SyncRogueCommonActionResultScNotify 
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n)SyncRogueCommonActionResultScNotify.proto\x1a\x11ACMKPNMKOKH.proto\
-    \x1a\x11DICEONDKEFF.proto\x1a\x11MAOKMPOELCO.proto\"\xd7\x01\n#SyncRogue\
-    CommonActionResultScNotify\x12.\n\x0bKCLBFINDGNA\x18\x04\x20\x03(\x0b2\
+    \x1a\x11DICEONDKEFF.proto\x1a\x11MAOKMPOELCO.proto\"\xd8\x01\n#SyncRogue\
+    CommonActionResultScNotify\x12.\n\x0bKCLBFINDGNA\x18\x03\x20\x03(\x0b2\
     \x0c.ACMKPNMKOKHR\x0bKCLBFINDGNA\x12.\n\x0bCLGGKLNPLCK\x18\x06\x20\x03(\
     \x0b2\x0c.MAOKMPOELCOR\x0bCLGGKLNPLCK\x12\x20\n\x0bDLOJFEEHLIJ\x18\x0b\
-    \x20\x01(\rR\x0bDLOJFEEHLIJ\x12.\n\x0bBEBEEMKOBNN\x18\x0f\x20\x01(\x0e2\
-    \x0c.DICEONDKEFFR\x0bBEBEEMKOBNNb\x06proto3\
+    \x20\x01(\rR\x0bDLOJFEEHLIJ\x12/\n\x0cdisplay_type\x18\r\x20\x01(\x0e2\
+    \x0c.DICEONDKEFFR\x0bdisplayTypeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -89,13 +89,13 @@ impl ::protobuf::Message for MatchBoxingClubOpponentCsReq {
                 18 => {
                     self.OOJOMKDMBBM.push(is.read_message()?);
                 },
-                26 => {
+                114 => {
                     is.read_repeated_packed_uint32_into(&mut self.avatar_list)?;
                 },
-                24 => {
+                112 => {
                     self.avatar_list.push(is.read_uint32()?);
                 },
-                40 => {
+                120 => {
                     self.challenge_id = is.read_uint32()?;
                 },
                 tag => {
@@ -114,9 +114,9 @@ impl ::protobuf::Message for MatchBoxingClubOpponentCsReq {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.avatar_list);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.avatar_list);
         if self.challenge_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.challenge_id);
+            my_size += ::protobuf::rt::uint32_size(15, self.challenge_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -127,9 +127,9 @@ impl ::protobuf::Message for MatchBoxingClubOpponentCsReq {
         for v in &self.OOJOMKDMBBM {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
-        os.write_repeated_packed_uint32(3, &self.avatar_list)?;
+        os.write_repeated_packed_uint32(14, &self.avatar_list)?;
         if self.challenge_id != 0 {
-            os.write_uint32(5, self.challenge_id)?;
+            os.write_uint32(15, self.challenge_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -186,7 +186,7 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\"MatchBoxingClubOpponentCsReq.proto\x1a\x11AKLDICEFCIL.proto\"\x92\
     \x01\n\x1cMatchBoxingClubOpponentCsReq\x12.\n\x0bOOJOMKDMBBM\x18\x02\x20\
     \x03(\x0b2\x0c.AKLDICEFCILR\x0bOOJOMKDMBBM\x12\x1f\n\x0bavatar_list\x18\
-    \x03\x20\x03(\rR\navatarList\x12!\n\x0cchallenge_id\x18\x05\x20\x01(\rR\
+    \x0e\x20\x03(\rR\navatarList\x12!\n\x0cchallenge_id\x18\x0f\x20\x01(\rR\
     \x0bchallengeIdb\x06proto3\
 ";
 

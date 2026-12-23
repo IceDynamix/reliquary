@@ -79,10 +79,10 @@ impl ::protobuf::Message for PLADCLDJGKK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                8 => {
                     self.BEOHGAADKPH = is.read_uint32()?;
                 },
-                96 => {
+                72 => {
                     self.KBLBFGANMPJ = is.read_bool()?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for PLADCLDJGKK {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.BEOHGAADKPH != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.BEOHGAADKPH);
+            my_size += ::protobuf::rt::uint32_size(1, self.BEOHGAADKPH);
         }
         if self.KBLBFGANMPJ != false {
             my_size += 1 + 1;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for PLADCLDJGKK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.BEOHGAADKPH != 0 {
-            os.write_uint32(9, self.BEOHGAADKPH)?;
+            os.write_uint32(1, self.BEOHGAADKPH)?;
         }
         if self.KBLBFGANMPJ != false {
-            os.write_bool(12, self.KBLBFGANMPJ)?;
+            os.write_bool(9, self.KBLBFGANMPJ)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for PLADCLDJGKK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PLADCLDJGKK.proto\"Q\n\x0bPLADCLDJGKK\x12\x20\n\x0bBEOHGAADKPH\x18\
-    \t\x20\x01(\rR\x0bBEOHGAADKPH\x12\x20\n\x0bKBLBFGANMPJ\x18\x0c\x20\x01(\
+    \x01\x20\x01(\rR\x0bBEOHGAADKPH\x12\x20\n\x0bKBLBFGANMPJ\x18\t\x20\x01(\
     \x08R\x0bKBLBFGANMPJb\x06proto3\
 ";
 

@@ -540,20 +540,20 @@ impl BKFDFLNHKIF {
         }
     }
 
-    // .LLJJGILGNEO dice_combat_v2_begin = 261;
+    // .LLJJGILGNEO dice_combat_v_2_begin = 261;
 
-    pub fn dice_combat_v2_begin(&self) -> &super::LLJJGILGNEO::LLJJGILGNEO {
+    pub fn dice_combat_v_2_begin(&self) -> &super::LLJJGILGNEO::LLJJGILGNEO {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2Begin(ref v)) => v,
             _ => <super::LLJJGILGNEO::LLJJGILGNEO as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_dice_combat_v2_begin(&mut self) {
+    pub fn clear_dice_combat_v_2_begin(&mut self) {
         self.PAFLKJACEDD = ::std::option::Option::None;
     }
 
-    pub fn has_dice_combat_v2_begin(&self) -> bool {
+    pub fn has_dice_combat_v_2_begin(&self) -> bool {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2Begin(..)) => true,
             _ => false,
@@ -561,12 +561,12 @@ impl BKFDFLNHKIF {
     }
 
     // Param is passed by value, moved
-    pub fn set_dice_combat_v2_begin(&mut self, v: super::LLJJGILGNEO::LLJJGILGNEO) {
+    pub fn set_dice_combat_v_2_begin(&mut self, v: super::LLJJGILGNEO::LLJJGILGNEO) {
         self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2Begin(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_dice_combat_v2_begin(&mut self) -> &mut super::LLJJGILGNEO::LLJJGILGNEO {
+    pub fn mut_dice_combat_v_2_begin(&mut self) -> &mut super::LLJJGILGNEO::LLJJGILGNEO {
         if let ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2Begin(_)) = self.PAFLKJACEDD {
         } else {
             self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2Begin(super::LLJJGILGNEO::LLJJGILGNEO::new()));
@@ -578,8 +578,8 @@ impl BKFDFLNHKIF {
     }
 
     // Take field
-    pub fn take_dice_combat_v2_begin(&mut self) -> super::LLJJGILGNEO::LLJJGILGNEO {
-        if self.has_dice_combat_v2_begin() {
+    pub fn take_dice_combat_v_2_begin(&mut self) -> super::LLJJGILGNEO::LLJJGILGNEO {
+        if self.has_dice_combat_v_2_begin() {
             match self.PAFLKJACEDD.take() {
                 ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2Begin(v)) => v,
                 _ => panic!(),
@@ -589,20 +589,20 @@ impl BKFDFLNHKIF {
         }
     }
 
-    // .HPOLJGDGOEI dice_combat_v2_end = 262;
+    // .HPOLJGDGOEI dice_combat_v_2_end = 262;
 
-    pub fn dice_combat_v2_end(&self) -> &super::HPOLJGDGOEI::HPOLJGDGOEI {
+    pub fn dice_combat_v_2_end(&self) -> &super::HPOLJGDGOEI::HPOLJGDGOEI {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2End(ref v)) => v,
             _ => <super::HPOLJGDGOEI::HPOLJGDGOEI as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_dice_combat_v2_end(&mut self) {
+    pub fn clear_dice_combat_v_2_end(&mut self) {
         self.PAFLKJACEDD = ::std::option::Option::None;
     }
 
-    pub fn has_dice_combat_v2_end(&self) -> bool {
+    pub fn has_dice_combat_v_2_end(&self) -> bool {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2End(..)) => true,
             _ => false,
@@ -610,12 +610,12 @@ impl BKFDFLNHKIF {
     }
 
     // Param is passed by value, moved
-    pub fn set_dice_combat_v2_end(&mut self, v: super::HPOLJGDGOEI::HPOLJGDGOEI) {
+    pub fn set_dice_combat_v_2_end(&mut self, v: super::HPOLJGDGOEI::HPOLJGDGOEI) {
         self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2End(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_dice_combat_v2_end(&mut self) -> &mut super::HPOLJGDGOEI::HPOLJGDGOEI {
+    pub fn mut_dice_combat_v_2_end(&mut self) -> &mut super::HPOLJGDGOEI::HPOLJGDGOEI {
         if let ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2End(_)) = self.PAFLKJACEDD {
         } else {
             self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2End(super::HPOLJGDGOEI::HPOLJGDGOEI::new()));
@@ -627,8 +627,8 @@ impl BKFDFLNHKIF {
     }
 
     // Take field
-    pub fn take_dice_combat_v2_end(&mut self) -> super::HPOLJGDGOEI::HPOLJGDGOEI {
-        if self.has_dice_combat_v2_end() {
+    pub fn take_dice_combat_v_2_end(&mut self) -> super::HPOLJGDGOEI::HPOLJGDGOEI {
+        if self.has_dice_combat_v_2_end() {
             match self.PAFLKJACEDD.take() {
                 ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2End(v)) => v,
                 _ => panic!(),
@@ -638,20 +638,20 @@ impl BKFDFLNHKIF {
         }
     }
 
-    // .IEMBKIAENOA dice_combat_v2_turn_end = 263;
+    // .IEMBKIAENOA dice_combat_v_2_turn_end = 263;
 
-    pub fn dice_combat_v2_turn_end(&self) -> &super::IEMBKIAENOA::IEMBKIAENOA {
+    pub fn dice_combat_v_2_turn_end(&self) -> &super::IEMBKIAENOA::IEMBKIAENOA {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TurnEnd(ref v)) => v,
             _ => <super::IEMBKIAENOA::IEMBKIAENOA as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_dice_combat_v2_turn_end(&mut self) {
+    pub fn clear_dice_combat_v_2_turn_end(&mut self) {
         self.PAFLKJACEDD = ::std::option::Option::None;
     }
 
-    pub fn has_dice_combat_v2_turn_end(&self) -> bool {
+    pub fn has_dice_combat_v_2_turn_end(&self) -> bool {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TurnEnd(..)) => true,
             _ => false,
@@ -659,12 +659,12 @@ impl BKFDFLNHKIF {
     }
 
     // Param is passed by value, moved
-    pub fn set_dice_combat_v2_turn_end(&mut self, v: super::IEMBKIAENOA::IEMBKIAENOA) {
+    pub fn set_dice_combat_v_2_turn_end(&mut self, v: super::IEMBKIAENOA::IEMBKIAENOA) {
         self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TurnEnd(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_dice_combat_v2_turn_end(&mut self) -> &mut super::IEMBKIAENOA::IEMBKIAENOA {
+    pub fn mut_dice_combat_v_2_turn_end(&mut self) -> &mut super::IEMBKIAENOA::IEMBKIAENOA {
         if let ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TurnEnd(_)) = self.PAFLKJACEDD {
         } else {
             self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TurnEnd(super::IEMBKIAENOA::IEMBKIAENOA::new()));
@@ -676,8 +676,8 @@ impl BKFDFLNHKIF {
     }
 
     // Take field
-    pub fn take_dice_combat_v2_turn_end(&mut self) -> super::IEMBKIAENOA::IEMBKIAENOA {
-        if self.has_dice_combat_v2_turn_end() {
+    pub fn take_dice_combat_v_2_turn_end(&mut self) -> super::IEMBKIAENOA::IEMBKIAENOA {
+        if self.has_dice_combat_v_2_turn_end() {
             match self.PAFLKJACEDD.take() {
                 ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TurnEnd(v)) => v,
                 _ => panic!(),
@@ -687,20 +687,20 @@ impl BKFDFLNHKIF {
         }
     }
 
-    // .PNGGKFFJILG dice_combat_v2_tactics_point_change = 264;
+    // .PNGGKFFJILG dice_combat_v_2_tactics_point_change = 264;
 
-    pub fn dice_combat_v2_tactics_point_change(&self) -> &super::PNGGKFFJILG::PNGGKFFJILG {
+    pub fn dice_combat_v_2_tactics_point_change(&self) -> &super::PNGGKFFJILG::PNGGKFFJILG {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsPointChange(ref v)) => v,
             _ => <super::PNGGKFFJILG::PNGGKFFJILG as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_dice_combat_v2_tactics_point_change(&mut self) {
+    pub fn clear_dice_combat_v_2_tactics_point_change(&mut self) {
         self.PAFLKJACEDD = ::std::option::Option::None;
     }
 
-    pub fn has_dice_combat_v2_tactics_point_change(&self) -> bool {
+    pub fn has_dice_combat_v_2_tactics_point_change(&self) -> bool {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsPointChange(..)) => true,
             _ => false,
@@ -708,12 +708,12 @@ impl BKFDFLNHKIF {
     }
 
     // Param is passed by value, moved
-    pub fn set_dice_combat_v2_tactics_point_change(&mut self, v: super::PNGGKFFJILG::PNGGKFFJILG) {
+    pub fn set_dice_combat_v_2_tactics_point_change(&mut self, v: super::PNGGKFFJILG::PNGGKFFJILG) {
         self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsPointChange(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_dice_combat_v2_tactics_point_change(&mut self) -> &mut super::PNGGKFFJILG::PNGGKFFJILG {
+    pub fn mut_dice_combat_v_2_tactics_point_change(&mut self) -> &mut super::PNGGKFFJILG::PNGGKFFJILG {
         if let ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsPointChange(_)) = self.PAFLKJACEDD {
         } else {
             self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsPointChange(super::PNGGKFFJILG::PNGGKFFJILG::new()));
@@ -725,8 +725,8 @@ impl BKFDFLNHKIF {
     }
 
     // Take field
-    pub fn take_dice_combat_v2_tactics_point_change(&mut self) -> super::PNGGKFFJILG::PNGGKFFJILG {
-        if self.has_dice_combat_v2_tactics_point_change() {
+    pub fn take_dice_combat_v_2_tactics_point_change(&mut self) -> super::PNGGKFFJILG::PNGGKFFJILG {
+        if self.has_dice_combat_v_2_tactics_point_change() {
             match self.PAFLKJACEDD.take() {
                 ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsPointChange(v)) => v,
                 _ => panic!(),
@@ -736,20 +736,20 @@ impl BKFDFLNHKIF {
         }
     }
 
-    // .KNMGHLJKBDA dice_combat_v2_tactics_card_change = 265;
+    // .KNMGHLJKBDA dice_combat_v_2_tactics_card_change = 265;
 
-    pub fn dice_combat_v2_tactics_card_change(&self) -> &super::KNMGHLJKBDA::KNMGHLJKBDA {
+    pub fn dice_combat_v_2_tactics_card_change(&self) -> &super::KNMGHLJKBDA::KNMGHLJKBDA {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsCardChange(ref v)) => v,
             _ => <super::KNMGHLJKBDA::KNMGHLJKBDA as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_dice_combat_v2_tactics_card_change(&mut self) {
+    pub fn clear_dice_combat_v_2_tactics_card_change(&mut self) {
         self.PAFLKJACEDD = ::std::option::Option::None;
     }
 
-    pub fn has_dice_combat_v2_tactics_card_change(&self) -> bool {
+    pub fn has_dice_combat_v_2_tactics_card_change(&self) -> bool {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsCardChange(..)) => true,
             _ => false,
@@ -757,12 +757,12 @@ impl BKFDFLNHKIF {
     }
 
     // Param is passed by value, moved
-    pub fn set_dice_combat_v2_tactics_card_change(&mut self, v: super::KNMGHLJKBDA::KNMGHLJKBDA) {
+    pub fn set_dice_combat_v_2_tactics_card_change(&mut self, v: super::KNMGHLJKBDA::KNMGHLJKBDA) {
         self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsCardChange(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_dice_combat_v2_tactics_card_change(&mut self) -> &mut super::KNMGHLJKBDA::KNMGHLJKBDA {
+    pub fn mut_dice_combat_v_2_tactics_card_change(&mut self) -> &mut super::KNMGHLJKBDA::KNMGHLJKBDA {
         if let ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsCardChange(_)) = self.PAFLKJACEDD {
         } else {
             self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsCardChange(super::KNMGHLJKBDA::KNMGHLJKBDA::new()));
@@ -774,8 +774,8 @@ impl BKFDFLNHKIF {
     }
 
     // Take field
-    pub fn take_dice_combat_v2_tactics_card_change(&mut self) -> super::KNMGHLJKBDA::KNMGHLJKBDA {
-        if self.has_dice_combat_v2_tactics_card_change() {
+    pub fn take_dice_combat_v_2_tactics_card_change(&mut self) -> super::KNMGHLJKBDA::KNMGHLJKBDA {
+        if self.has_dice_combat_v_2_tactics_card_change() {
             match self.PAFLKJACEDD.take() {
                 ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2TacticsCardChange(v)) => v,
                 _ => panic!(),
@@ -785,20 +785,20 @@ impl BKFDFLNHKIF {
         }
     }
 
-    // .INHMDFDBGCL dice_combat_v2_dice_change_request = 266;
+    // .INHMDFDBGCL dice_combat_v_2_dice_change_request = 266;
 
-    pub fn dice_combat_v2_dice_change_request(&self) -> &super::INHMDFDBGCL::INHMDFDBGCL {
+    pub fn dice_combat_v_2_dice_change_request(&self) -> &super::INHMDFDBGCL::INHMDFDBGCL {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChangeRequest(ref v)) => v,
             _ => <super::INHMDFDBGCL::INHMDFDBGCL as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_dice_combat_v2_dice_change_request(&mut self) {
+    pub fn clear_dice_combat_v_2_dice_change_request(&mut self) {
         self.PAFLKJACEDD = ::std::option::Option::None;
     }
 
-    pub fn has_dice_combat_v2_dice_change_request(&self) -> bool {
+    pub fn has_dice_combat_v_2_dice_change_request(&self) -> bool {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChangeRequest(..)) => true,
             _ => false,
@@ -806,12 +806,12 @@ impl BKFDFLNHKIF {
     }
 
     // Param is passed by value, moved
-    pub fn set_dice_combat_v2_dice_change_request(&mut self, v: super::INHMDFDBGCL::INHMDFDBGCL) {
+    pub fn set_dice_combat_v_2_dice_change_request(&mut self, v: super::INHMDFDBGCL::INHMDFDBGCL) {
         self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChangeRequest(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_dice_combat_v2_dice_change_request(&mut self) -> &mut super::INHMDFDBGCL::INHMDFDBGCL {
+    pub fn mut_dice_combat_v_2_dice_change_request(&mut self) -> &mut super::INHMDFDBGCL::INHMDFDBGCL {
         if let ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChangeRequest(_)) = self.PAFLKJACEDD {
         } else {
             self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChangeRequest(super::INHMDFDBGCL::INHMDFDBGCL::new()));
@@ -823,8 +823,8 @@ impl BKFDFLNHKIF {
     }
 
     // Take field
-    pub fn take_dice_combat_v2_dice_change_request(&mut self) -> super::INHMDFDBGCL::INHMDFDBGCL {
-        if self.has_dice_combat_v2_dice_change_request() {
+    pub fn take_dice_combat_v_2_dice_change_request(&mut self) -> super::INHMDFDBGCL::INHMDFDBGCL {
+        if self.has_dice_combat_v_2_dice_change_request() {
             match self.PAFLKJACEDD.take() {
                 ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChangeRequest(v)) => v,
                 _ => panic!(),
@@ -834,20 +834,20 @@ impl BKFDFLNHKIF {
         }
     }
 
-    // .JEHPGCEIHDF dice_combat_v2_dice_change = 267;
+    // .JEHPGCEIHDF dice_combat_v_2_dice_change = 267;
 
-    pub fn dice_combat_v2_dice_change(&self) -> &super::JEHPGCEIHDF::JEHPGCEIHDF {
+    pub fn dice_combat_v_2_dice_change(&self) -> &super::JEHPGCEIHDF::JEHPGCEIHDF {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChange(ref v)) => v,
             _ => <super::JEHPGCEIHDF::JEHPGCEIHDF as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_dice_combat_v2_dice_change(&mut self) {
+    pub fn clear_dice_combat_v_2_dice_change(&mut self) {
         self.PAFLKJACEDD = ::std::option::Option::None;
     }
 
-    pub fn has_dice_combat_v2_dice_change(&self) -> bool {
+    pub fn has_dice_combat_v_2_dice_change(&self) -> bool {
         match self.PAFLKJACEDD {
             ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChange(..)) => true,
             _ => false,
@@ -855,12 +855,12 @@ impl BKFDFLNHKIF {
     }
 
     // Param is passed by value, moved
-    pub fn set_dice_combat_v2_dice_change(&mut self, v: super::JEHPGCEIHDF::JEHPGCEIHDF) {
+    pub fn set_dice_combat_v_2_dice_change(&mut self, v: super::JEHPGCEIHDF::JEHPGCEIHDF) {
         self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChange(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_dice_combat_v2_dice_change(&mut self) -> &mut super::JEHPGCEIHDF::JEHPGCEIHDF {
+    pub fn mut_dice_combat_v_2_dice_change(&mut self) -> &mut super::JEHPGCEIHDF::JEHPGCEIHDF {
         if let ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChange(_)) = self.PAFLKJACEDD {
         } else {
             self.PAFLKJACEDD = ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChange(super::JEHPGCEIHDF::JEHPGCEIHDF::new()));
@@ -872,8 +872,8 @@ impl BKFDFLNHKIF {
     }
 
     // Take field
-    pub fn take_dice_combat_v2_dice_change(&mut self) -> super::JEHPGCEIHDF::JEHPGCEIHDF {
-        if self.has_dice_combat_v2_dice_change() {
+    pub fn take_dice_combat_v_2_dice_change(&mut self) -> super::JEHPGCEIHDF::JEHPGCEIHDF {
+        if self.has_dice_combat_v_2_dice_change() {
             match self.PAFLKJACEDD.take() {
                 ::std::option::Option::Some(bkfdflnhkif::PAFLKJACEDD::DiceCombatV2DiceChange(v)) => v,
                 _ => panic!(),
@@ -1310,53 +1310,53 @@ impl BKFDFLNHKIF {
             BKFDFLNHKIF::set_dice_combat_end,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LLJJGILGNEO::LLJJGILGNEO>(
-            "dice_combat_v2_begin",
-            BKFDFLNHKIF::has_dice_combat_v2_begin,
-            BKFDFLNHKIF::dice_combat_v2_begin,
-            BKFDFLNHKIF::mut_dice_combat_v2_begin,
-            BKFDFLNHKIF::set_dice_combat_v2_begin,
+            "dice_combat_v_2_begin",
+            BKFDFLNHKIF::has_dice_combat_v_2_begin,
+            BKFDFLNHKIF::dice_combat_v_2_begin,
+            BKFDFLNHKIF::mut_dice_combat_v_2_begin,
+            BKFDFLNHKIF::set_dice_combat_v_2_begin,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::HPOLJGDGOEI::HPOLJGDGOEI>(
-            "dice_combat_v2_end",
-            BKFDFLNHKIF::has_dice_combat_v2_end,
-            BKFDFLNHKIF::dice_combat_v2_end,
-            BKFDFLNHKIF::mut_dice_combat_v2_end,
-            BKFDFLNHKIF::set_dice_combat_v2_end,
+            "dice_combat_v_2_end",
+            BKFDFLNHKIF::has_dice_combat_v_2_end,
+            BKFDFLNHKIF::dice_combat_v_2_end,
+            BKFDFLNHKIF::mut_dice_combat_v_2_end,
+            BKFDFLNHKIF::set_dice_combat_v_2_end,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::IEMBKIAENOA::IEMBKIAENOA>(
-            "dice_combat_v2_turn_end",
-            BKFDFLNHKIF::has_dice_combat_v2_turn_end,
-            BKFDFLNHKIF::dice_combat_v2_turn_end,
-            BKFDFLNHKIF::mut_dice_combat_v2_turn_end,
-            BKFDFLNHKIF::set_dice_combat_v2_turn_end,
+            "dice_combat_v_2_turn_end",
+            BKFDFLNHKIF::has_dice_combat_v_2_turn_end,
+            BKFDFLNHKIF::dice_combat_v_2_turn_end,
+            BKFDFLNHKIF::mut_dice_combat_v_2_turn_end,
+            BKFDFLNHKIF::set_dice_combat_v_2_turn_end,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::PNGGKFFJILG::PNGGKFFJILG>(
-            "dice_combat_v2_tactics_point_change",
-            BKFDFLNHKIF::has_dice_combat_v2_tactics_point_change,
-            BKFDFLNHKIF::dice_combat_v2_tactics_point_change,
-            BKFDFLNHKIF::mut_dice_combat_v2_tactics_point_change,
-            BKFDFLNHKIF::set_dice_combat_v2_tactics_point_change,
+            "dice_combat_v_2_tactics_point_change",
+            BKFDFLNHKIF::has_dice_combat_v_2_tactics_point_change,
+            BKFDFLNHKIF::dice_combat_v_2_tactics_point_change,
+            BKFDFLNHKIF::mut_dice_combat_v_2_tactics_point_change,
+            BKFDFLNHKIF::set_dice_combat_v_2_tactics_point_change,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::KNMGHLJKBDA::KNMGHLJKBDA>(
-            "dice_combat_v2_tactics_card_change",
-            BKFDFLNHKIF::has_dice_combat_v2_tactics_card_change,
-            BKFDFLNHKIF::dice_combat_v2_tactics_card_change,
-            BKFDFLNHKIF::mut_dice_combat_v2_tactics_card_change,
-            BKFDFLNHKIF::set_dice_combat_v2_tactics_card_change,
+            "dice_combat_v_2_tactics_card_change",
+            BKFDFLNHKIF::has_dice_combat_v_2_tactics_card_change,
+            BKFDFLNHKIF::dice_combat_v_2_tactics_card_change,
+            BKFDFLNHKIF::mut_dice_combat_v_2_tactics_card_change,
+            BKFDFLNHKIF::set_dice_combat_v_2_tactics_card_change,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::INHMDFDBGCL::INHMDFDBGCL>(
-            "dice_combat_v2_dice_change_request",
-            BKFDFLNHKIF::has_dice_combat_v2_dice_change_request,
-            BKFDFLNHKIF::dice_combat_v2_dice_change_request,
-            BKFDFLNHKIF::mut_dice_combat_v2_dice_change_request,
-            BKFDFLNHKIF::set_dice_combat_v2_dice_change_request,
+            "dice_combat_v_2_dice_change_request",
+            BKFDFLNHKIF::has_dice_combat_v_2_dice_change_request,
+            BKFDFLNHKIF::dice_combat_v_2_dice_change_request,
+            BKFDFLNHKIF::mut_dice_combat_v_2_dice_change_request,
+            BKFDFLNHKIF::set_dice_combat_v_2_dice_change_request,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::JEHPGCEIHDF::JEHPGCEIHDF>(
-            "dice_combat_v2_dice_change",
-            BKFDFLNHKIF::has_dice_combat_v2_dice_change,
-            BKFDFLNHKIF::dice_combat_v2_dice_change,
-            BKFDFLNHKIF::mut_dice_combat_v2_dice_change,
-            BKFDFLNHKIF::set_dice_combat_v2_dice_change,
+            "dice_combat_v_2_dice_change",
+            BKFDFLNHKIF::has_dice_combat_v_2_dice_change,
+            BKFDFLNHKIF::dice_combat_v_2_dice_change,
+            BKFDFLNHKIF::mut_dice_combat_v_2_dice_change,
+            BKFDFLNHKIF::set_dice_combat_v_2_dice_change,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LPEHILMMINA::LPEHILMMINA>(
             "team_towers_pvp_start",
@@ -1811,19 +1811,19 @@ pub mod bkfdflnhkif {
         DiceCombatTurnEnd(super::super::NINLEFEPGCC::NINLEFEPGCC),
         // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_end)
         DiceCombatEnd(super::super::KKOKOAJBHFN::KKOKOAJBHFN),
-        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v2_begin)
+        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v_2_begin)
         DiceCombatV2Begin(super::super::LLJJGILGNEO::LLJJGILGNEO),
-        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v2_end)
+        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v_2_end)
         DiceCombatV2End(super::super::HPOLJGDGOEI::HPOLJGDGOEI),
-        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v2_turn_end)
+        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v_2_turn_end)
         DiceCombatV2TurnEnd(super::super::IEMBKIAENOA::IEMBKIAENOA),
-        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v2_tactics_point_change)
+        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v_2_tactics_point_change)
         DiceCombatV2TacticsPointChange(super::super::PNGGKFFJILG::PNGGKFFJILG),
-        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v2_tactics_card_change)
+        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v_2_tactics_card_change)
         DiceCombatV2TacticsCardChange(super::super::KNMGHLJKBDA::KNMGHLJKBDA),
-        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v2_dice_change_request)
+        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v_2_dice_change_request)
         DiceCombatV2DiceChangeRequest(super::super::INHMDFDBGCL::INHMDFDBGCL),
-        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v2_dice_change)
+        // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.dice_combat_v_2_dice_change)
         DiceCombatV2DiceChange(super::super::JEHPGCEIHDF::JEHPGCEIHDF),
         // @@protoc_insertion_point(oneof_field:BKFDFLNHKIF.team_towers_pvp_start)
         TeamTowersPvpStart(super::super::LPEHILMMINA::LPEHILMMINA),
@@ -1867,14 +1867,14 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     OAJBHFN.proto\x1a\x11KMGDCCNNGEE.proto\x1a\x11KNMGHLJKBDA.proto\x1a\x11L\
     LJJGILGNEO.proto\x1a\x11LOKPJGLJIIH.proto\x1a\x11LPEHILMMINA.proto\x1a\
     \x11MCHAMBDHPEN.proto\x1a\x11NINLEFEPGCC.proto\x1a\x11PIMNGBAMMAM.proto\
-    \x1a\x11PJENKHDODKA.proto\x1a\x11PNGGKFFJILG.proto\"\xfe\r\n\x0bBKFDFLNH\
-    KIF\x12%\n\x0equeue_position\x18\x01\x20\x01(\rR\rqueuePosition\x12\x20\
-    \n\x0bICBFDMNNENI\x18\x02\x20\x01(\rR\x0bICBFDMNNENI\x12:\n\x11marble_ga\
-    me_begin\x18e\x20\x01(\x0b2\x0c.CJOCEJLPADKH\0R\x0fmarbleGameBegin\x126\
-    \n\x0fmarble_game_end\x18f\x20\x01(\x0b2\x0c.KMGDCCNNGEEH\0R\rmarbleGame\
-    End\x12:\n\x11marble_game_round\x18g\x20\x01(\x0b2\x0c.LOKPJGLJIIHH\0R\
-    \x0fmarbleGameRound\x128\n\x10marble_game_turn\x18h\x20\x01(\x0b2\x0c.PI\
-    MNGBAMMAMH\0R\x0emarbleGameTurn\x12F\n\x17cake_race_section_begin\x18\
+    \x1a\x11PJENKHDODKA.proto\x1a\x11PNGGKFFJILG.proto\"\x85\x0e\n\x0bBKFDFL\
+    NHKIF\x12%\n\x0equeue_position\x18\x01\x20\x01(\rR\rqueuePosition\x12\
+    \x20\n\x0bICBFDMNNENI\x18\x02\x20\x01(\rR\x0bICBFDMNNENI\x12:\n\x11marbl\
+    e_game_begin\x18e\x20\x01(\x0b2\x0c.CJOCEJLPADKH\0R\x0fmarbleGameBegin\
+    \x126\n\x0fmarble_game_end\x18f\x20\x01(\x0b2\x0c.KMGDCCNNGEEH\0R\rmarbl\
+    eGameEnd\x12:\n\x11marble_game_round\x18g\x20\x01(\x0b2\x0c.LOKPJGLJIIHH\
+    \0R\x0fmarbleGameRound\x128\n\x10marble_game_turn\x18h\x20\x01(\x0b2\x0c\
+    .PIMNGBAMMAMH\0R\x0emarbleGameTurn\x12F\n\x17cake_race_section_begin\x18\
     \xc9\x01\x20\x01(\x0b2\x0c.PJENKHDODKAH\0R\x14cakeRaceSectionBegin\x12B\
     \n\x15cake_race_section_end\x18\xca\x01\x20\x01(\x0b2\x0c.FLOICBDOCNJH\0\
     R\x12cakeRaceSectionEnd\x12Q\n\x1dcake_race_room_section_settle\x18\xcb\
@@ -1882,17 +1882,17 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11dice_combat_begin\x18\xfb\x01\x20\x01(\x0b2\x0c.JPAHFFFCIIKH\0R\
     \x0fdiceCombatBegin\x12@\n\x14dice_combat_turn_end\x18\xfc\x01\x20\x01(\
     \x0b2\x0c.NINLEFEPGCCH\0R\x11diceCombatTurnEnd\x127\n\x0fdice_combat_end\
-    \x18\xfd\x01\x20\x01(\x0b2\x0c.KKOKOAJBHFNH\0R\rdiceCombatEnd\x12@\n\x14\
-    dice_combat_v2_begin\x18\x85\x02\x20\x01(\x0b2\x0c.LLJJGILGNEOH\0R\x11di\
-    ceCombatV2Begin\x12<\n\x12dice_combat_v2_end\x18\x86\x02\x20\x01(\x0b2\
-    \x0c.HPOLJGDGOEIH\0R\x0fdiceCombatV2End\x12E\n\x17dice_combat_v2_turn_en\
-    d\x18\x87\x02\x20\x01(\x0b2\x0c.IEMBKIAENOAH\0R\x13diceCombatV2TurnEnd\
-    \x12\\\n#dice_combat_v2_tactics_point_change\x18\x88\x02\x20\x01(\x0b2\
-    \x0c.PNGGKFFJILGH\0R\x1ediceCombatV2TacticsPointChange\x12Z\n\"dice_comb\
-    at_v2_tactics_card_change\x18\x89\x02\x20\x01(\x0b2\x0c.KNMGHLJKBDAH\0R\
-    \x1ddiceCombatV2TacticsCardChange\x12Z\n\"dice_combat_v2_dice_change_req\
+    \x18\xfd\x01\x20\x01(\x0b2\x0c.KKOKOAJBHFNH\0R\rdiceCombatEnd\x12A\n\x15\
+    dice_combat_v_2_begin\x18\x85\x02\x20\x01(\x0b2\x0c.LLJJGILGNEOH\0R\x11d\
+    iceCombatV2Begin\x12=\n\x13dice_combat_v_2_end\x18\x86\x02\x20\x01(\x0b2\
+    \x0c.HPOLJGDGOEIH\0R\x0fdiceCombatV2End\x12F\n\x18dice_combat_v_2_turn_e\
+    nd\x18\x87\x02\x20\x01(\x0b2\x0c.IEMBKIAENOAH\0R\x13diceCombatV2TurnEnd\
+    \x12]\n$dice_combat_v_2_tactics_point_change\x18\x88\x02\x20\x01(\x0b2\
+    \x0c.PNGGKFFJILGH\0R\x1ediceCombatV2TacticsPointChange\x12[\n#dice_comba\
+    t_v_2_tactics_card_change\x18\x89\x02\x20\x01(\x0b2\x0c.KNMGHLJKBDAH\0R\
+    \x1ddiceCombatV2TacticsCardChange\x12[\n#dice_combat_v_2_dice_change_req\
     uest\x18\x8a\x02\x20\x01(\x0b2\x0c.INHMDFDBGCLH\0R\x1ddiceCombatV2DiceCh\
-    angeRequest\x12K\n\x1adice_combat_v2_dice_change\x18\x8b\x02\x20\x01(\
+    angeRequest\x12L\n\x1bdice_combat_v_2_dice_change\x18\x8b\x02\x20\x01(\
     \x0b2\x0c.JEHPGCEIHDFH\0R\x16diceCombatV2DiceChange\x12B\n\x15team_tower\
     s_pvp_start\x18\x8c\x02\x20\x01(\x0b2\x0c.LPEHILMMINAH\0R\x12teamTowersP\
     vpStart\x12>\n\x13team_towers_pvp_end\x18\x8d\x02\x20\x01(\x0b2\x0c.HCHD\

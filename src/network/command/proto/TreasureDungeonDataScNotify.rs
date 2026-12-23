@@ -72,7 +72,7 @@ impl ::protobuf::Message for TreasureDungeonDataScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                74 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.IMHNGDFGJJA)?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for TreasureDungeonDataScNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.IMHNGDFGJJA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,8 +149,8 @@ impl ::protobuf::reflect::ProtobufValue for TreasureDungeonDataScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!TreasureDungeonDataScNotify.proto\x1a\x11PPONNIHFJAP.proto\"M\n\x1bTr\
-    easureDungeonDataScNotify\x12.\n\x0bIMHNGDFGJJA\x18\x01\x20\x01(\x0b2\
-    \x0c.PPONNIHFJAPR\x0bIMHNGDFGJJAb\x06proto3\
+    easureDungeonDataScNotify\x12.\n\x0bIMHNGDFGJJA\x18\t\x20\x01(\x0b2\x0c.\
+    PPONNIHFJAPR\x0bIMHNGDFGJJAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -93,13 +93,13 @@ impl ::protobuf::Message for ChimeraRoundWorkStartCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                34 => {
+                10 => {
                     self.FJLPLIGMPHB.push(is.read_message()?);
                 },
-                50 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.lineup)?;
                 },
-                56 => {
+                104 => {
                     self.FHCKFMDKPPO = is.read_uint32()?;
                 },
                 120 => {
@@ -126,7 +126,7 @@ impl ::protobuf::Message for ChimeraRoundWorkStartCsReq {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.FHCKFMDKPPO != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.FHCKFMDKPPO);
+            my_size += ::protobuf::rt::uint32_size(13, self.FHCKFMDKPPO);
         }
         if self.DCOONCCIKGL != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.DCOONCCIKGL);
@@ -138,13 +138,13 @@ impl ::protobuf::Message for ChimeraRoundWorkStartCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.FJLPLIGMPHB {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
         if let Some(v) = self.lineup.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         if self.FHCKFMDKPPO != 0 {
-            os.write_uint32(7, self.FHCKFMDKPPO)?;
+            os.write_uint32(13, self.FHCKFMDKPPO)?;
         }
         if self.DCOONCCIKGL != 0 {
             os.write_uint32(15, self.DCOONCCIKGL)?;
@@ -205,10 +205,10 @@ impl ::protobuf::reflect::ProtobufValue for ChimeraRoundWorkStartCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20ChimeraRoundWorkStartCsReq.proto\x1a\x11DEJGMBKPHEC.proto\x1a\x11G\
     CFGCHAMNOL.proto\"\xb6\x01\n\x1aChimeraRoundWorkStartCsReq\x12.\n\x0bFJL\
-    PLIGMPHB\x18\x04\x20\x03(\x0b2\x0c.DEJGMBKPHECR\x0bFJLPLIGMPHB\x12$\n\
-    \x06lineup\x18\x06\x20\x01(\x0b2\x0c.GCFGCHAMNOLR\x06lineup\x12\x20\n\
-    \x0bFHCKFMDKPPO\x18\x07\x20\x01(\rR\x0bFHCKFMDKPPO\x12\x20\n\x0bDCOONCCI\
-    KGL\x18\x0f\x20\x01(\rR\x0bDCOONCCIKGLb\x06proto3\
+    PLIGMPHB\x18\x01\x20\x03(\x0b2\x0c.DEJGMBKPHECR\x0bFJLPLIGMPHB\x12$\n\
+    \x06lineup\x18\n\x20\x01(\x0b2\x0c.GCFGCHAMNOLR\x06lineup\x12\x20\n\x0bF\
+    HCKFMDKPPO\x18\r\x20\x01(\rR\x0bFHCKFMDKPPO\x12\x20\n\x0bDCOONCCIKGL\x18\
+    \x0f\x20\x01(\rR\x0bDCOONCCIKGLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct NBNLDHBELLO {
     // message fields
-    // @@protoc_insertion_point(field:NBNLDHBELLO.APAKCBFMCAB)
-    pub APAKCBFMCAB: u32,
+    // @@protoc_insertion_point(field:NBNLDHBELLO.weight)
+    pub weight: u32,
     // @@protoc_insertion_point(field:NBNLDHBELLO.role_id)
     pub role_id: u32,
     // special fields
@@ -52,9 +52,9 @@ impl NBNLDHBELLO {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "APAKCBFMCAB",
-            |m: &NBNLDHBELLO| { &m.APAKCBFMCAB },
-            |m: &mut NBNLDHBELLO| { &mut m.APAKCBFMCAB },
+            "weight",
+            |m: &NBNLDHBELLO| { &m.weight },
+            |m: &mut NBNLDHBELLO| { &mut m.weight },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "role_id",
@@ -79,10 +79,10 @@ impl ::protobuf::Message for NBNLDHBELLO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.APAKCBFMCAB = is.read_uint32()?;
+                88 => {
+                    self.weight = is.read_uint32()?;
                 },
-                96 => {
+                120 => {
                     self.role_id = is.read_uint32()?;
                 },
                 tag => {
@@ -97,11 +97,11 @@ impl ::protobuf::Message for NBNLDHBELLO {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.APAKCBFMCAB != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.APAKCBFMCAB);
+        if self.weight != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.weight);
         }
         if self.role_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.role_id);
+            my_size += ::protobuf::rt::uint32_size(15, self.role_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for NBNLDHBELLO {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.APAKCBFMCAB != 0 {
-            os.write_uint32(1, self.APAKCBFMCAB)?;
+        if self.weight != 0 {
+            os.write_uint32(11, self.weight)?;
         }
         if self.role_id != 0 {
-            os.write_uint32(12, self.role_id)?;
+            os.write_uint32(15, self.role_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,14 +132,14 @@ impl ::protobuf::Message for NBNLDHBELLO {
     }
 
     fn clear(&mut self) {
-        self.APAKCBFMCAB = 0;
+        self.weight = 0;
         self.role_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static NBNLDHBELLO {
         static instance: NBNLDHBELLO = NBNLDHBELLO {
-            APAKCBFMCAB: 0,
+            weight: 0,
             role_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for NBNLDHBELLO {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11NBNLDHBELLO.proto\"H\n\x0bNBNLDHBELLO\x12\x20\n\x0bAPAKCBFMCAB\x18\
-    \x01\x20\x01(\rR\x0bAPAKCBFMCAB\x12\x17\n\x07role_id\x18\x0c\x20\x01(\rR\
-    \x06roleIdb\x06proto3\
+    \n\x11NBNLDHBELLO.proto\">\n\x0bNBNLDHBELLO\x12\x16\n\x06weight\x18\x0b\
+    \x20\x01(\rR\x06weight\x12\x17\n\x07role_id\x18\x0f\x20\x01(\rR\x06roleI\
+    db\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

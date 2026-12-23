@@ -79,7 +79,7 @@ impl ::protobuf::Message for NEAEMNNKKEF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
+                16 => {
                     self.BGKDJKCFEKD = is.read_uint32()?;
                 },
                 104 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for NEAEMNNKKEF {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.BGKDJKCFEKD != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.BGKDJKCFEKD);
+            my_size += ::protobuf::rt::uint32_size(2, self.BGKDJKCFEKD);
         }
         if self.DDFFJEBLCAN != 0 {
             my_size += ::protobuf::rt::uint32_size(13, self.DDFFJEBLCAN);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for NEAEMNNKKEF {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.BGKDJKCFEKD != 0 {
-            os.write_uint32(10, self.BGKDJKCFEKD)?;
+            os.write_uint32(2, self.BGKDJKCFEKD)?;
         }
         if self.DDFFJEBLCAN != 0 {
             os.write_uint32(13, self.DDFFJEBLCAN)?;
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for NEAEMNNKKEF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NEAEMNNKKEF.proto\"Q\n\x0bNEAEMNNKKEF\x12\x20\n\x0bBGKDJKCFEKD\x18\
-    \n\x20\x01(\rR\x0bBGKDJKCFEKD\x12\x20\n\x0bDDFFJEBLCAN\x18\r\x20\x01(\rR\
-    \x0bDDFFJEBLCANb\x06proto3\
+    \x02\x20\x01(\rR\x0bBGKDJKCFEKD\x12\x20\n\x0bDDFFJEBLCAN\x18\r\x20\x01(\
+    \rR\x0bDDFFJEBLCANb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

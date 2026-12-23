@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct StartAetherDivideSceneBattleCsReq {
     // message fields
-    // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.cast_entity_id)
-    pub cast_entity_id: u32,
-    // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.skill_index)
-    pub skill_index: u32,
     // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.attacked_by_entity_id)
     pub attacked_by_entity_id: u32,
-    // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.assist_monster_entity_info)
-    pub assist_monster_entity_info: ::std::vec::Vec<super::AssistMonsterEntityInfo::AssistMonsterEntityInfo>,
     // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.assist_monster_entity_id_list)
     pub assist_monster_entity_id_list: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.skill_index)
+    pub skill_index: u32,
+    // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.assist_monster_entity_info)
+    pub assist_monster_entity_info: ::std::vec::Vec<super::AssistMonsterEntityInfo::AssistMonsterEntityInfo>,
+    // @@protoc_insertion_point(field:StartAetherDivideSceneBattleCsReq.cast_entity_id)
+    pub cast_entity_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:StartAetherDivideSceneBattleCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,29 +58,29 @@ impl StartAetherDivideSceneBattleCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "cast_entity_id",
-            |m: &StartAetherDivideSceneBattleCsReq| { &m.cast_entity_id },
-            |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.cast_entity_id },
+            "attacked_by_entity_id",
+            |m: &StartAetherDivideSceneBattleCsReq| { &m.attacked_by_entity_id },
+            |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.attacked_by_entity_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "assist_monster_entity_id_list",
+            |m: &StartAetherDivideSceneBattleCsReq| { &m.assist_monster_entity_id_list },
+            |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.assist_monster_entity_id_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "skill_index",
             |m: &StartAetherDivideSceneBattleCsReq| { &m.skill_index },
             |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.skill_index },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "attacked_by_entity_id",
-            |m: &StartAetherDivideSceneBattleCsReq| { &m.attacked_by_entity_id },
-            |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.attacked_by_entity_id },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "assist_monster_entity_info",
             |m: &StartAetherDivideSceneBattleCsReq| { &m.assist_monster_entity_info },
             |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.assist_monster_entity_info },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "assist_monster_entity_id_list",
-            |m: &StartAetherDivideSceneBattleCsReq| { &m.assist_monster_entity_id_list },
-            |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.assist_monster_entity_id_list },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "cast_entity_id",
+            |m: &StartAetherDivideSceneBattleCsReq| { &m.cast_entity_id },
+            |m: &mut StartAetherDivideSceneBattleCsReq| { &mut m.cast_entity_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<StartAetherDivideSceneBattleCsReq>(
             "StartAetherDivideSceneBattleCsReq",
@@ -100,23 +100,23 @@ impl ::protobuf::Message for StartAetherDivideSceneBattleCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.cast_entity_id = is.read_uint32()?;
-                },
-                32 => {
-                    self.skill_index = is.read_uint32()?;
-                },
-                40 => {
+                8 => {
                     self.attacked_by_entity_id = is.read_uint32()?;
                 },
-                66 => {
-                    self.assist_monster_entity_info.push(is.read_message()?);
-                },
-                114 => {
+                18 => {
                     is.read_repeated_packed_uint32_into(&mut self.assist_monster_entity_id_list)?;
                 },
-                112 => {
+                16 => {
                     self.assist_monster_entity_id_list.push(is.read_uint32()?);
+                },
+                64 => {
+                    self.skill_index = is.read_uint32()?;
+                },
+                106 => {
+                    self.assist_monster_entity_info.push(is.read_message()?);
+                },
+                112 => {
+                    self.cast_entity_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -130,39 +130,39 @@ impl ::protobuf::Message for StartAetherDivideSceneBattleCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.cast_entity_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.cast_entity_id);
-        }
-        if self.skill_index != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.skill_index);
-        }
         if self.attacked_by_entity_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.attacked_by_entity_id);
+            my_size += ::protobuf::rt::uint32_size(1, self.attacked_by_entity_id);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.assist_monster_entity_id_list);
+        if self.skill_index != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.skill_index);
         }
         for value in &self.assist_monster_entity_info {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.assist_monster_entity_id_list);
+        if self.cast_entity_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.cast_entity_id);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.cast_entity_id != 0 {
-            os.write_uint32(3, self.cast_entity_id)?;
-        }
-        if self.skill_index != 0 {
-            os.write_uint32(4, self.skill_index)?;
-        }
         if self.attacked_by_entity_id != 0 {
-            os.write_uint32(5, self.attacked_by_entity_id)?;
+            os.write_uint32(1, self.attacked_by_entity_id)?;
+        }
+        os.write_repeated_packed_uint32(2, &self.assist_monster_entity_id_list)?;
+        if self.skill_index != 0 {
+            os.write_uint32(8, self.skill_index)?;
         }
         for v in &self.assist_monster_entity_info {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
-        os.write_repeated_packed_uint32(14, &self.assist_monster_entity_id_list)?;
+        if self.cast_entity_id != 0 {
+            os.write_uint32(14, self.cast_entity_id)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -180,21 +180,21 @@ impl ::protobuf::Message for StartAetherDivideSceneBattleCsReq {
     }
 
     fn clear(&mut self) {
-        self.cast_entity_id = 0;
-        self.skill_index = 0;
         self.attacked_by_entity_id = 0;
-        self.assist_monster_entity_info.clear();
         self.assist_monster_entity_id_list.clear();
+        self.skill_index = 0;
+        self.assist_monster_entity_info.clear();
+        self.cast_entity_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static StartAetherDivideSceneBattleCsReq {
         static instance: StartAetherDivideSceneBattleCsReq = StartAetherDivideSceneBattleCsReq {
-            cast_entity_id: 0,
-            skill_index: 0,
             attacked_by_entity_id: 0,
-            assist_monster_entity_info: ::std::vec::Vec::new(),
             assist_monster_entity_id_list: ::std::vec::Vec::new(),
+            skill_index: 0,
+            assist_monster_entity_info: ::std::vec::Vec::new(),
+            cast_entity_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -220,13 +220,13 @@ impl ::protobuf::reflect::ProtobufValue for StartAetherDivideSceneBattleCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n'StartAetherDivideSceneBattleCsReq.proto\x1a\x1dAssistMonsterEntityInf\
-    o.proto\"\xb6\x02\n!StartAetherDivideSceneBattleCsReq\x12$\n\x0ecast_ent\
-    ity_id\x18\x03\x20\x01(\rR\x0ccastEntityId\x12\x1f\n\x0bskill_index\x18\
-    \x04\x20\x01(\rR\nskillIndex\x121\n\x15attacked_by_entity_id\x18\x05\x20\
-    \x01(\rR\x12attackedByEntityId\x12U\n\x1aassist_monster_entity_info\x18\
-    \x08\x20\x03(\x0b2\x18.AssistMonsterEntityInfoR\x17assistMonsterEntityIn\
-    fo\x12@\n\x1dassist_monster_entity_id_list\x18\x0e\x20\x03(\rR\x19assist\
-    MonsterEntityIdListb\x06proto3\
+    o.proto\"\xb6\x02\n!StartAetherDivideSceneBattleCsReq\x121\n\x15attacked\
+    _by_entity_id\x18\x01\x20\x01(\rR\x12attackedByEntityId\x12@\n\x1dassist\
+    _monster_entity_id_list\x18\x02\x20\x03(\rR\x19assistMonsterEntityIdList\
+    \x12\x1f\n\x0bskill_index\x18\x08\x20\x01(\rR\nskillIndex\x12U\n\x1aassi\
+    st_monster_entity_info\x18\r\x20\x03(\x0b2\x18.AssistMonsterEntityInfoR\
+    \x17assistMonsterEntityInfo\x12$\n\x0ecast_entity_id\x18\x0e\x20\x01(\rR\
+    \x0ccastEntityIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

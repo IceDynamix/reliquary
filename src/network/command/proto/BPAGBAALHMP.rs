@@ -93,16 +93,16 @@ impl ::protobuf::Message for BPAGBAALHMP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                8 => {
                     self.level = is.read_uint32()?;
                 },
-                48 => {
+                40 => {
                     self.BLMAEGGMCHJ = is.read_uint32()?;
                 },
-                80 => {
+                72 => {
                     self.is_perfect = is.read_bool()?;
                 },
-                96 => {
+                120 => {
                     self.EGKNHHFDJHM = is.read_uint32()?;
                 },
                 tag => {
@@ -118,16 +118,16 @@ impl ::protobuf::Message for BPAGBAALHMP {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.level);
+            my_size += ::protobuf::rt::uint32_size(1, self.level);
         }
         if self.BLMAEGGMCHJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.BLMAEGGMCHJ);
+            my_size += ::protobuf::rt::uint32_size(5, self.BLMAEGGMCHJ);
         }
         if self.is_perfect != false {
             my_size += 1 + 1;
         }
         if self.EGKNHHFDJHM != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.EGKNHHFDJHM);
+            my_size += ::protobuf::rt::uint32_size(15, self.EGKNHHFDJHM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,16 +136,16 @@ impl ::protobuf::Message for BPAGBAALHMP {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.level != 0 {
-            os.write_uint32(5, self.level)?;
+            os.write_uint32(1, self.level)?;
         }
         if self.BLMAEGGMCHJ != 0 {
-            os.write_uint32(6, self.BLMAEGGMCHJ)?;
+            os.write_uint32(5, self.BLMAEGGMCHJ)?;
         }
         if self.is_perfect != false {
-            os.write_bool(10, self.is_perfect)?;
+            os.write_bool(9, self.is_perfect)?;
         }
         if self.EGKNHHFDJHM != 0 {
-            os.write_uint32(12, self.EGKNHHFDJHM)?;
+            os.write_uint32(15, self.EGKNHHFDJHM)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -202,9 +202,9 @@ impl ::protobuf::reflect::ProtobufValue for BPAGBAALHMP {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BPAGBAALHMP.proto\"\x86\x01\n\x0bBPAGBAALHMP\x12\x14\n\x05level\
-    \x18\x05\x20\x01(\rR\x05level\x12\x20\n\x0bBLMAEGGMCHJ\x18\x06\x20\x01(\
-    \rR\x0bBLMAEGGMCHJ\x12\x1d\n\nis_perfect\x18\n\x20\x01(\x08R\tisPerfect\
-    \x12\x20\n\x0bEGKNHHFDJHM\x18\x0c\x20\x01(\rR\x0bEGKNHHFDJHMb\x06proto3\
+    \x18\x01\x20\x01(\rR\x05level\x12\x20\n\x0bBLMAEGGMCHJ\x18\x05\x20\x01(\
+    \rR\x0bBLMAEGGMCHJ\x12\x1d\n\nis_perfect\x18\t\x20\x01(\x08R\tisPerfect\
+    \x12\x20\n\x0bEGKNHHFDJHM\x18\x0f\x20\x01(\rR\x0bEGKNHHFDJHMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

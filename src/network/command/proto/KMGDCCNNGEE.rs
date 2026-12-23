@@ -30,12 +30,12 @@ pub struct KMGDCCNNGEE {
     // message fields
     // @@protoc_insertion_point(field:KMGDCCNNGEE.monster_battle_type)
     pub monster_battle_type: u32,
-    // @@protoc_insertion_point(field:KMGDCCNNGEE.CKLCDAGMFKP)
-    pub CKLCDAGMFKP: u64,
+    // @@protoc_insertion_point(field:KMGDCCNNGEE.room_uid)
+    pub room_uid: u64,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.level_id)
     pub level_id: u32,
-    // @@protoc_insertion_point(field:KMGDCCNNGEE.GNAMNBDIEKG)
-    pub GNAMNBDIEKG: u32,
+    // @@protoc_insertion_point(field:KMGDCCNNGEE.match_id)
+    pub match_id: u32,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.BJODJNFGMCB)
     pub BJODJNFGMCB: ::std::vec::Vec<super::OGHAIFPHMPE::OGHAIFPHMPE>,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.rank)
@@ -46,16 +46,16 @@ pub struct KMGDCCNNGEE {
     pub ALHIONICLCM: ::std::vec::Vec<super::OGHAIFPHMPE::OGHAIFPHMPE>,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.ILLEDJLNGNF)
     pub ILLEDJLNGNF: u32,
-    // @@protoc_insertion_point(field:KMGDCCNNGEE.JCHFCNFHCMM)
-    pub JCHFCNFHCMM: u32,
+    // @@protoc_insertion_point(field:KMGDCCNNGEE.result)
+    pub result: u32,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.score_id)
     pub score_id: i32,
-    // @@protoc_insertion_point(field:KMGDCCNNGEE.DJEIMGGHMGM)
-    pub DJEIMGGHMGM: i32,
+    // @@protoc_insertion_point(field:KMGDCCNNGEE.total_score)
+    pub total_score: i32,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.GOMOIKPMFBA)
     pub GOMOIKPMFBA: ::std::vec::Vec<super::PFPHCDCNOBN::PFPHCDCNOBN>,
-    // @@protoc_insertion_point(field:KMGDCCNNGEE.HJPBAJEPAGE)
-    pub HJPBAJEPAGE: u32,
+    // @@protoc_insertion_point(field:KMGDCCNNGEE.turn)
+    pub turn: u32,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.FOCAJAMHKKA)
     pub FOCAJAMHKKA: u32,
     // @@protoc_insertion_point(field:KMGDCCNNGEE.BKIKJGAFKJD)
@@ -87,9 +87,9 @@ impl KMGDCCNNGEE {
             |m: &mut KMGDCCNNGEE| { &mut m.monster_battle_type },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CKLCDAGMFKP",
-            |m: &KMGDCCNNGEE| { &m.CKLCDAGMFKP },
-            |m: &mut KMGDCCNNGEE| { &mut m.CKLCDAGMFKP },
+            "room_uid",
+            |m: &KMGDCCNNGEE| { &m.room_uid },
+            |m: &mut KMGDCCNNGEE| { &mut m.room_uid },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "level_id",
@@ -97,9 +97,9 @@ impl KMGDCCNNGEE {
             |m: &mut KMGDCCNNGEE| { &mut m.level_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GNAMNBDIEKG",
-            |m: &KMGDCCNNGEE| { &m.GNAMNBDIEKG },
-            |m: &mut KMGDCCNNGEE| { &mut m.GNAMNBDIEKG },
+            "match_id",
+            |m: &KMGDCCNNGEE| { &m.match_id },
+            |m: &mut KMGDCCNNGEE| { &mut m.match_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BJODJNFGMCB",
@@ -127,9 +127,9 @@ impl KMGDCCNNGEE {
             |m: &mut KMGDCCNNGEE| { &mut m.ILLEDJLNGNF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JCHFCNFHCMM",
-            |m: &KMGDCCNNGEE| { &m.JCHFCNFHCMM },
-            |m: &mut KMGDCCNNGEE| { &mut m.JCHFCNFHCMM },
+            "result",
+            |m: &KMGDCCNNGEE| { &m.result },
+            |m: &mut KMGDCCNNGEE| { &mut m.result },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "score_id",
@@ -137,9 +137,9 @@ impl KMGDCCNNGEE {
             |m: &mut KMGDCCNNGEE| { &mut m.score_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DJEIMGGHMGM",
-            |m: &KMGDCCNNGEE| { &m.DJEIMGGHMGM },
-            |m: &mut KMGDCCNNGEE| { &mut m.DJEIMGGHMGM },
+            "total_score",
+            |m: &KMGDCCNNGEE| { &m.total_score },
+            |m: &mut KMGDCCNNGEE| { &mut m.total_score },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "GOMOIKPMFBA",
@@ -147,9 +147,9 @@ impl KMGDCCNNGEE {
             |m: &mut KMGDCCNNGEE| { &mut m.GOMOIKPMFBA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HJPBAJEPAGE",
-            |m: &KMGDCCNNGEE| { &m.HJPBAJEPAGE },
-            |m: &mut KMGDCCNNGEE| { &mut m.HJPBAJEPAGE },
+            "turn",
+            |m: &KMGDCCNNGEE| { &m.turn },
+            |m: &mut KMGDCCNNGEE| { &mut m.turn },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FOCAJAMHKKA",
@@ -188,13 +188,13 @@ impl ::protobuf::Message for KMGDCCNNGEE {
                     self.monster_battle_type = is.read_uint32()?;
                 },
                 16 => {
-                    self.CKLCDAGMFKP = is.read_uint64()?;
+                    self.room_uid = is.read_uint64()?;
                 },
                 24 => {
                     self.level_id = is.read_uint32()?;
                 },
                 32 => {
-                    self.GNAMNBDIEKG = is.read_uint32()?;
+                    self.match_id = is.read_uint32()?;
                 },
                 42 => {
                     self.BJODJNFGMCB.push(is.read_message()?);
@@ -212,19 +212,19 @@ impl ::protobuf::Message for KMGDCCNNGEE {
                     self.ILLEDJLNGNF = is.read_uint32()?;
                 },
                 80 => {
-                    self.JCHFCNFHCMM = is.read_uint32()?;
+                    self.result = is.read_uint32()?;
                 },
                 88 => {
                     self.score_id = is.read_int32()?;
                 },
                 96 => {
-                    self.DJEIMGGHMGM = is.read_int32()?;
+                    self.total_score = is.read_int32()?;
                 },
                 106 => {
                     self.GOMOIKPMFBA.push(is.read_message()?);
                 },
                 112 => {
-                    self.HJPBAJEPAGE = is.read_uint32()?;
+                    self.turn = is.read_uint32()?;
                 },
                 120 => {
                     self.FOCAJAMHKKA = is.read_uint32()?;
@@ -250,14 +250,14 @@ impl ::protobuf::Message for KMGDCCNNGEE {
         if self.monster_battle_type != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.monster_battle_type);
         }
-        if self.CKLCDAGMFKP != 0 {
-            my_size += ::protobuf::rt::uint64_size(2, self.CKLCDAGMFKP);
+        if self.room_uid != 0 {
+            my_size += ::protobuf::rt::uint64_size(2, self.room_uid);
         }
         if self.level_id != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.level_id);
         }
-        if self.GNAMNBDIEKG != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.GNAMNBDIEKG);
+        if self.match_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.match_id);
         }
         for value in &self.BJODJNFGMCB {
             let len = value.compute_size();
@@ -276,21 +276,21 @@ impl ::protobuf::Message for KMGDCCNNGEE {
         if self.ILLEDJLNGNF != 0 {
             my_size += ::protobuf::rt::uint32_size(9, self.ILLEDJLNGNF);
         }
-        if self.JCHFCNFHCMM != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.JCHFCNFHCMM);
+        if self.result != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.result);
         }
         if self.score_id != 0 {
             my_size += ::protobuf::rt::int32_size(11, self.score_id);
         }
-        if self.DJEIMGGHMGM != 0 {
-            my_size += ::protobuf::rt::int32_size(12, self.DJEIMGGHMGM);
+        if self.total_score != 0 {
+            my_size += ::protobuf::rt::int32_size(12, self.total_score);
         }
         for value in &self.GOMOIKPMFBA {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.HJPBAJEPAGE != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.HJPBAJEPAGE);
+        if self.turn != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.turn);
         }
         if self.FOCAJAMHKKA != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.FOCAJAMHKKA);
@@ -310,14 +310,14 @@ impl ::protobuf::Message for KMGDCCNNGEE {
         if self.monster_battle_type != 0 {
             os.write_uint32(1, self.monster_battle_type)?;
         }
-        if self.CKLCDAGMFKP != 0 {
-            os.write_uint64(2, self.CKLCDAGMFKP)?;
+        if self.room_uid != 0 {
+            os.write_uint64(2, self.room_uid)?;
         }
         if self.level_id != 0 {
             os.write_uint32(3, self.level_id)?;
         }
-        if self.GNAMNBDIEKG != 0 {
-            os.write_uint32(4, self.GNAMNBDIEKG)?;
+        if self.match_id != 0 {
+            os.write_uint32(4, self.match_id)?;
         }
         for v in &self.BJODJNFGMCB {
             ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
@@ -334,20 +334,20 @@ impl ::protobuf::Message for KMGDCCNNGEE {
         if self.ILLEDJLNGNF != 0 {
             os.write_uint32(9, self.ILLEDJLNGNF)?;
         }
-        if self.JCHFCNFHCMM != 0 {
-            os.write_uint32(10, self.JCHFCNFHCMM)?;
+        if self.result != 0 {
+            os.write_uint32(10, self.result)?;
         }
         if self.score_id != 0 {
             os.write_int32(11, self.score_id)?;
         }
-        if self.DJEIMGGHMGM != 0 {
-            os.write_int32(12, self.DJEIMGGHMGM)?;
+        if self.total_score != 0 {
+            os.write_int32(12, self.total_score)?;
         }
         for v in &self.GOMOIKPMFBA {
             ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
-        if self.HJPBAJEPAGE != 0 {
-            os.write_uint32(14, self.HJPBAJEPAGE)?;
+        if self.turn != 0 {
+            os.write_uint32(14, self.turn)?;
         }
         if self.FOCAJAMHKKA != 0 {
             os.write_uint32(15, self.FOCAJAMHKKA)?;
@@ -376,19 +376,19 @@ impl ::protobuf::Message for KMGDCCNNGEE {
 
     fn clear(&mut self) {
         self.monster_battle_type = 0;
-        self.CKLCDAGMFKP = 0;
+        self.room_uid = 0;
         self.level_id = 0;
-        self.GNAMNBDIEKG = 0;
+        self.match_id = 0;
         self.BJODJNFGMCB.clear();
         self.rank = 0;
         self.GAENFKKAKOI = 0;
         self.ALHIONICLCM.clear();
         self.ILLEDJLNGNF = 0;
-        self.JCHFCNFHCMM = 0;
+        self.result = 0;
         self.score_id = 0;
-        self.DJEIMGGHMGM = 0;
+        self.total_score = 0;
         self.GOMOIKPMFBA.clear();
-        self.HJPBAJEPAGE = 0;
+        self.turn = 0;
         self.FOCAJAMHKKA = 0;
         self.BKIKJGAFKJD = 0;
         self.ICBIJEMFLPM = 0;
@@ -398,19 +398,19 @@ impl ::protobuf::Message for KMGDCCNNGEE {
     fn default_instance() -> &'static KMGDCCNNGEE {
         static instance: KMGDCCNNGEE = KMGDCCNNGEE {
             monster_battle_type: 0,
-            CKLCDAGMFKP: 0,
+            room_uid: 0,
             level_id: 0,
-            GNAMNBDIEKG: 0,
+            match_id: 0,
             BJODJNFGMCB: ::std::vec::Vec::new(),
             rank: 0,
             GAENFKKAKOI: 0,
             ALHIONICLCM: ::std::vec::Vec::new(),
             ILLEDJLNGNF: 0,
-            JCHFCNFHCMM: 0,
+            result: 0,
             score_id: 0,
-            DJEIMGGHMGM: 0,
+            total_score: 0,
             GOMOIKPMFBA: ::std::vec::Vec::new(),
-            HJPBAJEPAGE: 0,
+            turn: 0,
             FOCAJAMHKKA: 0,
             BKIKJGAFKJD: 0,
             ICBIJEMFLPM: 0,
@@ -439,22 +439,21 @@ impl ::protobuf::reflect::ProtobufValue for KMGDCCNNGEE {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KMGDCCNNGEE.proto\x1a\x11OGHAIFPHMPE.proto\x1a\x11PFPHCDCNOBN.prot\
-    o\"\xeb\x04\n\x0bKMGDCCNNGEE\x12.\n\x13monster_battle_type\x18\x01\x20\
-    \x01(\rR\x11monsterBattleType\x12\x20\n\x0bCKLCDAGMFKP\x18\x02\x20\x01(\
-    \x04R\x0bCKLCDAGMFKP\x12\x19\n\x08level_id\x18\x03\x20\x01(\rR\x07levelI\
-    d\x12\x20\n\x0bGNAMNBDIEKG\x18\x04\x20\x01(\rR\x0bGNAMNBDIEKG\x12.\n\x0b\
-    BJODJNFGMCB\x18\x05\x20\x03(\x0b2\x0c.OGHAIFPHMPER\x0bBJODJNFGMCB\x12\
-    \x12\n\x04rank\x18\x06\x20\x01(\rR\x04rank\x12\x20\n\x0bGAENFKKAKOI\x18\
-    \x07\x20\x01(\x04R\x0bGAENFKKAKOI\x12.\n\x0bALHIONICLCM\x18\x08\x20\x03(\
-    \x0b2\x0c.OGHAIFPHMPER\x0bALHIONICLCM\x12\x20\n\x0bILLEDJLNGNF\x18\t\x20\
-    \x01(\rR\x0bILLEDJLNGNF\x12\x20\n\x0bJCHFCNFHCMM\x18\n\x20\x01(\rR\x0bJC\
-    HFCNFHCMM\x12\x19\n\x08score_id\x18\x0b\x20\x01(\x05R\x07scoreId\x12\x20\
-    \n\x0bDJEIMGGHMGM\x18\x0c\x20\x01(\x05R\x0bDJEIMGGHMGM\x12.\n\x0bGOMOIKP\
-    MFBA\x18\r\x20\x03(\x0b2\x0c.PFPHCDCNOBNR\x0bGOMOIKPMFBA\x12\x20\n\x0bHJ\
-    PBAJEPAGE\x18\x0e\x20\x01(\rR\x0bHJPBAJEPAGE\x12\x20\n\x0bFOCAJAMHKKA\
-    \x18\x0f\x20\x01(\rR\x0bFOCAJAMHKKA\x12\x20\n\x0bBKIKJGAFKJD\x18\x10\x20\
-    \x01(\rR\x0bBKIKJGAFKJD\x12\x20\n\x0bICBIJEMFLPM\x18\x11\x20\x01(\rR\x0b\
-    ICBIJEMFLPMb\x06proto3\
+    o\"\xc4\x04\n\x0bKMGDCCNNGEE\x12.\n\x13monster_battle_type\x18\x01\x20\
+    \x01(\rR\x11monsterBattleType\x12\x19\n\x08room_uid\x18\x02\x20\x01(\x04\
+    R\x07roomUid\x12\x19\n\x08level_id\x18\x03\x20\x01(\rR\x07levelId\x12\
+    \x19\n\x08match_id\x18\x04\x20\x01(\rR\x07matchId\x12.\n\x0bBJODJNFGMCB\
+    \x18\x05\x20\x03(\x0b2\x0c.OGHAIFPHMPER\x0bBJODJNFGMCB\x12\x12\n\x04rank\
+    \x18\x06\x20\x01(\rR\x04rank\x12\x20\n\x0bGAENFKKAKOI\x18\x07\x20\x01(\
+    \x04R\x0bGAENFKKAKOI\x12.\n\x0bALHIONICLCM\x18\x08\x20\x03(\x0b2\x0c.OGH\
+    AIFPHMPER\x0bALHIONICLCM\x12\x20\n\x0bILLEDJLNGNF\x18\t\x20\x01(\rR\x0bI\
+    LLEDJLNGNF\x12\x16\n\x06result\x18\n\x20\x01(\rR\x06result\x12\x19\n\x08\
+    score_id\x18\x0b\x20\x01(\x05R\x07scoreId\x12\x1f\n\x0btotal_score\x18\
+    \x0c\x20\x01(\x05R\ntotalScore\x12.\n\x0bGOMOIKPMFBA\x18\r\x20\x03(\x0b2\
+    \x0c.PFPHCDCNOBNR\x0bGOMOIKPMFBA\x12\x12\n\x04turn\x18\x0e\x20\x01(\rR\
+    \x04turn\x12\x20\n\x0bFOCAJAMHKKA\x18\x0f\x20\x01(\rR\x0bFOCAJAMHKKA\x12\
+    \x20\n\x0bBKIKJGAFKJD\x18\x10\x20\x01(\rR\x0bBKIKJGAFKJD\x12\x20\n\x0bIC\
+    BIJEMFLPM\x18\x11\x20\x01(\rR\x0bICBIJEMFLPMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

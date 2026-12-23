@@ -45,7 +45,7 @@ impl MNJAPPADDIC {
         ::std::default::Default::default()
     }
 
-    // .NDAPFIGHKMO JHEBFHEGNPG = 3;
+    // .NDAPFIGHKMO JHEBFHEGNPG = 1;
 
     pub fn JHEBFHEGNPG(&self) -> &super::NDAPFIGHKMO::NDAPFIGHKMO {
         match self.OMKBBOCIJFG {
@@ -94,7 +94,7 @@ impl MNJAPPADDIC {
         }
     }
 
-    // .BBHDDIPACEC CBFAICAGDGO = 7;
+    // .BBHDDIPACEC CBFAICAGDGO = 11;
 
     pub fn CBFAICAGDGO(&self) -> &super::BBHDDIPACEC::BBHDDIPACEC {
         match self.OMKBBOCIJFG {
@@ -179,10 +179,10 @@ impl ::protobuf::Message for MNJAPPADDIC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                10 => {
                     self.OMKBBOCIJFG = ::std::option::Option::Some(mnjappaddic::OMKBBOCIJFG::JHEBFHEGNPG(is.read_message()?));
                 },
-                58 => {
+                90 => {
                     self.OMKBBOCIJFG = ::std::option::Option::Some(mnjappaddic::OMKBBOCIJFG::CBFAICAGDGO(is.read_message()?));
                 },
                 tag => {
@@ -218,10 +218,10 @@ impl ::protobuf::Message for MNJAPPADDIC {
         if let ::std::option::Option::Some(ref v) = self.OMKBBOCIJFG {
             match v {
                 &mnjappaddic::OMKBBOCIJFG::JHEBFHEGNPG(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
                 },
                 &mnjappaddic::OMKBBOCIJFG::CBFAICAGDGO(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
                 },
             };
         }
@@ -305,8 +305,8 @@ pub mod mnjappaddic {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11MNJAPPADDIC.proto\x1a\x11BBHDDIPACEC.proto\x1a\x11NDAPFIGHKMO.prot\
-    o\"\x80\x01\n\x0bMNJAPPADDIC\x120\n\x0bJHEBFHEGNPG\x18\x03\x20\x01(\x0b2\
-    \x0c.NDAPFIGHKMOH\0R\x0bJHEBFHEGNPG\x120\n\x0bCBFAICAGDGO\x18\x07\x20\
+    o\"\x80\x01\n\x0bMNJAPPADDIC\x120\n\x0bJHEBFHEGNPG\x18\x01\x20\x01(\x0b2\
+    \x0c.NDAPFIGHKMOH\0R\x0bJHEBFHEGNPG\x120\n\x0bCBFAICAGDGO\x18\x0b\x20\
     \x01(\x0b2\x0c.BBHDDIPACECH\0R\x0bCBFAICAGDGOB\r\n\x0bOMKBBOCIJFGb\x06pr\
     oto3\
 ";

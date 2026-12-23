@@ -28,46 +28,46 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SceneBattleInfo {
     // message fields
-    // @@protoc_insertion_point(field:SceneBattleInfo.monster_wave_list)
-    pub monster_wave_list: ::std::vec::Vec<super::SceneMonsterWave::SceneMonsterWave>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.logic_random_seed)
-    pub logic_random_seed: u32,
-    // @@protoc_insertion_point(field:SceneBattleInfo.battle_id)
-    pub battle_id: u32,
-    // @@protoc_insertion_point(field:SceneBattleInfo.JAOIOKBBMFC)
-    pub JAOIOKBBMFC: u32,
-    // @@protoc_insertion_point(field:SceneBattleInfo.battle_avatar_list)
-    pub battle_avatar_list: ::std::vec::Vec<super::BattleAvatar::BattleAvatar>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.world_level)
-    pub world_level: u32,
-    // @@protoc_insertion_point(field:SceneBattleInfo.rounds_limit)
-    pub rounds_limit: u32,
-    // @@protoc_insertion_point(field:SceneBattleInfo.IMEKCMNFLDI)
-    pub IMEKCMNFLDI: bool,
-    // @@protoc_insertion_point(field:SceneBattleInfo.buff_list)
-    pub buff_list: ::std::vec::Vec<super::BattleBuff::BattleBuff>,
     // @@protoc_insertion_point(field:SceneBattleInfo.stage_id)
     pub stage_id: u32,
-    // @@protoc_insertion_point(field:SceneBattleInfo.EIGMKOJOEEI)
-    pub EIGMKOJOEEI: ::protobuf::MessageField<super::OJCBOMCCPDB::OJCBOMCCPDB>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.LDPLAOHNLAP)
-    pub LDPLAOHNLAP: ::protobuf::MessageField<super::PKPFAHEBJIO::PKPFAHEBJIO>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_avatar_list)
+    pub battle_avatar_list: ::std::vec::Vec<super::BattleAvatar::BattleAvatar>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.monster_wave_length)
+    pub monster_wave_length: u32,
+    // @@protoc_insertion_point(field:SceneBattleInfo.logic_random_seed)
+    pub logic_random_seed: u32,
+    // @@protoc_insertion_point(field:SceneBattleInfo.buff_list)
+    pub buff_list: ::std::vec::Vec<super::BattleBuff::BattleBuff>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_id)
+    pub battle_id: u32,
+    // @@protoc_insertion_point(field:SceneBattleInfo.world_level)
+    pub world_level: u32,
+    // @@protoc_insertion_point(field:SceneBattleInfo.encrypt_result)
+    pub encrypt_result: bool,
+    // @@protoc_insertion_point(field:SceneBattleInfo.rounds_limit)
+    pub rounds_limit: u32,
+    // @@protoc_insertion_point(field:SceneBattleInfo.monster_wave_list)
+    pub monster_wave_list: ::std::vec::Vec<super::SceneMonsterWave::SceneMonsterWave>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_fate_rin_data)
+    pub battle_fate_rin_data: ::protobuf::MessageField<super::GLIBGKGGEJL::GLIBGKGGEJL>,
     // @@protoc_insertion_point(field:SceneBattleInfo.battle_target_info)
     pub battle_target_info: ::std::collections::HashMap<u32, super::BattleTargetList::BattleTargetList>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.battle_event)
-    pub battle_event: ::std::vec::Vec<super::BattleEventBattleInfo::BattleEventBattleInfo>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.FGOAKDCBIOE)
-    pub FGOAKDCBIOE: ::protobuf::MessageField<super::EDCFKACPFNB::EDCFKACPFNB>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.PJOJCJNLAAP)
-    pub PJOJCJNLAAP: ::protobuf::MessageField<super::GLIBGKGGEJL::GLIBGKGGEJL>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_action_event_id)
+    pub battle_action_event_id: ::protobuf::MessageField<super::EDCFKACPFNB::EDCFKACPFNB>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_evolve_build_data)
+    pub battle_evolve_build_data: ::protobuf::MessageField<super::BattleGridFightSpecialBattleInfo::BattleGridFightSpecialBattleInfo>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_sword_training_data)
+    pub battle_sword_training_data: ::protobuf::MessageField<super::KIAICMELIMM::KIAICMELIMM>,
     // @@protoc_insertion_point(field:SceneBattleInfo.FFMMNDGMKMO)
     pub FFMMNDGMKMO: ::std::vec::Vec<super::BattleAvatar::BattleAvatar>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.PMCEKILFBIO)
-    pub PMCEKILFBIO: ::protobuf::MessageField<super::H_63defa27::H_63defa27>,
-    // @@protoc_insertion_point(field:SceneBattleInfo.DFABBGKGDEI)
-    pub DFABBGKGDEI: ::protobuf::MessageField<super::KIAICMELIMM::KIAICMELIMM>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_event)
+    pub battle_event: ::std::vec::Vec<super::BattleEventBattleInfo::BattleEventBattleInfo>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_grid_fight_data)
+    pub battle_grid_fight_data: ::protobuf::MessageField<super::GridFightInfo::GridFightInfo>,
     // @@protoc_insertion_point(field:SceneBattleInfo.battle_rogue_magic_info)
     pub battle_rogue_magic_info: ::protobuf::MessageField<super::BattleRogueMagicInfo::BattleRogueMagicInfo>,
+    // @@protoc_insertion_point(field:SceneBattleInfo.battle_fate_data)
+    pub battle_fate_data: ::protobuf::MessageField<super::PKPFAHEBJIO::PKPFAHEBJIO>,
     // special fields
     // @@protoc_insertion_point(special_field:SceneBattleInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -87,25 +87,10 @@ impl SceneBattleInfo {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(20);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "monster_wave_list",
-            |m: &SceneBattleInfo| { &m.monster_wave_list },
-            |m: &mut SceneBattleInfo| { &mut m.monster_wave_list },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "logic_random_seed",
-            |m: &SceneBattleInfo| { &m.logic_random_seed },
-            |m: &mut SceneBattleInfo| { &mut m.logic_random_seed },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "battle_id",
-            |m: &SceneBattleInfo| { &m.battle_id },
-            |m: &mut SceneBattleInfo| { &mut m.battle_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JAOIOKBBMFC",
-            |m: &SceneBattleInfo| { &m.JAOIOKBBMFC },
-            |m: &mut SceneBattleInfo| { &mut m.JAOIOKBBMFC },
+            "stage_id",
+            |m: &SceneBattleInfo| { &m.stage_id },
+            |m: &mut SceneBattleInfo| { &mut m.stage_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "battle_avatar_list",
@@ -113,19 +98,14 @@ impl SceneBattleInfo {
             |m: &mut SceneBattleInfo| { &mut m.battle_avatar_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "world_level",
-            |m: &SceneBattleInfo| { &m.world_level },
-            |m: &mut SceneBattleInfo| { &mut m.world_level },
+            "monster_wave_length",
+            |m: &SceneBattleInfo| { &m.monster_wave_length },
+            |m: &mut SceneBattleInfo| { &mut m.monster_wave_length },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "rounds_limit",
-            |m: &SceneBattleInfo| { &m.rounds_limit },
-            |m: &mut SceneBattleInfo| { &mut m.rounds_limit },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IMEKCMNFLDI",
-            |m: &SceneBattleInfo| { &m.IMEKCMNFLDI },
-            |m: &mut SceneBattleInfo| { &mut m.IMEKCMNFLDI },
+            "logic_random_seed",
+            |m: &SceneBattleInfo| { &m.logic_random_seed },
+            |m: &mut SceneBattleInfo| { &mut m.logic_random_seed },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "buff_list",
@@ -133,59 +113,79 @@ impl SceneBattleInfo {
             |m: &mut SceneBattleInfo| { &mut m.buff_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "stage_id",
-            |m: &SceneBattleInfo| { &m.stage_id },
-            |m: &mut SceneBattleInfo| { &mut m.stage_id },
+            "battle_id",
+            |m: &SceneBattleInfo| { &m.battle_id },
+            |m: &mut SceneBattleInfo| { &mut m.battle_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OJCBOMCCPDB::OJCBOMCCPDB>(
-            "EIGMKOJOEEI",
-            |m: &SceneBattleInfo| { &m.EIGMKOJOEEI },
-            |m: &mut SceneBattleInfo| { &mut m.EIGMKOJOEEI },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "world_level",
+            |m: &SceneBattleInfo| { &m.world_level },
+            |m: &mut SceneBattleInfo| { &mut m.world_level },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PKPFAHEBJIO::PKPFAHEBJIO>(
-            "LDPLAOHNLAP",
-            |m: &SceneBattleInfo| { &m.LDPLAOHNLAP },
-            |m: &mut SceneBattleInfo| { &mut m.LDPLAOHNLAP },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "encrypt_result",
+            |m: &SceneBattleInfo| { &m.encrypt_result },
+            |m: &mut SceneBattleInfo| { &mut m.encrypt_result },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "rounds_limit",
+            |m: &SceneBattleInfo| { &m.rounds_limit },
+            |m: &mut SceneBattleInfo| { &mut m.rounds_limit },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "monster_wave_list",
+            |m: &SceneBattleInfo| { &m.monster_wave_list },
+            |m: &mut SceneBattleInfo| { &mut m.monster_wave_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GLIBGKGGEJL::GLIBGKGGEJL>(
+            "battle_fate_rin_data",
+            |m: &SceneBattleInfo| { &m.battle_fate_rin_data },
+            |m: &mut SceneBattleInfo| { &mut m.battle_fate_rin_data },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
             "battle_target_info",
             |m: &SceneBattleInfo| { &m.battle_target_info },
             |m: &mut SceneBattleInfo| { &mut m.battle_target_info },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "battle_event",
-            |m: &SceneBattleInfo| { &m.battle_event },
-            |m: &mut SceneBattleInfo| { &mut m.battle_event },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::EDCFKACPFNB::EDCFKACPFNB>(
-            "FGOAKDCBIOE",
-            |m: &SceneBattleInfo| { &m.FGOAKDCBIOE },
-            |m: &mut SceneBattleInfo| { &mut m.FGOAKDCBIOE },
+            "battle_action_event_id",
+            |m: &SceneBattleInfo| { &m.battle_action_event_id },
+            |m: &mut SceneBattleInfo| { &mut m.battle_action_event_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GLIBGKGGEJL::GLIBGKGGEJL>(
-            "PJOJCJNLAAP",
-            |m: &SceneBattleInfo| { &m.PJOJCJNLAAP },
-            |m: &mut SceneBattleInfo| { &mut m.PJOJCJNLAAP },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BattleGridFightSpecialBattleInfo::BattleGridFightSpecialBattleInfo>(
+            "battle_evolve_build_data",
+            |m: &SceneBattleInfo| { &m.battle_evolve_build_data },
+            |m: &mut SceneBattleInfo| { &mut m.battle_evolve_build_data },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KIAICMELIMM::KIAICMELIMM>(
+            "battle_sword_training_data",
+            |m: &SceneBattleInfo| { &m.battle_sword_training_data },
+            |m: &mut SceneBattleInfo| { &mut m.battle_sword_training_data },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "FFMMNDGMKMO",
             |m: &SceneBattleInfo| { &m.FFMMNDGMKMO },
             |m: &mut SceneBattleInfo| { &mut m.FFMMNDGMKMO },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::H_63defa27::H_63defa27>(
-            "PMCEKILFBIO",
-            |m: &SceneBattleInfo| { &m.PMCEKILFBIO },
-            |m: &mut SceneBattleInfo| { &mut m.PMCEKILFBIO },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "battle_event",
+            |m: &SceneBattleInfo| { &m.battle_event },
+            |m: &mut SceneBattleInfo| { &mut m.battle_event },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KIAICMELIMM::KIAICMELIMM>(
-            "DFABBGKGDEI",
-            |m: &SceneBattleInfo| { &m.DFABBGKGDEI },
-            |m: &mut SceneBattleInfo| { &mut m.DFABBGKGDEI },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GridFightInfo::GridFightInfo>(
+            "battle_grid_fight_data",
+            |m: &SceneBattleInfo| { &m.battle_grid_fight_data },
+            |m: &mut SceneBattleInfo| { &mut m.battle_grid_fight_data },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BattleRogueMagicInfo::BattleRogueMagicInfo>(
             "battle_rogue_magic_info",
             |m: &SceneBattleInfo| { &m.battle_rogue_magic_info },
             |m: &mut SceneBattleInfo| { &mut m.battle_rogue_magic_info },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PKPFAHEBJIO::PKPFAHEBJIO>(
+            "battle_fate_data",
+            |m: &SceneBattleInfo| { &m.battle_fate_data },
+            |m: &mut SceneBattleInfo| { &mut m.battle_fate_data },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SceneBattleInfo>(
             "SceneBattleInfo",
@@ -205,43 +205,40 @@ impl ::protobuf::Message for SceneBattleInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
-                    self.monster_wave_list.push(is.read_message()?);
+                8 => {
+                    self.stage_id = is.read_uint32()?;
                 },
-                32 => {
-                    self.logic_random_seed = is.read_uint32()?;
+                18 => {
+                    self.battle_avatar_list.push(is.read_message()?);
+                },
+                24 => {
+                    self.monster_wave_length = is.read_uint32()?;
                 },
                 40 => {
+                    self.logic_random_seed = is.read_uint32()?;
+                },
+                50 => {
+                    self.buff_list.push(is.read_message()?);
+                },
+                64 => {
                     self.battle_id = is.read_uint32()?;
-                },
-                56 => {
-                    self.JAOIOKBBMFC = is.read_uint32()?;
-                },
-                66 => {
-                    self.battle_avatar_list.push(is.read_message()?);
                 },
                 88 => {
                     self.world_level = is.read_uint32()?;
                 },
                 96 => {
-                    self.rounds_limit = is.read_uint32()?;
+                    self.encrypt_result = is.read_bool()?;
                 },
                 104 => {
-                    self.IMEKCMNFLDI = is.read_bool()?;
+                    self.rounds_limit = is.read_uint32()?;
                 },
                 114 => {
-                    self.buff_list.push(is.read_message()?);
+                    self.monster_wave_list.push(is.read_message()?);
                 },
-                120 => {
-                    self.stage_id = is.read_uint32()?;
+                282 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_fate_rin_data)?;
                 },
-                258 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.EIGMKOJOEEI)?;
-                },
-                1402 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.LDPLAOHNLAP)?;
-                },
-                5498 => {
+                4538 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -256,26 +253,29 @@ impl ::protobuf::Message for SceneBattleInfo {
                     is.pop_limit(old_limit);
                     self.battle_target_info.insert(key, value);
                 },
-                5890 => {
-                    self.battle_event.push(is.read_message()?);
+                5178 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_action_event_id)?;
                 },
-                7722 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.FGOAKDCBIOE)?;
+                7810 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_evolve_build_data)?;
                 },
-                10642 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.PJOJCJNLAAP)?;
+                11042 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_sword_training_data)?;
                 },
-                14218 => {
+                12458 => {
                     self.FFMMNDGMKMO.push(is.read_message()?);
                 },
-                15058 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.PMCEKILFBIO)?;
+                12810 => {
+                    self.battle_event.push(is.read_message()?);
                 },
-                15866 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.DFABBGKGDEI)?;
+                13210 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_grid_fight_data)?;
                 },
-                16354 => {
+                14314 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_rogue_magic_info)?;
+                },
+                14442 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.battle_fate_data)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -289,44 +289,40 @@ impl ::protobuf::Message for SceneBattleInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.monster_wave_list {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        if self.logic_random_seed != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.logic_random_seed);
-        }
-        if self.battle_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.battle_id);
-        }
-        if self.JAOIOKBBMFC != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.JAOIOKBBMFC);
+        if self.stage_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.stage_id);
         }
         for value in &self.battle_avatar_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.world_level != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.world_level);
+        if self.monster_wave_length != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.monster_wave_length);
         }
-        if self.rounds_limit != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.rounds_limit);
-        }
-        if self.IMEKCMNFLDI != false {
-            my_size += 1 + 1;
+        if self.logic_random_seed != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.logic_random_seed);
         }
         for value in &self.buff_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.stage_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.stage_id);
+        if self.battle_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.battle_id);
         }
-        if let Some(v) = self.EIGMKOJOEEI.as_ref() {
-            let len = v.compute_size();
-            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        if self.world_level != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.world_level);
         }
-        if let Some(v) = self.LDPLAOHNLAP.as_ref() {
+        if self.encrypt_result != false {
+            my_size += 1 + 1;
+        }
+        if self.rounds_limit != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.rounds_limit);
+        }
+        for value in &self.monster_wave_list {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        if let Some(v) = self.battle_fate_rin_data.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -337,15 +333,15 @@ impl ::protobuf::Message for SceneBattleInfo {
             entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
-        for value in &self.battle_event {
-            let len = value.compute_size();
-            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        if let Some(v) = self.FGOAKDCBIOE.as_ref() {
+        if let Some(v) = self.battle_action_event_id.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.PJOJCJNLAAP.as_ref() {
+        if let Some(v) = self.battle_evolve_build_data.as_ref() {
+            let len = v.compute_size();
+            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.battle_sword_training_data.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -353,15 +349,19 @@ impl ::protobuf::Message for SceneBattleInfo {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.PMCEKILFBIO.as_ref() {
-            let len = v.compute_size();
+        for value in &self.battle_event {
+            let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.DFABBGKGDEI.as_ref() {
+        };
+        if let Some(v) = self.battle_grid_fight_data.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if let Some(v) = self.battle_rogue_magic_info.as_ref() {
+            let len = v.compute_size();
+            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.battle_fate_data.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -371,72 +371,72 @@ impl ::protobuf::Message for SceneBattleInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.monster_wave_list {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-        };
-        if self.logic_random_seed != 0 {
-            os.write_uint32(4, self.logic_random_seed)?;
-        }
-        if self.battle_id != 0 {
-            os.write_uint32(5, self.battle_id)?;
-        }
-        if self.JAOIOKBBMFC != 0 {
-            os.write_uint32(7, self.JAOIOKBBMFC)?;
+        if self.stage_id != 0 {
+            os.write_uint32(1, self.stage_id)?;
         }
         for v in &self.battle_avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
+        if self.monster_wave_length != 0 {
+            os.write_uint32(3, self.monster_wave_length)?;
+        }
+        if self.logic_random_seed != 0 {
+            os.write_uint32(5, self.logic_random_seed)?;
+        }
+        for v in &self.buff_list {
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+        };
+        if self.battle_id != 0 {
+            os.write_uint32(8, self.battle_id)?;
+        }
         if self.world_level != 0 {
             os.write_uint32(11, self.world_level)?;
         }
+        if self.encrypt_result != false {
+            os.write_bool(12, self.encrypt_result)?;
+        }
         if self.rounds_limit != 0 {
-            os.write_uint32(12, self.rounds_limit)?;
+            os.write_uint32(13, self.rounds_limit)?;
         }
-        if self.IMEKCMNFLDI != false {
-            os.write_bool(13, self.IMEKCMNFLDI)?;
-        }
-        for v in &self.buff_list {
+        for v in &self.monster_wave_list {
             ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
-        if self.stage_id != 0 {
-            os.write_uint32(15, self.stage_id)?;
-        }
-        if let Some(v) = self.EIGMKOJOEEI.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(32, v, os)?;
-        }
-        if let Some(v) = self.LDPLAOHNLAP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(175, v, os)?;
+        if let Some(v) = self.battle_fate_rin_data.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(35, v, os)?;
         }
         for (k, v) in &self.battle_target_info {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             let len = v.cached_size() as u64;
             entry_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-            os.write_raw_varint32(5498)?; // Tag.
+            os.write_raw_varint32(4538)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_uint32(1, *k)?;
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
-        for v in &self.battle_event {
-            ::protobuf::rt::write_message_field_with_cached_size(736, v, os)?;
-        };
-        if let Some(v) = self.FGOAKDCBIOE.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(965, v, os)?;
+        if let Some(v) = self.battle_action_event_id.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(647, v, os)?;
         }
-        if let Some(v) = self.PJOJCJNLAAP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1330, v, os)?;
+        if let Some(v) = self.battle_evolve_build_data.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(976, v, os)?;
+        }
+        if let Some(v) = self.battle_sword_training_data.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1380, v, os)?;
         }
         for v in &self.FFMMNDGMKMO {
-            ::protobuf::rt::write_message_field_with_cached_size(1777, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1557, v, os)?;
         };
-        if let Some(v) = self.PMCEKILFBIO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1882, v, os)?;
-        }
-        if let Some(v) = self.DFABBGKGDEI.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1983, v, os)?;
+        for v in &self.battle_event {
+            ::protobuf::rt::write_message_field_with_cached_size(1601, v, os)?;
+        };
+        if let Some(v) = self.battle_grid_fight_data.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1651, v, os)?;
         }
         if let Some(v) = self.battle_rogue_magic_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2044, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1789, v, os)?;
+        }
+        if let Some(v) = self.battle_fate_data.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1805, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -455,26 +455,26 @@ impl ::protobuf::Message for SceneBattleInfo {
     }
 
     fn clear(&mut self) {
-        self.monster_wave_list.clear();
-        self.logic_random_seed = 0;
-        self.battle_id = 0;
-        self.JAOIOKBBMFC = 0;
-        self.battle_avatar_list.clear();
-        self.world_level = 0;
-        self.rounds_limit = 0;
-        self.IMEKCMNFLDI = false;
-        self.buff_list.clear();
         self.stage_id = 0;
-        self.EIGMKOJOEEI.clear();
-        self.LDPLAOHNLAP.clear();
+        self.battle_avatar_list.clear();
+        self.monster_wave_length = 0;
+        self.logic_random_seed = 0;
+        self.buff_list.clear();
+        self.battle_id = 0;
+        self.world_level = 0;
+        self.encrypt_result = false;
+        self.rounds_limit = 0;
+        self.monster_wave_list.clear();
+        self.battle_fate_rin_data.clear();
         self.battle_target_info.clear();
-        self.battle_event.clear();
-        self.FGOAKDCBIOE.clear();
-        self.PJOJCJNLAAP.clear();
+        self.battle_action_event_id.clear();
+        self.battle_evolve_build_data.clear();
+        self.battle_sword_training_data.clear();
         self.FFMMNDGMKMO.clear();
-        self.PMCEKILFBIO.clear();
-        self.DFABBGKGDEI.clear();
+        self.battle_event.clear();
+        self.battle_grid_fight_data.clear();
         self.battle_rogue_magic_info.clear();
+        self.battle_fate_data.clear();
         self.special_fields.clear();
     }
 
@@ -503,35 +503,37 @@ impl ::protobuf::reflect::ProtobufValue for SceneBattleInfo {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x15SceneBattleInfo.proto\x1a\x12BattleAvatar.proto\x1a\x10BattleBuff.\
-    proto\x1a\x1bBattleEventBattleInfo.proto\x1a\x1aBattleRogueMagicInfo.pro\
-    to\x1a\x16BattleTargetList.proto\x1a\x11EDCFKACPFNB.proto\x1a\x11GLIBGKG\
-    GEJL.proto\x1a\x10H_63defa27.proto\x1a\x11KIAICMELIMM.proto\x1a\x11OJCBO\
-    MCCPDB.proto\x1a\x11PKPFAHEBJIO.proto\x1a\x16SceneMonsterWave.proto\"\
-    \xb3\x08\n\x0fSceneBattleInfo\x12=\n\x11monster_wave_list\x18\x03\x20\
-    \x03(\x0b2\x11.SceneMonsterWaveR\x0fmonsterWaveList\x12*\n\x11logic_rand\
-    om_seed\x18\x04\x20\x01(\rR\x0flogicRandomSeed\x12\x1b\n\tbattle_id\x18\
-    \x05\x20\x01(\rR\x08battleId\x12\x20\n\x0bJAOIOKBBMFC\x18\x07\x20\x01(\r\
-    R\x0bJAOIOKBBMFC\x12;\n\x12battle_avatar_list\x18\x08\x20\x03(\x0b2\r.Ba\
-    ttleAvatarR\x10battleAvatarList\x12\x1f\n\x0bworld_level\x18\x0b\x20\x01\
-    (\rR\nworldLevel\x12!\n\x0crounds_limit\x18\x0c\x20\x01(\rR\x0broundsLim\
-    it\x12\x20\n\x0bIMEKCMNFLDI\x18\r\x20\x01(\x08R\x0bIMEKCMNFLDI\x12(\n\tb\
-    uff_list\x18\x0e\x20\x03(\x0b2\x0b.BattleBuffR\x08buffList\x12\x19\n\x08\
-    stage_id\x18\x0f\x20\x01(\rR\x07stageId\x12.\n\x0bEIGMKOJOEEI\x18\x20\
-    \x20\x01(\x0b2\x0c.OJCBOMCCPDBR\x0bEIGMKOJOEEI\x12/\n\x0bLDPLAOHNLAP\x18\
-    \xaf\x01\x20\x01(\x0b2\x0c.PKPFAHEBJIOR\x0bLDPLAOHNLAP\x12U\n\x12battle_\
-    target_info\x18\xaf\x05\x20\x03(\x0b2&.SceneBattleInfo.BattleTargetInfoE\
-    ntryR\x10battleTargetInfo\x12:\n\x0cbattle_event\x18\xe0\x05\x20\x03(\
-    \x0b2\x16.BattleEventBattleInfoR\x0bbattleEvent\x12/\n\x0bFGOAKDCBIOE\
-    \x18\xc5\x07\x20\x01(\x0b2\x0c.EDCFKACPFNBR\x0bFGOAKDCBIOE\x12/\n\x0bPJO\
-    JCJNLAAP\x18\xb2\n\x20\x01(\x0b2\x0c.GLIBGKGGEJLR\x0bPJOJCJNLAAP\x120\n\
-    \x0bFFMMNDGMKMO\x18\xf1\r\x20\x03(\x0b2\r.BattleAvatarR\x0bFFMMNDGMKMO\
-    \x12.\n\x0bPMCEKILFBIO\x18\xda\x0e\x20\x01(\x0b2\x0b.H_63defa27R\x0bPMCE\
-    KILFBIO\x12/\n\x0bDFABBGKGDEI\x18\xbf\x0f\x20\x01(\x0b2\x0c.KIAICMELIMMR\
-    \x0bDFABBGKGDEI\x12M\n\x17battle_rogue_magic_info\x18\xfc\x0f\x20\x01(\
-    \x0b2\x15.BattleRogueMagicInfoR\x14battleRogueMagicInfo\x1aV\n\x15Battle\
-    TargetInfoEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12'\n\x05va\
-    lue\x18\x02\x20\x01(\x0b2\x11.BattleTargetListR\x05value:\x028\x01b\x06p\
-    roto3\
+    proto\x1a\x1bBattleEventBattleInfo.proto\x1a&BattleGridFightSpecialBattl\
+    eInfo.proto\x1a\x1aBattleRogueMagicInfo.proto\x1a\x16BattleTargetList.pr\
+    oto\x1a\x11EDCFKACPFNB.proto\x1a\x11GLIBGKGGEJL.proto\x1a\x13GridFightIn\
+    fo.proto\x1a\x11KIAICMELIMM.proto\x1a\x11PKPFAHEBJIO.proto\x1a\x16SceneM\
+    onsterWave.proto\"\xcd\t\n\x0fSceneBattleInfo\x12\x19\n\x08stage_id\x18\
+    \x01\x20\x01(\rR\x07stageId\x12;\n\x12battle_avatar_list\x18\x02\x20\x03\
+    (\x0b2\r.BattleAvatarR\x10battleAvatarList\x12.\n\x13monster_wave_length\
+    \x18\x03\x20\x01(\rR\x11monsterWaveLength\x12*\n\x11logic_random_seed\
+    \x18\x05\x20\x01(\rR\x0flogicRandomSeed\x12(\n\tbuff_list\x18\x06\x20\
+    \x03(\x0b2\x0b.BattleBuffR\x08buffList\x12\x1b\n\tbattle_id\x18\x08\x20\
+    \x01(\rR\x08battleId\x12\x1f\n\x0bworld_level\x18\x0b\x20\x01(\rR\nworld\
+    Level\x12%\n\x0eencrypt_result\x18\x0c\x20\x01(\x08R\rencryptResult\x12!\
+    \n\x0crounds_limit\x18\r\x20\x01(\rR\x0broundsLimit\x12=\n\x11monster_wa\
+    ve_list\x18\x0e\x20\x03(\x0b2\x11.SceneMonsterWaveR\x0fmonsterWaveList\
+    \x12=\n\x14battle_fate_rin_data\x18#\x20\x01(\x0b2\x0c.GLIBGKGGEJLR\x11b\
+    attleFateRinData\x12U\n\x12battle_target_info\x18\xb7\x04\x20\x03(\x0b2&\
+    .SceneBattleInfo.BattleTargetInfoEntryR\x10battleTargetInfo\x12B\n\x16ba\
+    ttle_action_event_id\x18\x87\x05\x20\x01(\x0b2\x0c.EDCFKACPFNBR\x13battl\
+    eActionEventId\x12[\n\x18battle_evolve_build_data\x18\xd0\x07\x20\x01(\
+    \x0b2!.BattleGridFightSpecialBattleInfoR\x15battleEvolveBuildData\x12J\n\
+    \x1abattle_sword_training_data\x18\xe4\n\x20\x01(\x0b2\x0c.KIAICMELIMMR\
+    \x17battleSwordTrainingData\x120\n\x0bFFMMNDGMKMO\x18\x95\x0c\x20\x03(\
+    \x0b2\r.BattleAvatarR\x0bFFMMNDGMKMO\x12:\n\x0cbattle_event\x18\xc1\x0c\
+    \x20\x03(\x0b2\x16.BattleEventBattleInfoR\x0bbattleEvent\x12D\n\x16battl\
+    e_grid_fight_data\x18\xf3\x0c\x20\x01(\x0b2\x0e.GridFightInfoR\x13battle\
+    GridFightData\x12M\n\x17battle_rogue_magic_info\x18\xfd\r\x20\x01(\x0b2\
+    \x15.BattleRogueMagicInfoR\x14battleRogueMagicInfo\x127\n\x10battle_fate\
+    _data\x18\x8d\x0e\x20\x01(\x0b2\x0c.PKPFAHEBJIOR\x0ebattleFateData\x1aV\
+    \n\x15BattleTargetInfoEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\
+    \x12'\n\x05value\x18\x02\x20\x01(\x0b2\x11.BattleTargetListR\x05value:\
+    \x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -552,13 +554,13 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
             deps.push(super::BattleAvatar::file_descriptor().clone());
             deps.push(super::BattleBuff::file_descriptor().clone());
             deps.push(super::BattleEventBattleInfo::file_descriptor().clone());
+            deps.push(super::BattleGridFightSpecialBattleInfo::file_descriptor().clone());
             deps.push(super::BattleRogueMagicInfo::file_descriptor().clone());
             deps.push(super::BattleTargetList::file_descriptor().clone());
             deps.push(super::EDCFKACPFNB::file_descriptor().clone());
             deps.push(super::GLIBGKGGEJL::file_descriptor().clone());
-            deps.push(super::H_63defa27::file_descriptor().clone());
+            deps.push(super::GridFightInfo::file_descriptor().clone());
             deps.push(super::KIAICMELIMM::file_descriptor().clone());
-            deps.push(super::OJCBOMCCPDB::file_descriptor().clone());
             deps.push(super::PKPFAHEBJIO::file_descriptor().clone());
             deps.push(super::SceneMonsterWave::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);

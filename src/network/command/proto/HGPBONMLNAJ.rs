@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HGPBONMLNAJ {
     // message fields
-    // @@protoc_insertion_point(field:HGPBONMLNAJ.status)
-    pub status: ::protobuf::EnumOrUnknown<super::DBKAAJAEGNM::DBKAAJAEGNM>,
     // @@protoc_insertion_point(field:HGPBONMLNAJ.progress)
     pub progress: u32,
+    // @@protoc_insertion_point(field:HGPBONMLNAJ.status)
+    pub status: ::protobuf::EnumOrUnknown<super::DBKAAJAEGNM::DBKAAJAEGNM>,
     // @@protoc_insertion_point(field:HGPBONMLNAJ.IBEFDOMBEHM)
     pub IBEFDOMBEHM: u32,
     // special fields
@@ -54,14 +54,14 @@ impl HGPBONMLNAJ {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "status",
-            |m: &HGPBONMLNAJ| { &m.status },
-            |m: &mut HGPBONMLNAJ| { &mut m.status },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "progress",
             |m: &HGPBONMLNAJ| { &m.progress },
             |m: &mut HGPBONMLNAJ| { &mut m.progress },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "status",
+            |m: &HGPBONMLNAJ| { &m.status },
+            |m: &mut HGPBONMLNAJ| { &mut m.status },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IBEFDOMBEHM",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for HGPBONMLNAJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.status = is.read_enum_or_unknown()?;
-                },
-                40 => {
+                16 => {
                     self.progress = is.read_uint32()?;
                 },
-                56 => {
+                104 => {
+                    self.status = is.read_enum_or_unknown()?;
+                },
+                112 => {
                     self.IBEFDOMBEHM = is.read_uint32()?;
                 },
                 tag => {
@@ -107,14 +107,14 @@ impl ::protobuf::Message for HGPBONMLNAJ {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.status != ::protobuf::EnumOrUnknown::new(super::DBKAAJAEGNM::DBKAAJAEGNM::DBKAAJAEGNM_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(4, self.status.value());
-        }
         if self.progress != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.progress);
+            my_size += ::protobuf::rt::uint32_size(2, self.progress);
+        }
+        if self.status != ::protobuf::EnumOrUnknown::new(super::DBKAAJAEGNM::DBKAAJAEGNM::DBKAAJAEGNM_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(13, self.status.value());
         }
         if self.IBEFDOMBEHM != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.IBEFDOMBEHM);
+            my_size += ::protobuf::rt::uint32_size(14, self.IBEFDOMBEHM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for HGPBONMLNAJ {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.status != ::protobuf::EnumOrUnknown::new(super::DBKAAJAEGNM::DBKAAJAEGNM::DBKAAJAEGNM_NLCDGIPGFDJ) {
-            os.write_enum(4, ::protobuf::EnumOrUnknown::value(&self.status))?;
-        }
         if self.progress != 0 {
-            os.write_uint32(5, self.progress)?;
+            os.write_uint32(2, self.progress)?;
+        }
+        if self.status != ::protobuf::EnumOrUnknown::new(super::DBKAAJAEGNM::DBKAAJAEGNM::DBKAAJAEGNM_NLCDGIPGFDJ) {
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
         if self.IBEFDOMBEHM != 0 {
-            os.write_uint32(7, self.IBEFDOMBEHM)?;
+            os.write_uint32(14, self.IBEFDOMBEHM)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,16 +148,16 @@ impl ::protobuf::Message for HGPBONMLNAJ {
     }
 
     fn clear(&mut self) {
-        self.status = ::protobuf::EnumOrUnknown::new(super::DBKAAJAEGNM::DBKAAJAEGNM::DBKAAJAEGNM_NLCDGIPGFDJ);
         self.progress = 0;
+        self.status = ::protobuf::EnumOrUnknown::new(super::DBKAAJAEGNM::DBKAAJAEGNM::DBKAAJAEGNM_NLCDGIPGFDJ);
         self.IBEFDOMBEHM = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HGPBONMLNAJ {
         static instance: HGPBONMLNAJ = HGPBONMLNAJ {
-            status: ::protobuf::EnumOrUnknown::from_i32(0),
             progress: 0,
+            status: ::protobuf::EnumOrUnknown::from_i32(0),
             IBEFDOMBEHM: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for HGPBONMLNAJ {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11HGPBONMLNAJ.proto\x1a\x11DBKAAJAEGNM.proto\"q\n\x0bHGPBONMLNAJ\x12\
-    $\n\x06status\x18\x04\x20\x01(\x0e2\x0c.DBKAAJAEGNMR\x06status\x12\x1a\n\
-    \x08progress\x18\x05\x20\x01(\rR\x08progress\x12\x20\n\x0bIBEFDOMBEHM\
-    \x18\x07\x20\x01(\rR\x0bIBEFDOMBEHMb\x06proto3\
+    \x1a\n\x08progress\x18\x02\x20\x01(\rR\x08progress\x12$\n\x06status\x18\
+    \r\x20\x01(\x0e2\x0c.DBKAAJAEGNMR\x06status\x12\x20\n\x0bIBEFDOMBEHM\x18\
+    \x0e\x20\x01(\rR\x0bIBEFDOMBEHMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

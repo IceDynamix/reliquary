@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RogueTournEnterRogueCocoonSceneCsReq {
     // message fields
-    // @@protoc_insertion_point(field:RogueTournEnterRogueCocoonSceneCsReq.avatar_list)
-    pub avatar_list: ::std::vec::Vec<super::AvatarLineup::AvatarLineup>,
     // @@protoc_insertion_point(field:RogueTournEnterRogueCocoonSceneCsReq.DCNNFJLABPL)
     pub DCNNFJLABPL: u32,
     // @@protoc_insertion_point(field:RogueTournEnterRogueCocoonSceneCsReq.HECCOBFBJFI)
     pub HECCOBFBJFI: u32,
+    // @@protoc_insertion_point(field:RogueTournEnterRogueCocoonSceneCsReq.avatar_list)
+    pub avatar_list: ::std::vec::Vec<super::AvatarIdentifier::AvatarIdentifier>,
+    // @@protoc_insertion_point(field:RogueTournEnterRogueCocoonSceneCsReq.difficulty)
+    pub difficulty: u32,
     // @@protoc_insertion_point(field:RogueTournEnterRogueCocoonSceneCsReq.NBLMAGLGCGN)
     pub NBLMAGLGCGN: u32,
-    // @@protoc_insertion_point(field:RogueTournEnterRogueCocoonSceneCsReq.difficulty_level)
-    pub difficulty_level: u32,
     // special fields
     // @@protoc_insertion_point(special_field:RogueTournEnterRogueCocoonSceneCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,11 +57,6 @@ impl RogueTournEnterRogueCocoonSceneCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "avatar_list",
-            |m: &RogueTournEnterRogueCocoonSceneCsReq| { &m.avatar_list },
-            |m: &mut RogueTournEnterRogueCocoonSceneCsReq| { &mut m.avatar_list },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DCNNFJLABPL",
             |m: &RogueTournEnterRogueCocoonSceneCsReq| { &m.DCNNFJLABPL },
@@ -72,15 +67,20 @@ impl RogueTournEnterRogueCocoonSceneCsReq {
             |m: &RogueTournEnterRogueCocoonSceneCsReq| { &m.HECCOBFBJFI },
             |m: &mut RogueTournEnterRogueCocoonSceneCsReq| { &mut m.HECCOBFBJFI },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "avatar_list",
+            |m: &RogueTournEnterRogueCocoonSceneCsReq| { &m.avatar_list },
+            |m: &mut RogueTournEnterRogueCocoonSceneCsReq| { &mut m.avatar_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "difficulty",
+            |m: &RogueTournEnterRogueCocoonSceneCsReq| { &m.difficulty },
+            |m: &mut RogueTournEnterRogueCocoonSceneCsReq| { &mut m.difficulty },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NBLMAGLGCGN",
             |m: &RogueTournEnterRogueCocoonSceneCsReq| { &m.NBLMAGLGCGN },
             |m: &mut RogueTournEnterRogueCocoonSceneCsReq| { &mut m.NBLMAGLGCGN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "difficulty_level",
-            |m: &RogueTournEnterRogueCocoonSceneCsReq| { &m.difficulty_level },
-            |m: &mut RogueTournEnterRogueCocoonSceneCsReq| { &mut m.difficulty_level },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RogueTournEnterRogueCocoonSceneCsReq>(
             "RogueTournEnterRogueCocoonSceneCsReq",
@@ -100,20 +100,20 @@ impl ::protobuf::Message for RogueTournEnterRogueCocoonSceneCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    self.avatar_list.push(is.read_message()?);
-                },
-                40 => {
+                32 => {
                     self.DCNNFJLABPL = is.read_uint32()?;
                 },
-                64 => {
+                40 => {
                     self.HECCOBFBJFI = is.read_uint32()?;
                 },
-                80 => {
-                    self.NBLMAGLGCGN = is.read_uint32()?;
+                50 => {
+                    self.avatar_list.push(is.read_message()?);
                 },
-                96 => {
-                    self.difficulty_level = is.read_uint32()?;
+                80 => {
+                    self.difficulty = is.read_uint32()?;
+                },
+                104 => {
+                    self.NBLMAGLGCGN = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,21 +127,21 @@ impl ::protobuf::Message for RogueTournEnterRogueCocoonSceneCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.DCNNFJLABPL != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.DCNNFJLABPL);
+        }
+        if self.HECCOBFBJFI != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.HECCOBFBJFI);
+        }
         for value in &self.avatar_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.DCNNFJLABPL != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.DCNNFJLABPL);
-        }
-        if self.HECCOBFBJFI != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.HECCOBFBJFI);
+        if self.difficulty != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.difficulty);
         }
         if self.NBLMAGLGCGN != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.NBLMAGLGCGN);
-        }
-        if self.difficulty_level != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.difficulty_level);
+            my_size += ::protobuf::rt::uint32_size(13, self.NBLMAGLGCGN);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,20 +149,20 @@ impl ::protobuf::Message for RogueTournEnterRogueCocoonSceneCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-        };
         if self.DCNNFJLABPL != 0 {
-            os.write_uint32(5, self.DCNNFJLABPL)?;
+            os.write_uint32(4, self.DCNNFJLABPL)?;
         }
         if self.HECCOBFBJFI != 0 {
-            os.write_uint32(8, self.HECCOBFBJFI)?;
+            os.write_uint32(5, self.HECCOBFBJFI)?;
+        }
+        for v in &self.avatar_list {
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+        };
+        if self.difficulty != 0 {
+            os.write_uint32(10, self.difficulty)?;
         }
         if self.NBLMAGLGCGN != 0 {
-            os.write_uint32(10, self.NBLMAGLGCGN)?;
-        }
-        if self.difficulty_level != 0 {
-            os.write_uint32(12, self.difficulty_level)?;
+            os.write_uint32(13, self.NBLMAGLGCGN)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,21 +181,21 @@ impl ::protobuf::Message for RogueTournEnterRogueCocoonSceneCsReq {
     }
 
     fn clear(&mut self) {
-        self.avatar_list.clear();
         self.DCNNFJLABPL = 0;
         self.HECCOBFBJFI = 0;
+        self.avatar_list.clear();
+        self.difficulty = 0;
         self.NBLMAGLGCGN = 0;
-        self.difficulty_level = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RogueTournEnterRogueCocoonSceneCsReq {
         static instance: RogueTournEnterRogueCocoonSceneCsReq = RogueTournEnterRogueCocoonSceneCsReq {
-            avatar_list: ::std::vec::Vec::new(),
             DCNNFJLABPL: 0,
             HECCOBFBJFI: 0,
+            avatar_list: ::std::vec::Vec::new(),
+            difficulty: 0,
             NBLMAGLGCGN: 0,
-            difficulty_level: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -220,13 +220,13 @@ impl ::protobuf::reflect::ProtobufValue for RogueTournEnterRogueCocoonSceneCsReq
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n*RogueTournEnterRogueCocoonSceneCsReq.proto\x1a\x12AvatarLineup.proto\
-    \"\xe7\x01\n$RogueTournEnterRogueCocoonSceneCsReq\x12.\n\x0bavatar_list\
-    \x18\x01\x20\x03(\x0b2\r.AvatarLineupR\navatarList\x12\x20\n\x0bDCNNFJLA\
-    BPL\x18\x05\x20\x01(\rR\x0bDCNNFJLABPL\x12\x20\n\x0bHECCOBFBJFI\x18\x08\
-    \x20\x01(\rR\x0bHECCOBFBJFI\x12\x20\n\x0bNBLMAGLGCGN\x18\n\x20\x01(\rR\
-    \x0bNBLMAGLGCGN\x12)\n\x10difficulty_level\x18\x0c\x20\x01(\rR\x0fdiffic\
-    ultyLevelb\x06proto3\
+    \n*RogueTournEnterRogueCocoonSceneCsReq.proto\x1a\x16AvatarIdentifier.pr\
+    oto\"\xe0\x01\n$RogueTournEnterRogueCocoonSceneCsReq\x12\x20\n\x0bDCNNFJ\
+    LABPL\x18\x04\x20\x01(\rR\x0bDCNNFJLABPL\x12\x20\n\x0bHECCOBFBJFI\x18\
+    \x05\x20\x01(\rR\x0bHECCOBFBJFI\x122\n\x0bavatar_list\x18\x06\x20\x03(\
+    \x0b2\x11.AvatarIdentifierR\navatarList\x12\x1e\n\ndifficulty\x18\n\x20\
+    \x01(\rR\ndifficulty\x12\x20\n\x0bNBLMAGLGCGN\x18\r\x20\x01(\rR\x0bNBLMA\
+    GLGCGNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -244,7 +244,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::AvatarLineup::file_descriptor().clone());
+            deps.push(super::AvatarIdentifier::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(RogueTournEnterRogueCocoonSceneCsReq::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

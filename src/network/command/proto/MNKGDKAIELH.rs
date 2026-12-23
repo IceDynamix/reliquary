@@ -30,12 +30,12 @@ pub struct MNKGDKAIELH {
     // message fields
     // @@protoc_insertion_point(field:MNKGDKAIELH.status)
     pub status: ::protobuf::EnumOrUnknown<super::TrainVisitorStatus::TrainVisitorStatus>,
-    // @@protoc_insertion_point(field:MNKGDKAIELH.HBGLEOAJJGE)
-    pub HBGLEOAJJGE: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:MNKGDKAIELH.IMHLMHKOPLD)
     pub IMHLMHKOPLD: u32,
     // @@protoc_insertion_point(field:MNKGDKAIELH.DOOACEHOPEE)
     pub DOOACEHOPEE: u32,
+    // @@protoc_insertion_point(field:MNKGDKAIELH.HBGLEOAJJGE)
+    pub HBGLEOAJJGE: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:MNKGDKAIELH.LHNHMFEKNDJ)
     pub LHNHMFEKNDJ: bool,
     // special fields
@@ -62,11 +62,6 @@ impl MNKGDKAIELH {
             |m: &MNKGDKAIELH| { &m.status },
             |m: &mut MNKGDKAIELH| { &mut m.status },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HBGLEOAJJGE",
-            |m: &MNKGDKAIELH| { &m.HBGLEOAJJGE },
-            |m: &mut MNKGDKAIELH| { &mut m.HBGLEOAJJGE },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IMHLMHKOPLD",
             |m: &MNKGDKAIELH| { &m.IMHLMHKOPLD },
@@ -76,6 +71,11 @@ impl MNKGDKAIELH {
             "DOOACEHOPEE",
             |m: &MNKGDKAIELH| { &m.DOOACEHOPEE },
             |m: &mut MNKGDKAIELH| { &mut m.DOOACEHOPEE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "HBGLEOAJJGE",
+            |m: &MNKGDKAIELH| { &m.HBGLEOAJJGE },
+            |m: &mut MNKGDKAIELH| { &mut m.HBGLEOAJJGE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LHNHMFEKNDJ",
@@ -100,22 +100,22 @@ impl ::protobuf::Message for MNKGDKAIELH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                8 => {
                     self.status = is.read_enum_or_unknown()?;
                 },
-                34 => {
-                    is.read_repeated_packed_uint32_into(&mut self.HBGLEOAJJGE)?;
-                },
-                32 => {
-                    self.HBGLEOAJJGE.push(is.read_uint32()?);
-                },
-                64 => {
+                48 => {
                     self.IMHLMHKOPLD = is.read_uint32()?;
                 },
-                96 => {
+                56 => {
                     self.DOOACEHOPEE = is.read_uint32()?;
                 },
-                112 => {
+                66 => {
+                    is.read_repeated_packed_uint32_into(&mut self.HBGLEOAJJGE)?;
+                },
+                64 => {
+                    self.HBGLEOAJJGE.push(is.read_uint32()?);
+                },
+                104 => {
                     self.LHNHMFEKNDJ = is.read_bool()?;
                 },
                 tag => {
@@ -131,15 +131,15 @@ impl ::protobuf::Message for MNKGDKAIELH {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.status != ::protobuf::EnumOrUnknown::new(super::TrainVisitorStatus::TrainVisitorStatus::TrainVisitorStatus_None) {
-            my_size += ::protobuf::rt::int32_size(2, self.status.value());
+            my_size += ::protobuf::rt::int32_size(1, self.status.value());
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.HBGLEOAJJGE);
         if self.IMHLMHKOPLD != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.IMHLMHKOPLD);
+            my_size += ::protobuf::rt::uint32_size(6, self.IMHLMHKOPLD);
         }
         if self.DOOACEHOPEE != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.DOOACEHOPEE);
+            my_size += ::protobuf::rt::uint32_size(7, self.DOOACEHOPEE);
         }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.HBGLEOAJJGE);
         if self.LHNHMFEKNDJ != false {
             my_size += 1 + 1;
         }
@@ -150,17 +150,17 @@ impl ::protobuf::Message for MNKGDKAIELH {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.status != ::protobuf::EnumOrUnknown::new(super::TrainVisitorStatus::TrainVisitorStatus::TrainVisitorStatus_None) {
-            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.status))?;
+            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.status))?;
         }
-        os.write_repeated_packed_uint32(4, &self.HBGLEOAJJGE)?;
         if self.IMHLMHKOPLD != 0 {
-            os.write_uint32(8, self.IMHLMHKOPLD)?;
+            os.write_uint32(6, self.IMHLMHKOPLD)?;
         }
         if self.DOOACEHOPEE != 0 {
-            os.write_uint32(12, self.DOOACEHOPEE)?;
+            os.write_uint32(7, self.DOOACEHOPEE)?;
         }
+        os.write_repeated_packed_uint32(8, &self.HBGLEOAJJGE)?;
         if self.LHNHMFEKNDJ != false {
-            os.write_bool(14, self.LHNHMFEKNDJ)?;
+            os.write_bool(13, self.LHNHMFEKNDJ)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -180,9 +180,9 @@ impl ::protobuf::Message for MNKGDKAIELH {
 
     fn clear(&mut self) {
         self.status = ::protobuf::EnumOrUnknown::new(super::TrainVisitorStatus::TrainVisitorStatus::TrainVisitorStatus_None);
-        self.HBGLEOAJJGE.clear();
         self.IMHLMHKOPLD = 0;
         self.DOOACEHOPEE = 0;
+        self.HBGLEOAJJGE.clear();
         self.LHNHMFEKNDJ = false;
         self.special_fields.clear();
     }
@@ -190,9 +190,9 @@ impl ::protobuf::Message for MNKGDKAIELH {
     fn default_instance() -> &'static MNKGDKAIELH {
         static instance: MNKGDKAIELH = MNKGDKAIELH {
             status: ::protobuf::EnumOrUnknown::from_i32(0),
-            HBGLEOAJJGE: ::std::vec::Vec::new(),
             IMHLMHKOPLD: 0,
             DOOACEHOPEE: 0,
+            HBGLEOAJJGE: ::std::vec::Vec::new(),
             LHNHMFEKNDJ: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -219,11 +219,11 @@ impl ::protobuf::reflect::ProtobufValue for MNKGDKAIELH {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11MNKGDKAIELH.proto\x1a\x18TrainVisitorStatus.proto\"\xc2\x01\n\x0bM\
-    NKGDKAIELH\x12+\n\x06status\x18\x02\x20\x01(\x0e2\x13.TrainVisitorStatus\
-    R\x06status\x12\x20\n\x0bHBGLEOAJJGE\x18\x04\x20\x03(\rR\x0bHBGLEOAJJGE\
-    \x12\x20\n\x0bIMHLMHKOPLD\x18\x08\x20\x01(\rR\x0bIMHLMHKOPLD\x12\x20\n\
-    \x0bDOOACEHOPEE\x18\x0c\x20\x01(\rR\x0bDOOACEHOPEE\x12\x20\n\x0bLHNHMFEK\
-    NDJ\x18\x0e\x20\x01(\x08R\x0bLHNHMFEKNDJb\x06proto3\
+    NKGDKAIELH\x12+\n\x06status\x18\x01\x20\x01(\x0e2\x13.TrainVisitorStatus\
+    R\x06status\x12\x20\n\x0bIMHLMHKOPLD\x18\x06\x20\x01(\rR\x0bIMHLMHKOPLD\
+    \x12\x20\n\x0bDOOACEHOPEE\x18\x07\x20\x01(\rR\x0bDOOACEHOPEE\x12\x20\n\
+    \x0bHBGLEOAJJGE\x18\x08\x20\x03(\rR\x0bHBGLEOAJJGE\x12\x20\n\x0bLHNHMFEK\
+    NDJ\x18\r\x20\x01(\x08R\x0bLHNHMFEKNDJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

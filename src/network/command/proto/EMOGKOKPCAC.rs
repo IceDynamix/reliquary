@@ -79,10 +79,10 @@ impl ::protobuf::Message for EMOGKOKPCAC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                72 => {
                     self.GAACGAMLFDN = is.read_uint32()?;
                 },
-                88 => {
+                80 => {
                     self.GLKHAHHNPPA = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for EMOGKOKPCAC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.GAACGAMLFDN != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.GAACGAMLFDN);
+            my_size += ::protobuf::rt::uint32_size(9, self.GAACGAMLFDN);
         }
         if self.GLKHAHHNPPA != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.GLKHAHHNPPA);
+            my_size += ::protobuf::rt::uint32_size(10, self.GLKHAHHNPPA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for EMOGKOKPCAC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.GAACGAMLFDN != 0 {
-            os.write_uint32(4, self.GAACGAMLFDN)?;
+            os.write_uint32(9, self.GAACGAMLFDN)?;
         }
         if self.GLKHAHHNPPA != 0 {
-            os.write_uint32(11, self.GLKHAHHNPPA)?;
+            os.write_uint32(10, self.GLKHAHHNPPA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for EMOGKOKPCAC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EMOGKOKPCAC.proto\"Q\n\x0bEMOGKOKPCAC\x12\x20\n\x0bGAACGAMLFDN\x18\
-    \x04\x20\x01(\rR\x0bGAACGAMLFDN\x12\x20\n\x0bGLKHAHHNPPA\x18\x0b\x20\x01\
-    (\rR\x0bGLKHAHHNPPAb\x06proto3\
+    \t\x20\x01(\rR\x0bGAACGAMLFDN\x12\x20\n\x0bGLKHAHHNPPA\x18\n\x20\x01(\rR\
+    \x0bGLKHAHHNPPAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

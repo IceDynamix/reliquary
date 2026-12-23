@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BlindBoxOpenBoxScRsp {
     // message fields
-    // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.IONFCNANEKK)
-    pub IONFCNANEKK: ::std::vec::Vec<super::BHJEBMOOJED::BHJEBMOOJED>,
-    // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.ANMILKKMMIM)
-    pub ANMILKKMMIM: u32,
     // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.GACKJLBPKGD)
-    pub GACKJLBPKGD: u32,
     // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.MFLLLJHBDAI)
     pub MFLLLJHBDAI: u32,
+    // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.pool_id)
+    pub pool_id: u32,
     // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.PJFDGJCHBPJ)
     pub PJFDGJCHBPJ: u32,
+    // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.ANMILKKMMIM)
+    pub ANMILKKMMIM: u32,
+    // @@protoc_insertion_point(field:BlindBoxOpenBoxScRsp.IONFCNANEKK)
+    pub IONFCNANEKK: ::std::vec::Vec<super::BHJEBMOOJED::BHJEBMOOJED>,
     // special fields
     // @@protoc_insertion_point(special_field:BlindBoxOpenBoxScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,25 +59,10 @@ impl BlindBoxOpenBoxScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "IONFCNANEKK",
-            |m: &BlindBoxOpenBoxScRsp| { &m.IONFCNANEKK },
-            |m: &mut BlindBoxOpenBoxScRsp| { &mut m.IONFCNANEKK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ANMILKKMMIM",
-            |m: &BlindBoxOpenBoxScRsp| { &m.ANMILKKMMIM },
-            |m: &mut BlindBoxOpenBoxScRsp| { &mut m.ANMILKKMMIM },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &BlindBoxOpenBoxScRsp| { &m.retcode },
             |m: &mut BlindBoxOpenBoxScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GACKJLBPKGD",
-            |m: &BlindBoxOpenBoxScRsp| { &m.GACKJLBPKGD },
-            |m: &mut BlindBoxOpenBoxScRsp| { &mut m.GACKJLBPKGD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MFLLLJHBDAI",
@@ -85,9 +70,24 @@ impl BlindBoxOpenBoxScRsp {
             |m: &mut BlindBoxOpenBoxScRsp| { &mut m.MFLLLJHBDAI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "pool_id",
+            |m: &BlindBoxOpenBoxScRsp| { &m.pool_id },
+            |m: &mut BlindBoxOpenBoxScRsp| { &mut m.pool_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PJFDGJCHBPJ",
             |m: &BlindBoxOpenBoxScRsp| { &m.PJFDGJCHBPJ },
             |m: &mut BlindBoxOpenBoxScRsp| { &mut m.PJFDGJCHBPJ },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "ANMILKKMMIM",
+            |m: &BlindBoxOpenBoxScRsp| { &m.ANMILKKMMIM },
+            |m: &mut BlindBoxOpenBoxScRsp| { &mut m.ANMILKKMMIM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "IONFCNANEKK",
+            |m: &BlindBoxOpenBoxScRsp| { &m.IONFCNANEKK },
+            |m: &mut BlindBoxOpenBoxScRsp| { &mut m.IONFCNANEKK },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BlindBoxOpenBoxScRsp>(
             "BlindBoxOpenBoxScRsp",
@@ -107,23 +107,23 @@ impl ::protobuf::Message for BlindBoxOpenBoxScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    self.IONFCNANEKK.push(is.read_message()?);
-                },
                 16 => {
-                    self.ANMILKKMMIM = is.read_uint32()?;
-                },
-                32 => {
                     self.retcode = is.read_uint32()?;
                 },
-                72 => {
-                    self.GACKJLBPKGD = is.read_uint32()?;
-                },
-                112 => {
+                48 => {
                     self.MFLLLJHBDAI = is.read_uint32()?;
                 },
-                120 => {
+                56 => {
+                    self.pool_id = is.read_uint32()?;
+                },
+                64 => {
                     self.PJFDGJCHBPJ = is.read_uint32()?;
+                },
+                80 => {
+                    self.ANMILKKMMIM = is.read_uint32()?;
+                },
+                122 => {
+                    self.IONFCNANEKK.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -137,49 +137,49 @@ impl ::protobuf::Message for BlindBoxOpenBoxScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
+        }
+        if self.MFLLLJHBDAI != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.MFLLLJHBDAI);
+        }
+        if self.pool_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.pool_id);
+        }
+        if self.PJFDGJCHBPJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.PJFDGJCHBPJ);
+        }
+        if self.ANMILKKMMIM != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.ANMILKKMMIM);
+        }
         for value in &self.IONFCNANEKK {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.ANMILKKMMIM != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.ANMILKKMMIM);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
-        }
-        if self.GACKJLBPKGD != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.GACKJLBPKGD);
-        }
-        if self.MFLLLJHBDAI != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.MFLLLJHBDAI);
-        }
-        if self.PJFDGJCHBPJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.PJFDGJCHBPJ);
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.IONFCNANEKK {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-        };
-        if self.ANMILKKMMIM != 0 {
-            os.write_uint32(2, self.ANMILKKMMIM)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(4, self.retcode)?;
-        }
-        if self.GACKJLBPKGD != 0 {
-            os.write_uint32(9, self.GACKJLBPKGD)?;
+            os.write_uint32(2, self.retcode)?;
         }
         if self.MFLLLJHBDAI != 0 {
-            os.write_uint32(14, self.MFLLLJHBDAI)?;
+            os.write_uint32(6, self.MFLLLJHBDAI)?;
+        }
+        if self.pool_id != 0 {
+            os.write_uint32(7, self.pool_id)?;
         }
         if self.PJFDGJCHBPJ != 0 {
-            os.write_uint32(15, self.PJFDGJCHBPJ)?;
+            os.write_uint32(8, self.PJFDGJCHBPJ)?;
         }
+        if self.ANMILKKMMIM != 0 {
+            os.write_uint32(10, self.ANMILKKMMIM)?;
+        }
+        for v in &self.IONFCNANEKK {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -197,23 +197,23 @@ impl ::protobuf::Message for BlindBoxOpenBoxScRsp {
     }
 
     fn clear(&mut self) {
-        self.IONFCNANEKK.clear();
-        self.ANMILKKMMIM = 0;
         self.retcode = 0;
-        self.GACKJLBPKGD = 0;
         self.MFLLLJHBDAI = 0;
+        self.pool_id = 0;
         self.PJFDGJCHBPJ = 0;
+        self.ANMILKKMMIM = 0;
+        self.IONFCNANEKK.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BlindBoxOpenBoxScRsp {
         static instance: BlindBoxOpenBoxScRsp = BlindBoxOpenBoxScRsp {
-            IONFCNANEKK: ::std::vec::Vec::new(),
-            ANMILKKMMIM: 0,
             retcode: 0,
-            GACKJLBPKGD: 0,
             MFLLLJHBDAI: 0,
+            pool_id: 0,
             PJFDGJCHBPJ: 0,
+            ANMILKKMMIM: 0,
+            IONFCNANEKK: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -238,13 +238,13 @@ impl ::protobuf::reflect::ProtobufValue for BlindBoxOpenBoxScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1aBlindBoxOpenBoxScRsp.proto\x1a\x11BHJEBMOOJED.proto\"\xe8\x01\n\
-    \x14BlindBoxOpenBoxScRsp\x12.\n\x0bIONFCNANEKK\x18\x01\x20\x03(\x0b2\x0c\
-    .BHJEBMOOJEDR\x0bIONFCNANEKK\x12\x20\n\x0bANMILKKMMIM\x18\x02\x20\x01(\r\
-    R\x0bANMILKKMMIM\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\x07retcode\x12\
-    \x20\n\x0bGACKJLBPKGD\x18\t\x20\x01(\rR\x0bGACKJLBPKGD\x12\x20\n\x0bMFLL\
-    LJHBDAI\x18\x0e\x20\x01(\rR\x0bMFLLLJHBDAI\x12\x20\n\x0bPJFDGJCHBPJ\x18\
-    \x0f\x20\x01(\rR\x0bPJFDGJCHBPJb\x06proto3\
+    \n\x1aBlindBoxOpenBoxScRsp.proto\x1a\x11BHJEBMOOJED.proto\"\xdf\x01\n\
+    \x14BlindBoxOpenBoxScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07ret\
+    code\x12\x20\n\x0bMFLLLJHBDAI\x18\x06\x20\x01(\rR\x0bMFLLLJHBDAI\x12\x17\
+    \n\x07pool_id\x18\x07\x20\x01(\rR\x06poolId\x12\x20\n\x0bPJFDGJCHBPJ\x18\
+    \x08\x20\x01(\rR\x0bPJFDGJCHBPJ\x12\x20\n\x0bANMILKKMMIM\x18\n\x20\x01(\
+    \rR\x0bANMILKKMMIM\x12.\n\x0bIONFCNANEKK\x18\x0f\x20\x03(\x0b2\x0c.BHJEB\
+    MOOJEDR\x0bIONFCNANEKKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

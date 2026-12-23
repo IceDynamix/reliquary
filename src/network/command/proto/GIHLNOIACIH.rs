@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GIHLNOIACIH {
     // message fields
-    // @@protoc_insertion_point(field:GIHLNOIACIH.MNIIFCOOOML)
-    pub MNIIFCOOOML: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GIHLNOIACIH.KFOFAKDPGJC)
     pub KFOFAKDPGJC: ::std::vec::Vec<super::FDANEJNFABF::FDANEJNFABF>,
+    // @@protoc_insertion_point(field:GIHLNOIACIH.MNIIFCOOOML)
+    pub MNIIFCOOOML: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:GIHLNOIACIH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl GIHLNOIACIH {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "MNIIFCOOOML",
-            |m: &GIHLNOIACIH| { &m.MNIIFCOOOML },
-            |m: &mut GIHLNOIACIH| { &mut m.MNIIFCOOOML },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "KFOFAKDPGJC",
             |m: &GIHLNOIACIH| { &m.KFOFAKDPGJC },
             |m: &mut GIHLNOIACIH| { &mut m.KFOFAKDPGJC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "MNIIFCOOOML",
+            |m: &GIHLNOIACIH| { &m.MNIIFCOOOML },
+            |m: &mut GIHLNOIACIH| { &mut m.MNIIFCOOOML },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GIHLNOIACIH>(
             "GIHLNOIACIH",
@@ -79,14 +79,14 @@ impl ::protobuf::Message for GIHLNOIACIH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                26 => {
+                66 => {
+                    self.KFOFAKDPGJC.push(is.read_message()?);
+                },
+                98 => {
                     is.read_repeated_packed_uint32_into(&mut self.MNIIFCOOOML)?;
                 },
-                24 => {
+                96 => {
                     self.MNIIFCOOOML.push(is.read_uint32()?);
-                },
-                50 => {
-                    self.KFOFAKDPGJC.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -100,21 +100,21 @@ impl ::protobuf::Message for GIHLNOIACIH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.MNIIFCOOOML);
         for value in &self.KFOFAKDPGJC {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.MNIIFCOOOML);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(3, &self.MNIIFCOOOML)?;
         for v in &self.KFOFAKDPGJC {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
+        os.write_repeated_packed_uint32(12, &self.MNIIFCOOOML)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -132,15 +132,15 @@ impl ::protobuf::Message for GIHLNOIACIH {
     }
 
     fn clear(&mut self) {
-        self.MNIIFCOOOML.clear();
         self.KFOFAKDPGJC.clear();
+        self.MNIIFCOOOML.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GIHLNOIACIH {
         static instance: GIHLNOIACIH = GIHLNOIACIH {
-            MNIIFCOOOML: ::std::vec::Vec::new(),
             KFOFAKDPGJC: ::std::vec::Vec::new(),
+            MNIIFCOOOML: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for GIHLNOIACIH {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GIHLNOIACIH.proto\x1a\x11FDANEJNFABF.proto\"_\n\x0bGIHLNOIACIH\x12\
-    \x20\n\x0bMNIIFCOOOML\x18\x03\x20\x03(\rR\x0bMNIIFCOOOML\x12.\n\x0bKFOFA\
-    KDPGJC\x18\x06\x20\x03(\x0b2\x0c.FDANEJNFABFR\x0bKFOFAKDPGJCb\x06proto3\
+    .\n\x0bKFOFAKDPGJC\x18\x08\x20\x03(\x0b2\x0c.FDANEJNFABFR\x0bKFOFAKDPGJC\
+    \x12\x20\n\x0bMNIIFCOOOML\x18\x0c\x20\x03(\rR\x0bMNIIFCOOOMLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

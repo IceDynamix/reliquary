@@ -30,10 +30,10 @@ pub struct PlayerReturnInfoQueryScRsp {
     // message fields
     // @@protoc_insertion_point(field:PlayerReturnInfoQueryScRsp.NAJPHJOFGBB)
     pub NAJPHJOFGBB: ::protobuf::MessageField<super::IBKDHOIDKJA::IBKDHOIDKJA>,
-    // @@protoc_insertion_point(field:PlayerReturnInfoQueryScRsp.HDGPODMDLBL)
-    pub HDGPODMDLBL: u32,
     // @@protoc_insertion_point(field:PlayerReturnInfoQueryScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:PlayerReturnInfoQueryScRsp.HDGPODMDLBL)
+    pub HDGPODMDLBL: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PlayerReturnInfoQueryScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl PlayerReturnInfoQueryScRsp {
             |m: &mut PlayerReturnInfoQueryScRsp| { &mut m.NAJPHJOFGBB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HDGPODMDLBL",
-            |m: &PlayerReturnInfoQueryScRsp| { &m.HDGPODMDLBL },
-            |m: &mut PlayerReturnInfoQueryScRsp| { &mut m.HDGPODMDLBL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &PlayerReturnInfoQueryScRsp| { &m.retcode },
             |m: &mut PlayerReturnInfoQueryScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HDGPODMDLBL",
+            |m: &PlayerReturnInfoQueryScRsp| { &m.HDGPODMDLBL },
+            |m: &mut PlayerReturnInfoQueryScRsp| { &mut m.HDGPODMDLBL },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlayerReturnInfoQueryScRsp>(
             "PlayerReturnInfoQueryScRsp",
@@ -89,11 +89,11 @@ impl ::protobuf::Message for PlayerReturnInfoQueryScRsp {
                 10 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.NAJPHJOFGBB)?;
                 },
-                80 => {
-                    self.HDGPODMDLBL = is.read_uint32()?;
-                },
-                96 => {
+                56 => {
                     self.retcode = is.read_uint32()?;
+                },
+                120 => {
+                    self.HDGPODMDLBL = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -111,11 +111,11 @@ impl ::protobuf::Message for PlayerReturnInfoQueryScRsp {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.HDGPODMDLBL != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.HDGPODMDLBL);
-        }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
+        }
+        if self.HDGPODMDLBL != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.HDGPODMDLBL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -126,11 +126,11 @@ impl ::protobuf::Message for PlayerReturnInfoQueryScRsp {
         if let Some(v) = self.NAJPHJOFGBB.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
-        if self.HDGPODMDLBL != 0 {
-            os.write_uint32(10, self.HDGPODMDLBL)?;
-        }
         if self.retcode != 0 {
-            os.write_uint32(12, self.retcode)?;
+            os.write_uint32(7, self.retcode)?;
+        }
+        if self.HDGPODMDLBL != 0 {
+            os.write_uint32(15, self.HDGPODMDLBL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,16 +150,16 @@ impl ::protobuf::Message for PlayerReturnInfoQueryScRsp {
 
     fn clear(&mut self) {
         self.NAJPHJOFGBB.clear();
-        self.HDGPODMDLBL = 0;
         self.retcode = 0;
+        self.HDGPODMDLBL = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlayerReturnInfoQueryScRsp {
         static instance: PlayerReturnInfoQueryScRsp = PlayerReturnInfoQueryScRsp {
             NAJPHJOFGBB: ::protobuf::MessageField::none(),
-            HDGPODMDLBL: 0,
             retcode: 0,
+            HDGPODMDLBL: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -186,9 +186,9 @@ impl ::protobuf::reflect::ProtobufValue for PlayerReturnInfoQueryScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20PlayerReturnInfoQueryScRsp.proto\x1a\x11IBKDHOIDKJA.proto\"\x88\
     \x01\n\x1aPlayerReturnInfoQueryScRsp\x12.\n\x0bNAJPHJOFGBB\x18\x01\x20\
-    \x01(\x0b2\x0c.IBKDHOIDKJAR\x0bNAJPHJOFGBB\x12\x20\n\x0bHDGPODMDLBL\x18\
-    \n\x20\x01(\rR\x0bHDGPODMDLBL\x12\x18\n\x07retcode\x18\x0c\x20\x01(\rR\
-    \x07retcodeb\x06proto3\
+    \x01(\x0b2\x0c.IBKDHOIDKJAR\x0bNAJPHJOFGBB\x12\x18\n\x07retcode\x18\x07\
+    \x20\x01(\rR\x07retcode\x12\x20\n\x0bHDGPODMDLBL\x18\x0f\x20\x01(\rR\x0b\
+    HDGPODMDLBLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -30,8 +30,8 @@ pub struct ACPJGBNCGHP {
     // message fields
     // @@protoc_insertion_point(field:ACPJGBNCGHP.AMIFDFAHMDM)
     pub AMIFDFAHMDM: u32,
-    // @@protoc_insertion_point(field:ACPJGBNCGHP.BANBECDCDHG)
-    pub BANBECDCDHG: ::std::collections::HashMap<u32, i32>,
+    // @@protoc_insertion_point(field:ACPJGBNCGHP.additional_properties)
+    pub additional_properties: ::std::collections::HashMap<u32, i32>,
     // special fields
     // @@protoc_insertion_point(special_field:ACPJGBNCGHP.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl ACPJGBNCGHP {
             |m: &mut ACPJGBNCGHP| { &mut m.AMIFDFAHMDM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_map_simpler_accessor_new::<_, _>(
-            "BANBECDCDHG",
-            |m: &ACPJGBNCGHP| { &m.BANBECDCDHG },
-            |m: &mut ACPJGBNCGHP| { &mut m.BANBECDCDHG },
+            "additional_properties",
+            |m: &ACPJGBNCGHP| { &m.additional_properties },
+            |m: &mut ACPJGBNCGHP| { &mut m.additional_properties },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ACPJGBNCGHP>(
             "ACPJGBNCGHP",
@@ -79,10 +79,10 @@ impl ::protobuf::Message for ACPJGBNCGHP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
+                8 => {
                     self.AMIFDFAHMDM = is.read_uint32()?;
                 },
-                114 => {
+                58 => {
                     let len = is.read_raw_varint32()?;
                     let old_limit = is.push_limit(len as u64)?;
                     let mut key = ::std::default::Default::default();
@@ -95,7 +95,7 @@ impl ::protobuf::Message for ACPJGBNCGHP {
                         };
                     }
                     is.pop_limit(old_limit);
-                    self.BANBECDCDHG.insert(key, value);
+                    self.additional_properties.insert(key, value);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,9 +110,9 @@ impl ::protobuf::Message for ACPJGBNCGHP {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.AMIFDFAHMDM != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.AMIFDFAHMDM);
+            my_size += ::protobuf::rt::uint32_size(1, self.AMIFDFAHMDM);
         }
-        for (k, v) in &self.BANBECDCDHG {
+        for (k, v) in &self.additional_properties {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::int32_size(2, *v);
@@ -125,13 +125,13 @@ impl ::protobuf::Message for ACPJGBNCGHP {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.AMIFDFAHMDM != 0 {
-            os.write_uint32(8, self.AMIFDFAHMDM)?;
+            os.write_uint32(1, self.AMIFDFAHMDM)?;
         }
-        for (k, v) in &self.BANBECDCDHG {
+        for (k, v) in &self.additional_properties {
             let mut entry_size = 0;
             entry_size += ::protobuf::rt::uint32_size(1, *k);
             entry_size += ::protobuf::rt::int32_size(2, *v);
-            os.write_raw_varint32(114)?; // Tag.
+            os.write_raw_varint32(58)?; // Tag.
             os.write_raw_varint32(entry_size as u32)?;
             os.write_uint32(1, *k)?;
             os.write_int32(2, *v)?;
@@ -154,7 +154,7 @@ impl ::protobuf::Message for ACPJGBNCGHP {
 
     fn clear(&mut self) {
         self.AMIFDFAHMDM = 0;
-        self.BANBECDCDHG.clear();
+        self.additional_properties.clear();
         self.special_fields.clear();
     }
 
@@ -182,11 +182,12 @@ impl ::protobuf::reflect::ProtobufValue for ACPJGBNCGHP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ACPJGBNCGHP.proto\"\xb0\x01\n\x0bACPJGBNCGHP\x12\x20\n\x0bAMIFDFAH\
-    MDM\x18\x08\x20\x01(\rR\x0bAMIFDFAHMDM\x12?\n\x0bBANBECDCDHG\x18\x0e\x20\
-    \x03(\x0b2\x1d.ACPJGBNCGHP.BANBECDCDHGEntryR\x0bBANBECDCDHG\x1a>\n\x10BA\
-    NBECDCDHGEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12\x14\n\x05\
-    value\x18\x02\x20\x01(\x05R\x05value:\x028\x01b\x06proto3\
+    \n\x11ACPJGBNCGHP.proto\"\xd5\x01\n\x0bACPJGBNCGHP\x12\x20\n\x0bAMIFDFAH\
+    MDM\x18\x01\x20\x01(\rR\x0bAMIFDFAHMDM\x12[\n\x15additional_properties\
+    \x18\x07\x20\x03(\x0b2&.ACPJGBNCGHP.AdditionalPropertiesEntryR\x14additi\
+    onalProperties\x1aG\n\x19AdditionalPropertiesEntry\x12\x10\n\x03key\x18\
+    \x01\x20\x01(\rR\x03key\x12\x14\n\x05value\x18\x02\x20\x01(\x05R\x05valu\
+    e:\x028\x01b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

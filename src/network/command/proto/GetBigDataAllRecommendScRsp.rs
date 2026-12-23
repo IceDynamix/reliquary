@@ -50,56 +50,7 @@ impl GetBigDataAllRecommendScRsp {
         ::std::default::Default::default()
     }
 
-    // .BigDataRecommendRelicAvatar relic_avatar = 1;
-
-    pub fn relic_avatar(&self) -> &super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar {
-        match self.OODKOEILJCD {
-            ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref v)) => v,
-            _ => <super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_relic_avatar(&mut self) {
-        self.OODKOEILJCD = ::std::option::Option::None;
-    }
-
-    pub fn has_relic_avatar(&self) -> bool {
-        match self.OODKOEILJCD {
-            ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_relic_avatar(&mut self, v: super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar) {
-        self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_relic_avatar(&mut self) -> &mut super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar {
-        if let ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(_)) = self.OODKOEILJCD {
-        } else {
-            self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar::new()));
-        }
-        match self.OODKOEILJCD {
-            ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_relic_avatar(&mut self) -> super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar {
-        if self.has_relic_avatar() {
-            match self.OODKOEILJCD.take() {
-                ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar::new()
-        }
-    }
-
-    // .BigDataRecommendAvatarRelic avatar_relic = 5;
+    // .BigDataRecommendAvatarRelic avatar_relic = 2;
 
     pub fn avatar_relic(&self) -> &super::BigDataRecommendAvatarRelic::BigDataRecommendAvatarRelic {
         match self.OODKOEILJCD {
@@ -148,7 +99,7 @@ impl GetBigDataAllRecommendScRsp {
         }
     }
 
-    // .GNBBDMBNNDJ KHCMLINMGEN = 13;
+    // .GNBBDMBNNDJ KHCMLINMGEN = 12;
 
     pub fn KHCMLINMGEN(&self) -> &super::GNBBDMBNNDJ::GNBBDMBNNDJ {
         match self.OODKOEILJCD {
@@ -197,26 +148,58 @@ impl GetBigDataAllRecommendScRsp {
         }
     }
 
+    // .BigDataRecommendRelicAvatar relic_avatar = 13;
+
+    pub fn relic_avatar(&self) -> &super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar {
+        match self.OODKOEILJCD {
+            ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref v)) => v,
+            _ => <super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_relic_avatar(&mut self) {
+        self.OODKOEILJCD = ::std::option::Option::None;
+    }
+
+    pub fn has_relic_avatar(&self) -> bool {
+        match self.OODKOEILJCD {
+            ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_relic_avatar(&mut self, v: super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar) {
+        self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_relic_avatar(&mut self) -> &mut super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar {
+        if let ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(_)) = self.OODKOEILJCD {
+        } else {
+            self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar::new()));
+        }
+        match self.OODKOEILJCD {
+            ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_relic_avatar(&mut self) -> super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar {
+        if self.has_relic_avatar() {
+            match self.OODKOEILJCD.take() {
+                ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "big_data_recommend_type",
-            |m: &GetBigDataAllRecommendScRsp| { &m.big_data_recommend_type },
-            |m: &mut GetBigDataAllRecommendScRsp| { &mut m.big_data_recommend_type },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetBigDataAllRecommendScRsp| { &m.retcode },
-            |m: &mut GetBigDataAllRecommendScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar>(
-            "relic_avatar",
-            GetBigDataAllRecommendScRsp::has_relic_avatar,
-            GetBigDataAllRecommendScRsp::relic_avatar,
-            GetBigDataAllRecommendScRsp::mut_relic_avatar,
-            GetBigDataAllRecommendScRsp::set_relic_avatar,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BigDataRecommendAvatarRelic::BigDataRecommendAvatarRelic>(
             "avatar_relic",
             GetBigDataAllRecommendScRsp::has_avatar_relic,
@@ -230,6 +213,23 @@ impl GetBigDataAllRecommendScRsp {
             GetBigDataAllRecommendScRsp::KHCMLINMGEN,
             GetBigDataAllRecommendScRsp::mut_KHCMLINMGEN,
             GetBigDataAllRecommendScRsp::set_KHCMLINMGEN,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar>(
+            "relic_avatar",
+            GetBigDataAllRecommendScRsp::has_relic_avatar,
+            GetBigDataAllRecommendScRsp::relic_avatar,
+            GetBigDataAllRecommendScRsp::mut_relic_avatar,
+            GetBigDataAllRecommendScRsp::set_relic_avatar,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "big_data_recommend_type",
+            |m: &GetBigDataAllRecommendScRsp| { &m.big_data_recommend_type },
+            |m: &mut GetBigDataAllRecommendScRsp| { &mut m.big_data_recommend_type },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetBigDataAllRecommendScRsp| { &m.retcode },
+            |m: &mut GetBigDataAllRecommendScRsp| { &mut m.retcode },
         ));
         oneofs.push(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetBigDataAllRecommendScRsp>(
@@ -250,20 +250,20 @@ impl ::protobuf::Message for GetBigDataAllRecommendScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
-                    self.big_data_recommend_type = is.read_enum_or_unknown()?;
-                },
-                88 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                10 => {
-                    self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(is.read_message()?));
-                },
-                42 => {
+                18 => {
                     self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::AvatarRelic(is.read_message()?));
                 },
-                106 => {
+                98 => {
                     self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::KHCMLINMGEN(is.read_message()?));
+                },
+                106 => {
+                    self.OODKOEILJCD = ::std::option::Option::Some(get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(is.read_message()?));
+                },
+                48 => {
+                    self.big_data_recommend_type = is.read_enum_or_unknown()?;
+                },
+                120 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -277,23 +277,23 @@ impl ::protobuf::Message for GetBigDataAllRecommendScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.big_data_recommend_type != ::protobuf::EnumOrUnknown::new(super::BigDataRecommendType::BigDataRecommendType::BigDataRecommendType_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(8, self.big_data_recommend_type.value());
+        if self.big_data_recommend_type != ::protobuf::EnumOrUnknown::new(super::BigDataRecommendType::BigDataRecommendType::BIG_DATA_RECOMMEND_TYPE_NONE) {
+            my_size += ::protobuf::rt::int32_size(6, self.big_data_recommend_type.value());
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
         }
         if let ::std::option::Option::Some(ref v) = self.OODKOEILJCD {
             match v {
-                &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::AvatarRelic(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::KHCMLINMGEN(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -305,21 +305,21 @@ impl ::protobuf::Message for GetBigDataAllRecommendScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.big_data_recommend_type != ::protobuf::EnumOrUnknown::new(super::BigDataRecommendType::BigDataRecommendType::BigDataRecommendType_NLCDGIPGFDJ) {
-            os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.big_data_recommend_type))?;
+        if self.big_data_recommend_type != ::protobuf::EnumOrUnknown::new(super::BigDataRecommendType::BigDataRecommendType::BIG_DATA_RECOMMEND_TYPE_NONE) {
+            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.big_data_recommend_type))?;
         }
         if self.retcode != 0 {
-            os.write_uint32(11, self.retcode)?;
+            os.write_uint32(15, self.retcode)?;
         }
         if let ::std::option::Option::Some(ref v) = self.OODKOEILJCD {
             match v {
-                &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-                },
                 &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::AvatarRelic(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
                 },
                 &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::KHCMLINMGEN(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+                },
+                &get_big_data_all_recommend_sc_rsp::OODKOEILJCD::RelicAvatar(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
             };
@@ -341,11 +341,11 @@ impl ::protobuf::Message for GetBigDataAllRecommendScRsp {
     }
 
     fn clear(&mut self) {
-        self.big_data_recommend_type = ::protobuf::EnumOrUnknown::new(super::BigDataRecommendType::BigDataRecommendType::BigDataRecommendType_NLCDGIPGFDJ);
+        self.OODKOEILJCD = ::std::option::Option::None;
+        self.OODKOEILJCD = ::std::option::Option::None;
+        self.OODKOEILJCD = ::std::option::Option::None;
+        self.big_data_recommend_type = ::protobuf::EnumOrUnknown::new(super::BigDataRecommendType::BigDataRecommendType::BIG_DATA_RECOMMEND_TYPE_NONE);
         self.retcode = 0;
-        self.OODKOEILJCD = ::std::option::Option::None;
-        self.OODKOEILJCD = ::std::option::Option::None;
-        self.OODKOEILJCD = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
@@ -384,12 +384,12 @@ pub mod get_big_data_all_recommend_sc_rsp {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:GetBigDataAllRecommendScRsp.OODKOEILJCD)
     pub enum OODKOEILJCD {
-        // @@protoc_insertion_point(oneof_field:GetBigDataAllRecommendScRsp.relic_avatar)
-        RelicAvatar(super::super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar),
         // @@protoc_insertion_point(oneof_field:GetBigDataAllRecommendScRsp.avatar_relic)
         AvatarRelic(super::super::BigDataRecommendAvatarRelic::BigDataRecommendAvatarRelic),
         // @@protoc_insertion_point(oneof_field:GetBigDataAllRecommendScRsp.KHCMLINMGEN)
         KHCMLINMGEN(super::super::GNBBDMBNNDJ::GNBBDMBNNDJ),
+        // @@protoc_insertion_point(oneof_field:GetBigDataAllRecommendScRsp.relic_avatar)
+        RelicAvatar(super::super::BigDataRecommendRelicAvatar::BigDataRecommendRelicAvatar),
     }
 
     impl ::protobuf::Oneof for OODKOEILJCD {
@@ -413,12 +413,12 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n!GetBigDataAllRecommendScRsp.proto\x1a!BigDataRecommendAvatarRelic.pro\
     to\x1a!BigDataRecommendRelicAvatar.proto\x1a\x1aBigDataRecommendType.pro\
     to\x1a\x11GNBBDMBNNDJ.proto\"\xcc\x02\n\x1bGetBigDataAllRecommendScRsp\
-    \x12L\n\x17big_data_recommend_type\x18\x08\x20\x01(\x0e2\x15.BigDataReco\
-    mmendTypeR\x14bigDataRecommendType\x12\x18\n\x07retcode\x18\x0b\x20\x01(\
-    \rR\x07retcode\x12A\n\x0crelic_avatar\x18\x01\x20\x01(\x0b2\x1c.BigDataR\
-    ecommendRelicAvatarH\0R\x0brelicAvatar\x12A\n\x0cavatar_relic\x18\x05\
-    \x20\x01(\x0b2\x1c.BigDataRecommendAvatarRelicH\0R\x0bavatarRelic\x120\n\
-    \x0bKHCMLINMGEN\x18\r\x20\x01(\x0b2\x0c.GNBBDMBNNDJH\0R\x0bKHCMLINMGENB\
+    \x12A\n\x0cavatar_relic\x18\x02\x20\x01(\x0b2\x1c.BigDataRecommendAvatar\
+    RelicH\0R\x0bavatarRelic\x120\n\x0bKHCMLINMGEN\x18\x0c\x20\x01(\x0b2\x0c\
+    .GNBBDMBNNDJH\0R\x0bKHCMLINMGEN\x12A\n\x0crelic_avatar\x18\r\x20\x01(\
+    \x0b2\x1c.BigDataRecommendRelicAvatarH\0R\x0brelicAvatar\x12L\n\x17big_d\
+    ata_recommend_type\x18\x06\x20\x01(\x0e2\x15.BigDataRecommendTypeR\x14bi\
+    gDataRecommendType\x12\x18\n\x07retcode\x18\x0f\x20\x01(\rR\x07retcodeB\
     \r\n\x0bOODKOEILJCDb\x06proto3\
 ";
 

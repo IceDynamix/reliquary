@@ -28,22 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ODLEEMAALIP {
     // message fields
-    // @@protoc_insertion_point(field:ODLEEMAALIP.KNDIIBJEIDG)
-    pub KNDIIBJEIDG: u32,
-    // @@protoc_insertion_point(field:ODLEEMAALIP.NDMHOKEGOAP)
-    pub NDMHOKEGOAP: u32,
-    // @@protoc_insertion_point(field:ODLEEMAALIP.COJOIFPPCIJ)
-    pub COJOIFPPCIJ: u32,
-    // @@protoc_insertion_point(field:ODLEEMAALIP.hp)
-    pub hp: i32,
-    // @@protoc_insertion_point(field:ODLEEMAALIP.OLANKLPCBEG)
-    pub OLANKLPCBEG: u32,
-    // @@protoc_insertion_point(field:ODLEEMAALIP.AOLIEDBCNBN)
-    pub AOLIEDBCNBN: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:ODLEEMAALIP.MDKFLGDEJCN)
-    pub MDKFLGDEJCN: u32,
     // @@protoc_insertion_point(field:ODLEEMAALIP.AGKNBANFLIB)
     pub AGKNBANFLIB: ::std::vec::Vec<super::KVP::KVP>,
+    // @@protoc_insertion_point(field:ODLEEMAALIP.hp)
+    pub hp: i32,
+    // @@protoc_insertion_point(field:ODLEEMAALIP.KNDIIBJEIDG)
+    pub KNDIIBJEIDG: u32,
+    // @@protoc_insertion_point(field:ODLEEMAALIP.OLANKLPCBEG)
+    pub OLANKLPCBEG: u32,
+    // @@protoc_insertion_point(field:ODLEEMAALIP.MDKFLGDEJCN)
+    pub MDKFLGDEJCN: u32,
+    // @@protoc_insertion_point(field:ODLEEMAALIP.NDMHOKEGOAP)
+    pub NDMHOKEGOAP: u32,
+    // @@protoc_insertion_point(field:ODLEEMAALIP.AOLIEDBCNBN)
+    pub AOLIEDBCNBN: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:ODLEEMAALIP.atk)
+    pub atk: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ODLEEMAALIP.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,20 +63,10 @@ impl ODLEEMAALIP {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(8);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KNDIIBJEIDG",
-            |m: &ODLEEMAALIP| { &m.KNDIIBJEIDG },
-            |m: &mut ODLEEMAALIP| { &mut m.KNDIIBJEIDG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NDMHOKEGOAP",
-            |m: &ODLEEMAALIP| { &m.NDMHOKEGOAP },
-            |m: &mut ODLEEMAALIP| { &mut m.NDMHOKEGOAP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "COJOIFPPCIJ",
-            |m: &ODLEEMAALIP| { &m.COJOIFPPCIJ },
-            |m: &mut ODLEEMAALIP| { &mut m.COJOIFPPCIJ },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "AGKNBANFLIB",
+            |m: &ODLEEMAALIP| { &m.AGKNBANFLIB },
+            |m: &mut ODLEEMAALIP| { &mut m.AGKNBANFLIB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "hp",
@@ -84,9 +74,24 @@ impl ODLEEMAALIP {
             |m: &mut ODLEEMAALIP| { &mut m.hp },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "KNDIIBJEIDG",
+            |m: &ODLEEMAALIP| { &m.KNDIIBJEIDG },
+            |m: &mut ODLEEMAALIP| { &mut m.KNDIIBJEIDG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OLANKLPCBEG",
             |m: &ODLEEMAALIP| { &m.OLANKLPCBEG },
             |m: &mut ODLEEMAALIP| { &mut m.OLANKLPCBEG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MDKFLGDEJCN",
+            |m: &ODLEEMAALIP| { &m.MDKFLGDEJCN },
+            |m: &mut ODLEEMAALIP| { &mut m.MDKFLGDEJCN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "NDMHOKEGOAP",
+            |m: &ODLEEMAALIP| { &m.NDMHOKEGOAP },
+            |m: &mut ODLEEMAALIP| { &mut m.NDMHOKEGOAP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "AOLIEDBCNBN",
@@ -94,14 +99,9 @@ impl ODLEEMAALIP {
             |m: &mut ODLEEMAALIP| { &mut m.AOLIEDBCNBN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MDKFLGDEJCN",
-            |m: &ODLEEMAALIP| { &m.MDKFLGDEJCN },
-            |m: &mut ODLEEMAALIP| { &mut m.MDKFLGDEJCN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "AGKNBANFLIB",
-            |m: &ODLEEMAALIP| { &m.AGKNBANFLIB },
-            |m: &mut ODLEEMAALIP| { &mut m.AGKNBANFLIB },
+            "atk",
+            |m: &ODLEEMAALIP| { &m.atk },
+            |m: &mut ODLEEMAALIP| { &mut m.atk },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ODLEEMAALIP>(
             "ODLEEMAALIP",
@@ -121,32 +121,32 @@ impl ::protobuf::Message for ODLEEMAALIP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.KNDIIBJEIDG = is.read_uint32()?;
+                26 => {
+                    self.AGKNBANFLIB.push(is.read_message()?);
                 },
                 32 => {
-                    self.NDMHOKEGOAP = is.read_uint32()?;
-                },
-                48 => {
-                    self.COJOIFPPCIJ = is.read_uint32()?;
-                },
-                72 => {
                     self.hp = is.read_sint32()?;
                 },
-                80 => {
+                48 => {
+                    self.KNDIIBJEIDG = is.read_uint32()?;
+                },
+                64 => {
                     self.OLANKLPCBEG = is.read_uint32()?;
                 },
-                90 => {
-                    is.read_repeated_packed_uint32_into(&mut self.AOLIEDBCNBN)?;
-                },
-                88 => {
-                    self.AOLIEDBCNBN.push(is.read_uint32()?);
-                },
-                112 => {
+                72 => {
                     self.MDKFLGDEJCN = is.read_uint32()?;
                 },
-                122 => {
-                    self.AGKNBANFLIB.push(is.read_message()?);
+                88 => {
+                    self.NDMHOKEGOAP = is.read_uint32()?;
+                },
+                98 => {
+                    is.read_repeated_packed_uint32_into(&mut self.AOLIEDBCNBN)?;
+                },
+                96 => {
+                    self.AOLIEDBCNBN.push(is.read_uint32()?);
+                },
+                104 => {
+                    self.atk = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -160,57 +160,57 @@ impl ::protobuf::Message for ODLEEMAALIP {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.KNDIIBJEIDG != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.KNDIIBJEIDG);
-        }
-        if self.NDMHOKEGOAP != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.NDMHOKEGOAP);
-        }
-        if self.COJOIFPPCIJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.COJOIFPPCIJ);
-        }
-        if self.hp != 0 {
-            my_size += ::protobuf::rt::sint32_size(9, self.hp);
-        }
-        if self.OLANKLPCBEG != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.OLANKLPCBEG);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.AOLIEDBCNBN);
-        if self.MDKFLGDEJCN != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.MDKFLGDEJCN);
-        }
         for value in &self.AGKNBANFLIB {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.hp != 0 {
+            my_size += ::protobuf::rt::sint32_size(4, self.hp);
+        }
+        if self.KNDIIBJEIDG != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.KNDIIBJEIDG);
+        }
+        if self.OLANKLPCBEG != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.OLANKLPCBEG);
+        }
+        if self.MDKFLGDEJCN != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.MDKFLGDEJCN);
+        }
+        if self.NDMHOKEGOAP != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.NDMHOKEGOAP);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.AOLIEDBCNBN);
+        if self.atk != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.atk);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.KNDIIBJEIDG != 0 {
-            os.write_uint32(3, self.KNDIIBJEIDG)?;
-        }
-        if self.NDMHOKEGOAP != 0 {
-            os.write_uint32(4, self.NDMHOKEGOAP)?;
-        }
-        if self.COJOIFPPCIJ != 0 {
-            os.write_uint32(6, self.COJOIFPPCIJ)?;
-        }
+        for v in &self.AGKNBANFLIB {
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+        };
         if self.hp != 0 {
-            os.write_sint32(9, self.hp)?;
+            os.write_sint32(4, self.hp)?;
+        }
+        if self.KNDIIBJEIDG != 0 {
+            os.write_uint32(6, self.KNDIIBJEIDG)?;
         }
         if self.OLANKLPCBEG != 0 {
-            os.write_uint32(10, self.OLANKLPCBEG)?;
+            os.write_uint32(8, self.OLANKLPCBEG)?;
         }
-        os.write_repeated_packed_uint32(11, &self.AOLIEDBCNBN)?;
         if self.MDKFLGDEJCN != 0 {
-            os.write_uint32(14, self.MDKFLGDEJCN)?;
+            os.write_uint32(9, self.MDKFLGDEJCN)?;
         }
-        for v in &self.AGKNBANFLIB {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
-        };
+        if self.NDMHOKEGOAP != 0 {
+            os.write_uint32(11, self.NDMHOKEGOAP)?;
+        }
+        os.write_repeated_packed_uint32(12, &self.AOLIEDBCNBN)?;
+        if self.atk != 0 {
+            os.write_uint32(13, self.atk)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -228,27 +228,27 @@ impl ::protobuf::Message for ODLEEMAALIP {
     }
 
     fn clear(&mut self) {
-        self.KNDIIBJEIDG = 0;
-        self.NDMHOKEGOAP = 0;
-        self.COJOIFPPCIJ = 0;
-        self.hp = 0;
-        self.OLANKLPCBEG = 0;
-        self.AOLIEDBCNBN.clear();
-        self.MDKFLGDEJCN = 0;
         self.AGKNBANFLIB.clear();
+        self.hp = 0;
+        self.KNDIIBJEIDG = 0;
+        self.OLANKLPCBEG = 0;
+        self.MDKFLGDEJCN = 0;
+        self.NDMHOKEGOAP = 0;
+        self.AOLIEDBCNBN.clear();
+        self.atk = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ODLEEMAALIP {
         static instance: ODLEEMAALIP = ODLEEMAALIP {
-            KNDIIBJEIDG: 0,
-            NDMHOKEGOAP: 0,
-            COJOIFPPCIJ: 0,
-            hp: 0,
-            OLANKLPCBEG: 0,
-            AOLIEDBCNBN: ::std::vec::Vec::new(),
-            MDKFLGDEJCN: 0,
             AGKNBANFLIB: ::std::vec::Vec::new(),
+            hp: 0,
+            KNDIIBJEIDG: 0,
+            OLANKLPCBEG: 0,
+            MDKFLGDEJCN: 0,
+            NDMHOKEGOAP: 0,
+            AOLIEDBCNBN: ::std::vec::Vec::new(),
+            atk: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -273,14 +273,14 @@ impl ::protobuf::reflect::ProtobufValue for ODLEEMAALIP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ODLEEMAALIP.proto\x1a\tKVP.proto\"\x91\x02\n\x0bODLEEMAALIP\x12\
-    \x20\n\x0bKNDIIBJEIDG\x18\x03\x20\x01(\rR\x0bKNDIIBJEIDG\x12\x20\n\x0bND\
-    MHOKEGOAP\x18\x04\x20\x01(\rR\x0bNDMHOKEGOAP\x12\x20\n\x0bCOJOIFPPCIJ\
-    \x18\x06\x20\x01(\rR\x0bCOJOIFPPCIJ\x12\x0e\n\x02hp\x18\t\x20\x01(\x11R\
-    \x02hp\x12\x20\n\x0bOLANKLPCBEG\x18\n\x20\x01(\rR\x0bOLANKLPCBEG\x12\x20\
-    \n\x0bAOLIEDBCNBN\x18\x0b\x20\x03(\rR\x0bAOLIEDBCNBN\x12\x20\n\x0bMDKFLG\
-    DEJCN\x18\x0e\x20\x01(\rR\x0bMDKFLGDEJCN\x12&\n\x0bAGKNBANFLIB\x18\x0f\
-    \x20\x03(\x0b2\x04.KVPR\x0bAGKNBANFLIBb\x06proto3\
+    \n\x11ODLEEMAALIP.proto\x1a\tKVP.proto\"\x81\x02\n\x0bODLEEMAALIP\x12&\n\
+    \x0bAGKNBANFLIB\x18\x03\x20\x03(\x0b2\x04.KVPR\x0bAGKNBANFLIB\x12\x0e\n\
+    \x02hp\x18\x04\x20\x01(\x11R\x02hp\x12\x20\n\x0bKNDIIBJEIDG\x18\x06\x20\
+    \x01(\rR\x0bKNDIIBJEIDG\x12\x20\n\x0bOLANKLPCBEG\x18\x08\x20\x01(\rR\x0b\
+    OLANKLPCBEG\x12\x20\n\x0bMDKFLGDEJCN\x18\t\x20\x01(\rR\x0bMDKFLGDEJCN\
+    \x12\x20\n\x0bNDMHOKEGOAP\x18\x0b\x20\x01(\rR\x0bNDMHOKEGOAP\x12\x20\n\
+    \x0bAOLIEDBCNBN\x18\x0c\x20\x03(\rR\x0bAOLIEDBCNBN\x12\x10\n\x03atk\x18\
+    \r\x20\x01(\rR\x03atkb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

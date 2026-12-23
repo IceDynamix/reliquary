@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EnterTelevisionActivityStageCsReq {
     // message fields
-    // @@protoc_insertion_point(field:EnterTelevisionActivityStageCsReq.KKNGIFOJLGJ)
-    pub KKNGIFOJLGJ: u32,
     // @@protoc_insertion_point(field:EnterTelevisionActivityStageCsReq.avatar_list)
     pub avatar_list: ::std::vec::Vec<super::CBIKIIMGKHH::CBIKIIMGKHH>,
+    // @@protoc_insertion_point(field:EnterTelevisionActivityStageCsReq.KKNGIFOJLGJ)
+    pub KKNGIFOJLGJ: u32,
     // @@protoc_insertion_point(field:EnterTelevisionActivityStageCsReq.buff_list)
     pub buff_list: ::std::vec::Vec<u32>,
     // special fields
@@ -53,15 +53,15 @@ impl EnterTelevisionActivityStageCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KKNGIFOJLGJ",
-            |m: &EnterTelevisionActivityStageCsReq| { &m.KKNGIFOJLGJ },
-            |m: &mut EnterTelevisionActivityStageCsReq| { &mut m.KKNGIFOJLGJ },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "avatar_list",
             |m: &EnterTelevisionActivityStageCsReq| { &m.avatar_list },
             |m: &mut EnterTelevisionActivityStageCsReq| { &mut m.avatar_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "KKNGIFOJLGJ",
+            |m: &EnterTelevisionActivityStageCsReq| { &m.KKNGIFOJLGJ },
+            |m: &mut EnterTelevisionActivityStageCsReq| { &mut m.KKNGIFOJLGJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "buff_list",
@@ -86,16 +86,16 @@ impl ::protobuf::Message for EnterTelevisionActivityStageCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                10 => {
+                    self.avatar_list.push(is.read_message()?);
+                },
+                32 => {
                     self.KKNGIFOJLGJ = is.read_uint32()?;
                 },
                 82 => {
-                    self.avatar_list.push(is.read_message()?);
-                },
-                114 => {
                     is.read_repeated_packed_uint32_into(&mut self.buff_list)?;
                 },
-                112 => {
+                80 => {
                     self.buff_list.push(is.read_uint32()?);
                 },
                 tag => {
@@ -110,27 +110,27 @@ impl ::protobuf::Message for EnterTelevisionActivityStageCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.KKNGIFOJLGJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.KKNGIFOJLGJ);
-        }
         for value in &self.avatar_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.buff_list);
+        if self.KKNGIFOJLGJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.KKNGIFOJLGJ);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.buff_list);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.KKNGIFOJLGJ != 0 {
-            os.write_uint32(1, self.KKNGIFOJLGJ)?;
-        }
         for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
-        os.write_repeated_packed_uint32(14, &self.buff_list)?;
+        if self.KKNGIFOJLGJ != 0 {
+            os.write_uint32(4, self.KKNGIFOJLGJ)?;
+        }
+        os.write_repeated_packed_uint32(10, &self.buff_list)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -148,16 +148,16 @@ impl ::protobuf::Message for EnterTelevisionActivityStageCsReq {
     }
 
     fn clear(&mut self) {
-        self.KKNGIFOJLGJ = 0;
         self.avatar_list.clear();
+        self.KKNGIFOJLGJ = 0;
         self.buff_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EnterTelevisionActivityStageCsReq {
         static instance: EnterTelevisionActivityStageCsReq = EnterTelevisionActivityStageCsReq {
-            KKNGIFOJLGJ: 0,
             avatar_list: ::std::vec::Vec::new(),
+            KKNGIFOJLGJ: 0,
             buff_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for EnterTelevisionActivityStageCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n'EnterTelevisionActivityStageCsReq.proto\x1a\x11CBIKIIMGKHH.proto\"\
-    \x91\x01\n!EnterTelevisionActivityStageCsReq\x12\x20\n\x0bKKNGIFOJLGJ\
-    \x18\x01\x20\x01(\rR\x0bKKNGIFOJLGJ\x12-\n\x0bavatar_list\x18\n\x20\x03(\
-    \x0b2\x0c.CBIKIIMGKHHR\navatarList\x12\x1b\n\tbuff_list\x18\x0e\x20\x03(\
+    \x91\x01\n!EnterTelevisionActivityStageCsReq\x12-\n\x0bavatar_list\x18\
+    \x01\x20\x03(\x0b2\x0c.CBIKIIMGKHHR\navatarList\x12\x20\n\x0bKKNGIFOJLGJ\
+    \x18\x04\x20\x01(\rR\x0bKKNGIFOJLGJ\x12\x1b\n\tbuff_list\x18\n\x20\x03(\
     \rR\x08buffListb\x06proto3\
 ";
 

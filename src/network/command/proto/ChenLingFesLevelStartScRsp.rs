@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingFesLevelStartScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.level_id)
     pub level_id: u32,
-    // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.FGGCAOAPGPA)
-    pub FGGCAOAPGPA: ::std::string::String,
-    // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.FGKPIDLKALL)
-    pub FGKPIDLKALL: u32,
     // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.NLMEEEKBPKO)
     pub NLMEEEKBPKO: ::std::string::String,
+    // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.FGKPIDLKALL)
+    pub FGKPIDLKALL: u32,
+    // @@protoc_insertion_point(field:ChenLingFesLevelStartScRsp.FGGCAOAPGPA)
+    pub FGGCAOAPGPA: ::std::string::String,
     // special fields
     // @@protoc_insertion_point(special_field:ChenLingFesLevelStartScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,19 +58,19 @@ impl ChenLingFesLevelStartScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ChenLingFesLevelStartScRsp| { &m.retcode },
-            |m: &mut ChenLingFesLevelStartScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "level_id",
             |m: &ChenLingFesLevelStartScRsp| { &m.level_id },
             |m: &mut ChenLingFesLevelStartScRsp| { &mut m.level_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FGGCAOAPGPA",
-            |m: &ChenLingFesLevelStartScRsp| { &m.FGGCAOAPGPA },
-            |m: &mut ChenLingFesLevelStartScRsp| { &mut m.FGGCAOAPGPA },
+            "NLMEEEKBPKO",
+            |m: &ChenLingFesLevelStartScRsp| { &m.NLMEEEKBPKO },
+            |m: &mut ChenLingFesLevelStartScRsp| { &mut m.NLMEEEKBPKO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &ChenLingFesLevelStartScRsp| { &m.retcode },
+            |m: &mut ChenLingFesLevelStartScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FGKPIDLKALL",
@@ -78,9 +78,9 @@ impl ChenLingFesLevelStartScRsp {
             |m: &mut ChenLingFesLevelStartScRsp| { &mut m.FGKPIDLKALL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NLMEEEKBPKO",
-            |m: &ChenLingFesLevelStartScRsp| { &m.NLMEEEKBPKO },
-            |m: &mut ChenLingFesLevelStartScRsp| { &mut m.NLMEEEKBPKO },
+            "FGGCAOAPGPA",
+            |m: &ChenLingFesLevelStartScRsp| { &m.FGGCAOAPGPA },
+            |m: &mut ChenLingFesLevelStartScRsp| { &mut m.FGGCAOAPGPA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingFesLevelStartScRsp>(
             "ChenLingFesLevelStartScRsp",
@@ -100,20 +100,20 @@ impl ::protobuf::Message for ChenLingFesLevelStartScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                40 => {
+                16 => {
                     self.level_id = is.read_uint32()?;
                 },
-                82 => {
-                    self.FGGCAOAPGPA = is.read_string()?;
+                26 => {
+                    self.NLMEEEKBPKO = is.read_string()?;
                 },
-                88 => {
+                56 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                104 => {
                     self.FGKPIDLKALL = is.read_uint32()?;
                 },
-                106 => {
-                    self.NLMEEEKBPKO = is.read_string()?;
+                114 => {
+                    self.FGGCAOAPGPA = is.read_string()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,20 +127,20 @@ impl ::protobuf::Message for ChenLingFesLevelStartScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
-        }
         if self.level_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.level_id);
-        }
-        if !self.FGGCAOAPGPA.is_empty() {
-            my_size += ::protobuf::rt::string_size(10, &self.FGGCAOAPGPA);
-        }
-        if self.FGKPIDLKALL != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.FGKPIDLKALL);
+            my_size += ::protobuf::rt::uint32_size(2, self.level_id);
         }
         if !self.NLMEEEKBPKO.is_empty() {
-            my_size += ::protobuf::rt::string_size(13, &self.NLMEEEKBPKO);
+            my_size += ::protobuf::rt::string_size(3, &self.NLMEEEKBPKO);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
+        }
+        if self.FGKPIDLKALL != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.FGKPIDLKALL);
+        }
+        if !self.FGGCAOAPGPA.is_empty() {
+            my_size += ::protobuf::rt::string_size(14, &self.FGGCAOAPGPA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -148,20 +148,20 @@ impl ::protobuf::Message for ChenLingFesLevelStartScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(1, self.retcode)?;
-        }
         if self.level_id != 0 {
-            os.write_uint32(5, self.level_id)?;
-        }
-        if !self.FGGCAOAPGPA.is_empty() {
-            os.write_string(10, &self.FGGCAOAPGPA)?;
-        }
-        if self.FGKPIDLKALL != 0 {
-            os.write_uint32(11, self.FGKPIDLKALL)?;
+            os.write_uint32(2, self.level_id)?;
         }
         if !self.NLMEEEKBPKO.is_empty() {
-            os.write_string(13, &self.NLMEEEKBPKO)?;
+            os.write_string(3, &self.NLMEEEKBPKO)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(7, self.retcode)?;
+        }
+        if self.FGKPIDLKALL != 0 {
+            os.write_uint32(13, self.FGKPIDLKALL)?;
+        }
+        if !self.FGGCAOAPGPA.is_empty() {
+            os.write_string(14, &self.FGGCAOAPGPA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -180,21 +180,21 @@ impl ::protobuf::Message for ChenLingFesLevelStartScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
         self.level_id = 0;
-        self.FGGCAOAPGPA.clear();
-        self.FGKPIDLKALL = 0;
         self.NLMEEEKBPKO.clear();
+        self.retcode = 0;
+        self.FGKPIDLKALL = 0;
+        self.FGGCAOAPGPA.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingFesLevelStartScRsp {
         static instance: ChenLingFesLevelStartScRsp = ChenLingFesLevelStartScRsp {
-            retcode: 0,
             level_id: 0,
-            FGGCAOAPGPA: ::std::string::String::new(),
-            FGKPIDLKALL: 0,
             NLMEEEKBPKO: ::std::string::String::new(),
+            retcode: 0,
+            FGKPIDLKALL: 0,
+            FGGCAOAPGPA: ::std::string::String::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -220,11 +220,11 @@ impl ::protobuf::reflect::ProtobufValue for ChenLingFesLevelStartScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20ChenLingFesLevelStartScRsp.proto\"\xb7\x01\n\x1aChenLingFesLevelSt\
-    artScRsp\x12\x18\n\x07retcode\x18\x01\x20\x01(\rR\x07retcode\x12\x19\n\
-    \x08level_id\x18\x05\x20\x01(\rR\x07levelId\x12\x20\n\x0bFGGCAOAPGPA\x18\
-    \n\x20\x01(\tR\x0bFGGCAOAPGPA\x12\x20\n\x0bFGKPIDLKALL\x18\x0b\x20\x01(\
-    \rR\x0bFGKPIDLKALL\x12\x20\n\x0bNLMEEEKBPKO\x18\r\x20\x01(\tR\x0bNLMEEEK\
-    BPKOb\x06proto3\
+    artScRsp\x12\x19\n\x08level_id\x18\x02\x20\x01(\rR\x07levelId\x12\x20\n\
+    \x0bNLMEEEKBPKO\x18\x03\x20\x01(\tR\x0bNLMEEEKBPKO\x12\x18\n\x07retcode\
+    \x18\x07\x20\x01(\rR\x07retcode\x12\x20\n\x0bFGKPIDLKALL\x18\r\x20\x01(\
+    \rR\x0bFGKPIDLKALL\x12\x20\n\x0bFGGCAOAPGPA\x18\x0e\x20\x01(\tR\x0bFGGCA\
+    OAPGPAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

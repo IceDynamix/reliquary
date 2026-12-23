@@ -30,10 +30,10 @@ pub struct GLHCHCJMFGA {
     // message fields
     // @@protoc_insertion_point(field:GLHCHCJMFGA.MPJPLKKJNGE)
     pub MPJPLKKJNGE: u32,
+    // @@protoc_insertion_point(field:GLHCHCJMFGA.EABKMELHIML)
+    pub EABKMELHIML: u32,
     // @@protoc_insertion_point(field:GLHCHCJMFGA.GDAKCOICIDA)
     pub GDAKCOICIDA: u32,
-    // @@protoc_insertion_point(field:GLHCHCJMFGA.division_id)
-    pub division_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GLHCHCJMFGA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl GLHCHCJMFGA {
             |m: &mut GLHCHCJMFGA| { &mut m.MPJPLKKJNGE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EABKMELHIML",
+            |m: &GLHCHCJMFGA| { &m.EABKMELHIML },
+            |m: &mut GLHCHCJMFGA| { &mut m.EABKMELHIML },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GDAKCOICIDA",
             |m: &GLHCHCJMFGA| { &m.GDAKCOICIDA },
             |m: &mut GLHCHCJMFGA| { &mut m.GDAKCOICIDA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "division_id",
-            |m: &GLHCHCJMFGA| { &m.division_id },
-            |m: &mut GLHCHCJMFGA| { &mut m.division_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GLHCHCJMFGA>(
             "GLHCHCJMFGA",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for GLHCHCJMFGA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                40 => {
                     self.MPJPLKKJNGE = is.read_uint32()?;
                 },
-                56 => {
-                    self.GDAKCOICIDA = is.read_uint32()?;
+                80 => {
+                    self.EABKMELHIML = is.read_uint32()?;
                 },
-                104 => {
-                    self.division_id = is.read_uint32()?;
+                88 => {
+                    self.GDAKCOICIDA = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for GLHCHCJMFGA {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.MPJPLKKJNGE != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.MPJPLKKJNGE);
+            my_size += ::protobuf::rt::uint32_size(5, self.MPJPLKKJNGE);
+        }
+        if self.EABKMELHIML != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.EABKMELHIML);
         }
         if self.GDAKCOICIDA != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.GDAKCOICIDA);
-        }
-        if self.division_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.division_id);
+            my_size += ::protobuf::rt::uint32_size(11, self.GDAKCOICIDA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for GLHCHCJMFGA {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.MPJPLKKJNGE != 0 {
-            os.write_uint32(1, self.MPJPLKKJNGE)?;
+            os.write_uint32(5, self.MPJPLKKJNGE)?;
+        }
+        if self.EABKMELHIML != 0 {
+            os.write_uint32(10, self.EABKMELHIML)?;
         }
         if self.GDAKCOICIDA != 0 {
-            os.write_uint32(7, self.GDAKCOICIDA)?;
-        }
-        if self.division_id != 0 {
-            os.write_uint32(13, self.division_id)?;
+            os.write_uint32(11, self.GDAKCOICIDA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for GLHCHCJMFGA {
 
     fn clear(&mut self) {
         self.MPJPLKKJNGE = 0;
+        self.EABKMELHIML = 0;
         self.GDAKCOICIDA = 0;
-        self.division_id = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GLHCHCJMFGA {
         static instance: GLHCHCJMFGA = GLHCHCJMFGA {
             MPJPLKKJNGE: 0,
+            EABKMELHIML: 0,
             GDAKCOICIDA: 0,
-            division_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for GLHCHCJMFGA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GLHCHCJMFGA.proto\"r\n\x0bGLHCHCJMFGA\x12\x20\n\x0bMPJPLKKJNGE\x18\
-    \x01\x20\x01(\rR\x0bMPJPLKKJNGE\x12\x20\n\x0bGDAKCOICIDA\x18\x07\x20\x01\
-    (\rR\x0bGDAKCOICIDA\x12\x1f\n\x0bdivision_id\x18\r\x20\x01(\rR\ndivision\
-    Idb\x06proto3\
+    \n\x11GLHCHCJMFGA.proto\"s\n\x0bGLHCHCJMFGA\x12\x20\n\x0bMPJPLKKJNGE\x18\
+    \x05\x20\x01(\rR\x0bMPJPLKKJNGE\x12\x20\n\x0bEABKMELHIML\x18\n\x20\x01(\
+    \rR\x0bEABKMELHIML\x12\x20\n\x0bGDAKCOICIDA\x18\x0b\x20\x01(\rR\x0bGDAKC\
+    OICIDAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

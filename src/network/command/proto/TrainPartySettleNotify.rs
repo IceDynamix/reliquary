@@ -79,10 +79,10 @@ impl ::protobuf::Message for TrainPartySettleNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                58 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CBFPJAJAKGI)?;
                 },
-                88 => {
+                120 => {
                     self.FGIHKKKOGJD = is.read_uint32()?;
                 },
                 tag => {
@@ -102,7 +102,7 @@ impl ::protobuf::Message for TrainPartySettleNotify {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         if self.FGIHKKKOGJD != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.FGIHKKKOGJD);
+            my_size += ::protobuf::rt::uint32_size(15, self.FGIHKKKOGJD);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -111,10 +111,10 @@ impl ::protobuf::Message for TrainPartySettleNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.CBFPJAJAKGI.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         if self.FGIHKKKOGJD != 0 {
-            os.write_uint32(11, self.FGIHKKKOGJD)?;
+            os.write_uint32(15, self.FGIHKKKOGJD)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for TrainPartySettleNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1cTrainPartySettleNotify.proto\x1a\x11HLNFNACOFFF.proto\"j\n\x16Trai\
-    nPartySettleNotify\x12.\n\x0bCBFPJAJAKGI\x18\x07\x20\x01(\x0b2\x0c.HLNFN\
-    ACOFFFR\x0bCBFPJAJAKGI\x12\x20\n\x0bFGIHKKKOGJD\x18\x0b\x20\x01(\rR\x0bF\
-    GIHKKKOGJDb\x06proto3\
+    nPartySettleNotify\x12.\n\x0bCBFPJAJAKGI\x18\n\x20\x01(\x0b2\x0c.HLNFNAC\
+    OFFFR\x0bCBFPJAJAKGI\x12\x20\n\x0bFGIHKKKOGJD\x18\x0f\x20\x01(\rR\x0bFGI\
+    HKKKOGJDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

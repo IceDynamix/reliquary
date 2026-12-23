@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SelfRankChangeNtf {
     // message fields
-    // @@protoc_insertion_point(field:SelfRankChangeNtf.GJNMHILINHC)
-    pub GJNMHILINHC: ::protobuf::EnumOrUnknown<super::FightGameMode::FightGameMode>,
     // @@protoc_insertion_point(field:SelfRankChangeNtf.MLPHLIHFGKG)
     pub MLPHLIHFGKG: ::std::vec::Vec<super::DLCJPINDIAC::DLCJPINDIAC>,
+    // @@protoc_insertion_point(field:SelfRankChangeNtf.GJNMHILINHC)
+    pub GJNMHILINHC: ::protobuf::EnumOrUnknown<super::FightGameMode::FightGameMode>,
     // special fields
     // @@protoc_insertion_point(special_field:SelfRankChangeNtf.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl SelfRankChangeNtf {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GJNMHILINHC",
-            |m: &SelfRankChangeNtf| { &m.GJNMHILINHC },
-            |m: &mut SelfRankChangeNtf| { &mut m.GJNMHILINHC },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "MLPHLIHFGKG",
             |m: &SelfRankChangeNtf| { &m.MLPHLIHFGKG },
             |m: &mut SelfRankChangeNtf| { &mut m.MLPHLIHFGKG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GJNMHILINHC",
+            |m: &SelfRankChangeNtf| { &m.GJNMHILINHC },
+            |m: &mut SelfRankChangeNtf| { &mut m.GJNMHILINHC },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SelfRankChangeNtf>(
             "SelfRankChangeNtf",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for SelfRankChangeNtf {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.GJNMHILINHC = is.read_enum_or_unknown()?;
-                },
-                90 => {
+                66 => {
                     self.MLPHLIHFGKG.push(is.read_message()?);
+                },
+                72 => {
+                    self.GJNMHILINHC = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,25 +97,25 @@ impl ::protobuf::Message for SelfRankChangeNtf {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.GJNMHILINHC != ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None) {
-            my_size += ::protobuf::rt::int32_size(6, self.GJNMHILINHC.value());
-        }
         for value in &self.MLPHLIHFGKG {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.GJNMHILINHC != ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None) {
+            my_size += ::protobuf::rt::int32_size(9, self.GJNMHILINHC.value());
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.GJNMHILINHC != ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.GJNMHILINHC))?;
-        }
         for v in &self.MLPHLIHFGKG {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
+        if self.GJNMHILINHC != ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None) {
+            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.GJNMHILINHC))?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -133,15 +133,15 @@ impl ::protobuf::Message for SelfRankChangeNtf {
     }
 
     fn clear(&mut self) {
-        self.GJNMHILINHC = ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None);
         self.MLPHLIHFGKG.clear();
+        self.GJNMHILINHC = ::protobuf::EnumOrUnknown::new(super::FightGameMode::FightGameMode::FightGameMode_None);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SelfRankChangeNtf {
         static instance: SelfRankChangeNtf = SelfRankChangeNtf {
-            GJNMHILINHC: ::protobuf::EnumOrUnknown::from_i32(0),
             MLPHLIHFGKG: ::std::vec::Vec::new(),
+            GJNMHILINHC: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for SelfRankChangeNtf {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x17SelfRankChangeNtf.proto\x1a\x11DLCJPINDIAC.proto\x1a\x13FightGameM\
-    ode.proto\"u\n\x11SelfRankChangeNtf\x120\n\x0bGJNMHILINHC\x18\x06\x20\
-    \x01(\x0e2\x0e.FightGameModeR\x0bGJNMHILINHC\x12.\n\x0bMLPHLIHFGKG\x18\
-    \x0b\x20\x03(\x0b2\x0c.DLCJPINDIACR\x0bMLPHLIHFGKGb\x06proto3\
+    ode.proto\"u\n\x11SelfRankChangeNtf\x12.\n\x0bMLPHLIHFGKG\x18\x08\x20\
+    \x03(\x0b2\x0c.DLCJPINDIACR\x0bMLPHLIHFGKG\x120\n\x0bGJNMHILINHC\x18\t\
+    \x20\x01(\x0e2\x0e.FightGameModeR\x0bGJNMHILINHCb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

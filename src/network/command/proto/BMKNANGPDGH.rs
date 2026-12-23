@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BMKNANGPDGH {
     // message fields
-    // @@protoc_insertion_point(field:BMKNANGPDGH.HCDLPKAGAKO)
-    pub HCDLPKAGAKO: u32,
+    // @@protoc_insertion_point(field:BMKNANGPDGH.passed_level)
+    pub passed_level: u32,
     // @@protoc_insertion_point(field:BMKNANGPDGH.EMOHLJHPOPC)
     pub EMOHLJHPOPC: u32,
+    // @@protoc_insertion_point(field:BMKNANGPDGH.last_level_percent)
+    pub last_level_percent: u32,
     // @@protoc_insertion_point(field:BMKNANGPDGH.avatar_list)
     pub avatar_list: ::std::vec::Vec<super::ONKDAPOKGAC::ONKDAPOKGAC>,
-    // @@protoc_insertion_point(field:BMKNANGPDGH.HLAIOEJBEPG)
-    pub HLAIOEJBEPG: u32,
-    // @@protoc_insertion_point(field:BMKNANGPDGH.EOJNPEPDECF)
-    pub EOJNPEPDECF: u32,
+    // @@protoc_insertion_point(field:BMKNANGPDGH.battle_round_cnt)
+    pub battle_round_cnt: u32,
     // special fields
     // @@protoc_insertion_point(special_field:BMKNANGPDGH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,14 +58,19 @@ impl BMKNANGPDGH {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HCDLPKAGAKO",
-            |m: &BMKNANGPDGH| { &m.HCDLPKAGAKO },
-            |m: &mut BMKNANGPDGH| { &mut m.HCDLPKAGAKO },
+            "passed_level",
+            |m: &BMKNANGPDGH| { &m.passed_level },
+            |m: &mut BMKNANGPDGH| { &mut m.passed_level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "EMOHLJHPOPC",
             |m: &BMKNANGPDGH| { &m.EMOHLJHPOPC },
             |m: &mut BMKNANGPDGH| { &mut m.EMOHLJHPOPC },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "last_level_percent",
+            |m: &BMKNANGPDGH| { &m.last_level_percent },
+            |m: &mut BMKNANGPDGH| { &mut m.last_level_percent },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "avatar_list",
@@ -73,14 +78,9 @@ impl BMKNANGPDGH {
             |m: &mut BMKNANGPDGH| { &mut m.avatar_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HLAIOEJBEPG",
-            |m: &BMKNANGPDGH| { &m.HLAIOEJBEPG },
-            |m: &mut BMKNANGPDGH| { &mut m.HLAIOEJBEPG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EOJNPEPDECF",
-            |m: &BMKNANGPDGH| { &m.EOJNPEPDECF },
-            |m: &mut BMKNANGPDGH| { &mut m.EOJNPEPDECF },
+            "battle_round_cnt",
+            |m: &BMKNANGPDGH| { &m.battle_round_cnt },
+            |m: &mut BMKNANGPDGH| { &mut m.battle_round_cnt },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BMKNANGPDGH>(
             "BMKNANGPDGH",
@@ -101,19 +101,19 @@ impl ::protobuf::Message for BMKNANGPDGH {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.HCDLPKAGAKO = is.read_uint32()?;
+                    self.passed_level = is.read_uint32()?;
                 },
                 48 => {
                     self.EMOHLJHPOPC = is.read_uint32()?;
                 },
-                66 => {
+                56 => {
+                    self.last_level_percent = is.read_uint32()?;
+                },
+                74 => {
                     self.avatar_list.push(is.read_message()?);
                 },
-                80 => {
-                    self.HLAIOEJBEPG = is.read_uint32()?;
-                },
-                88 => {
-                    self.EOJNPEPDECF = is.read_uint32()?;
+                112 => {
+                    self.battle_round_cnt = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,21 +127,21 @@ impl ::protobuf::Message for BMKNANGPDGH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.HCDLPKAGAKO != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.HCDLPKAGAKO);
+        if self.passed_level != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.passed_level);
         }
         if self.EMOHLJHPOPC != 0 {
             my_size += ::protobuf::rt::uint32_size(6, self.EMOHLJHPOPC);
+        }
+        if self.last_level_percent != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.last_level_percent);
         }
         for value in &self.avatar_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.HLAIOEJBEPG != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.HLAIOEJBEPG);
-        }
-        if self.EOJNPEPDECF != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.EOJNPEPDECF);
+        if self.battle_round_cnt != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.battle_round_cnt);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,20 +149,20 @@ impl ::protobuf::Message for BMKNANGPDGH {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.HCDLPKAGAKO != 0 {
-            os.write_uint32(1, self.HCDLPKAGAKO)?;
+        if self.passed_level != 0 {
+            os.write_uint32(1, self.passed_level)?;
         }
         if self.EMOHLJHPOPC != 0 {
             os.write_uint32(6, self.EMOHLJHPOPC)?;
         }
-        for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
-        };
-        if self.HLAIOEJBEPG != 0 {
-            os.write_uint32(10, self.HLAIOEJBEPG)?;
+        if self.last_level_percent != 0 {
+            os.write_uint32(7, self.last_level_percent)?;
         }
-        if self.EOJNPEPDECF != 0 {
-            os.write_uint32(11, self.EOJNPEPDECF)?;
+        for v in &self.avatar_list {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+        };
+        if self.battle_round_cnt != 0 {
+            os.write_uint32(14, self.battle_round_cnt)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -181,21 +181,21 @@ impl ::protobuf::Message for BMKNANGPDGH {
     }
 
     fn clear(&mut self) {
-        self.HCDLPKAGAKO = 0;
+        self.passed_level = 0;
         self.EMOHLJHPOPC = 0;
+        self.last_level_percent = 0;
         self.avatar_list.clear();
-        self.HLAIOEJBEPG = 0;
-        self.EOJNPEPDECF = 0;
+        self.battle_round_cnt = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BMKNANGPDGH {
         static instance: BMKNANGPDGH = BMKNANGPDGH {
-            HCDLPKAGAKO: 0,
+            passed_level: 0,
             EMOHLJHPOPC: 0,
+            last_level_percent: 0,
             avatar_list: ::std::vec::Vec::new(),
-            HLAIOEJBEPG: 0,
-            EOJNPEPDECF: 0,
+            battle_round_cnt: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -220,12 +220,12 @@ impl ::protobuf::reflect::ProtobufValue for BMKNANGPDGH {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BMKNANGPDGH.proto\x1a\x11ONKDAPOKGAC.proto\"\xc4\x01\n\x0bBMKNANGP\
-    DGH\x12\x20\n\x0bHCDLPKAGAKO\x18\x01\x20\x01(\rR\x0bHCDLPKAGAKO\x12\x20\
-    \n\x0bEMOHLJHPOPC\x18\x06\x20\x01(\rR\x0bEMOHLJHPOPC\x12-\n\x0bavatar_li\
-    st\x18\x08\x20\x03(\x0b2\x0c.ONKDAPOKGACR\navatarList\x12\x20\n\x0bHLAIO\
-    EJBEPG\x18\n\x20\x01(\rR\x0bHLAIOEJBEPG\x12\x20\n\x0bEOJNPEPDECF\x18\x0b\
-    \x20\x01(\rR\x0bEOJNPEPDECFb\x06proto3\
+    \n\x11BMKNANGPDGH.proto\x1a\x11ONKDAPOKGAC.proto\"\xd9\x01\n\x0bBMKNANGP\
+    DGH\x12!\n\x0cpassed_level\x18\x01\x20\x01(\rR\x0bpassedLevel\x12\x20\n\
+    \x0bEMOHLJHPOPC\x18\x06\x20\x01(\rR\x0bEMOHLJHPOPC\x12,\n\x12last_level_\
+    percent\x18\x07\x20\x01(\rR\x10lastLevelPercent\x12-\n\x0bavatar_list\
+    \x18\t\x20\x03(\x0b2\x0c.ONKDAPOKGACR\navatarList\x12(\n\x10battle_round\
+    _cnt\x18\x0e\x20\x01(\rR\x0ebattleRoundCntb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

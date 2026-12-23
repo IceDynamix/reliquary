@@ -28,24 +28,24 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetAlleyInfoScRsp {
     // message fields
-    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.EEAACLBJODA)
-    pub EEAACLBJODA: ::protobuf::MessageField<super::PICDJHEPJLC::PICDJHEPJLC>,
-    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.LAANLLFBLDP)
-    pub LAANLLFBLDP: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.AMHAEPILIKF)
-    pub AMHAEPILIKF: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GetAlleyInfoScRsp.cur_fund)
     pub cur_fund: u32,
-    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.KENFKICLMGJ)
-    pub KENFKICLMGJ: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.NFJKAILEFAD)
-    pub NFJKAILEFAD: ::protobuf::MessageField<super::GDGEIAHNDAD::GDGEIAHNDAD>,
-    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.level)
-    pub level: u32,
     // @@protoc_insertion_point(field:GetAlleyInfoScRsp.HAMAOOBGMLO)
     pub HAMAOOBGMLO: ::protobuf::MessageField<super::KPBAIEMEFFH::KPBAIEMEFFH>,
+    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.KENFKICLMGJ)
+    pub KENFKICLMGJ: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.level)
+    pub level: u32,
+    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.LAANLLFBLDP)
+    pub LAANLLFBLDP: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.AMHAEPILIKF)
+    pub AMHAEPILIKF: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.NFJKAILEFAD)
+    pub NFJKAILEFAD: ::protobuf::MessageField<super::GDGEIAHNDAD::GDGEIAHNDAD>,
+    // @@protoc_insertion_point(field:GetAlleyInfoScRsp.EEAACLBJODA)
+    pub EEAACLBJODA: ::protobuf::MessageField<super::PICDJHEPJLC::PICDJHEPJLC>,
     // @@protoc_insertion_point(field:GetAlleyInfoScRsp.PMIFFBHOOOO)
     pub PMIFFBHOOOO: ::std::vec::Vec<super::CEKIFBMPEFH::CEKIFBMPEFH>,
     // special fields
@@ -67,15 +67,15 @@ impl GetAlleyInfoScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(10);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PICDJHEPJLC::PICDJHEPJLC>(
-            "EEAACLBJODA",
-            |m: &GetAlleyInfoScRsp| { &m.EEAACLBJODA },
-            |m: &mut GetAlleyInfoScRsp| { &mut m.EEAACLBJODA },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "cur_fund",
+            |m: &GetAlleyInfoScRsp| { &m.cur_fund },
+            |m: &mut GetAlleyInfoScRsp| { &mut m.cur_fund },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LAANLLFBLDP",
-            |m: &GetAlleyInfoScRsp| { &m.LAANLLFBLDP },
-            |m: &mut GetAlleyInfoScRsp| { &mut m.LAANLLFBLDP },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KPBAIEMEFFH::KPBAIEMEFFH>(
+            "HAMAOOBGMLO",
+            |m: &GetAlleyInfoScRsp| { &m.HAMAOOBGMLO },
+            |m: &mut GetAlleyInfoScRsp| { &mut m.HAMAOOBGMLO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
@@ -83,34 +83,34 @@ impl GetAlleyInfoScRsp {
             |m: &mut GetAlleyInfoScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "AMHAEPILIKF",
-            |m: &GetAlleyInfoScRsp| { &m.AMHAEPILIKF },
-            |m: &mut GetAlleyInfoScRsp| { &mut m.AMHAEPILIKF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "cur_fund",
-            |m: &GetAlleyInfoScRsp| { &m.cur_fund },
-            |m: &mut GetAlleyInfoScRsp| { &mut m.cur_fund },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "KENFKICLMGJ",
             |m: &GetAlleyInfoScRsp| { &m.KENFKICLMGJ },
             |m: &mut GetAlleyInfoScRsp| { &mut m.KENFKICLMGJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GDGEIAHNDAD::GDGEIAHNDAD>(
-            "NFJKAILEFAD",
-            |m: &GetAlleyInfoScRsp| { &m.NFJKAILEFAD },
-            |m: &mut GetAlleyInfoScRsp| { &mut m.NFJKAILEFAD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "level",
             |m: &GetAlleyInfoScRsp| { &m.level },
             |m: &mut GetAlleyInfoScRsp| { &mut m.level },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KPBAIEMEFFH::KPBAIEMEFFH>(
-            "HAMAOOBGMLO",
-            |m: &GetAlleyInfoScRsp| { &m.HAMAOOBGMLO },
-            |m: &mut GetAlleyInfoScRsp| { &mut m.HAMAOOBGMLO },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "LAANLLFBLDP",
+            |m: &GetAlleyInfoScRsp| { &m.LAANLLFBLDP },
+            |m: &mut GetAlleyInfoScRsp| { &mut m.LAANLLFBLDP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "AMHAEPILIKF",
+            |m: &GetAlleyInfoScRsp| { &m.AMHAEPILIKF },
+            |m: &mut GetAlleyInfoScRsp| { &mut m.AMHAEPILIKF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::GDGEIAHNDAD::GDGEIAHNDAD>(
+            "NFJKAILEFAD",
+            |m: &GetAlleyInfoScRsp| { &m.NFJKAILEFAD },
+            |m: &mut GetAlleyInfoScRsp| { &mut m.NFJKAILEFAD },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PICDJHEPJLC::PICDJHEPJLC>(
+            "EEAACLBJODA",
+            |m: &GetAlleyInfoScRsp| { &m.EEAACLBJODA },
+            |m: &mut GetAlleyInfoScRsp| { &mut m.EEAACLBJODA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "PMIFFBHOOOO",
@@ -135,43 +135,43 @@ impl ::protobuf::Message for GetAlleyInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.EEAACLBJODA)?;
-                },
-                18 => {
-                    is.read_repeated_packed_uint32_into(&mut self.LAANLLFBLDP)?;
-                },
-                16 => {
-                    self.LAANLLFBLDP.push(is.read_uint32()?);
-                },
-                32 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                42 => {
-                    is.read_repeated_packed_uint32_into(&mut self.AMHAEPILIKF)?;
-                },
-                40 => {
-                    self.AMHAEPILIKF.push(is.read_uint32()?);
-                },
-                56 => {
+                24 => {
                     self.cur_fund = is.read_uint32()?;
                 },
-                66 => {
-                    is.read_repeated_packed_uint32_into(&mut self.KENFKICLMGJ)?;
-                },
-                64 => {
-                    self.KENFKICLMGJ.push(is.read_uint32()?);
-                },
-                74 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.NFJKAILEFAD)?;
-                },
-                80 => {
-                    self.level = is.read_uint32()?;
-                },
-                106 => {
+                34 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.HAMAOOBGMLO)?;
                 },
-                122 => {
+                40 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                50 => {
+                    is.read_repeated_packed_uint32_into(&mut self.KENFKICLMGJ)?;
+                },
+                48 => {
+                    self.KENFKICLMGJ.push(is.read_uint32()?);
+                },
+                56 => {
+                    self.level = is.read_uint32()?;
+                },
+                74 => {
+                    is.read_repeated_packed_uint32_into(&mut self.LAANLLFBLDP)?;
+                },
+                72 => {
+                    self.LAANLLFBLDP.push(is.read_uint32()?);
+                },
+                82 => {
+                    is.read_repeated_packed_uint32_into(&mut self.AMHAEPILIKF)?;
+                },
+                80 => {
+                    self.AMHAEPILIKF.push(is.read_uint32()?);
+                },
+                90 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.NFJKAILEFAD)?;
+                },
+                106 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.EEAACLBJODA)?;
+                },
+                114 => {
                     self.PMIFFBHOOOO.push(is.read_message()?);
                 },
                 tag => {
@@ -186,27 +186,27 @@ impl ::protobuf::Message for GetAlleyInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.EEAACLBJODA.as_ref() {
+        if self.cur_fund != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.cur_fund);
+        }
+        if let Some(v) = self.HAMAOOBGMLO.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.LAANLLFBLDP);
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.AMHAEPILIKF);
-        if self.cur_fund != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.cur_fund);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.KENFKICLMGJ);
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.level);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.KENFKICLMGJ);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.LAANLLFBLDP);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.AMHAEPILIKF);
         if let Some(v) = self.NFJKAILEFAD.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.level);
-        }
-        if let Some(v) = self.HAMAOOBGMLO.as_ref() {
+        if let Some(v) = self.EEAACLBJODA.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -220,29 +220,29 @@ impl ::protobuf::Message for GetAlleyInfoScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.EEAACLBJODA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-        }
-        os.write_repeated_packed_uint32(2, &self.LAANLLFBLDP)?;
-        if self.retcode != 0 {
-            os.write_uint32(4, self.retcode)?;
-        }
-        os.write_repeated_packed_uint32(5, &self.AMHAEPILIKF)?;
         if self.cur_fund != 0 {
-            os.write_uint32(7, self.cur_fund)?;
-        }
-        os.write_repeated_packed_uint32(8, &self.KENFKICLMGJ)?;
-        if let Some(v) = self.NFJKAILEFAD.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        }
-        if self.level != 0 {
-            os.write_uint32(10, self.level)?;
+            os.write_uint32(3, self.cur_fund)?;
         }
         if let Some(v) = self.HAMAOOBGMLO.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(5, self.retcode)?;
+        }
+        os.write_repeated_packed_uint32(6, &self.KENFKICLMGJ)?;
+        if self.level != 0 {
+            os.write_uint32(7, self.level)?;
+        }
+        os.write_repeated_packed_uint32(9, &self.LAANLLFBLDP)?;
+        os.write_repeated_packed_uint32(10, &self.AMHAEPILIKF)?;
+        if let Some(v) = self.NFJKAILEFAD.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+        }
+        if let Some(v) = self.EEAACLBJODA.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         for v in &self.PMIFFBHOOOO {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -261,30 +261,30 @@ impl ::protobuf::Message for GetAlleyInfoScRsp {
     }
 
     fn clear(&mut self) {
-        self.EEAACLBJODA.clear();
-        self.LAANLLFBLDP.clear();
-        self.retcode = 0;
-        self.AMHAEPILIKF.clear();
         self.cur_fund = 0;
-        self.KENFKICLMGJ.clear();
-        self.NFJKAILEFAD.clear();
-        self.level = 0;
         self.HAMAOOBGMLO.clear();
+        self.retcode = 0;
+        self.KENFKICLMGJ.clear();
+        self.level = 0;
+        self.LAANLLFBLDP.clear();
+        self.AMHAEPILIKF.clear();
+        self.NFJKAILEFAD.clear();
+        self.EEAACLBJODA.clear();
         self.PMIFFBHOOOO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetAlleyInfoScRsp {
         static instance: GetAlleyInfoScRsp = GetAlleyInfoScRsp {
-            EEAACLBJODA: ::protobuf::MessageField::none(),
-            LAANLLFBLDP: ::std::vec::Vec::new(),
-            retcode: 0,
-            AMHAEPILIKF: ::std::vec::Vec::new(),
             cur_fund: 0,
-            KENFKICLMGJ: ::std::vec::Vec::new(),
-            NFJKAILEFAD: ::protobuf::MessageField::none(),
-            level: 0,
             HAMAOOBGMLO: ::protobuf::MessageField::none(),
+            retcode: 0,
+            KENFKICLMGJ: ::std::vec::Vec::new(),
+            level: 0,
+            LAANLLFBLDP: ::std::vec::Vec::new(),
+            AMHAEPILIKF: ::std::vec::Vec::new(),
+            NFJKAILEFAD: ::protobuf::MessageField::none(),
+            EEAACLBJODA: ::protobuf::MessageField::none(),
             PMIFFBHOOOO: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -312,16 +312,16 @@ impl ::protobuf::reflect::ProtobufValue for GetAlleyInfoScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x17GetAlleyInfoScRsp.proto\x1a\x11CEKIFBMPEFH.proto\x1a\x11GDGEIAHNDA\
     D.proto\x1a\x11KPBAIEMEFFH.proto\x1a\x11PICDJHEPJLC.proto\"\x84\x03\n\
-    \x11GetAlleyInfoScRsp\x12.\n\x0bEEAACLBJODA\x18\x01\x20\x01(\x0b2\x0c.PI\
-    CDJHEPJLCR\x0bEEAACLBJODA\x12\x20\n\x0bLAANLLFBLDP\x18\x02\x20\x03(\rR\
-    \x0bLAANLLFBLDP\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\x07retcode\x12\
-    \x20\n\x0bAMHAEPILIKF\x18\x05\x20\x03(\rR\x0bAMHAEPILIKF\x12\x19\n\x08cu\
-    r_fund\x18\x07\x20\x01(\rR\x07curFund\x12\x20\n\x0bKENFKICLMGJ\x18\x08\
-    \x20\x03(\rR\x0bKENFKICLMGJ\x12.\n\x0bNFJKAILEFAD\x18\t\x20\x01(\x0b2\
-    \x0c.GDGEIAHNDADR\x0bNFJKAILEFAD\x12\x14\n\x05level\x18\n\x20\x01(\rR\
-    \x05level\x12.\n\x0bHAMAOOBGMLO\x18\r\x20\x01(\x0b2\x0c.KPBAIEMEFFHR\x0b\
-    HAMAOOBGMLO\x12.\n\x0bPMIFFBHOOOO\x18\x0f\x20\x03(\x0b2\x0c.CEKIFBMPEFHR\
-    \x0bPMIFFBHOOOOb\x06proto3\
+    \x11GetAlleyInfoScRsp\x12\x19\n\x08cur_fund\x18\x03\x20\x01(\rR\x07curFu\
+    nd\x12.\n\x0bHAMAOOBGMLO\x18\x04\x20\x01(\x0b2\x0c.KPBAIEMEFFHR\x0bHAMAO\
+    OBGMLO\x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcode\x12\x20\n\x0b\
+    KENFKICLMGJ\x18\x06\x20\x03(\rR\x0bKENFKICLMGJ\x12\x14\n\x05level\x18\
+    \x07\x20\x01(\rR\x05level\x12\x20\n\x0bLAANLLFBLDP\x18\t\x20\x03(\rR\x0b\
+    LAANLLFBLDP\x12\x20\n\x0bAMHAEPILIKF\x18\n\x20\x03(\rR\x0bAMHAEPILIKF\
+    \x12.\n\x0bNFJKAILEFAD\x18\x0b\x20\x01(\x0b2\x0c.GDGEIAHNDADR\x0bNFJKAIL\
+    EFAD\x12.\n\x0bEEAACLBJODA\x18\r\x20\x01(\x0b2\x0c.PICDJHEPJLCR\x0bEEAAC\
+    LBJODA\x12.\n\x0bPMIFFBHOOOO\x18\x0e\x20\x03(\x0b2\x0c.CEKIFBMPEFHR\x0bP\
+    MIFFBHOOOOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

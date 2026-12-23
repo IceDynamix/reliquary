@@ -82,10 +82,10 @@ impl ::protobuf::Message for GCFGCHAMNOL {
                 24 => {
                     self.CMEKNAJONPH = is.read_uint32()?;
                 },
-                34 => {
+                58 => {
                     is.read_repeated_packed_uint32_into(&mut self.PGFFGKDOPGM)?;
                 },
-                32 => {
+                56 => {
                     self.PGFFGKDOPGM.push(is.read_uint32()?);
                 },
                 tag => {
@@ -103,7 +103,7 @@ impl ::protobuf::Message for GCFGCHAMNOL {
         if self.CMEKNAJONPH != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.CMEKNAJONPH);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.PGFFGKDOPGM);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.PGFFGKDOPGM);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -113,7 +113,7 @@ impl ::protobuf::Message for GCFGCHAMNOL {
         if self.CMEKNAJONPH != 0 {
             os.write_uint32(3, self.CMEKNAJONPH)?;
         }
-        os.write_repeated_packed_uint32(4, &self.PGFFGKDOPGM)?;
+        os.write_repeated_packed_uint32(7, &self.PGFFGKDOPGM)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -165,7 +165,7 @@ impl ::protobuf::reflect::ProtobufValue for GCFGCHAMNOL {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GCFGCHAMNOL.proto\"Q\n\x0bGCFGCHAMNOL\x12\x20\n\x0bCMEKNAJONPH\x18\
-    \x03\x20\x01(\rR\x0bCMEKNAJONPH\x12\x20\n\x0bPGFFGKDOPGM\x18\x04\x20\x03\
+    \x03\x20\x01(\rR\x0bCMEKNAJONPH\x12\x20\n\x0bPGFFGKDOPGM\x18\x07\x20\x03\
     (\rR\x0bPGFFGKDOPGMb\x06proto3\
 ";
 

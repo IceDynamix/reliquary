@@ -79,7 +79,7 @@ impl ::protobuf::Message for StartAlleyEventScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
+                80 => {
                     self.event_id = is.read_uint32()?;
                 },
                 88 => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for StartAlleyEventScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.event_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.event_id);
+            my_size += ::protobuf::rt::uint32_size(10, self.event_id);
         }
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(11, self.retcode);
@@ -110,7 +110,7 @@ impl ::protobuf::Message for StartAlleyEventScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.event_id != 0 {
-            os.write_uint32(8, self.event_id)?;
+            os.write_uint32(10, self.event_id)?;
         }
         if self.retcode != 0 {
             os.write_uint32(11, self.retcode)?;
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for StartAlleyEventScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aStartAlleyEventScRsp.proto\"K\n\x14StartAlleyEventScRsp\x12\x19\n\
-    \x08event_id\x18\x08\x20\x01(\rR\x07eventId\x12\x18\n\x07retcode\x18\x0b\
+    \x08event_id\x18\n\x20\x01(\rR\x07eventId\x12\x18\n\x07retcode\x18\x0b\
     \x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 

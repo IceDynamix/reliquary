@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LGGGHFDBCFN {
     // message fields
+    // @@protoc_insertion_point(field:LGGGHFDBCFN.KBDOBOODPAK)
+    pub KBDOBOODPAK: u32,
     // @@protoc_insertion_point(field:LGGGHFDBCFN.FDGJLMMEAOF)
     pub FDGJLMMEAOF: u32,
     // @@protoc_insertion_point(field:LGGGHFDBCFN.progress)
     pub progress: u32,
-    // @@protoc_insertion_point(field:LGGGHFDBCFN.KBDOBOODPAK)
-    pub KBDOBOODPAK: u32,
     // @@protoc_insertion_point(field:LGGGHFDBCFN.has_passed)
     pub has_passed: bool,
     // special fields
@@ -56,6 +56,11 @@ impl LGGGHFDBCFN {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "KBDOBOODPAK",
+            |m: &LGGGHFDBCFN| { &m.KBDOBOODPAK },
+            |m: &mut LGGGHFDBCFN| { &mut m.KBDOBOODPAK },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FDGJLMMEAOF",
             |m: &LGGGHFDBCFN| { &m.FDGJLMMEAOF },
             |m: &mut LGGGHFDBCFN| { &mut m.FDGJLMMEAOF },
@@ -64,11 +69,6 @@ impl LGGGHFDBCFN {
             "progress",
             |m: &LGGGHFDBCFN| { &m.progress },
             |m: &mut LGGGHFDBCFN| { &mut m.progress },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "KBDOBOODPAK",
-            |m: &LGGGHFDBCFN| { &m.KBDOBOODPAK },
-            |m: &mut LGGGHFDBCFN| { &mut m.KBDOBOODPAK },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "has_passed",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for LGGGHFDBCFN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.FDGJLMMEAOF = is.read_uint32()?;
-                },
-                88 => {
-                    self.progress = is.read_uint32()?;
-                },
-                96 => {
+                16 => {
                     self.KBDOBOODPAK = is.read_uint32()?;
                 },
-                112 => {
+                24 => {
+                    self.FDGJLMMEAOF = is.read_uint32()?;
+                },
+                32 => {
+                    self.progress = is.read_uint32()?;
+                },
+                40 => {
                     self.has_passed = is.read_bool()?;
                 },
                 tag => {
@@ -117,14 +117,14 @@ impl ::protobuf::Message for LGGGHFDBCFN {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.KBDOBOODPAK != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.KBDOBOODPAK);
+        }
         if self.FDGJLMMEAOF != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.FDGJLMMEAOF);
+            my_size += ::protobuf::rt::uint32_size(3, self.FDGJLMMEAOF);
         }
         if self.progress != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.progress);
-        }
-        if self.KBDOBOODPAK != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.KBDOBOODPAK);
+            my_size += ::protobuf::rt::uint32_size(4, self.progress);
         }
         if self.has_passed != false {
             my_size += 1 + 1;
@@ -135,17 +135,17 @@ impl ::protobuf::Message for LGGGHFDBCFN {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.KBDOBOODPAK != 0 {
+            os.write_uint32(2, self.KBDOBOODPAK)?;
+        }
         if self.FDGJLMMEAOF != 0 {
-            os.write_uint32(6, self.FDGJLMMEAOF)?;
+            os.write_uint32(3, self.FDGJLMMEAOF)?;
         }
         if self.progress != 0 {
-            os.write_uint32(11, self.progress)?;
-        }
-        if self.KBDOBOODPAK != 0 {
-            os.write_uint32(12, self.KBDOBOODPAK)?;
+            os.write_uint32(4, self.progress)?;
         }
         if self.has_passed != false {
-            os.write_bool(14, self.has_passed)?;
+            os.write_bool(5, self.has_passed)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,18 +164,18 @@ impl ::protobuf::Message for LGGGHFDBCFN {
     }
 
     fn clear(&mut self) {
+        self.KBDOBOODPAK = 0;
         self.FDGJLMMEAOF = 0;
         self.progress = 0;
-        self.KBDOBOODPAK = 0;
         self.has_passed = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LGGGHFDBCFN {
         static instance: LGGGHFDBCFN = LGGGHFDBCFN {
+            KBDOBOODPAK: 0,
             FDGJLMMEAOF: 0,
             progress: 0,
-            KBDOBOODPAK: 0,
             has_passed: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for LGGGHFDBCFN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11LGGGHFDBCFN.proto\"\x8c\x01\n\x0bLGGGHFDBCFN\x12\x20\n\x0bFDGJLMME\
-    AOF\x18\x06\x20\x01(\rR\x0bFDGJLMMEAOF\x12\x1a\n\x08progress\x18\x0b\x20\
-    \x01(\rR\x08progress\x12\x20\n\x0bKBDOBOODPAK\x18\x0c\x20\x01(\rR\x0bKBD\
-    OBOODPAK\x12\x1d\n\nhas_passed\x18\x0e\x20\x01(\x08R\thasPassedb\x06prot\
-    o3\
+    \n\x11LGGGHFDBCFN.proto\"\x8c\x01\n\x0bLGGGHFDBCFN\x12\x20\n\x0bKBDOBOOD\
+    PAK\x18\x02\x20\x01(\rR\x0bKBDOBOODPAK\x12\x20\n\x0bFDGJLMMEAOF\x18\x03\
+    \x20\x01(\rR\x0bFDGJLMMEAOF\x12\x1a\n\x08progress\x18\x04\x20\x01(\rR\
+    \x08progress\x12\x1d\n\nhas_passed\x18\x05\x20\x01(\x08R\thasPassedb\x06\
+    proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OAAKAIBPENC {
     // message fields
-    // @@protoc_insertion_point(field:OAAKAIBPENC.page_type)
-    pub page_type: u32,
+    // @@protoc_insertion_point(field:OAAKAIBPENC.mode)
+    pub mode: u32,
     // @@protoc_insertion_point(field:OAAKAIBPENC.AIJPKJICFDJ)
     pub AIJPKJICFDJ: u32,
     // @@protoc_insertion_point(field:OAAKAIBPENC.KOMOGINENAC)
@@ -54,9 +54,9 @@ impl OAAKAIBPENC {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "page_type",
-            |m: &OAAKAIBPENC| { &m.page_type },
-            |m: &mut OAAKAIBPENC| { &mut m.page_type },
+            "mode",
+            |m: &OAAKAIBPENC| { &m.mode },
+            |m: &mut OAAKAIBPENC| { &mut m.mode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "AIJPKJICFDJ",
@@ -87,7 +87,7 @@ impl ::protobuf::Message for OAAKAIBPENC {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.page_type = is.read_uint32()?;
+                    self.mode = is.read_uint32()?;
                 },
                 16 => {
                     self.AIJPKJICFDJ = is.read_uint32()?;
@@ -110,8 +110,8 @@ impl ::protobuf::Message for OAAKAIBPENC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.page_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.page_type);
+        if self.mode != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.mode);
         }
         if self.AIJPKJICFDJ != 0 {
             my_size += ::protobuf::rt::uint32_size(2, self.AIJPKJICFDJ);
@@ -123,8 +123,8 @@ impl ::protobuf::Message for OAAKAIBPENC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.page_type != 0 {
-            os.write_uint32(1, self.page_type)?;
+        if self.mode != 0 {
+            os.write_uint32(1, self.mode)?;
         }
         if self.AIJPKJICFDJ != 0 {
             os.write_uint32(2, self.AIJPKJICFDJ)?;
@@ -147,7 +147,7 @@ impl ::protobuf::Message for OAAKAIBPENC {
     }
 
     fn clear(&mut self) {
-        self.page_type = 0;
+        self.mode = 0;
         self.AIJPKJICFDJ = 0;
         self.KOMOGINENAC.clear();
         self.special_fields.clear();
@@ -155,7 +155,7 @@ impl ::protobuf::Message for OAAKAIBPENC {
 
     fn default_instance() -> &'static OAAKAIBPENC {
         static instance: OAAKAIBPENC = OAAKAIBPENC {
-            page_type: 0,
+            mode: 0,
             AIJPKJICFDJ: 0,
             KOMOGINENAC: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -182,10 +182,10 @@ impl ::protobuf::reflect::ProtobufValue for OAAKAIBPENC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OAAKAIBPENC.proto\"n\n\x0bOAAKAIBPENC\x12\x1b\n\tpage_type\x18\x01\
-    \x20\x01(\rR\x08pageType\x12\x20\n\x0bAIJPKJICFDJ\x18\x02\x20\x01(\rR\
-    \x0bAIJPKJICFDJ\x12\x20\n\x0bKOMOGINENAC\x18\x03\x20\x03(\rR\x0bKOMOGINE\
-    NACb\x06proto3\
+    \n\x11OAAKAIBPENC.proto\"e\n\x0bOAAKAIBPENC\x12\x12\n\x04mode\x18\x01\
+    \x20\x01(\rR\x04mode\x12\x20\n\x0bAIJPKJICFDJ\x18\x02\x20\x01(\rR\x0bAIJ\
+    PKJICFDJ\x12\x20\n\x0bKOMOGINENAC\x18\x03\x20\x03(\rR\x0bKOMOGINENACb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

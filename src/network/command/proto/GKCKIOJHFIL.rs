@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GKCKIOJHFIL {
     // message fields
-    // @@protoc_insertion_point(field:GKCKIOJHFIL.monster_battle_type)
-    pub monster_battle_type: u32,
+    // @@protoc_insertion_point(field:GKCKIOJHFIL.PLBHBPFBAAM)
+    pub PLBHBPFBAAM: u32,
     // @@protoc_insertion_point(field:GKCKIOJHFIL.DNNENFNLHGB)
     pub DNNENFNLHGB: u32,
     // @@protoc_insertion_point(field:GKCKIOJHFIL.JNBIALMKFCL)
@@ -54,16 +54,16 @@ pub struct GKCKIOJHFIL {
     pub LLMLOGNFFCD: bool,
     // @@protoc_insertion_point(field:GKCKIOJHFIL.HCMKEFPFEDH)
     pub HCMKEFPFEDH: bool,
-    // @@protoc_insertion_point(field:GKCKIOJHFIL.skill_info)
-    pub skill_info: ::std::vec::Vec<super::OELHAMANGBN::OELHAMANGBN>,
+    // @@protoc_insertion_point(field:GKCKIOJHFIL.KMANBOJCLNM)
+    pub KMANBOJCLNM: ::std::vec::Vec<super::OELHAMANGBN::OELHAMANGBN>,
     // @@protoc_insertion_point(field:GKCKIOJHFIL.GBJEALNCMJC)
     pub GBJEALNCMJC: u32,
     // @@protoc_insertion_point(field:GKCKIOJHFIL.OJGNMJJOJJI)
     pub OJGNMJJOJJI: ::std::vec::Vec<super::OOBKAONOBAK::OOBKAONOBAK>,
-    // @@protoc_insertion_point(field:GKCKIOJHFIL.HJPBAJEPAGE)
-    pub HJPBAJEPAGE: u32,
-    // @@protoc_insertion_point(field:GKCKIOJHFIL.cost_time)
-    pub cost_time: u32,
+    // @@protoc_insertion_point(field:GKCKIOJHFIL.turn)
+    pub turn: u32,
+    // @@protoc_insertion_point(field:GKCKIOJHFIL.LALKFADHJJL)
+    pub LALKFADHJJL: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GKCKIOJHFIL.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -84,9 +84,9 @@ impl GKCKIOJHFIL {
         let mut fields = ::std::vec::Vec::with_capacity(18);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "monster_battle_type",
-            |m: &GKCKIOJHFIL| { &m.monster_battle_type },
-            |m: &mut GKCKIOJHFIL| { &mut m.monster_battle_type },
+            "PLBHBPFBAAM",
+            |m: &GKCKIOJHFIL| { &m.PLBHBPFBAAM },
+            |m: &mut GKCKIOJHFIL| { &mut m.PLBHBPFBAAM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DNNENFNLHGB",
@@ -149,9 +149,9 @@ impl GKCKIOJHFIL {
             |m: &mut GKCKIOJHFIL| { &mut m.HCMKEFPFEDH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "skill_info",
-            |m: &GKCKIOJHFIL| { &m.skill_info },
-            |m: &mut GKCKIOJHFIL| { &mut m.skill_info },
+            "KMANBOJCLNM",
+            |m: &GKCKIOJHFIL| { &m.KMANBOJCLNM },
+            |m: &mut GKCKIOJHFIL| { &mut m.KMANBOJCLNM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "GBJEALNCMJC",
@@ -164,14 +164,14 @@ impl GKCKIOJHFIL {
             |m: &mut GKCKIOJHFIL| { &mut m.OJGNMJJOJJI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HJPBAJEPAGE",
-            |m: &GKCKIOJHFIL| { &m.HJPBAJEPAGE },
-            |m: &mut GKCKIOJHFIL| { &mut m.HJPBAJEPAGE },
+            "turn",
+            |m: &GKCKIOJHFIL| { &m.turn },
+            |m: &mut GKCKIOJHFIL| { &mut m.turn },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "cost_time",
-            |m: &GKCKIOJHFIL| { &m.cost_time },
-            |m: &mut GKCKIOJHFIL| { &mut m.cost_time },
+            "LALKFADHJJL",
+            |m: &GKCKIOJHFIL| { &m.LALKFADHJJL },
+            |m: &mut GKCKIOJHFIL| { &mut m.LALKFADHJJL },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GKCKIOJHFIL>(
             "GKCKIOJHFIL",
@@ -192,7 +192,7 @@ impl ::protobuf::Message for GKCKIOJHFIL {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.monster_battle_type = is.read_uint32()?;
+                    self.PLBHBPFBAAM = is.read_uint32()?;
                 },
                 16 => {
                     self.DNNENFNLHGB = is.read_uint32()?;
@@ -231,7 +231,7 @@ impl ::protobuf::Message for GKCKIOJHFIL {
                     self.HCMKEFPFEDH = is.read_bool()?;
                 },
                 114 => {
-                    self.skill_info.push(is.read_message()?);
+                    self.KMANBOJCLNM.push(is.read_message()?);
                 },
                 120 => {
                     self.GBJEALNCMJC = is.read_uint32()?;
@@ -240,10 +240,10 @@ impl ::protobuf::Message for GKCKIOJHFIL {
                     self.OJGNMJJOJJI.push(is.read_message()?);
                 },
                 136 => {
-                    self.HJPBAJEPAGE = is.read_uint32()?;
+                    self.turn = is.read_uint32()?;
                 },
                 144 => {
-                    self.cost_time = is.read_uint32()?;
+                    self.LALKFADHJJL = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -257,8 +257,8 @@ impl ::protobuf::Message for GKCKIOJHFIL {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.monster_battle_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.monster_battle_type);
+        if self.PLBHBPFBAAM != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.PLBHBPFBAAM);
         }
         if self.DNNENFNLHGB != 0 {
             my_size += ::protobuf::rt::uint32_size(2, self.DNNENFNLHGB);
@@ -301,7 +301,7 @@ impl ::protobuf::Message for GKCKIOJHFIL {
         if self.HCMKEFPFEDH != false {
             my_size += 1 + 1;
         }
-        for value in &self.skill_info {
+        for value in &self.KMANBOJCLNM {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -312,11 +312,11 @@ impl ::protobuf::Message for GKCKIOJHFIL {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.HJPBAJEPAGE != 0 {
-            my_size += ::protobuf::rt::uint32_size(17, self.HJPBAJEPAGE);
+        if self.turn != 0 {
+            my_size += ::protobuf::rt::uint32_size(17, self.turn);
         }
-        if self.cost_time != 0 {
-            my_size += ::protobuf::rt::uint32_size(18, self.cost_time);
+        if self.LALKFADHJJL != 0 {
+            my_size += ::protobuf::rt::uint32_size(18, self.LALKFADHJJL);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -324,8 +324,8 @@ impl ::protobuf::Message for GKCKIOJHFIL {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.monster_battle_type != 0 {
-            os.write_uint32(1, self.monster_battle_type)?;
+        if self.PLBHBPFBAAM != 0 {
+            os.write_uint32(1, self.PLBHBPFBAAM)?;
         }
         if self.DNNENFNLHGB != 0 {
             os.write_uint32(2, self.DNNENFNLHGB)?;
@@ -363,7 +363,7 @@ impl ::protobuf::Message for GKCKIOJHFIL {
         if self.HCMKEFPFEDH != false {
             os.write_bool(13, self.HCMKEFPFEDH)?;
         }
-        for v in &self.skill_info {
+        for v in &self.KMANBOJCLNM {
             ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
         if self.GBJEALNCMJC != 0 {
@@ -372,11 +372,11 @@ impl ::protobuf::Message for GKCKIOJHFIL {
         for v in &self.OJGNMJJOJJI {
             ::protobuf::rt::write_message_field_with_cached_size(16, v, os)?;
         };
-        if self.HJPBAJEPAGE != 0 {
-            os.write_uint32(17, self.HJPBAJEPAGE)?;
+        if self.turn != 0 {
+            os.write_uint32(17, self.turn)?;
         }
-        if self.cost_time != 0 {
-            os.write_uint32(18, self.cost_time)?;
+        if self.LALKFADHJJL != 0 {
+            os.write_uint32(18, self.LALKFADHJJL)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -395,7 +395,7 @@ impl ::protobuf::Message for GKCKIOJHFIL {
     }
 
     fn clear(&mut self) {
-        self.monster_battle_type = 0;
+        self.PLBHBPFBAAM = 0;
         self.DNNENFNLHGB = 0;
         self.JNBIALMKFCL = 0;
         self.room_id = 0;
@@ -408,17 +408,17 @@ impl ::protobuf::Message for GKCKIOJHFIL {
         self.MIJLMLCMINL = 0;
         self.LLMLOGNFFCD = false;
         self.HCMKEFPFEDH = false;
-        self.skill_info.clear();
+        self.KMANBOJCLNM.clear();
         self.GBJEALNCMJC = 0;
         self.OJGNMJJOJJI.clear();
-        self.HJPBAJEPAGE = 0;
-        self.cost_time = 0;
+        self.turn = 0;
+        self.LALKFADHJJL = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GKCKIOJHFIL {
         static instance: GKCKIOJHFIL = GKCKIOJHFIL {
-            monster_battle_type: 0,
+            PLBHBPFBAAM: 0,
             DNNENFNLHGB: 0,
             JNBIALMKFCL: 0,
             room_id: 0,
@@ -431,11 +431,11 @@ impl ::protobuf::Message for GKCKIOJHFIL {
             MIJLMLCMINL: 0,
             LLMLOGNFFCD: false,
             HCMKEFPFEDH: false,
-            skill_info: ::std::vec::Vec::new(),
+            KMANBOJCLNM: ::std::vec::Vec::new(),
             GBJEALNCMJC: 0,
             OJGNMJJOJJI: ::std::vec::Vec::new(),
-            HJPBAJEPAGE: 0,
-            cost_time: 0,
+            turn: 0,
+            LALKFADHJJL: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -461,24 +461,24 @@ impl ::protobuf::reflect::ProtobufValue for GKCKIOJHFIL {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GKCKIOJHFIL.proto\x1a\x11GFFDMPOCAIP.proto\x1a\x11NAGIOAKDDMJ.prot\
-    o\x1a\x11OELHAMANGBN.proto\x1a\x11OOBKAONOBAK.proto\"\xd0\x05\n\x0bGKCKI\
-    OJHFIL\x12.\n\x13monster_battle_type\x18\x01\x20\x01(\rR\x11monsterBattl\
-    eType\x12\x20\n\x0bDNNENFNLHGB\x18\x02\x20\x01(\rR\x0bDNNENFNLHGB\x12\
-    \x20\n\x0bJNBIALMKFCL\x18\x03\x20\x01(\rR\x0bJNBIALMKFCL\x12\x17\n\x07ro\
-    om_id\x18\x04\x20\x01(\x04R\x06roomId\x12\x20\n\x0bMCIIFLCKMKL\x18\x05\
-    \x20\x01(\tR\x0bMCIIFLCKMKL\x12.\n\x0bCHEKBELPMPG\x18\x06\x20\x01(\x0b2\
-    \x0c.GFFDMPOCAIPR\x0bCHEKBELPMPG\x12.\n\x0bGJPOPBNKOPJ\x18\x07\x20\x01(\
-    \x0b2\x0c.GFFDMPOCAIPR\x0bGJPOPBNKOPJ\x12.\n\x0bFKFDKGOMJHB\x18\x08\x20\
-    \x03(\x0b2\x0c.NAGIOAKDDMJR\x0bFKFDKGOMJHB\x12.\n\x0bMJJONMBGJDO\x18\t\
-    \x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bMJJONMBGJDO\x12.\n\x0bAEPKHNDKMJC\x18\
-    \n\x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bAEPKHNDKMJC\x12\x20\n\x0bMIJLMLCMIN\
-    L\x18\x0b\x20\x01(\rR\x0bMIJLMLCMINL\x12\x20\n\x0bLLMLOGNFFCD\x18\x0c\
-    \x20\x01(\x08R\x0bLLMLOGNFFCD\x12\x20\n\x0bHCMKEFPFEDH\x18\r\x20\x01(\
-    \x08R\x0bHCMKEFPFEDH\x12+\n\nskill_info\x18\x0e\x20\x03(\x0b2\x0c.OELHAM\
-    ANGBNR\tskillInfo\x12\x20\n\x0bGBJEALNCMJC\x18\x0f\x20\x01(\rR\x0bGBJEAL\
-    NCMJC\x12.\n\x0bOJGNMJJOJJI\x18\x10\x20\x03(\x0b2\x0c.OOBKAONOBAKR\x0bOJ\
-    GNMJJOJJI\x12\x20\n\x0bHJPBAJEPAGE\x18\x11\x20\x01(\rR\x0bHJPBAJEPAGE\
-    \x12\x1b\n\tcost_time\x18\x12\x20\x01(\rR\x08costTimeb\x06proto3\
+    o\x1a\x11OELHAMANGBN.proto\x1a\x11OOBKAONOBAK.proto\"\xbc\x05\n\x0bGKCKI\
+    OJHFIL\x12\x20\n\x0bPLBHBPFBAAM\x18\x01\x20\x01(\rR\x0bPLBHBPFBAAM\x12\
+    \x20\n\x0bDNNENFNLHGB\x18\x02\x20\x01(\rR\x0bDNNENFNLHGB\x12\x20\n\x0bJN\
+    BIALMKFCL\x18\x03\x20\x01(\rR\x0bJNBIALMKFCL\x12\x17\n\x07room_id\x18\
+    \x04\x20\x01(\x04R\x06roomId\x12\x20\n\x0bMCIIFLCKMKL\x18\x05\x20\x01(\t\
+    R\x0bMCIIFLCKMKL\x12.\n\x0bCHEKBELPMPG\x18\x06\x20\x01(\x0b2\x0c.GFFDMPO\
+    CAIPR\x0bCHEKBELPMPG\x12.\n\x0bGJPOPBNKOPJ\x18\x07\x20\x01(\x0b2\x0c.GFF\
+    DMPOCAIPR\x0bGJPOPBNKOPJ\x12.\n\x0bFKFDKGOMJHB\x18\x08\x20\x03(\x0b2\x0c\
+    .NAGIOAKDDMJR\x0bFKFDKGOMJHB\x12.\n\x0bMJJONMBGJDO\x18\t\x20\x03(\x0b2\
+    \x0c.NAGIOAKDDMJR\x0bMJJONMBGJDO\x12.\n\x0bAEPKHNDKMJC\x18\n\x20\x03(\
+    \x0b2\x0c.NAGIOAKDDMJR\x0bAEPKHNDKMJC\x12\x20\n\x0bMIJLMLCMINL\x18\x0b\
+    \x20\x01(\rR\x0bMIJLMLCMINL\x12\x20\n\x0bLLMLOGNFFCD\x18\x0c\x20\x01(\
+    \x08R\x0bLLMLOGNFFCD\x12\x20\n\x0bHCMKEFPFEDH\x18\r\x20\x01(\x08R\x0bHCM\
+    KEFPFEDH\x12.\n\x0bKMANBOJCLNM\x18\x0e\x20\x03(\x0b2\x0c.OELHAMANGBNR\
+    \x0bKMANBOJCLNM\x12\x20\n\x0bGBJEALNCMJC\x18\x0f\x20\x01(\rR\x0bGBJEALNC\
+    MJC\x12.\n\x0bOJGNMJJOJJI\x18\x10\x20\x03(\x0b2\x0c.OOBKAONOBAKR\x0bOJGN\
+    MJJOJJI\x12\x12\n\x04turn\x18\x11\x20\x01(\rR\x04turn\x12\x20\n\x0bLALKF\
+    ADHJJL\x18\x12\x20\x01(\rR\x0bLALKFADHJJLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

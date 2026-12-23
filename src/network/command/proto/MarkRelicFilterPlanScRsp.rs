@@ -30,10 +30,10 @@ pub struct MarkRelicFilterPlanScRsp {
     // message fields
     // @@protoc_insertion_point(field:MarkRelicFilterPlanScRsp.NPPKABBJCMI)
     pub NPPKABBJCMI: bool,
-    // @@protoc_insertion_point(field:MarkRelicFilterPlanScRsp.GGIGDJPFBBP)
-    pub GGIGDJPFBBP: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:MarkRelicFilterPlanScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:MarkRelicFilterPlanScRsp.GGIGDJPFBBP)
+    pub GGIGDJPFBBP: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:MarkRelicFilterPlanScRsp.BIJJOJNJHDO)
     pub BIJJOJNJHDO: bool,
     // special fields
@@ -60,15 +60,15 @@ impl MarkRelicFilterPlanScRsp {
             |m: &MarkRelicFilterPlanScRsp| { &m.NPPKABBJCMI },
             |m: &mut MarkRelicFilterPlanScRsp| { &mut m.NPPKABBJCMI },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "GGIGDJPFBBP",
-            |m: &MarkRelicFilterPlanScRsp| { &m.GGIGDJPFBBP },
-            |m: &mut MarkRelicFilterPlanScRsp| { &mut m.GGIGDJPFBBP },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "retcode",
             |m: &MarkRelicFilterPlanScRsp| { &m.retcode },
             |m: &mut MarkRelicFilterPlanScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "GGIGDJPFBBP",
+            |m: &MarkRelicFilterPlanScRsp| { &m.GGIGDJPFBBP },
+            |m: &mut MarkRelicFilterPlanScRsp| { &mut m.GGIGDJPFBBP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BIJJOJNJHDO",
@@ -93,19 +93,19 @@ impl ::protobuf::Message for MarkRelicFilterPlanScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                24 => {
                     self.NPPKABBJCMI = is.read_bool()?;
                 },
-                50 => {
-                    is.read_repeated_packed_uint32_into(&mut self.GGIGDJPFBBP)?;
-                },
                 48 => {
-                    self.GGIGDJPFBBP.push(is.read_uint32()?);
-                },
-                80 => {
                     self.retcode = is.read_uint32()?;
                 },
-                120 => {
+                106 => {
+                    is.read_repeated_packed_uint32_into(&mut self.GGIGDJPFBBP)?;
+                },
+                104 => {
+                    self.GGIGDJPFBBP.push(is.read_uint32()?);
+                },
+                112 => {
                     self.BIJJOJNJHDO = is.read_bool()?;
                 },
                 tag => {
@@ -123,10 +123,10 @@ impl ::protobuf::Message for MarkRelicFilterPlanScRsp {
         if self.NPPKABBJCMI != false {
             my_size += 1 + 1;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(6, &self.GGIGDJPFBBP);
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.GGIGDJPFBBP);
         if self.BIJJOJNJHDO != false {
             my_size += 1 + 1;
         }
@@ -137,14 +137,14 @@ impl ::protobuf::Message for MarkRelicFilterPlanScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.NPPKABBJCMI != false {
-            os.write_bool(5, self.NPPKABBJCMI)?;
+            os.write_bool(3, self.NPPKABBJCMI)?;
         }
-        os.write_repeated_packed_uint32(6, &self.GGIGDJPFBBP)?;
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(6, self.retcode)?;
         }
+        os.write_repeated_packed_uint32(13, &self.GGIGDJPFBBP)?;
         if self.BIJJOJNJHDO != false {
-            os.write_bool(15, self.BIJJOJNJHDO)?;
+            os.write_bool(14, self.BIJJOJNJHDO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,8 +164,8 @@ impl ::protobuf::Message for MarkRelicFilterPlanScRsp {
 
     fn clear(&mut self) {
         self.NPPKABBJCMI = false;
-        self.GGIGDJPFBBP.clear();
         self.retcode = 0;
+        self.GGIGDJPFBBP.clear();
         self.BIJJOJNJHDO = false;
         self.special_fields.clear();
     }
@@ -173,8 +173,8 @@ impl ::protobuf::Message for MarkRelicFilterPlanScRsp {
     fn default_instance() -> &'static MarkRelicFilterPlanScRsp {
         static instance: MarkRelicFilterPlanScRsp = MarkRelicFilterPlanScRsp {
             NPPKABBJCMI: false,
-            GGIGDJPFBBP: ::std::vec::Vec::new(),
             retcode: 0,
+            GGIGDJPFBBP: ::std::vec::Vec::new(),
             BIJJOJNJHDO: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -201,9 +201,9 @@ impl ::protobuf::reflect::ProtobufValue for MarkRelicFilterPlanScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1eMarkRelicFilterPlanScRsp.proto\"\x9a\x01\n\x18MarkRelicFilterPlanS\
-    cRsp\x12\x20\n\x0bNPPKABBJCMI\x18\x05\x20\x01(\x08R\x0bNPPKABBJCMI\x12\
-    \x20\n\x0bGGIGDJPFBBP\x18\x06\x20\x03(\rR\x0bGGIGDJPFBBP\x12\x18\n\x07re\
-    tcode\x18\n\x20\x01(\rR\x07retcode\x12\x20\n\x0bBIJJOJNJHDO\x18\x0f\x20\
+    cRsp\x12\x20\n\x0bNPPKABBJCMI\x18\x03\x20\x01(\x08R\x0bNPPKABBJCMI\x12\
+    \x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12\x20\n\x0bGGIGDJPFBB\
+    P\x18\r\x20\x03(\rR\x0bGGIGDJPFBBP\x12\x20\n\x0bBIJJOJNJHDO\x18\x0e\x20\
     \x01(\x08R\x0bBIJJOJNJHDOb\x06proto3\
 ";
 

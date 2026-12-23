@@ -27,6 +27,9 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 // @@protoc_insertion_point(message:HFCFMFONGIE)
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HFCFMFONGIE {
+    // message fields
+    // @@protoc_insertion_point(field:HFCFMFONGIE.MDGKNEIKGIJ)
+    pub MDGKNEIKGIJ: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:HFCFMFONGIE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -44,8 +47,13 @@ impl HFCFMFONGIE {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(0);
+        let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "MDGKNEIKGIJ",
+            |m: &HFCFMFONGIE| { &m.MDGKNEIKGIJ },
+            |m: &mut HFCFMFONGIE| { &mut m.MDGKNEIKGIJ },
+        ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HFCFMFONGIE>(
             "HFCFMFONGIE",
             fields,
@@ -64,6 +72,12 @@ impl ::protobuf::Message for HFCFMFONGIE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                18 => {
+                    is.read_repeated_packed_uint32_into(&mut self.MDGKNEIKGIJ)?;
+                },
+                16 => {
+                    self.MDGKNEIKGIJ.push(is.read_uint32()?);
+                },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
                 },
@@ -76,12 +90,14 @@ impl ::protobuf::Message for HFCFMFONGIE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.MDGKNEIKGIJ);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        os.write_repeated_packed_uint32(2, &self.MDGKNEIKGIJ)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -99,11 +115,13 @@ impl ::protobuf::Message for HFCFMFONGIE {
     }
 
     fn clear(&mut self) {
+        self.MDGKNEIKGIJ.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HFCFMFONGIE {
         static instance: HFCFMFONGIE = HFCFMFONGIE {
+            MDGKNEIKGIJ: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -128,7 +146,8 @@ impl ::protobuf::reflect::ProtobufValue for HFCFMFONGIE {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HFCFMFONGIE.proto\"\r\n\x0bHFCFMFONGIEb\x06proto3\
+    \n\x11HFCFMFONGIE.proto\"/\n\x0bHFCFMFONGIE\x12\x20\n\x0bMDGKNEIKGIJ\x18\
+    \x02\x20\x03(\rR\x0bMDGKNEIKGIJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

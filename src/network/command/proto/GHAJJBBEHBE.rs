@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GHAJJBBEHBE {
     // message fields
+    // @@protoc_insertion_point(field:GHAJJBBEHBE.LMHDFOFNFII)
+    pub LMHDFOFNFII: u32,
     // @@protoc_insertion_point(field:GHAJJBBEHBE.BBGHAFGMMNM)
     pub BBGHAFGMMNM: u32,
     // @@protoc_insertion_point(field:GHAJJBBEHBE.OAOPDHLDFIP)
     pub OAOPDHLDFIP: u32,
-    // @@protoc_insertion_point(field:GHAJJBBEHBE.LMHDFOFNFII)
-    pub LMHDFOFNFII: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GHAJJBBEHBE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,6 +54,11 @@ impl GHAJJBBEHBE {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "LMHDFOFNFII",
+            |m: &GHAJJBBEHBE| { &m.LMHDFOFNFII },
+            |m: &mut GHAJJBBEHBE| { &mut m.LMHDFOFNFII },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BBGHAFGMMNM",
             |m: &GHAJJBBEHBE| { &m.BBGHAFGMMNM },
             |m: &mut GHAJJBBEHBE| { &mut m.BBGHAFGMMNM },
@@ -62,11 +67,6 @@ impl GHAJJBBEHBE {
             "OAOPDHLDFIP",
             |m: &GHAJJBBEHBE| { &m.OAOPDHLDFIP },
             |m: &mut GHAJJBBEHBE| { &mut m.OAOPDHLDFIP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LMHDFOFNFII",
-            |m: &GHAJJBBEHBE| { &m.LMHDFOFNFII },
-            |m: &mut GHAJJBBEHBE| { &mut m.LMHDFOFNFII },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GHAJJBBEHBE>(
             "GHAJJBBEHBE",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for GHAJJBBEHBE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                24 => {
+                    self.LMHDFOFNFII = is.read_uint32()?;
+                },
+                48 => {
                     self.BBGHAFGMMNM = is.read_uint32()?;
                 },
-                88 => {
+                104 => {
                     self.OAOPDHLDFIP = is.read_uint32()?;
-                },
-                96 => {
-                    self.LMHDFOFNFII = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for GHAJJBBEHBE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.LMHDFOFNFII != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.LMHDFOFNFII);
+        }
         if self.BBGHAFGMMNM != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.BBGHAFGMMNM);
+            my_size += ::protobuf::rt::uint32_size(6, self.BBGHAFGMMNM);
         }
         if self.OAOPDHLDFIP != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.OAOPDHLDFIP);
-        }
-        if self.LMHDFOFNFII != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.LMHDFOFNFII);
+            my_size += ::protobuf::rt::uint32_size(13, self.OAOPDHLDFIP);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for GHAJJBBEHBE {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.LMHDFOFNFII != 0 {
+            os.write_uint32(3, self.LMHDFOFNFII)?;
+        }
         if self.BBGHAFGMMNM != 0 {
-            os.write_uint32(2, self.BBGHAFGMMNM)?;
+            os.write_uint32(6, self.BBGHAFGMMNM)?;
         }
         if self.OAOPDHLDFIP != 0 {
-            os.write_uint32(11, self.OAOPDHLDFIP)?;
-        }
-        if self.LMHDFOFNFII != 0 {
-            os.write_uint32(12, self.LMHDFOFNFII)?;
+            os.write_uint32(13, self.OAOPDHLDFIP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for GHAJJBBEHBE {
     }
 
     fn clear(&mut self) {
+        self.LMHDFOFNFII = 0;
         self.BBGHAFGMMNM = 0;
         self.OAOPDHLDFIP = 0;
-        self.LMHDFOFNFII = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GHAJJBBEHBE {
         static instance: GHAJJBBEHBE = GHAJJBBEHBE {
+            LMHDFOFNFII: 0,
             BBGHAFGMMNM: 0,
             OAOPDHLDFIP: 0,
-            LMHDFOFNFII: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for GHAJJBBEHBE {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11GHAJJBBEHBE.proto\"s\n\x0bGHAJJBBEHBE\x12\x20\n\x0bBBGHAFGMMNM\x18\
-    \x02\x20\x01(\rR\x0bBBGHAFGMMNM\x12\x20\n\x0bOAOPDHLDFIP\x18\x0b\x20\x01\
-    (\rR\x0bOAOPDHLDFIP\x12\x20\n\x0bLMHDFOFNFII\x18\x0c\x20\x01(\rR\x0bLMHD\
-    FOFNFIIb\x06proto3\
+    \n\x11GHAJJBBEHBE.proto\"s\n\x0bGHAJJBBEHBE\x12\x20\n\x0bLMHDFOFNFII\x18\
+    \x03\x20\x01(\rR\x0bLMHDFOFNFII\x12\x20\n\x0bBBGHAFGMMNM\x18\x06\x20\x01\
+    (\rR\x0bBBGHAFGMMNM\x12\x20\n\x0bOAOPDHLDFIP\x18\r\x20\x01(\rR\x0bOAOPDH\
+    LDFIPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

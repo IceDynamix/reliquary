@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HEHOBDGMMJM {
     // message fields
-    // @@protoc_insertion_point(field:HEHOBDGMMJM.GLJPGNPPAFP)
-    pub GLJPGNPPAFP: bool,
-    // @@protoc_insertion_point(field:HEHOBDGMMJM.H_7caab6c0)
-    pub H_7caab6c0: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:HEHOBDGMMJM.grid_fight_avatar_list)
+    pub grid_fight_avatar_list: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:HEHOBDGMMJM.trait_id)
     pub trait_id: u32,
+    // @@protoc_insertion_point(field:HEHOBDGMMJM.GLJPGNPPAFP)
+    pub GLJPGNPPAFP: bool,
     // special fields
     // @@protoc_insertion_point(special_field:HEHOBDGMMJM.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,20 +53,20 @@ impl HEHOBDGMMJM {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GLJPGNPPAFP",
-            |m: &HEHOBDGMMJM| { &m.GLJPGNPPAFP },
-            |m: &mut HEHOBDGMMJM| { &mut m.GLJPGNPPAFP },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "H_7caab6c0",
-            |m: &HEHOBDGMMJM| { &m.H_7caab6c0 },
-            |m: &mut HEHOBDGMMJM| { &mut m.H_7caab6c0 },
+            "grid_fight_avatar_list",
+            |m: &HEHOBDGMMJM| { &m.grid_fight_avatar_list },
+            |m: &mut HEHOBDGMMJM| { &mut m.grid_fight_avatar_list },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "trait_id",
             |m: &HEHOBDGMMJM| { &m.trait_id },
             |m: &mut HEHOBDGMMJM| { &mut m.trait_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "GLJPGNPPAFP",
+            |m: &HEHOBDGMMJM| { &m.GLJPGNPPAFP },
+            |m: &mut HEHOBDGMMJM| { &mut m.GLJPGNPPAFP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HEHOBDGMMJM>(
             "HEHOBDGMMJM",
@@ -86,17 +86,17 @@ impl ::protobuf::Message for HEHOBDGMMJM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
-                    self.GLJPGNPPAFP = is.read_bool()?;
+                10 => {
+                    is.read_repeated_packed_uint32_into(&mut self.grid_fight_avatar_list)?;
                 },
-                82 => {
-                    is.read_repeated_packed_uint32_into(&mut self.H_7caab6c0)?;
+                8 => {
+                    self.grid_fight_avatar_list.push(is.read_uint32()?);
                 },
                 80 => {
-                    self.H_7caab6c0.push(is.read_uint32()?);
-                },
-                112 => {
                     self.trait_id = is.read_uint32()?;
+                },
+                104 => {
+                    self.GLJPGNPPAFP = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,12 +110,12 @@ impl ::protobuf::Message for HEHOBDGMMJM {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.grid_fight_avatar_list);
+        if self.trait_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.trait_id);
+        }
         if self.GLJPGNPPAFP != false {
             my_size += 1 + 1;
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.H_7caab6c0);
-        if self.trait_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.trait_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,12 +123,12 @@ impl ::protobuf::Message for HEHOBDGMMJM {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.GLJPGNPPAFP != false {
-            os.write_bool(9, self.GLJPGNPPAFP)?;
-        }
-        os.write_repeated_packed_uint32(10, &self.H_7caab6c0)?;
+        os.write_repeated_packed_uint32(1, &self.grid_fight_avatar_list)?;
         if self.trait_id != 0 {
-            os.write_uint32(14, self.trait_id)?;
+            os.write_uint32(10, self.trait_id)?;
+        }
+        if self.GLJPGNPPAFP != false {
+            os.write_bool(13, self.GLJPGNPPAFP)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -147,17 +147,17 @@ impl ::protobuf::Message for HEHOBDGMMJM {
     }
 
     fn clear(&mut self) {
-        self.GLJPGNPPAFP = false;
-        self.H_7caab6c0.clear();
+        self.grid_fight_avatar_list.clear();
         self.trait_id = 0;
+        self.GLJPGNPPAFP = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HEHOBDGMMJM {
         static instance: HEHOBDGMMJM = HEHOBDGMMJM {
-            GLJPGNPPAFP: false,
-            H_7caab6c0: ::std::vec::Vec::new(),
+            grid_fight_avatar_list: ::std::vec::Vec::new(),
             trait_id: 0,
+            GLJPGNPPAFP: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -182,10 +182,10 @@ impl ::protobuf::reflect::ProtobufValue for HEHOBDGMMJM {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HEHOBDGMMJM.proto\"i\n\x0bHEHOBDGMMJM\x12\x20\n\x0bGLJPGNPPAFP\x18\
-    \t\x20\x01(\x08R\x0bGLJPGNPPAFP\x12\x1d\n\nH_7caab6c0\x18\n\x20\x03(\rR\
-    \tH7caab6c0\x12\x19\n\x08trait_id\x18\x0e\x20\x01(\rR\x07traitIdb\x06pro\
-    to3\
+    \n\x11HEHOBDGMMJM.proto\"\x7f\n\x0bHEHOBDGMMJM\x123\n\x16grid_fight_avat\
+    ar_list\x18\x01\x20\x03(\rR\x13gridFightAvatarList\x12\x19\n\x08trait_id\
+    \x18\n\x20\x01(\rR\x07traitId\x12\x20\n\x0bGLJPGNPPAFP\x18\r\x20\x01(\
+    \x08R\x0bGLJPGNPPAFPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

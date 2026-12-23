@@ -30,12 +30,12 @@ pub struct BGAIEEIKOKK {
     // message fields
     // @@protoc_insertion_point(field:BGAIEEIKOKK.has_passed)
     pub has_passed: bool,
-    // @@protoc_insertion_point(field:BGAIEEIKOKK.MHIJJHMGHFN)
-    pub MHIJJHMGHFN: u32,
-    // @@protoc_insertion_point(field:BGAIEEIKOKK.DJEIMGGHMGM)
-    pub DJEIMGGHMGM: u32,
     // @@protoc_insertion_point(field:BGAIEEIKOKK.level_id)
     pub level_id: u32,
+    // @@protoc_insertion_point(field:BGAIEEIKOKK.total_score)
+    pub total_score: u32,
+    // @@protoc_insertion_point(field:BGAIEEIKOKK.star_num)
+    pub star_num: u32,
     // special fields
     // @@protoc_insertion_point(special_field:BGAIEEIKOKK.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,19 +61,19 @@ impl BGAIEEIKOKK {
             |m: &mut BGAIEEIKOKK| { &mut m.has_passed },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MHIJJHMGHFN",
-            |m: &BGAIEEIKOKK| { &m.MHIJJHMGHFN },
-            |m: &mut BGAIEEIKOKK| { &mut m.MHIJJHMGHFN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DJEIMGGHMGM",
-            |m: &BGAIEEIKOKK| { &m.DJEIMGGHMGM },
-            |m: &mut BGAIEEIKOKK| { &mut m.DJEIMGGHMGM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "level_id",
             |m: &BGAIEEIKOKK| { &m.level_id },
             |m: &mut BGAIEEIKOKK| { &mut m.level_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "total_score",
+            |m: &BGAIEEIKOKK| { &m.total_score },
+            |m: &mut BGAIEEIKOKK| { &mut m.total_score },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "star_num",
+            |m: &BGAIEEIKOKK| { &m.star_num },
+            |m: &mut BGAIEEIKOKK| { &mut m.star_num },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BGAIEEIKOKK>(
             "BGAIEEIKOKK",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for BGAIEEIKOKK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                8 => {
                     self.has_passed = is.read_bool()?;
                 },
-                48 => {
-                    self.MHIJJHMGHFN = is.read_uint32()?;
-                },
-                56 => {
-                    self.DJEIMGGHMGM = is.read_uint32()?;
-                },
-                72 => {
+                24 => {
                     self.level_id = is.read_uint32()?;
+                },
+                64 => {
+                    self.total_score = is.read_uint32()?;
+                },
+                120 => {
+                    self.star_num = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -120,14 +120,14 @@ impl ::protobuf::Message for BGAIEEIKOKK {
         if self.has_passed != false {
             my_size += 1 + 1;
         }
-        if self.MHIJJHMGHFN != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.MHIJJHMGHFN);
-        }
-        if self.DJEIMGGHMGM != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.DJEIMGGHMGM);
-        }
         if self.level_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.level_id);
+            my_size += ::protobuf::rt::uint32_size(3, self.level_id);
+        }
+        if self.total_score != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.total_score);
+        }
+        if self.star_num != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.star_num);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,16 +136,16 @@ impl ::protobuf::Message for BGAIEEIKOKK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.has_passed != false {
-            os.write_bool(2, self.has_passed)?;
-        }
-        if self.MHIJJHMGHFN != 0 {
-            os.write_uint32(6, self.MHIJJHMGHFN)?;
-        }
-        if self.DJEIMGGHMGM != 0 {
-            os.write_uint32(7, self.DJEIMGGHMGM)?;
+            os.write_bool(1, self.has_passed)?;
         }
         if self.level_id != 0 {
-            os.write_uint32(9, self.level_id)?;
+            os.write_uint32(3, self.level_id)?;
+        }
+        if self.total_score != 0 {
+            os.write_uint32(8, self.total_score)?;
+        }
+        if self.star_num != 0 {
+            os.write_uint32(15, self.star_num)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for BGAIEEIKOKK {
 
     fn clear(&mut self) {
         self.has_passed = false;
-        self.MHIJJHMGHFN = 0;
-        self.DJEIMGGHMGM = 0;
         self.level_id = 0;
+        self.total_score = 0;
+        self.star_num = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BGAIEEIKOKK {
         static instance: BGAIEEIKOKK = BGAIEEIKOKK {
             has_passed: false,
-            MHIJJHMGHFN: 0,
-            DJEIMGGHMGM: 0,
             level_id: 0,
+            total_score: 0,
+            star_num: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,10 @@ impl ::protobuf::reflect::ProtobufValue for BGAIEEIKOKK {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BGAIEEIKOKK.proto\"\x8b\x01\n\x0bBGAIEEIKOKK\x12\x1d\n\nhas_passed\
-    \x18\x02\x20\x01(\x08R\thasPassed\x12\x20\n\x0bMHIJJHMGHFN\x18\x06\x20\
-    \x01(\rR\x0bMHIJJHMGHFN\x12\x20\n\x0bDJEIMGGHMGM\x18\x07\x20\x01(\rR\x0b\
-    DJEIMGGHMGM\x12\x19\n\x08level_id\x18\t\x20\x01(\rR\x07levelIdb\x06proto\
-    3\
+    \n\x11BGAIEEIKOKK.proto\"\x83\x01\n\x0bBGAIEEIKOKK\x12\x1d\n\nhas_passed\
+    \x18\x01\x20\x01(\x08R\thasPassed\x12\x19\n\x08level_id\x18\x03\x20\x01(\
+    \rR\x07levelId\x12\x1f\n\x0btotal_score\x18\x08\x20\x01(\rR\ntotalScore\
+    \x12\x19\n\x08star_num\x18\x0f\x20\x01(\rR\x07starNumb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

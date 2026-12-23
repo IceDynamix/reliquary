@@ -45,7 +45,7 @@ impl EAFHBODFEKM {
         ::std::default::Default::default()
     }
 
-    // .GLNJKGOGKKL DLDGBIBHDKM = 210;
+    // .GLNJKGOGKKL DLDGBIBHDKM = 1152;
 
     pub fn DLDGBIBHDKM(&self) -> &super::GLNJKGOGKKL::GLNJKGOGKKL {
         match self.GBGKEJPFEIL {
@@ -94,32 +94,7 @@ impl EAFHBODFEKM {
         }
     }
 
-    // bool CNMAFMEKADJ = 784;
-
-    pub fn CNMAFMEKADJ(&self) -> bool {
-        match self.GBGKEJPFEIL {
-            ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v)) => v,
-            _ => false,
-        }
-    }
-
-    pub fn clear_CNMAFMEKADJ(&mut self) {
-        self.GBGKEJPFEIL = ::std::option::Option::None;
-    }
-
-    pub fn has_CNMAFMEKADJ(&self) -> bool {
-        match self.GBGKEJPFEIL {
-            ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_CNMAFMEKADJ(&mut self, v: bool) {
-        self.GBGKEJPFEIL = ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v))
-    }
-
-    // .GLNJKGOGKKL BDHBFFEOPFG = 1383;
+    // .GLNJKGOGKKL BDHBFFEOPFG = 1671;
 
     pub fn BDHBFFEOPFG(&self) -> &super::GLNJKGOGKKL::GLNJKGOGKKL {
         match self.GBGKEJPFEIL {
@@ -168,6 +143,31 @@ impl EAFHBODFEKM {
         }
     }
 
+    // bool CNMAFMEKADJ = 1883;
+
+    pub fn CNMAFMEKADJ(&self) -> bool {
+        match self.GBGKEJPFEIL {
+            ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v)) => v,
+            _ => false,
+        }
+    }
+
+    pub fn clear_CNMAFMEKADJ(&mut self) {
+        self.GBGKEJPFEIL = ::std::option::Option::None;
+    }
+
+    pub fn has_CNMAFMEKADJ(&self) -> bool {
+        match self.GBGKEJPFEIL {
+            ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_CNMAFMEKADJ(&mut self, v: bool) {
+        self.GBGKEJPFEIL = ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v))
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
@@ -178,18 +178,18 @@ impl EAFHBODFEKM {
             EAFHBODFEKM::mut_DLDGBIBHDKM,
             EAFHBODFEKM::set_DLDGBIBHDKM,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "CNMAFMEKADJ",
-            EAFHBODFEKM::has_CNMAFMEKADJ,
-            EAFHBODFEKM::CNMAFMEKADJ,
-            EAFHBODFEKM::set_CNMAFMEKADJ,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GLNJKGOGKKL::GLNJKGOGKKL>(
             "BDHBFFEOPFG",
             EAFHBODFEKM::has_BDHBFFEOPFG,
             EAFHBODFEKM::BDHBFFEOPFG,
             EAFHBODFEKM::mut_BDHBFFEOPFG,
             EAFHBODFEKM::set_BDHBFFEOPFG,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "CNMAFMEKADJ",
+            EAFHBODFEKM::has_CNMAFMEKADJ,
+            EAFHBODFEKM::CNMAFMEKADJ,
+            EAFHBODFEKM::set_CNMAFMEKADJ,
         ));
         oneofs.push(eafhbodfekm::GBGKEJPFEIL::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EAFHBODFEKM>(
@@ -210,14 +210,14 @@ impl ::protobuf::Message for EAFHBODFEKM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                1682 => {
+                9218 => {
                     self.GBGKEJPFEIL = ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::DLDGBIBHDKM(is.read_message()?));
                 },
-                6272 => {
-                    self.GBGKEJPFEIL = ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(is.read_bool()?));
-                },
-                11066 => {
+                13370 => {
                     self.GBGKEJPFEIL = ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::BDHBFFEOPFG(is.read_message()?));
+                },
+                15064 => {
+                    self.GBGKEJPFEIL = ::std::option::Option::Some(eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(is.read_bool()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -237,12 +237,12 @@ impl ::protobuf::Message for EAFHBODFEKM {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v) => {
-                    my_size += 2 + 1;
-                },
                 &eafhbodfekm::GBGKEJPFEIL::BDHBFFEOPFG(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v) => {
+                    my_size += 2 + 1;
                 },
             };
         }
@@ -255,13 +255,13 @@ impl ::protobuf::Message for EAFHBODFEKM {
         if let ::std::option::Option::Some(ref v) = self.GBGKEJPFEIL {
             match v {
                 &eafhbodfekm::GBGKEJPFEIL::DLDGBIBHDKM(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(210, v, os)?;
-                },
-                &eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v) => {
-                    os.write_bool(784, v)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1152, v, os)?;
                 },
                 &eafhbodfekm::GBGKEJPFEIL::BDHBFFEOPFG(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1383, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1671, v, os)?;
+                },
+                &eafhbodfekm::GBGKEJPFEIL::CNMAFMEKADJ(v) => {
+                    os.write_bool(1883, v)?;
                 },
             };
         }
@@ -323,10 +323,10 @@ pub mod eafhbodfekm {
     pub enum GBGKEJPFEIL {
         // @@protoc_insertion_point(oneof_field:EAFHBODFEKM.DLDGBIBHDKM)
         DLDGBIBHDKM(super::super::GLNJKGOGKKL::GLNJKGOGKKL),
-        // @@protoc_insertion_point(oneof_field:EAFHBODFEKM.CNMAFMEKADJ)
-        CNMAFMEKADJ(bool),
         // @@protoc_insertion_point(oneof_field:EAFHBODFEKM.BDHBFFEOPFG)
         BDHBFFEOPFG(super::super::GLNJKGOGKKL::GLNJKGOGKKL),
+        // @@protoc_insertion_point(oneof_field:EAFHBODFEKM.CNMAFMEKADJ)
+        CNMAFMEKADJ(bool),
     }
 
     impl ::protobuf::Oneof for GBGKEJPFEIL {
@@ -348,10 +348,10 @@ pub mod eafhbodfekm {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EAFHBODFEKM.proto\x1a\x11GLNJKGOGKKL.proto\"\xa7\x01\n\x0bEAFHBODF\
-    EKM\x121\n\x0bDLDGBIBHDKM\x18\xd2\x01\x20\x01(\x0b2\x0c.GLNJKGOGKKLH\0R\
-    \x0bDLDGBIBHDKM\x12#\n\x0bCNMAFMEKADJ\x18\x90\x06\x20\x01(\x08H\0R\x0bCN\
-    MAFMEKADJ\x121\n\x0bBDHBFFEOPFG\x18\xe7\n\x20\x01(\x0b2\x0c.GLNJKGOGKKLH\
-    \0R\x0bBDHBFFEOPFGB\r\n\x0bGBGKEJPFEILb\x06proto3\
+    EKM\x121\n\x0bDLDGBIBHDKM\x18\x80\t\x20\x01(\x0b2\x0c.GLNJKGOGKKLH\0R\
+    \x0bDLDGBIBHDKM\x121\n\x0bBDHBFFEOPFG\x18\x87\r\x20\x01(\x0b2\x0c.GLNJKG\
+    OGKKLH\0R\x0bBDHBFFEOPFG\x12#\n\x0bCNMAFMEKADJ\x18\xdb\x0e\x20\x01(\x08H\
+    \0R\x0bCNMAFMEKADJB\r\n\x0bGBGKEJPFEILb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

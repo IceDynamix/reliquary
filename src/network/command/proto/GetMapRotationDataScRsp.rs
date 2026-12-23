@@ -82,7 +82,7 @@ impl ::protobuf::Message for GetMapRotationDataScRsp {
                 16 => {
                     self.retcode = is.read_uint32()?;
                 },
-                34 => {
+                114 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.BGEMGEBEHKO)?;
                 },
                 tag => {
@@ -114,7 +114,7 @@ impl ::protobuf::Message for GetMapRotationDataScRsp {
             os.write_uint32(2, self.retcode)?;
         }
         if let Some(v) = self.BGEMGEBEHKO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -168,7 +168,7 @@ impl ::protobuf::reflect::ProtobufValue for GetMapRotationDataScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dGetMapRotationDataScRsp.proto\x1a\x11FHEGNOPNICH.proto\"c\n\x17Get\
     MapRotationDataScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\
-    \x12.\n\x0bBGEMGEBEHKO\x18\x04\x20\x01(\x0b2\x0c.FHEGNOPNICHR\x0bBGEMGEB\
+    \x12.\n\x0bBGEMGEBEHKO\x18\x0e\x20\x01(\x0b2\x0c.FHEGNOPNICHR\x0bBGEMGEB\
     EHKOb\x06proto3\
 ";
 

@@ -86,13 +86,13 @@ impl ::protobuf::Message for SyncMuseumTargetMissionFinishNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                72 => {
                     self.KFGLDLFBFFB = is.read_uint32()?;
                 },
-                42 => {
+                98 => {
                     is.read_repeated_packed_uint32_into(&mut self.CLLLEMMKDMB)?;
                 },
-                40 => {
+                96 => {
                     self.CLLLEMMKDMB.push(is.read_uint32()?);
                 },
                 104 => {
@@ -111,9 +111,9 @@ impl ::protobuf::Message for SyncMuseumTargetMissionFinishNotify {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.KFGLDLFBFFB != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.KFGLDLFBFFB);
+            my_size += ::protobuf::rt::uint32_size(9, self.KFGLDLFBFFB);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.CLLLEMMKDMB);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.CLLLEMMKDMB);
         if self.MAOMPIDOMIJ != false {
             my_size += 1 + 1;
         }
@@ -124,9 +124,9 @@ impl ::protobuf::Message for SyncMuseumTargetMissionFinishNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.KFGLDLFBFFB != 0 {
-            os.write_uint32(2, self.KFGLDLFBFFB)?;
+            os.write_uint32(9, self.KFGLDLFBFFB)?;
         }
-        os.write_repeated_packed_uint32(5, &self.CLLLEMMKDMB)?;
+        os.write_repeated_packed_uint32(12, &self.CLLLEMMKDMB)?;
         if self.MAOMPIDOMIJ != false {
             os.write_bool(13, self.MAOMPIDOMIJ)?;
         }
@@ -183,8 +183,8 @@ impl ::protobuf::reflect::ProtobufValue for SyncMuseumTargetMissionFinishNotify 
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n)SyncMuseumTargetMissionFinishNotify.proto\"\x8b\x01\n#SyncMuseumTarge\
-    tMissionFinishNotify\x12\x20\n\x0bKFGLDLFBFFB\x18\x02\x20\x01(\rR\x0bKFG\
-    LDLFBFFB\x12\x20\n\x0bCLLLEMMKDMB\x18\x05\x20\x03(\rR\x0bCLLLEMMKDMB\x12\
+    tMissionFinishNotify\x12\x20\n\x0bKFGLDLFBFFB\x18\t\x20\x01(\rR\x0bKFGLD\
+    LFBFFB\x12\x20\n\x0bCLLLEMMKDMB\x18\x0c\x20\x03(\rR\x0bCLLLEMMKDMB\x12\
     \x20\n\x0bMAOMPIDOMIJ\x18\r\x20\x01(\x08R\x0bMAOMPIDOMIJb\x06proto3\
 ";
 

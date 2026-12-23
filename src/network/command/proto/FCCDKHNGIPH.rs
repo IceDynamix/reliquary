@@ -30,14 +30,14 @@ pub struct FCCDKHNGIPH {
     // message fields
     // @@protoc_insertion_point(field:FCCDKHNGIPH.MLDLNLGBMHN)
     pub MLDLNLGBMHN: u32,
-    // @@protoc_insertion_point(field:FCCDKHNGIPH.level)
-    pub level: u32,
     // @@protoc_insertion_point(field:FCCDKHNGIPH.DHIOHIOPCGP)
     pub DHIOHIOPCGP: ::std::vec::Vec<super::BAEFMEJJIBI::BAEFMEJJIBI>,
-    // @@protoc_insertion_point(field:FCCDKHNGIPH.area_id)
-    pub area_id: u32,
+    // @@protoc_insertion_point(field:FCCDKHNGIPH.level)
+    pub level: u32,
     // @@protoc_insertion_point(field:FCCDKHNGIPH.FJPJFHPNKBH)
     pub FJPJFHPNKBH: u32,
+    // @@protoc_insertion_point(field:FCCDKHNGIPH.area_id)
+    pub area_id: u32,
     // @@protoc_insertion_point(field:FCCDKHNGIPH.PELHCNILCBP)
     pub PELHCNILCBP: u32,
     // special fields
@@ -64,25 +64,25 @@ impl FCCDKHNGIPH {
             |m: &FCCDKHNGIPH| { &m.MLDLNLGBMHN },
             |m: &mut FCCDKHNGIPH| { &mut m.MLDLNLGBMHN },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &FCCDKHNGIPH| { &m.level },
-            |m: &mut FCCDKHNGIPH| { &mut m.level },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "DHIOHIOPCGP",
             |m: &FCCDKHNGIPH| { &m.DHIOHIOPCGP },
             |m: &mut FCCDKHNGIPH| { &mut m.DHIOHIOPCGP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "area_id",
-            |m: &FCCDKHNGIPH| { &m.area_id },
-            |m: &mut FCCDKHNGIPH| { &mut m.area_id },
+            "level",
+            |m: &FCCDKHNGIPH| { &m.level },
+            |m: &mut FCCDKHNGIPH| { &mut m.level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FJPJFHPNKBH",
             |m: &FCCDKHNGIPH| { &m.FJPJFHPNKBH },
             |m: &mut FCCDKHNGIPH| { &mut m.FJPJFHPNKBH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "area_id",
+            |m: &FCCDKHNGIPH| { &m.area_id },
+            |m: &mut FCCDKHNGIPH| { &mut m.area_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PELHCNILCBP",
@@ -110,17 +110,17 @@ impl ::protobuf::Message for FCCDKHNGIPH {
                 8 => {
                     self.MLDLNLGBMHN = is.read_uint32()?;
                 },
-                24 => {
-                    self.level = is.read_uint32()?;
-                },
-                82 => {
+                50 => {
                     self.DHIOHIOPCGP.push(is.read_message()?);
                 },
-                96 => {
-                    self.area_id = is.read_uint32()?;
+                56 => {
+                    self.level = is.read_uint32()?;
                 },
-                104 => {
+                64 => {
                     self.FJPJFHPNKBH = is.read_uint32()?;
+                },
+                80 => {
+                    self.area_id = is.read_uint32()?;
                 },
                 120 => {
                     self.PELHCNILCBP = is.read_uint32()?;
@@ -140,18 +140,18 @@ impl ::protobuf::Message for FCCDKHNGIPH {
         if self.MLDLNLGBMHN != 0 {
             my_size += ::protobuf::rt::uint32_size(1, self.MLDLNLGBMHN);
         }
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.level);
-        }
         for value in &self.DHIOHIOPCGP {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.area_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.area_id);
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.level);
         }
         if self.FJPJFHPNKBH != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.FJPJFHPNKBH);
+            my_size += ::protobuf::rt::uint32_size(8, self.FJPJFHPNKBH);
+        }
+        if self.area_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.area_id);
         }
         if self.PELHCNILCBP != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.PELHCNILCBP);
@@ -165,17 +165,17 @@ impl ::protobuf::Message for FCCDKHNGIPH {
         if self.MLDLNLGBMHN != 0 {
             os.write_uint32(1, self.MLDLNLGBMHN)?;
         }
-        if self.level != 0 {
-            os.write_uint32(3, self.level)?;
-        }
         for v in &self.DHIOHIOPCGP {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         };
-        if self.area_id != 0 {
-            os.write_uint32(12, self.area_id)?;
+        if self.level != 0 {
+            os.write_uint32(7, self.level)?;
         }
         if self.FJPJFHPNKBH != 0 {
-            os.write_uint32(13, self.FJPJFHPNKBH)?;
+            os.write_uint32(8, self.FJPJFHPNKBH)?;
+        }
+        if self.area_id != 0 {
+            os.write_uint32(10, self.area_id)?;
         }
         if self.PELHCNILCBP != 0 {
             os.write_uint32(15, self.PELHCNILCBP)?;
@@ -198,10 +198,10 @@ impl ::protobuf::Message for FCCDKHNGIPH {
 
     fn clear(&mut self) {
         self.MLDLNLGBMHN = 0;
-        self.level = 0;
         self.DHIOHIOPCGP.clear();
-        self.area_id = 0;
+        self.level = 0;
         self.FJPJFHPNKBH = 0;
+        self.area_id = 0;
         self.PELHCNILCBP = 0;
         self.special_fields.clear();
     }
@@ -209,10 +209,10 @@ impl ::protobuf::Message for FCCDKHNGIPH {
     fn default_instance() -> &'static FCCDKHNGIPH {
         static instance: FCCDKHNGIPH = FCCDKHNGIPH {
             MLDLNLGBMHN: 0,
-            level: 0,
             DHIOHIOPCGP: ::std::vec::Vec::new(),
-            area_id: 0,
+            level: 0,
             FJPJFHPNKBH: 0,
+            area_id: 0,
             PELHCNILCBP: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -239,12 +239,12 @@ impl ::protobuf::reflect::ProtobufValue for FCCDKHNGIPH {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FCCDKHNGIPH.proto\x1a\x11BAEFMEJJIBI.proto\"\xd2\x01\n\x0bFCCDKHNG\
-    IPH\x12\x20\n\x0bMLDLNLGBMHN\x18\x01\x20\x01(\rR\x0bMLDLNLGBMHN\x12\x14\
-    \n\x05level\x18\x03\x20\x01(\rR\x05level\x12.\n\x0bDHIOHIOPCGP\x18\n\x20\
-    \x03(\x0b2\x0c.BAEFMEJJIBIR\x0bDHIOHIOPCGP\x12\x17\n\x07area_id\x18\x0c\
-    \x20\x01(\rR\x06areaId\x12\x20\n\x0bFJPJFHPNKBH\x18\r\x20\x01(\rR\x0bFJP\
-    JFHPNKBH\x12\x20\n\x0bPELHCNILCBP\x18\x0f\x20\x01(\rR\x0bPELHCNILCBPb\
-    \x06proto3\
+    IPH\x12\x20\n\x0bMLDLNLGBMHN\x18\x01\x20\x01(\rR\x0bMLDLNLGBMHN\x12.\n\
+    \x0bDHIOHIOPCGP\x18\x06\x20\x03(\x0b2\x0c.BAEFMEJJIBIR\x0bDHIOHIOPCGP\
+    \x12\x14\n\x05level\x18\x07\x20\x01(\rR\x05level\x12\x20\n\x0bFJPJFHPNKB\
+    H\x18\x08\x20\x01(\rR\x0bFJPJFHPNKBH\x12\x17\n\x07area_id\x18\n\x20\x01(\
+    \rR\x06areaId\x12\x20\n\x0bPELHCNILCBP\x18\x0f\x20\x01(\rR\x0bPELHCNILCB\
+    Pb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

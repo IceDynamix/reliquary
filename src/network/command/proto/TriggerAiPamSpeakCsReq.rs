@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TriggerAiPamSpeakCsReq {
     // message fields
+    // @@protoc_insertion_point(field:TriggerAiPamSpeakCsReq.role)
+    pub role: ::protobuf::EnumOrUnknown<super::FKNKNLGMACL::FKNKNLGMACL>,
     // @@protoc_insertion_point(field:TriggerAiPamSpeakCsReq.JMPPMNAONHM)
     pub JMPPMNAONHM: u32,
-    // @@protoc_insertion_point(field:TriggerAiPamSpeakCsReq.BDPIMPJOJBK)
-    pub BDPIMPJOJBK: ::protobuf::EnumOrUnknown<super::FKNKNLGMACL::FKNKNLGMACL>,
     // special fields
     // @@protoc_insertion_point(special_field:TriggerAiPamSpeakCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl TriggerAiPamSpeakCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "role",
+            |m: &TriggerAiPamSpeakCsReq| { &m.role },
+            |m: &mut TriggerAiPamSpeakCsReq| { &mut m.role },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JMPPMNAONHM",
             |m: &TriggerAiPamSpeakCsReq| { &m.JMPPMNAONHM },
             |m: &mut TriggerAiPamSpeakCsReq| { &mut m.JMPPMNAONHM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BDPIMPJOJBK",
-            |m: &TriggerAiPamSpeakCsReq| { &m.BDPIMPJOJBK },
-            |m: &mut TriggerAiPamSpeakCsReq| { &mut m.BDPIMPJOJBK },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TriggerAiPamSpeakCsReq>(
             "TriggerAiPamSpeakCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for TriggerAiPamSpeakCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.JMPPMNAONHM = is.read_uint32()?;
+                40 => {
+                    self.role = is.read_enum_or_unknown()?;
                 },
-                72 => {
-                    self.BDPIMPJOJBK = is.read_enum_or_unknown()?;
+                64 => {
+                    self.JMPPMNAONHM = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for TriggerAiPamSpeakCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.JMPPMNAONHM != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.JMPPMNAONHM);
+        if self.role != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(5, self.role.value());
         }
-        if self.BDPIMPJOJBK != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(9, self.BDPIMPJOJBK.value());
+        if self.JMPPMNAONHM != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.JMPPMNAONHM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for TriggerAiPamSpeakCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.JMPPMNAONHM != 0 {
-            os.write_uint32(4, self.JMPPMNAONHM)?;
+        if self.role != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
+            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.role))?;
         }
-        if self.BDPIMPJOJBK != ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ) {
-            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.BDPIMPJOJBK))?;
+        if self.JMPPMNAONHM != 0 {
+            os.write_uint32(8, self.JMPPMNAONHM)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for TriggerAiPamSpeakCsReq {
     }
 
     fn clear(&mut self) {
+        self.role = ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ);
         self.JMPPMNAONHM = 0;
-        self.BDPIMPJOJBK = ::protobuf::EnumOrUnknown::new(super::FKNKNLGMACL::FKNKNLGMACL::FKNKNLGMACL_NLCDGIPGFDJ);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TriggerAiPamSpeakCsReq {
         static instance: TriggerAiPamSpeakCsReq = TriggerAiPamSpeakCsReq {
+            role: ::protobuf::EnumOrUnknown::from_i32(0),
             JMPPMNAONHM: 0,
-            BDPIMPJOJBK: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,10 +165,10 @@ impl ::protobuf::reflect::ProtobufValue for TriggerAiPamSpeakCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1cTriggerAiPamSpeakCsReq.proto\x1a\x11FKNKNLGMACL.proto\"j\n\x16Trig\
-    gerAiPamSpeakCsReq\x12\x20\n\x0bJMPPMNAONHM\x18\x04\x20\x01(\rR\x0bJMPPM\
-    NAONHM\x12.\n\x0bBDPIMPJOJBK\x18\t\x20\x01(\x0e2\x0c.FKNKNLGMACLR\x0bBDP\
-    IMPJOJBKb\x06proto3\
+    \n\x1cTriggerAiPamSpeakCsReq.proto\x1a\x11FKNKNLGMACL.proto\"\\\n\x16Tri\
+    ggerAiPamSpeakCsReq\x12\x20\n\x04role\x18\x05\x20\x01(\x0e2\x0c.FKNKNLGM\
+    ACLR\x04role\x12\x20\n\x0bJMPPMNAONHM\x18\x08\x20\x01(\rR\x0bJMPPMNAONHM\
+    b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

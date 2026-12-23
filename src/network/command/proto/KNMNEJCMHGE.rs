@@ -79,7 +79,7 @@ impl ::protobuf::Message for KNMNEJCMHGE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                101 => {
+                45 => {
                     self.GMPKBKLGDMA = is.read_float()?;
                 },
                 104 => {
@@ -110,7 +110,7 @@ impl ::protobuf::Message for KNMNEJCMHGE {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.GMPKBKLGDMA != 0. {
-            os.write_float(12, self.GMPKBKLGDMA)?;
+            os.write_float(5, self.GMPKBKLGDMA)?;
         }
         if self.MNLINFEODPJ != 0 {
             os.write_int32(13, self.MNLINFEODPJ)?;
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for KNMNEJCMHGE {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11KNMNEJCMHGE.proto\"Q\n\x0bKNMNEJCMHGE\x12\x20\n\x0bGMPKBKLGDMA\x18\
-    \x0c\x20\x01(\x02R\x0bGMPKBKLGDMA\x12\x20\n\x0bMNLINFEODPJ\x18\r\x20\x01\
+    \x05\x20\x01(\x02R\x0bGMPKBKLGDMA\x12\x20\n\x0bMNLINFEODPJ\x18\r\x20\x01\
     (\x05R\x0bMNLINFEODPJb\x06proto3\
 ";
 

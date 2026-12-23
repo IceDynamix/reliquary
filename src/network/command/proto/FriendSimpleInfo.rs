@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FriendSimpleInfo {
     // message fields
-    // @@protoc_insertion_point(field:FriendSimpleInfo.is_marked)
-    pub is_marked: bool,
-    // @@protoc_insertion_point(field:FriendSimpleInfo.create_time)
-    pub create_time: i64,
-    // @@protoc_insertion_point(field:FriendSimpleInfo.MBOIHJLIJDG)
-    pub MBOIHJLIJDG: ::protobuf::MessageField<super::PAEFDELFKJK::PAEFDELFKJK>,
-    // @@protoc_insertion_point(field:FriendSimpleInfo.remark_name)
-    pub remark_name: ::std::string::String,
     // @@protoc_insertion_point(field:FriendSimpleInfo.playing_state)
     pub playing_state: ::protobuf::EnumOrUnknown<super::PlayingState::PlayingState>,
+    // @@protoc_insertion_point(field:FriendSimpleInfo.create_time)
+    pub create_time: i64,
+    // @@protoc_insertion_point(field:FriendSimpleInfo.remark_name)
+    pub remark_name: ::std::string::String,
+    // @@protoc_insertion_point(field:FriendSimpleInfo.MBOIHJLIJDG)
+    pub MBOIHJLIJDG: ::protobuf::MessageField<super::PAEFDELFKJK::PAEFDELFKJK>,
+    // @@protoc_insertion_point(field:FriendSimpleInfo.is_marked)
+    pub is_marked: bool,
     // @@protoc_insertion_point(field:FriendSimpleInfo.player_info)
     pub player_info: ::protobuf::MessageField<super::PlayerSimpleInfo::PlayerSimpleInfo>,
     // special fields
@@ -60,14 +60,19 @@ impl FriendSimpleInfo {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "is_marked",
-            |m: &FriendSimpleInfo| { &m.is_marked },
-            |m: &mut FriendSimpleInfo| { &mut m.is_marked },
+            "playing_state",
+            |m: &FriendSimpleInfo| { &m.playing_state },
+            |m: &mut FriendSimpleInfo| { &mut m.playing_state },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "create_time",
             |m: &FriendSimpleInfo| { &m.create_time },
             |m: &mut FriendSimpleInfo| { &mut m.create_time },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "remark_name",
+            |m: &FriendSimpleInfo| { &m.remark_name },
+            |m: &mut FriendSimpleInfo| { &mut m.remark_name },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PAEFDELFKJK::PAEFDELFKJK>(
             "MBOIHJLIJDG",
@@ -75,14 +80,9 @@ impl FriendSimpleInfo {
             |m: &mut FriendSimpleInfo| { &mut m.MBOIHJLIJDG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "remark_name",
-            |m: &FriendSimpleInfo| { &m.remark_name },
-            |m: &mut FriendSimpleInfo| { &mut m.remark_name },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "playing_state",
-            |m: &FriendSimpleInfo| { &m.playing_state },
-            |m: &mut FriendSimpleInfo| { &mut m.playing_state },
+            "is_marked",
+            |m: &FriendSimpleInfo| { &m.is_marked },
+            |m: &mut FriendSimpleInfo| { &mut m.is_marked },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PlayerSimpleInfo::PlayerSimpleInfo>(
             "player_info",
@@ -107,22 +107,22 @@ impl ::protobuf::Message for FriendSimpleInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.is_marked = is.read_bool()?;
+                16 => {
+                    self.playing_state = is.read_enum_or_unknown()?;
                 },
-                56 => {
+                32 => {
                     self.create_time = is.read_int64()?;
+                },
+                58 => {
+                    self.remark_name = is.read_string()?;
                 },
                 66 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.MBOIHJLIJDG)?;
                 },
-                82 => {
-                    self.remark_name = is.read_string()?;
+                80 => {
+                    self.is_marked = is.read_bool()?;
                 },
-                88 => {
-                    self.playing_state = is.read_enum_or_unknown()?;
-                },
-                122 => {
+                106 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.player_info)?;
                 },
                 tag => {
@@ -137,21 +137,21 @@ impl ::protobuf::Message for FriendSimpleInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.is_marked != false {
-            my_size += 1 + 1;
+        if self.playing_state != ::protobuf::EnumOrUnknown::new(super::PlayingState::PlayingState::PlayingState_None) {
+            my_size += ::protobuf::rt::int32_size(2, self.playing_state.value());
         }
         if self.create_time != 0 {
-            my_size += ::protobuf::rt::int64_size(7, self.create_time);
+            my_size += ::protobuf::rt::int64_size(4, self.create_time);
+        }
+        if !self.remark_name.is_empty() {
+            my_size += ::protobuf::rt::string_size(7, &self.remark_name);
         }
         if let Some(v) = self.MBOIHJLIJDG.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if !self.remark_name.is_empty() {
-            my_size += ::protobuf::rt::string_size(10, &self.remark_name);
-        }
-        if self.playing_state != ::protobuf::EnumOrUnknown::new(super::PlayingState::PlayingState::PlayingState_None) {
-            my_size += ::protobuf::rt::int32_size(11, self.playing_state.value());
+        if self.is_marked != false {
+            my_size += 1 + 1;
         }
         if let Some(v) = self.player_info.as_ref() {
             let len = v.compute_size();
@@ -163,23 +163,23 @@ impl ::protobuf::Message for FriendSimpleInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.is_marked != false {
-            os.write_bool(3, self.is_marked)?;
+        if self.playing_state != ::protobuf::EnumOrUnknown::new(super::PlayingState::PlayingState::PlayingState_None) {
+            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.playing_state))?;
         }
         if self.create_time != 0 {
-            os.write_int64(7, self.create_time)?;
+            os.write_int64(4, self.create_time)?;
+        }
+        if !self.remark_name.is_empty() {
+            os.write_string(7, &self.remark_name)?;
         }
         if let Some(v) = self.MBOIHJLIJDG.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
-        if !self.remark_name.is_empty() {
-            os.write_string(10, &self.remark_name)?;
-        }
-        if self.playing_state != ::protobuf::EnumOrUnknown::new(super::PlayingState::PlayingState::PlayingState_None) {
-            os.write_enum(11, ::protobuf::EnumOrUnknown::value(&self.playing_state))?;
+        if self.is_marked != false {
+            os.write_bool(10, self.is_marked)?;
         }
         if let Some(v) = self.player_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -198,22 +198,22 @@ impl ::protobuf::Message for FriendSimpleInfo {
     }
 
     fn clear(&mut self) {
-        self.is_marked = false;
-        self.create_time = 0;
-        self.MBOIHJLIJDG.clear();
-        self.remark_name.clear();
         self.playing_state = ::protobuf::EnumOrUnknown::new(super::PlayingState::PlayingState::PlayingState_None);
+        self.create_time = 0;
+        self.remark_name.clear();
+        self.MBOIHJLIJDG.clear();
+        self.is_marked = false;
         self.player_info.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FriendSimpleInfo {
         static instance: FriendSimpleInfo = FriendSimpleInfo {
-            is_marked: false,
-            create_time: 0,
-            MBOIHJLIJDG: ::protobuf::MessageField::none(),
-            remark_name: ::std::string::String::new(),
             playing_state: ::protobuf::EnumOrUnknown::from_i32(0),
+            create_time: 0,
+            remark_name: ::std::string::String::new(),
+            MBOIHJLIJDG: ::protobuf::MessageField::none(),
+            is_marked: false,
             player_info: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -241,12 +241,12 @@ impl ::protobuf::reflect::ProtobufValue for FriendSimpleInfo {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16FriendSimpleInfo.proto\x1a\x11PAEFDELFKJK.proto\x1a\x16PlayerSimpl\
     eInfo.proto\x1a\x12PlayingState.proto\"\x89\x02\n\x10FriendSimpleInfo\
-    \x12\x1b\n\tis_marked\x18\x03\x20\x01(\x08R\x08isMarked\x12\x1f\n\x0bcre\
-    ate_time\x18\x07\x20\x01(\x03R\ncreateTime\x12.\n\x0bMBOIHJLIJDG\x18\x08\
-    \x20\x01(\x0b2\x0c.PAEFDELFKJKR\x0bMBOIHJLIJDG\x12\x1f\n\x0bremark_name\
-    \x18\n\x20\x01(\tR\nremarkName\x122\n\rplaying_state\x18\x0b\x20\x01(\
-    \x0e2\r.PlayingStateR\x0cplayingState\x122\n\x0bplayer_info\x18\x0f\x20\
-    \x01(\x0b2\x11.PlayerSimpleInfoR\nplayerInfob\x06proto3\
+    \x122\n\rplaying_state\x18\x02\x20\x01(\x0e2\r.PlayingStateR\x0cplayingS\
+    tate\x12\x1f\n\x0bcreate_time\x18\x04\x20\x01(\x03R\ncreateTime\x12\x1f\
+    \n\x0bremark_name\x18\x07\x20\x01(\tR\nremarkName\x12.\n\x0bMBOIHJLIJDG\
+    \x18\x08\x20\x01(\x0b2\x0c.PAEFDELFKJKR\x0bMBOIHJLIJDG\x12\x1b\n\tis_mar\
+    ked\x18\n\x20\x01(\x08R\x08isMarked\x122\n\x0bplayer_info\x18\r\x20\x01(\
+    \x0b2\x11.PlayerSimpleInfoR\nplayerInfob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

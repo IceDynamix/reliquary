@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FLOPNJFNAOG {
     // message fields
-    // @@protoc_insertion_point(field:FLOPNJFNAOG.JOOEEKMDAEO)
-    pub JOOEEKMDAEO: ::protobuf::MessageField<super::POACIACEJJN::POACIACEJJN>,
     // @@protoc_insertion_point(field:FLOPNJFNAOG.NBHLDBBBPPA)
     pub NBHLDBBBPPA: bool,
+    // @@protoc_insertion_point(field:FLOPNJFNAOG.JOOEEKMDAEO)
+    pub JOOEEKMDAEO: ::protobuf::MessageField<super::POACIACEJJN::POACIACEJJN>,
     // special fields
     // @@protoc_insertion_point(special_field:FLOPNJFNAOG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl FLOPNJFNAOG {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::POACIACEJJN::POACIACEJJN>(
-            "JOOEEKMDAEO",
-            |m: &FLOPNJFNAOG| { &m.JOOEEKMDAEO },
-            |m: &mut FLOPNJFNAOG| { &mut m.JOOEEKMDAEO },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NBHLDBBBPPA",
             |m: &FLOPNJFNAOG| { &m.NBHLDBBBPPA },
             |m: &mut FLOPNJFNAOG| { &mut m.NBHLDBBBPPA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::POACIACEJJN::POACIACEJJN>(
+            "JOOEEKMDAEO",
+            |m: &FLOPNJFNAOG| { &m.JOOEEKMDAEO },
+            |m: &mut FLOPNJFNAOG| { &mut m.JOOEEKMDAEO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FLOPNJFNAOG>(
             "FLOPNJFNAOG",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for FLOPNJFNAOG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JOOEEKMDAEO)?;
-                },
-                120 => {
+                16 => {
                     self.NBHLDBBBPPA = is.read_bool()?;
+                },
+                66 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.JOOEEKMDAEO)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,12 +97,12 @@ impl ::protobuf::Message for FLOPNJFNAOG {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.NBHLDBBBPPA != false {
+            my_size += 1 + 1;
+        }
         if let Some(v) = self.JOOEEKMDAEO.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.NBHLDBBBPPA != false {
-            my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,11 +110,11 @@ impl ::protobuf::Message for FLOPNJFNAOG {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.JOOEEKMDAEO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        }
         if self.NBHLDBBBPPA != false {
-            os.write_bool(15, self.NBHLDBBBPPA)?;
+            os.write_bool(2, self.NBHLDBBBPPA)?;
+        }
+        if let Some(v) = self.JOOEEKMDAEO.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,15 +133,15 @@ impl ::protobuf::Message for FLOPNJFNAOG {
     }
 
     fn clear(&mut self) {
-        self.JOOEEKMDAEO.clear();
         self.NBHLDBBBPPA = false;
+        self.JOOEEKMDAEO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FLOPNJFNAOG {
         static instance: FLOPNJFNAOG = FLOPNJFNAOG {
-            JOOEEKMDAEO: ::protobuf::MessageField::none(),
             NBHLDBBBPPA: false,
+            JOOEEKMDAEO: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -167,8 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for FLOPNJFNAOG {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FLOPNJFNAOG.proto\x1a\x11POACIACEJJN.proto\"_\n\x0bFLOPNJFNAOG\x12\
-    .\n\x0bJOOEEKMDAEO\x18\x02\x20\x01(\x0b2\x0c.POACIACEJJNR\x0bJOOEEKMDAEO\
-    \x12\x20\n\x0bNBHLDBBBPPA\x18\x0f\x20\x01(\x08R\x0bNBHLDBBBPPAb\x06proto\
+    \x20\n\x0bNBHLDBBBPPA\x18\x02\x20\x01(\x08R\x0bNBHLDBBBPPA\x12.\n\x0bJOO\
+    EEKMDAEO\x18\x08\x20\x01(\x0b2\x0c.POACIACEJJNR\x0bJOOEEKMDAEOb\x06proto\
     3\
 ";
 

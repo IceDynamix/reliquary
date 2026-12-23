@@ -30,8 +30,8 @@ pub struct PPOPABLIHNI {
     // message fields
     // @@protoc_insertion_point(field:PPOPABLIHNI.count)
     pub count: u32,
-    // @@protoc_insertion_point(field:PPOPABLIHNI.JFAGECNFHJL)
-    pub JFAGECNFHJL: u32,
+    // @@protoc_insertion_point(field:PPOPABLIHNI.offset)
+    pub offset: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PPOPABLIHNI.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl PPOPABLIHNI {
             |m: &mut PPOPABLIHNI| { &mut m.count },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JFAGECNFHJL",
-            |m: &PPOPABLIHNI| { &m.JFAGECNFHJL },
-            |m: &mut PPOPABLIHNI| { &mut m.JFAGECNFHJL },
+            "offset",
+            |m: &PPOPABLIHNI| { &m.offset },
+            |m: &mut PPOPABLIHNI| { &mut m.offset },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PPOPABLIHNI>(
             "PPOPABLIHNI",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for PPOPABLIHNI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                64 => {
                     self.count = is.read_uint32()?;
                 },
-                72 => {
-                    self.JFAGECNFHJL = is.read_uint32()?;
+                80 => {
+                    self.offset = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -98,10 +98,10 @@ impl ::protobuf::Message for PPOPABLIHNI {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.count != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.count);
+            my_size += ::protobuf::rt::uint32_size(8, self.count);
         }
-        if self.JFAGECNFHJL != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.JFAGECNFHJL);
+        if self.offset != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.offset);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for PPOPABLIHNI {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.count != 0 {
-            os.write_uint32(5, self.count)?;
+            os.write_uint32(8, self.count)?;
         }
-        if self.JFAGECNFHJL != 0 {
-            os.write_uint32(9, self.JFAGECNFHJL)?;
+        if self.offset != 0 {
+            os.write_uint32(10, self.offset)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for PPOPABLIHNI {
 
     fn clear(&mut self) {
         self.count = 0;
-        self.JFAGECNFHJL = 0;
+        self.offset = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PPOPABLIHNI {
         static instance: PPOPABLIHNI = PPOPABLIHNI {
             count: 0,
-            JFAGECNFHJL: 0,
+            offset: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for PPOPABLIHNI {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PPOPABLIHNI.proto\"E\n\x0bPPOPABLIHNI\x12\x14\n\x05count\x18\x05\
-    \x20\x01(\rR\x05count\x12\x20\n\x0bJFAGECNFHJL\x18\t\x20\x01(\rR\x0bJFAG\
-    ECNFHJLb\x06proto3\
+    \n\x11PPOPABLIHNI.proto\";\n\x0bPPOPABLIHNI\x12\x14\n\x05count\x18\x08\
+    \x20\x01(\rR\x05count\x12\x16\n\x06offset\x18\n\x20\x01(\rR\x06offsetb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -79,10 +79,10 @@ impl ::protobuf::Message for GroupStateChangeCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
+                8 => {
                     self.interact_id = is.read_uint64()?;
                 },
-                90 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.group_state_info)?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for GroupStateChangeCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.interact_id != 0 {
-            my_size += ::protobuf::rt::uint64_size(8, self.interact_id);
+            my_size += ::protobuf::rt::uint64_size(1, self.interact_id);
         }
         if let Some(v) = self.group_state_info.as_ref() {
             let len = v.compute_size();
@@ -111,10 +111,10 @@ impl ::protobuf::Message for GroupStateChangeCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.interact_id != 0 {
-            os.write_uint64(8, self.interact_id)?;
+            os.write_uint64(1, self.interact_id)?;
         }
         if let Some(v) = self.group_state_info.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for GroupStateChangeCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bGroupStateChangeCsReq.proto\x1a\x14GroupStateInfo.proto\"s\n\x15Gr\
-    oupStateChangeCsReq\x12\x1f\n\x0binteract_id\x18\x08\x20\x01(\x04R\ninte\
-    ractId\x129\n\x10group_state_info\x18\x0b\x20\x01(\x0b2\x0f.GroupStateIn\
-    foR\x0egroupStateInfob\x06proto3\
+    oupStateChangeCsReq\x12\x1f\n\x0binteract_id\x18\x01\x20\x01(\x04R\ninte\
+    ractId\x129\n\x10group_state_info\x18\n\x20\x01(\x0b2\x0f.GroupStateInfo\
+    R\x0egroupStateInfob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GHJBBHOOOBC {
     // message fields
-    // @@protoc_insertion_point(field:GHJBBHOOOBC.BCALDKFLCDG)
-    pub BCALDKFLCDG: bool,
+    // @@protoc_insertion_point(field:GHJBBHOOOBC.team)
+    pub team: ::std::vec::Vec<super::LIJFHHMGBFE::LIJFHHMGBFE>,
     // @@protoc_insertion_point(field:GHJBBHOOOBC.PLCKAKEDCAM)
     pub PLCKAKEDCAM: bool,
-    // @@protoc_insertion_point(field:GHJBBHOOOBC.EPDMKLFCJFA)
-    pub EPDMKLFCJFA: u32,
-    // @@protoc_insertion_point(field:GHJBBHOOOBC.BEGKIKOGEOD)
-    pub BEGKIKOGEOD: ::std::vec::Vec<super::LIJFHHMGBFE::LIJFHHMGBFE>,
+    // @@protoc_insertion_point(field:GHJBBHOOOBC.hide_line)
+    pub hide_line: bool,
     // @@protoc_insertion_point(field:GHJBBHOOOBC.PPMHKAHHDKG)
     pub PPMHKAHHDKG: ::std::vec::Vec<super::NPGCEFKJOIN::NPGCEFKJOIN>,
     // @@protoc_insertion_point(field:GHJBBHOOOBC.KPLJDHJNCDI)
     pub KPLJDHJNCDI: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GHJBBHOOOBC.JAICOMFNBEM)
     pub JAICOMFNBEM: u32,
+    // @@protoc_insertion_point(field:GHJBBHOOOBC.EPDMKLFCJFA)
+    pub EPDMKLFCJFA: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GHJBBHOOOBC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,10 +61,10 @@ impl GHJBBHOOOBC {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BCALDKFLCDG",
-            |m: &GHJBBHOOOBC| { &m.BCALDKFLCDG },
-            |m: &mut GHJBBHOOOBC| { &mut m.BCALDKFLCDG },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "team",
+            |m: &GHJBBHOOOBC| { &m.team },
+            |m: &mut GHJBBHOOOBC| { &mut m.team },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PLCKAKEDCAM",
@@ -72,14 +72,9 @@ impl GHJBBHOOOBC {
             |m: &mut GHJBBHOOOBC| { &mut m.PLCKAKEDCAM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "EPDMKLFCJFA",
-            |m: &GHJBBHOOOBC| { &m.EPDMKLFCJFA },
-            |m: &mut GHJBBHOOOBC| { &mut m.EPDMKLFCJFA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BEGKIKOGEOD",
-            |m: &GHJBBHOOOBC| { &m.BEGKIKOGEOD },
-            |m: &mut GHJBBHOOOBC| { &mut m.BEGKIKOGEOD },
+            "hide_line",
+            |m: &GHJBBHOOOBC| { &m.hide_line },
+            |m: &mut GHJBBHOOOBC| { &mut m.hide_line },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "PPMHKAHHDKG",
@@ -95,6 +90,11 @@ impl GHJBBHOOOBC {
             "JAICOMFNBEM",
             |m: &GHJBBHOOOBC| { &m.JAICOMFNBEM },
             |m: &mut GHJBBHOOOBC| { &mut m.JAICOMFNBEM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "EPDMKLFCJFA",
+            |m: &GHJBBHOOOBC| { &m.EPDMKLFCJFA },
+            |m: &mut GHJBBHOOOBC| { &mut m.EPDMKLFCJFA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GHJBBHOOOBC>(
             "GHJBBHOOOBC",
@@ -114,29 +114,29 @@ impl ::protobuf::Message for GHJBBHOOOBC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.BCALDKFLCDG = is.read_bool()?;
+                10 => {
+                    self.team.push(is.read_message()?);
                 },
                 16 => {
                     self.PLCKAKEDCAM = is.read_bool()?;
                 },
                 24 => {
-                    self.EPDMKLFCJFA = is.read_uint32()?;
+                    self.hide_line = is.read_bool()?;
                 },
-                74 => {
-                    self.BEGKIKOGEOD.push(is.read_message()?);
-                },
-                90 => {
+                42 => {
                     self.PPMHKAHHDKG.push(is.read_message()?);
                 },
-                98 => {
+                58 => {
                     is.read_repeated_packed_uint32_into(&mut self.KPLJDHJNCDI)?;
                 },
-                96 => {
+                56 => {
                     self.KPLJDHJNCDI.push(is.read_uint32()?);
                 },
-                120 => {
+                88 => {
                     self.JAICOMFNBEM = is.read_uint32()?;
+                },
+                120 => {
+                    self.EPDMKLFCJFA = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -150,26 +150,26 @@ impl ::protobuf::Message for GHJBBHOOOBC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BCALDKFLCDG != false {
-            my_size += 1 + 1;
-        }
-        if self.PLCKAKEDCAM != false {
-            my_size += 1 + 1;
-        }
-        if self.EPDMKLFCJFA != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.EPDMKLFCJFA);
-        }
-        for value in &self.BEGKIKOGEOD {
+        for value in &self.team {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        if self.PLCKAKEDCAM != false {
+            my_size += 1 + 1;
+        }
+        if self.hide_line != false {
+            my_size += 1 + 1;
+        }
         for value in &self.PPMHKAHHDKG {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.KPLJDHJNCDI);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.KPLJDHJNCDI);
         if self.JAICOMFNBEM != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.JAICOMFNBEM);
+            my_size += ::protobuf::rt::uint32_size(11, self.JAICOMFNBEM);
+        }
+        if self.EPDMKLFCJFA != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.EPDMKLFCJFA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -177,24 +177,24 @@ impl ::protobuf::Message for GHJBBHOOOBC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BCALDKFLCDG != false {
-            os.write_bool(1, self.BCALDKFLCDG)?;
-        }
+        for v in &self.team {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+        };
         if self.PLCKAKEDCAM != false {
             os.write_bool(2, self.PLCKAKEDCAM)?;
         }
-        if self.EPDMKLFCJFA != 0 {
-            os.write_uint32(3, self.EPDMKLFCJFA)?;
+        if self.hide_line != false {
+            os.write_bool(3, self.hide_line)?;
         }
-        for v in &self.BEGKIKOGEOD {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        };
         for v in &self.PPMHKAHHDKG {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         };
-        os.write_repeated_packed_uint32(12, &self.KPLJDHJNCDI)?;
+        os.write_repeated_packed_uint32(7, &self.KPLJDHJNCDI)?;
         if self.JAICOMFNBEM != 0 {
-            os.write_uint32(15, self.JAICOMFNBEM)?;
+            os.write_uint32(11, self.JAICOMFNBEM)?;
+        }
+        if self.EPDMKLFCJFA != 0 {
+            os.write_uint32(15, self.EPDMKLFCJFA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -213,25 +213,25 @@ impl ::protobuf::Message for GHJBBHOOOBC {
     }
 
     fn clear(&mut self) {
-        self.BCALDKFLCDG = false;
+        self.team.clear();
         self.PLCKAKEDCAM = false;
-        self.EPDMKLFCJFA = 0;
-        self.BEGKIKOGEOD.clear();
+        self.hide_line = false;
         self.PPMHKAHHDKG.clear();
         self.KPLJDHJNCDI.clear();
         self.JAICOMFNBEM = 0;
+        self.EPDMKLFCJFA = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GHJBBHOOOBC {
         static instance: GHJBBHOOOBC = GHJBBHOOOBC {
-            BCALDKFLCDG: false,
+            team: ::std::vec::Vec::new(),
             PLCKAKEDCAM: false,
-            EPDMKLFCJFA: 0,
-            BEGKIKOGEOD: ::std::vec::Vec::new(),
+            hide_line: false,
             PPMHKAHHDKG: ::std::vec::Vec::new(),
             KPLJDHJNCDI: ::std::vec::Vec::new(),
             JAICOMFNBEM: 0,
+            EPDMKLFCJFA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -257,13 +257,13 @@ impl ::protobuf::reflect::ProtobufValue for GHJBBHOOOBC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GHJBBHOOOBC.proto\x1a\x11LIJFHHMGBFE.proto\x1a\x11NPGCEFKJOIN.prot\
-    o\"\x97\x02\n\x0bGHJBBHOOOBC\x12\x20\n\x0bBCALDKFLCDG\x18\x01\x20\x01(\
-    \x08R\x0bBCALDKFLCDG\x12\x20\n\x0bPLCKAKEDCAM\x18\x02\x20\x01(\x08R\x0bP\
-    LCKAKEDCAM\x12\x20\n\x0bEPDMKLFCJFA\x18\x03\x20\x01(\rR\x0bEPDMKLFCJFA\
-    \x12.\n\x0bBEGKIKOGEOD\x18\t\x20\x03(\x0b2\x0c.LIJFHHMGBFER\x0bBEGKIKOGE\
-    OD\x12.\n\x0bPPMHKAHHDKG\x18\x0b\x20\x03(\x0b2\x0c.NPGCEFKJOINR\x0bPPMHK\
-    AHHDKG\x12\x20\n\x0bKPLJDHJNCDI\x18\x0c\x20\x03(\rR\x0bKPLJDHJNCDI\x12\
-    \x20\n\x0bJAICOMFNBEM\x18\x0f\x20\x01(\rR\x0bJAICOMFNBEMb\x06proto3\
+    o\"\x84\x02\n\x0bGHJBBHOOOBC\x12\x20\n\x04team\x18\x01\x20\x03(\x0b2\x0c\
+    .LIJFHHMGBFER\x04team\x12\x20\n\x0bPLCKAKEDCAM\x18\x02\x20\x01(\x08R\x0b\
+    PLCKAKEDCAM\x12\x1b\n\thide_line\x18\x03\x20\x01(\x08R\x08hideLine\x12.\
+    \n\x0bPPMHKAHHDKG\x18\x05\x20\x03(\x0b2\x0c.NPGCEFKJOINR\x0bPPMHKAHHDKG\
+    \x12\x20\n\x0bKPLJDHJNCDI\x18\x07\x20\x03(\rR\x0bKPLJDHJNCDI\x12\x20\n\
+    \x0bJAICOMFNBEM\x18\x0b\x20\x01(\rR\x0bJAICOMFNBEM\x12\x20\n\x0bEPDMKLFC\
+    JFA\x18\x0f\x20\x01(\rR\x0bEPDMKLFCJFAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

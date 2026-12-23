@@ -86,13 +86,13 @@ impl ::protobuf::Message for Material {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                16 => {
                     self.tid = is.read_uint32()?;
                 },
-                72 => {
+                64 => {
                     self.num = is.read_uint32()?;
                 },
-                104 => {
+                96 => {
                     self.expire_time = is.read_uint64()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for Material {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.tid != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.tid);
+            my_size += ::protobuf::rt::uint32_size(2, self.tid);
         }
         if self.num != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.num);
+            my_size += ::protobuf::rt::uint32_size(8, self.num);
         }
         if self.expire_time != 0 {
-            my_size += ::protobuf::rt::uint64_size(13, self.expire_time);
+            my_size += ::protobuf::rt::uint64_size(12, self.expire_time);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for Material {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.tid != 0 {
-            os.write_uint32(6, self.tid)?;
+            os.write_uint32(2, self.tid)?;
         }
         if self.num != 0 {
-            os.write_uint32(9, self.num)?;
+            os.write_uint32(8, self.num)?;
         }
         if self.expire_time != 0 {
-            os.write_uint64(13, self.expire_time)?;
+            os.write_uint64(12, self.expire_time)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for Material {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x0eMaterial.proto\"O\n\x08Material\x12\x10\n\x03tid\x18\x06\x20\x01(\
-    \rR\x03tid\x12\x10\n\x03num\x18\t\x20\x01(\rR\x03num\x12\x1f\n\x0bexpire\
-    _time\x18\r\x20\x01(\x04R\nexpireTimeb\x06proto3\
+    \n\x0eMaterial.proto\"O\n\x08Material\x12\x10\n\x03tid\x18\x02\x20\x01(\
+    \rR\x03tid\x12\x10\n\x03num\x18\x08\x20\x01(\rR\x03num\x12\x1f\n\x0bexpi\
+    re_time\x18\x0c\x20\x01(\x04R\nexpireTimeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

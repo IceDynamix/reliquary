@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EnterSummonActivityStageCsReq {
     // message fields
-    // @@protoc_insertion_point(field:EnterSummonActivityStageCsReq.group_id)
-    pub group_id: u32,
-    // @@protoc_insertion_point(field:EnterSummonActivityStageCsReq.avatar_list)
-    pub avatar_list: ::std::vec::Vec<super::OOAJJMEGIFO::OOAJJMEGIFO>,
     // @@protoc_insertion_point(field:EnterSummonActivityStageCsReq.NLJCJIGLGHE)
     pub NLJCJIGLGHE: ::protobuf::MessageField<super::OOAJJMEGIFO::OOAJJMEGIFO>,
+    // @@protoc_insertion_point(field:EnterSummonActivityStageCsReq.avatar_list)
+    pub avatar_list: ::std::vec::Vec<super::OOAJJMEGIFO::OOAJJMEGIFO>,
+    // @@protoc_insertion_point(field:EnterSummonActivityStageCsReq.group_id)
+    pub group_id: u32,
     // @@protoc_insertion_point(field:EnterSummonActivityStageCsReq.DBKHHCGGKNN)
     pub DBKHHCGGKNN: u32,
     // special fields
@@ -55,20 +55,20 @@ impl EnterSummonActivityStageCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "group_id",
-            |m: &EnterSummonActivityStageCsReq| { &m.group_id },
-            |m: &mut EnterSummonActivityStageCsReq| { &mut m.group_id },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OOAJJMEGIFO::OOAJJMEGIFO>(
+            "NLJCJIGLGHE",
+            |m: &EnterSummonActivityStageCsReq| { &m.NLJCJIGLGHE },
+            |m: &mut EnterSummonActivityStageCsReq| { &mut m.NLJCJIGLGHE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "avatar_list",
             |m: &EnterSummonActivityStageCsReq| { &m.avatar_list },
             |m: &mut EnterSummonActivityStageCsReq| { &mut m.avatar_list },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OOAJJMEGIFO::OOAJJMEGIFO>(
-            "NLJCJIGLGHE",
-            |m: &EnterSummonActivityStageCsReq| { &m.NLJCJIGLGHE },
-            |m: &mut EnterSummonActivityStageCsReq| { &mut m.NLJCJIGLGHE },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "group_id",
+            |m: &EnterSummonActivityStageCsReq| { &m.group_id },
+            |m: &mut EnterSummonActivityStageCsReq| { &mut m.group_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DBKHHCGGKNN",
@@ -93,14 +93,14 @@ impl ::protobuf::Message for EnterSummonActivityStageCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.group_id = is.read_uint32()?;
+                58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.NLJCJIGLGHE)?;
                 },
-                42 => {
+                98 => {
                     self.avatar_list.push(is.read_message()?);
                 },
-                106 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.NLJCJIGLGHE)?;
+                112 => {
+                    self.group_id = is.read_uint32()?;
                 },
                 120 => {
                     self.DBKHHCGGKNN = is.read_uint32()?;
@@ -117,16 +117,16 @@ impl ::protobuf::Message for EnterSummonActivityStageCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.group_id);
+        if let Some(v) = self.NLJCJIGLGHE.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         for value in &self.avatar_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.NLJCJIGLGHE.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        if self.group_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.group_id);
         }
         if self.DBKHHCGGKNN != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.DBKHHCGGKNN);
@@ -137,14 +137,14 @@ impl ::protobuf::Message for EnterSummonActivityStageCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.group_id != 0 {
-            os.write_uint32(2, self.group_id)?;
+        if let Some(v) = self.NLJCJIGLGHE.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         };
-        if let Some(v) = self.NLJCJIGLGHE.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+        if self.group_id != 0 {
+            os.write_uint32(14, self.group_id)?;
         }
         if self.DBKHHCGGKNN != 0 {
             os.write_uint32(15, self.DBKHHCGGKNN)?;
@@ -166,18 +166,18 @@ impl ::protobuf::Message for EnterSummonActivityStageCsReq {
     }
 
     fn clear(&mut self) {
-        self.group_id = 0;
-        self.avatar_list.clear();
         self.NLJCJIGLGHE.clear();
+        self.avatar_list.clear();
+        self.group_id = 0;
         self.DBKHHCGGKNN = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EnterSummonActivityStageCsReq {
         static instance: EnterSummonActivityStageCsReq = EnterSummonActivityStageCsReq {
-            group_id: 0,
-            avatar_list: ::std::vec::Vec::new(),
             NLJCJIGLGHE: ::protobuf::MessageField::none(),
+            avatar_list: ::std::vec::Vec::new(),
+            group_id: 0,
             DBKHHCGGKNN: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -204,11 +204,11 @@ impl ::protobuf::reflect::ProtobufValue for EnterSummonActivityStageCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n#EnterSummonActivityStageCsReq.proto\x1a\x11OOAJJMEGIFO.proto\"\xbb\
-    \x01\n\x1dEnterSummonActivityStageCsReq\x12\x19\n\x08group_id\x18\x02\
-    \x20\x01(\rR\x07groupId\x12-\n\x0bavatar_list\x18\x05\x20\x03(\x0b2\x0c.\
-    OOAJJMEGIFOR\navatarList\x12.\n\x0bNLJCJIGLGHE\x18\r\x20\x01(\x0b2\x0c.O\
-    OAJJMEGIFOR\x0bNLJCJIGLGHE\x12\x20\n\x0bDBKHHCGGKNN\x18\x0f\x20\x01(\rR\
-    \x0bDBKHHCGGKNNb\x06proto3\
+    \x01\n\x1dEnterSummonActivityStageCsReq\x12.\n\x0bNLJCJIGLGHE\x18\x07\
+    \x20\x01(\x0b2\x0c.OOAJJMEGIFOR\x0bNLJCJIGLGHE\x12-\n\x0bavatar_list\x18\
+    \x0c\x20\x03(\x0b2\x0c.OOAJJMEGIFOR\navatarList\x12\x19\n\x08group_id\
+    \x18\x0e\x20\x01(\rR\x07groupId\x12\x20\n\x0bDBKHHCGGKNN\x18\x0f\x20\x01\
+    (\rR\x0bDBKHHCGGKNNb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

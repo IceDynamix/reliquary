@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DailyActivityInfo {
     // message fields
-    // @@protoc_insertion_point(field:DailyActivityInfo.level)
-    pub level: u32,
     // @@protoc_insertion_point(field:DailyActivityInfo.daily_active_point)
     pub daily_active_point: u32,
+    // @@protoc_insertion_point(field:DailyActivityInfo.level)
+    pub level: u32,
     // @@protoc_insertion_point(field:DailyActivityInfo.world_level)
     pub world_level: u32,
     // @@protoc_insertion_point(field:DailyActivityInfo.is_has_taken)
@@ -56,14 +56,14 @@ impl DailyActivityInfo {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &DailyActivityInfo| { &m.level },
-            |m: &mut DailyActivityInfo| { &mut m.level },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "daily_active_point",
             |m: &DailyActivityInfo| { &m.daily_active_point },
             |m: &mut DailyActivityInfo| { &mut m.daily_active_point },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "level",
+            |m: &DailyActivityInfo| { &m.level },
+            |m: &mut DailyActivityInfo| { &mut m.level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "world_level",
@@ -93,13 +93,13 @@ impl ::protobuf::Message for DailyActivityInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.level = is.read_uint32()?;
-                },
-                96 => {
+                24 => {
                     self.daily_active_point = is.read_uint32()?;
                 },
-                104 => {
+                40 => {
+                    self.level = is.read_uint32()?;
+                },
+                64 => {
                     self.world_level = is.read_uint32()?;
                 },
                 112 => {
@@ -117,14 +117,14 @@ impl ::protobuf::Message for DailyActivityInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.level);
-        }
         if self.daily_active_point != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.daily_active_point);
+            my_size += ::protobuf::rt::uint32_size(3, self.daily_active_point);
+        }
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.level);
         }
         if self.world_level != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.world_level);
+            my_size += ::protobuf::rt::uint32_size(8, self.world_level);
         }
         if self.is_has_taken != false {
             my_size += 1 + 1;
@@ -135,14 +135,14 @@ impl ::protobuf::Message for DailyActivityInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.level != 0 {
-            os.write_uint32(4, self.level)?;
-        }
         if self.daily_active_point != 0 {
-            os.write_uint32(12, self.daily_active_point)?;
+            os.write_uint32(3, self.daily_active_point)?;
+        }
+        if self.level != 0 {
+            os.write_uint32(5, self.level)?;
         }
         if self.world_level != 0 {
-            os.write_uint32(13, self.world_level)?;
+            os.write_uint32(8, self.world_level)?;
         }
         if self.is_has_taken != false {
             os.write_bool(14, self.is_has_taken)?;
@@ -164,8 +164,8 @@ impl ::protobuf::Message for DailyActivityInfo {
     }
 
     fn clear(&mut self) {
-        self.level = 0;
         self.daily_active_point = 0;
+        self.level = 0;
         self.world_level = 0;
         self.is_has_taken = false;
         self.special_fields.clear();
@@ -173,8 +173,8 @@ impl ::protobuf::Message for DailyActivityInfo {
 
     fn default_instance() -> &'static DailyActivityInfo {
         static instance: DailyActivityInfo = DailyActivityInfo {
-            level: 0,
             daily_active_point: 0,
+            level: 0,
             world_level: 0,
             is_has_taken: false,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for DailyActivityInfo {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x17DailyActivityInfo.proto\"\x9a\x01\n\x11DailyActivityInfo\x12\x14\n\
-    \x05level\x18\x04\x20\x01(\rR\x05level\x12,\n\x12daily_active_point\x18\
-    \x0c\x20\x01(\rR\x10dailyActivePoint\x12\x1f\n\x0bworld_level\x18\r\x20\
-    \x01(\rR\nworldLevel\x12\x20\n\x0cis_has_taken\x18\x0e\x20\x01(\x08R\nis\
-    HasTakenb\x06proto3\
+    \n\x17DailyActivityInfo.proto\"\x9a\x01\n\x11DailyActivityInfo\x12,\n\
+    \x12daily_active_point\x18\x03\x20\x01(\rR\x10dailyActivePoint\x12\x14\n\
+    \x05level\x18\x05\x20\x01(\rR\x05level\x12\x1f\n\x0bworld_level\x18\x08\
+    \x20\x01(\rR\nworldLevel\x12\x20\n\x0cis_has_taken\x18\x0e\x20\x01(\x08R\
+    \nisHasTakenb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

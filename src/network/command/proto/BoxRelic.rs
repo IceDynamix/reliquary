@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct BoxRelic {
     // message fields
-    // @@protoc_insertion_point(field:BoxRelic.level)
-    pub level: u32,
+    // @@protoc_insertion_point(field:BoxRelic.main_affix_id)
+    pub main_affix_id: u32,
     // @@protoc_insertion_point(field:BoxRelic.sub_affix_list)
     pub sub_affix_list: ::std::vec::Vec<super::RelicAffix::RelicAffix>,
     // @@protoc_insertion_point(field:BoxRelic.type)
     pub type_: u32,
-    // @@protoc_insertion_point(field:BoxRelic.main_affix_id)
-    pub main_affix_id: u32,
     // @@protoc_insertion_point(field:BoxRelic.exp)
     pub exp: u32,
+    // @@protoc_insertion_point(field:BoxRelic.level)
+    pub level: u32,
     // @@protoc_insertion_point(field:BoxRelic.tid)
     pub tid: u32,
     // special fields
@@ -60,9 +60,9 @@ impl BoxRelic {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level",
-            |m: &BoxRelic| { &m.level },
-            |m: &mut BoxRelic| { &mut m.level },
+            "main_affix_id",
+            |m: &BoxRelic| { &m.main_affix_id },
+            |m: &mut BoxRelic| { &mut m.main_affix_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "sub_affix_list",
@@ -75,14 +75,14 @@ impl BoxRelic {
             |m: &mut BoxRelic| { &mut m.type_ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "main_affix_id",
-            |m: &BoxRelic| { &m.main_affix_id },
-            |m: &mut BoxRelic| { &mut m.main_affix_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "exp",
             |m: &BoxRelic| { &m.exp },
             |m: &mut BoxRelic| { &mut m.exp },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "level",
+            |m: &BoxRelic| { &m.level },
+            |m: &mut BoxRelic| { &mut m.level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "tid",
@@ -107,20 +107,20 @@ impl ::protobuf::Message for BoxRelic {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.level = is.read_uint32()?;
+                8 => {
+                    self.main_affix_id = is.read_uint32()?;
                 },
-                66 => {
+                18 => {
                     self.sub_affix_list.push(is.read_message()?);
                 },
-                72 => {
+                24 => {
                     self.type_ = is.read_uint32()?;
                 },
                 88 => {
-                    self.main_affix_id = is.read_uint32()?;
-                },
-                112 => {
                     self.exp = is.read_uint32()?;
+                },
+                104 => {
+                    self.level = is.read_uint32()?;
                 },
                 120 => {
                     self.tid = is.read_uint32()?;
@@ -137,21 +137,21 @@ impl ::protobuf::Message for BoxRelic {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.level);
+        if self.main_affix_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.main_affix_id);
         }
         for value in &self.sub_affix_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.type_ != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.type_);
-        }
-        if self.main_affix_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.main_affix_id);
+            my_size += ::protobuf::rt::uint32_size(3, self.type_);
         }
         if self.exp != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.exp);
+            my_size += ::protobuf::rt::uint32_size(11, self.exp);
+        }
+        if self.level != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.level);
         }
         if self.tid != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.tid);
@@ -162,20 +162,20 @@ impl ::protobuf::Message for BoxRelic {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.level != 0 {
-            os.write_uint32(4, self.level)?;
+        if self.main_affix_id != 0 {
+            os.write_uint32(1, self.main_affix_id)?;
         }
         for v in &self.sub_affix_list {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
         if self.type_ != 0 {
-            os.write_uint32(9, self.type_)?;
-        }
-        if self.main_affix_id != 0 {
-            os.write_uint32(11, self.main_affix_id)?;
+            os.write_uint32(3, self.type_)?;
         }
         if self.exp != 0 {
-            os.write_uint32(14, self.exp)?;
+            os.write_uint32(11, self.exp)?;
+        }
+        if self.level != 0 {
+            os.write_uint32(13, self.level)?;
         }
         if self.tid != 0 {
             os.write_uint32(15, self.tid)?;
@@ -197,22 +197,22 @@ impl ::protobuf::Message for BoxRelic {
     }
 
     fn clear(&mut self) {
-        self.level = 0;
+        self.main_affix_id = 0;
         self.sub_affix_list.clear();
         self.type_ = 0;
-        self.main_affix_id = 0;
         self.exp = 0;
+        self.level = 0;
         self.tid = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BoxRelic {
         static instance: BoxRelic = BoxRelic {
-            level: 0,
+            main_affix_id: 0,
             sub_affix_list: ::std::vec::Vec::new(),
             type_: 0,
-            main_affix_id: 0,
             exp: 0,
+            level: 0,
             tid: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -239,11 +239,11 @@ impl ::protobuf::reflect::ProtobufValue for BoxRelic {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x0eBoxRelic.proto\x1a\x10RelicAffix.proto\"\xaf\x01\n\x08BoxRelic\x12\
-    \x14\n\x05level\x18\x04\x20\x01(\rR\x05level\x121\n\x0esub_affix_list\
-    \x18\x08\x20\x03(\x0b2\x0b.RelicAffixR\x0csubAffixList\x12\x12\n\x04type\
-    \x18\t\x20\x01(\rR\x04type\x12\"\n\rmain_affix_id\x18\x0b\x20\x01(\rR\
-    \x0bmainAffixId\x12\x10\n\x03exp\x18\x0e\x20\x01(\rR\x03exp\x12\x10\n\
-    \x03tid\x18\x0f\x20\x01(\rR\x03tidb\x06proto3\
+    \"\n\rmain_affix_id\x18\x01\x20\x01(\rR\x0bmainAffixId\x121\n\x0esub_aff\
+    ix_list\x18\x02\x20\x03(\x0b2\x0b.RelicAffixR\x0csubAffixList\x12\x12\n\
+    \x04type\x18\x03\x20\x01(\rR\x04type\x12\x10\n\x03exp\x18\x0b\x20\x01(\r\
+    R\x03exp\x12\x14\n\x05level\x18\r\x20\x01(\rR\x05level\x12\x10\n\x03tid\
+    \x18\x0f\x20\x01(\rR\x03tidb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

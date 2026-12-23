@@ -30,10 +30,10 @@ pub struct DBFHOCOBPMK {
     // message fields
     // @@protoc_insertion_point(field:DBFHOCOBPMK.group_id)
     pub group_id: u32,
-    // @@protoc_insertion_point(field:DBFHOCOBPMK.HDCHFBKDCEB)
-    pub HDCHFBKDCEB: ::std::vec::Vec<super::PlayerChallengePeakRecordMobData::PlayerChallengePeakRecordMobData>,
     // @@protoc_insertion_point(field:DBFHOCOBPMK.CDFFIGJLGMM)
     pub CDFFIGJLGMM: ::protobuf::MessageField<super::PlayerChallengePeakRecordBossData::PlayerChallengePeakRecordBossData>,
+    // @@protoc_insertion_point(field:DBFHOCOBPMK.HDCHFBKDCEB)
+    pub HDCHFBKDCEB: ::std::vec::Vec<super::PlayerChallengePeakRecordMobData::PlayerChallengePeakRecordMobData>,
     // special fields
     // @@protoc_insertion_point(special_field:DBFHOCOBPMK.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,15 +58,15 @@ impl DBFHOCOBPMK {
             |m: &DBFHOCOBPMK| { &m.group_id },
             |m: &mut DBFHOCOBPMK| { &mut m.group_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HDCHFBKDCEB",
-            |m: &DBFHOCOBPMK| { &m.HDCHFBKDCEB },
-            |m: &mut DBFHOCOBPMK| { &mut m.HDCHFBKDCEB },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PlayerChallengePeakRecordBossData::PlayerChallengePeakRecordBossData>(
             "CDFFIGJLGMM",
             |m: &DBFHOCOBPMK| { &m.CDFFIGJLGMM },
             |m: &mut DBFHOCOBPMK| { &mut m.CDFFIGJLGMM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "HDCHFBKDCEB",
+            |m: &DBFHOCOBPMK| { &m.HDCHFBKDCEB },
+            |m: &mut DBFHOCOBPMK| { &mut m.HDCHFBKDCEB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DBFHOCOBPMK>(
             "DBFHOCOBPMK",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for DBFHOCOBPMK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
+                24 => {
                     self.group_id = is.read_uint32()?;
                 },
-                90 => {
-                    self.HDCHFBKDCEB.push(is.read_message()?);
-                },
-                98 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CDFFIGJLGMM)?;
+                },
+                114 => {
+                    self.HDCHFBKDCEB.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,16 +108,16 @@ impl ::protobuf::Message for DBFHOCOBPMK {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.group_id);
+            my_size += ::protobuf::rt::uint32_size(3, self.group_id);
+        }
+        if let Some(v) = self.CDFFIGJLGMM.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         for value in &self.HDCHFBKDCEB {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.CDFFIGJLGMM.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -125,14 +125,14 @@ impl ::protobuf::Message for DBFHOCOBPMK {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.group_id != 0 {
-            os.write_uint32(7, self.group_id)?;
+            os.write_uint32(3, self.group_id)?;
+        }
+        if let Some(v) = self.CDFFIGJLGMM.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         for v in &self.HDCHFBKDCEB {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
-        if let Some(v) = self.CDFFIGJLGMM.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
-        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -151,16 +151,16 @@ impl ::protobuf::Message for DBFHOCOBPMK {
 
     fn clear(&mut self) {
         self.group_id = 0;
-        self.HDCHFBKDCEB.clear();
         self.CDFFIGJLGMM.clear();
+        self.HDCHFBKDCEB.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DBFHOCOBPMK {
         static instance: DBFHOCOBPMK = DBFHOCOBPMK {
             group_id: 0,
-            HDCHFBKDCEB: ::std::vec::Vec::new(),
             CDFFIGJLGMM: ::protobuf::MessageField::none(),
+            HDCHFBKDCEB: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -187,10 +187,10 @@ impl ::protobuf::reflect::ProtobufValue for DBFHOCOBPMK {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DBFHOCOBPMK.proto\x1a'PlayerChallengePeakRecordBossData.proto\x1a&\
     PlayerChallengePeakRecordMobData.proto\"\xb3\x01\n\x0bDBFHOCOBPMK\x12\
-    \x19\n\x08group_id\x18\x07\x20\x01(\rR\x07groupId\x12C\n\x0bHDCHFBKDCEB\
-    \x18\x0b\x20\x03(\x0b2!.PlayerChallengePeakRecordMobDataR\x0bHDCHFBKDCEB\
-    \x12D\n\x0bCDFFIGJLGMM\x18\x0c\x20\x01(\x0b2\".PlayerChallengePeakRecord\
-    BossDataR\x0bCDFFIGJLGMMb\x06proto3\
+    \x19\n\x08group_id\x18\x03\x20\x01(\rR\x07groupId\x12D\n\x0bCDFFIGJLGMM\
+    \x18\n\x20\x01(\x0b2\".PlayerChallengePeakRecordBossDataR\x0bCDFFIGJLGMM\
+    \x12C\n\x0bHDCHFBKDCEB\x18\x0e\x20\x03(\x0b2!.PlayerChallengePeakRecordM\
+    obDataR\x0bHDCHFBKDCEBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

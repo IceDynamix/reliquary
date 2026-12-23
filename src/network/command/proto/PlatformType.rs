@@ -41,8 +41,8 @@ pub enum PlatformType {
     WAP = 5,
     // @@protoc_insertion_point(enum_value:PlatformType.PS4)
     PS4 = 6,
-    // @@protoc_insertion_point(enum_value:PlatformType.NINTENDO)
-    NINTENDO = 7,
+    // @@protoc_insertion_point(enum_value:PlatformType.JFHILPANBNL_COKOMDEDBEI)
+    JFHILPANBNL_COKOMDEDBEI = 7,
     // @@protoc_insertion_point(enum_value:PlatformType.CLOUD_ANDROID)
     CLOUD_ANDROID = 8,
     // @@protoc_insertion_point(enum_value:PlatformType.CLOUD_PC)
@@ -89,7 +89,7 @@ impl ::protobuf::Enum for PlatformType {
             4 => ::std::option::Option::Some(PlatformType::WEB),
             5 => ::std::option::Option::Some(PlatformType::WAP),
             6 => ::std::option::Option::Some(PlatformType::PS4),
-            7 => ::std::option::Option::Some(PlatformType::NINTENDO),
+            7 => ::std::option::Option::Some(PlatformType::JFHILPANBNL_COKOMDEDBEI),
             8 => ::std::option::Option::Some(PlatformType::CLOUD_ANDROID),
             9 => ::std::option::Option::Some(PlatformType::CLOUD_PC),
             10 => ::std::option::Option::Some(PlatformType::CLOUD_IOS),
@@ -117,7 +117,7 @@ impl ::protobuf::Enum for PlatformType {
             "WEB" => ::std::option::Option::Some(PlatformType::WEB),
             "WAP" => ::std::option::Option::Some(PlatformType::WAP),
             "PS4" => ::std::option::Option::Some(PlatformType::PS4),
-            "NINTENDO" => ::std::option::Option::Some(PlatformType::NINTENDO),
+            "JFHILPANBNL_COKOMDEDBEI" => ::std::option::Option::Some(PlatformType::JFHILPANBNL_COKOMDEDBEI),
             "CLOUD_ANDROID" => ::std::option::Option::Some(PlatformType::CLOUD_ANDROID),
             "CLOUD_PC" => ::std::option::Option::Some(PlatformType::CLOUD_PC),
             "CLOUD_IOS" => ::std::option::Option::Some(PlatformType::CLOUD_IOS),
@@ -144,7 +144,7 @@ impl ::protobuf::Enum for PlatformType {
         PlatformType::WEB,
         PlatformType::WAP,
         PlatformType::PS4,
-        PlatformType::NINTENDO,
+        PlatformType::JFHILPANBNL_COKOMDEDBEI,
         PlatformType::CLOUD_ANDROID,
         PlatformType::CLOUD_PC,
         PlatformType::CLOUD_IOS,
@@ -177,7 +177,7 @@ impl ::protobuf::EnumFull for PlatformType {
             PlatformType::WEB => 4,
             PlatformType::WAP => 5,
             PlatformType::PS4 => 6,
-            PlatformType::NINTENDO => 7,
+            PlatformType::JFHILPANBNL_COKOMDEDBEI => 7,
             PlatformType::CLOUD_ANDROID => 8,
             PlatformType::CLOUD_PC => 9,
             PlatformType::CLOUD_IOS => 10,
@@ -210,17 +210,17 @@ impl PlatformType {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x12PlatformType.proto*\xde\x02\n\x0cPlatformType\x12\n\n\x06EDITOR\
+    \n\x12PlatformType.proto*\xed\x02\n\x0cPlatformType\x12\n\n\x06EDITOR\
     \x10\0\x12\x07\n\x03IOS\x10\x01\x12\x0b\n\x07ANDROID\x10\x02\x12\x06\n\
     \x02PC\x10\x03\x12\x07\n\x03WEB\x10\x04\x12\x07\n\x03WAP\x10\x05\x12\x07\
-    \n\x03PS4\x10\x06\x12\x0c\n\x08NINTENDO\x10\x07\x12\x11\n\rCLOUD_ANDROID\
-    \x10\x08\x12\x0c\n\x08CLOUD_PC\x10\t\x12\r\n\tCLOUD_IOS\x10\n\x12\x07\n\
-    \x03PS5\x10\x0b\x12\x07\n\x03MAC\x10\x0c\x12\r\n\tCLOUD_MAC\x10\r\x12\
-    \x15\n\x11CLOUD_WEB_ANDROID\x10\x14\x12\x11\n\rCLOUD_WEB_IOS\x10\x15\x12\
-    \x10\n\x0cCLOUD_WEB_PC\x10\x16\x12\x11\n\rCLOUD_WEB_MAC\x10\x17\x12\x13\
-    \n\x0fCLOUD_WEB_TOUCH\x10\x18\x12\x16\n\x12CLOUD_WEB_KEYBOARD\x10\x19\
-    \x12\x14\n\x10CLOUD_DOUYIN_IOS\x10\x1b\x12\x18\n\x14CLOUD_DOUYIN_ANDROID\
-    \x10\x1cb\x06proto3\
+    \n\x03PS4\x10\x06\x12\x1b\n\x17JFHILPANBNL_COKOMDEDBEI\x10\x07\x12\x11\n\
+    \rCLOUD_ANDROID\x10\x08\x12\x0c\n\x08CLOUD_PC\x10\t\x12\r\n\tCLOUD_IOS\
+    \x10\n\x12\x07\n\x03PS5\x10\x0b\x12\x07\n\x03MAC\x10\x0c\x12\r\n\tCLOUD_\
+    MAC\x10\r\x12\x15\n\x11CLOUD_WEB_ANDROID\x10\x14\x12\x11\n\rCLOUD_WEB_IO\
+    S\x10\x15\x12\x10\n\x0cCLOUD_WEB_PC\x10\x16\x12\x11\n\rCLOUD_WEB_MAC\x10\
+    \x17\x12\x13\n\x0fCLOUD_WEB_TOUCH\x10\x18\x12\x16\n\x12CLOUD_WEB_KEYBOAR\
+    D\x10\x19\x12\x14\n\x10CLOUD_DOUYIN_IOS\x10\x1b\x12\x18\n\x14CLOUD_DOUYI\
+    N_ANDROID\x10\x1cb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

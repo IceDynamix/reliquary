@@ -30,8 +30,8 @@ pub struct CJBEJEDHBFG {
     // message fields
     // @@protoc_insertion_point(field:CJBEJEDHBFG.role_id)
     pub role_id: u32,
-    // @@protoc_insertion_point(field:CJBEJEDHBFG.NALMBOOCCIN)
-    pub NALMBOOCCIN: u32,
+    // @@protoc_insertion_point(field:CJBEJEDHBFG.priority)
+    pub priority: u32,
     // special fields
     // @@protoc_insertion_point(special_field:CJBEJEDHBFG.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl CJBEJEDHBFG {
             |m: &mut CJBEJEDHBFG| { &mut m.role_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NALMBOOCCIN",
-            |m: &CJBEJEDHBFG| { &m.NALMBOOCCIN },
-            |m: &mut CJBEJEDHBFG| { &mut m.NALMBOOCCIN },
+            "priority",
+            |m: &CJBEJEDHBFG| { &m.priority },
+            |m: &mut CJBEJEDHBFG| { &mut m.priority },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CJBEJEDHBFG>(
             "CJBEJEDHBFG",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for CJBEJEDHBFG {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                8 => {
                     self.role_id = is.read_uint32()?;
                 },
-                72 => {
-                    self.NALMBOOCCIN = is.read_uint32()?;
+                96 => {
+                    self.priority = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -98,10 +98,10 @@ impl ::protobuf::Message for CJBEJEDHBFG {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.role_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.role_id);
+            my_size += ::protobuf::rt::uint32_size(1, self.role_id);
         }
-        if self.NALMBOOCCIN != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.NALMBOOCCIN);
+        if self.priority != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.priority);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for CJBEJEDHBFG {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.role_id != 0 {
-            os.write_uint32(4, self.role_id)?;
+            os.write_uint32(1, self.role_id)?;
         }
-        if self.NALMBOOCCIN != 0 {
-            os.write_uint32(9, self.NALMBOOCCIN)?;
+        if self.priority != 0 {
+            os.write_uint32(12, self.priority)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for CJBEJEDHBFG {
 
     fn clear(&mut self) {
         self.role_id = 0;
-        self.NALMBOOCCIN = 0;
+        self.priority = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CJBEJEDHBFG {
         static instance: CJBEJEDHBFG = CJBEJEDHBFG {
             role_id: 0,
-            NALMBOOCCIN: 0,
+            priority: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for CJBEJEDHBFG {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11CJBEJEDHBFG.proto\"H\n\x0bCJBEJEDHBFG\x12\x17\n\x07role_id\x18\x04\
-    \x20\x01(\rR\x06roleId\x12\x20\n\x0bNALMBOOCCIN\x18\t\x20\x01(\rR\x0bNAL\
-    MBOOCCINb\x06proto3\
+    \n\x11CJBEJEDHBFG.proto\"B\n\x0bCJBEJEDHBFG\x12\x17\n\x07role_id\x18\x01\
+    \x20\x01(\rR\x06roleId\x12\x1a\n\x08priority\x18\x0c\x20\x01(\rR\x08prio\
+    rityb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

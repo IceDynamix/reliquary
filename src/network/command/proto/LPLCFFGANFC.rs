@@ -28,24 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LPLCFFGANFC {
     // message fields
-    // @@protoc_insertion_point(field:LPLCFFGANFC.BCFDEEIPJGN)
-    pub BCFDEEIPJGN: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:LPLCFFGANFC.DCPEFPPGCAA)
     pub DCPEFPPGCAA: u32,
     // @@protoc_insertion_point(field:LPLCFFGANFC.FADDHEIHGOO)
     pub FADDHEIHGOO: u32,
-    // @@protoc_insertion_point(field:LPLCFFGANFC.FNIAAEAFGDE)
-    pub FNIAAEAFGDE: u32,
-    // @@protoc_insertion_point(field:LPLCFFGANFC.LOPOLKEKKLB)
-    pub LOPOLKEKKLB: u32,
-    // @@protoc_insertion_point(field:LPLCFFGANFC.HLOMPMOHJHO)
-    pub HLOMPMOHJHO: ::std::vec::Vec<super::ICOCIJEBKKD::ICOCIJEBKKD>,
-    // @@protoc_insertion_point(field:LPLCFFGANFC.CCJMAOIJPLD)
-    pub CCJMAOIJPLD: u32,
-    // @@protoc_insertion_point(field:LPLCFFGANFC.LENMCGCGBOA)
-    pub LENMCGCGBOA: u32,
     // @@protoc_insertion_point(field:LPLCFFGANFC.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:LPLCFFGANFC.LOPOLKEKKLB)
+    pub LOPOLKEKKLB: u32,
+    // @@protoc_insertion_point(field:LPLCFFGANFC.FNIAAEAFGDE)
+    pub FNIAAEAFGDE: u32,
+    // @@protoc_insertion_point(field:LPLCFFGANFC.LENMCGCGBOA)
+    pub LENMCGCGBOA: u32,
+    // @@protoc_insertion_point(field:LPLCFFGANFC.HLOMPMOHJHO)
+    pub HLOMPMOHJHO: ::std::vec::Vec<super::ICOCIJEBKKD::ICOCIJEBKKD>,
+    // @@protoc_insertion_point(field:LPLCFFGANFC.BCFDEEIPJGN)
+    pub BCFDEEIPJGN: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:LPLCFFGANFC.HNOCFELOAFJ)
     pub HNOCFELOAFJ: ::std::vec::Vec<u32>,
     // special fields
@@ -65,13 +63,8 @@ impl LPLCFFGANFC {
     }
 
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-        let mut fields = ::std::vec::Vec::with_capacity(10);
+        let mut fields = ::std::vec::Vec::with_capacity(9);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BCFDEEIPJGN",
-            |m: &LPLCFFGANFC| { &m.BCFDEEIPJGN },
-            |m: &mut LPLCFFGANFC| { &mut m.BCFDEEIPJGN },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DCPEFPPGCAA",
             |m: &LPLCFFGANFC| { &m.DCPEFPPGCAA },
@@ -83,34 +76,34 @@ impl LPLCFFGANFC {
             |m: &mut LPLCFFGANFC| { &mut m.FADDHEIHGOO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FNIAAEAFGDE",
-            |m: &LPLCFFGANFC| { &m.FNIAAEAFGDE },
-            |m: &mut LPLCFFGANFC| { &mut m.FNIAAEAFGDE },
+            "retcode",
+            |m: &LPLCFFGANFC| { &m.retcode },
+            |m: &mut LPLCFFGANFC| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LOPOLKEKKLB",
             |m: &LPLCFFGANFC| { &m.LOPOLKEKKLB },
             |m: &mut LPLCFFGANFC| { &mut m.LOPOLKEKKLB },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HLOMPMOHJHO",
-            |m: &LPLCFFGANFC| { &m.HLOMPMOHJHO },
-            |m: &mut LPLCFFGANFC| { &mut m.HLOMPMOHJHO },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CCJMAOIJPLD",
-            |m: &LPLCFFGANFC| { &m.CCJMAOIJPLD },
-            |m: &mut LPLCFFGANFC| { &mut m.CCJMAOIJPLD },
+            "FNIAAEAFGDE",
+            |m: &LPLCFFGANFC| { &m.FNIAAEAFGDE },
+            |m: &mut LPLCFFGANFC| { &mut m.FNIAAEAFGDE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LENMCGCGBOA",
             |m: &LPLCFFGANFC| { &m.LENMCGCGBOA },
             |m: &mut LPLCFFGANFC| { &mut m.LENMCGCGBOA },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &LPLCFFGANFC| { &m.retcode },
-            |m: &mut LPLCFFGANFC| { &mut m.retcode },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "HLOMPMOHJHO",
+            |m: &LPLCFFGANFC| { &m.HLOMPMOHJHO },
+            |m: &mut LPLCFFGANFC| { &mut m.HLOMPMOHJHO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "BCFDEEIPJGN",
+            |m: &LPLCFFGANFC| { &m.BCFDEEIPJGN },
+            |m: &mut LPLCFFGANFC| { &mut m.BCFDEEIPJGN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "HNOCFELOAFJ",
@@ -135,35 +128,32 @@ impl ::protobuf::Message for LPLCFFGANFC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    is.read_repeated_packed_uint32_into(&mut self.BCFDEEIPJGN)?;
-                },
                 8 => {
-                    self.BCFDEEIPJGN.push(is.read_uint32()?);
-                },
-                32 => {
                     self.DCPEFPPGCAA = is.read_uint32()?;
                 },
-                40 => {
+                24 => {
                     self.FADDHEIHGOO = is.read_uint32()?;
                 },
-                64 => {
+                32 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                40 => {
+                    self.LOPOLKEKKLB = is.read_uint32()?;
+                },
+                56 => {
                     self.FNIAAEAFGDE = is.read_uint32()?;
                 },
                 72 => {
-                    self.LOPOLKEKKLB = is.read_uint32()?;
+                    self.LENMCGCGBOA = is.read_uint32()?;
                 },
                 82 => {
                     self.HLOMPMOHJHO.push(is.read_message()?);
                 },
+                90 => {
+                    is.read_repeated_packed_uint32_into(&mut self.BCFDEEIPJGN)?;
+                },
                 88 => {
-                    self.CCJMAOIJPLD = is.read_uint32()?;
-                },
-                104 => {
-                    self.LENMCGCGBOA = is.read_uint32()?;
-                },
-                112 => {
-                    self.retcode = is.read_uint32()?;
+                    self.BCFDEEIPJGN.push(is.read_uint32()?);
                 },
                 122 => {
                     is.read_repeated_packed_uint32_into(&mut self.HNOCFELOAFJ)?;
@@ -183,32 +173,29 @@ impl ::protobuf::Message for LPLCFFGANFC {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.BCFDEEIPJGN);
         if self.DCPEFPPGCAA != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.DCPEFPPGCAA);
+            my_size += ::protobuf::rt::uint32_size(1, self.DCPEFPPGCAA);
         }
         if self.FADDHEIHGOO != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.FADDHEIHGOO);
+            my_size += ::protobuf::rt::uint32_size(3, self.FADDHEIHGOO);
         }
-        if self.FNIAAEAFGDE != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.FNIAAEAFGDE);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
         }
         if self.LOPOLKEKKLB != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.LOPOLKEKKLB);
+            my_size += ::protobuf::rt::uint32_size(5, self.LOPOLKEKKLB);
+        }
+        if self.FNIAAEAFGDE != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.FNIAAEAFGDE);
+        }
+        if self.LENMCGCGBOA != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.LENMCGCGBOA);
         }
         for value in &self.HLOMPMOHJHO {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.CCJMAOIJPLD != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.CCJMAOIJPLD);
-        }
-        if self.LENMCGCGBOA != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.LENMCGCGBOA);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
-        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.BCFDEEIPJGN);
         my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.HNOCFELOAFJ);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -216,31 +203,28 @@ impl ::protobuf::Message for LPLCFFGANFC {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(1, &self.BCFDEEIPJGN)?;
         if self.DCPEFPPGCAA != 0 {
-            os.write_uint32(4, self.DCPEFPPGCAA)?;
+            os.write_uint32(1, self.DCPEFPPGCAA)?;
         }
         if self.FADDHEIHGOO != 0 {
-            os.write_uint32(5, self.FADDHEIHGOO)?;
+            os.write_uint32(3, self.FADDHEIHGOO)?;
         }
-        if self.FNIAAEAFGDE != 0 {
-            os.write_uint32(8, self.FNIAAEAFGDE)?;
+        if self.retcode != 0 {
+            os.write_uint32(4, self.retcode)?;
         }
         if self.LOPOLKEKKLB != 0 {
-            os.write_uint32(9, self.LOPOLKEKKLB)?;
+            os.write_uint32(5, self.LOPOLKEKKLB)?;
+        }
+        if self.FNIAAEAFGDE != 0 {
+            os.write_uint32(7, self.FNIAAEAFGDE)?;
+        }
+        if self.LENMCGCGBOA != 0 {
+            os.write_uint32(9, self.LENMCGCGBOA)?;
         }
         for v in &self.HLOMPMOHJHO {
             ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         };
-        if self.CCJMAOIJPLD != 0 {
-            os.write_uint32(11, self.CCJMAOIJPLD)?;
-        }
-        if self.LENMCGCGBOA != 0 {
-            os.write_uint32(13, self.LENMCGCGBOA)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(14, self.retcode)?;
-        }
+        os.write_repeated_packed_uint32(11, &self.BCFDEEIPJGN)?;
         os.write_repeated_packed_uint32(15, &self.HNOCFELOAFJ)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -259,30 +243,28 @@ impl ::protobuf::Message for LPLCFFGANFC {
     }
 
     fn clear(&mut self) {
-        self.BCFDEEIPJGN.clear();
         self.DCPEFPPGCAA = 0;
         self.FADDHEIHGOO = 0;
-        self.FNIAAEAFGDE = 0;
-        self.LOPOLKEKKLB = 0;
-        self.HLOMPMOHJHO.clear();
-        self.CCJMAOIJPLD = 0;
-        self.LENMCGCGBOA = 0;
         self.retcode = 0;
+        self.LOPOLKEKKLB = 0;
+        self.FNIAAEAFGDE = 0;
+        self.LENMCGCGBOA = 0;
+        self.HLOMPMOHJHO.clear();
+        self.BCFDEEIPJGN.clear();
         self.HNOCFELOAFJ.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LPLCFFGANFC {
         static instance: LPLCFFGANFC = LPLCFFGANFC {
-            BCFDEEIPJGN: ::std::vec::Vec::new(),
             DCPEFPPGCAA: 0,
             FADDHEIHGOO: 0,
-            FNIAAEAFGDE: 0,
-            LOPOLKEKKLB: 0,
-            HLOMPMOHJHO: ::std::vec::Vec::new(),
-            CCJMAOIJPLD: 0,
-            LENMCGCGBOA: 0,
             retcode: 0,
+            LOPOLKEKKLB: 0,
+            FNIAAEAFGDE: 0,
+            LENMCGCGBOA: 0,
+            HLOMPMOHJHO: ::std::vec::Vec::new(),
+            BCFDEEIPJGN: ::std::vec::Vec::new(),
             HNOCFELOAFJ: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -308,16 +290,15 @@ impl ::protobuf::reflect::ProtobufValue for LPLCFFGANFC {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11LPLCFFGANFC.proto\x1a\x11ICOCIJEBKKD.proto\"\xe7\x02\n\x0bLPLCFFGA\
-    NFC\x12\x20\n\x0bBCFDEEIPJGN\x18\x01\x20\x03(\rR\x0bBCFDEEIPJGN\x12\x20\
-    \n\x0bDCPEFPPGCAA\x18\x04\x20\x01(\rR\x0bDCPEFPPGCAA\x12\x20\n\x0bFADDHE\
-    IHGOO\x18\x05\x20\x01(\rR\x0bFADDHEIHGOO\x12\x20\n\x0bFNIAAEAFGDE\x18\
-    \x08\x20\x01(\rR\x0bFNIAAEAFGDE\x12\x20\n\x0bLOPOLKEKKLB\x18\t\x20\x01(\
-    \rR\x0bLOPOLKEKKLB\x12.\n\x0bHLOMPMOHJHO\x18\n\x20\x03(\x0b2\x0c.ICOCIJE\
-    BKKDR\x0bHLOMPMOHJHO\x12\x20\n\x0bCCJMAOIJPLD\x18\x0b\x20\x01(\rR\x0bCCJ\
-    MAOIJPLD\x12\x20\n\x0bLENMCGCGBOA\x18\r\x20\x01(\rR\x0bLENMCGCGBOA\x12\
-    \x18\n\x07retcode\x18\x0e\x20\x01(\rR\x07retcode\x12\x20\n\x0bHNOCFELOAF\
-    J\x18\x0f\x20\x03(\rR\x0bHNOCFELOAFJb\x06proto3\
+    \n\x11LPLCFFGANFC.proto\x1a\x11ICOCIJEBKKD.proto\"\xc5\x02\n\x0bLPLCFFGA\
+    NFC\x12\x20\n\x0bDCPEFPPGCAA\x18\x01\x20\x01(\rR\x0bDCPEFPPGCAA\x12\x20\
+    \n\x0bFADDHEIHGOO\x18\x03\x20\x01(\rR\x0bFADDHEIHGOO\x12\x18\n\x07retcod\
+    e\x18\x04\x20\x01(\rR\x07retcode\x12\x20\n\x0bLOPOLKEKKLB\x18\x05\x20\
+    \x01(\rR\x0bLOPOLKEKKLB\x12\x20\n\x0bFNIAAEAFGDE\x18\x07\x20\x01(\rR\x0b\
+    FNIAAEAFGDE\x12\x20\n\x0bLENMCGCGBOA\x18\t\x20\x01(\rR\x0bLENMCGCGBOA\
+    \x12.\n\x0bHLOMPMOHJHO\x18\n\x20\x03(\x0b2\x0c.ICOCIJEBKKDR\x0bHLOMPMOHJ\
+    HO\x12\x20\n\x0bBCFDEEIPJGN\x18\x0b\x20\x03(\rR\x0bBCFDEEIPJGN\x12\x20\n\
+    \x0bHNOCFELOAFJ\x18\x0f\x20\x03(\rR\x0bHNOCFELOAFJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetChenLingGameBoyDataCsReq {
     // message fields
-    // @@protoc_insertion_point(field:GetChenLingGameBoyDataCsReq.IJCJBDDGGJF)
-    pub IJCJBDDGGJF: u32,
+    // @@protoc_insertion_point(field:GetChenLingGameBoyDataCsReq.FPEDPMAHHND)
+    pub FPEDPMAHHND: u32,
     // special fields
     // @@protoc_insertion_point(special_field:GetChenLingGameBoyDataCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl GetChenLingGameBoyDataCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IJCJBDDGGJF",
-            |m: &GetChenLingGameBoyDataCsReq| { &m.IJCJBDDGGJF },
-            |m: &mut GetChenLingGameBoyDataCsReq| { &mut m.IJCJBDDGGJF },
+            "FPEDPMAHHND",
+            |m: &GetChenLingGameBoyDataCsReq| { &m.FPEDPMAHHND },
+            |m: &mut GetChenLingGameBoyDataCsReq| { &mut m.FPEDPMAHHND },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetChenLingGameBoyDataCsReq>(
             "GetChenLingGameBoyDataCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for GetChenLingGameBoyDataCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                104 => {
-                    self.IJCJBDDGGJF = is.read_uint32()?;
+                96 => {
+                    self.FPEDPMAHHND = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for GetChenLingGameBoyDataCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IJCJBDDGGJF != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.IJCJBDDGGJF);
+        if self.FPEDPMAHHND != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.FPEDPMAHHND);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for GetChenLingGameBoyDataCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IJCJBDDGGJF != 0 {
-            os.write_uint32(13, self.IJCJBDDGGJF)?;
+        if self.FPEDPMAHHND != 0 {
+            os.write_uint32(12, self.FPEDPMAHHND)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for GetChenLingGameBoyDataCsReq {
     }
 
     fn clear(&mut self) {
-        self.IJCJBDDGGJF = 0;
+        self.FPEDPMAHHND = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetChenLingGameBoyDataCsReq {
         static instance: GetChenLingGameBoyDataCsReq = GetChenLingGameBoyDataCsReq {
-            IJCJBDDGGJF: 0,
+            FPEDPMAHHND: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for GetChenLingGameBoyDataCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!GetChenLingGameBoyDataCsReq.proto\"?\n\x1bGetChenLingGameBoyDataCsReq\
-    \x12\x20\n\x0bIJCJBDDGGJF\x18\r\x20\x01(\rR\x0bIJCJBDDGGJFb\x06proto3\
+    \x12\x20\n\x0bFPEDPMAHHND\x18\x0c\x20\x01(\rR\x0bFPEDPMAHHNDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

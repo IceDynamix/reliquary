@@ -30,10 +30,10 @@ pub struct HandleRogueCommonPendingActionScRsp {
     // message fields
     // @@protoc_insertion_point(field:HandleRogueCommonPendingActionScRsp.BFNEPPCNOOI)
     pub BFNEPPCNOOI: u32,
-    // @@protoc_insertion_point(field:HandleRogueCommonPendingActionScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:HandleRogueCommonPendingActionScRsp.queue_position)
     pub queue_position: u32,
+    // @@protoc_insertion_point(field:HandleRogueCommonPendingActionScRsp.retcode)
+    pub retcode: u32,
     // message oneof groups
     pub KKNBOACNCON: ::std::option::Option<handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON>,
     // special fields
@@ -52,154 +52,7 @@ impl HandleRogueCommonPendingActionScRsp {
         ::std::default::Default::default()
     }
 
-    // .OBNEOHHDAIP FPJABECNFNA = 1;
-
-    pub fn FPJABECNFNA(&self) -> &super::OBNEOHHDAIP::OBNEOHHDAIP {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(ref v)) => v,
-            _ => <super::OBNEOHHDAIP::OBNEOHHDAIP as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_FPJABECNFNA(&mut self) {
-        self.KKNBOACNCON = ::std::option::Option::None;
-    }
-
-    pub fn has_FPJABECNFNA(&self) -> bool {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_FPJABECNFNA(&mut self, v: super::OBNEOHHDAIP::OBNEOHHDAIP) {
-        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_FPJABECNFNA(&mut self) -> &mut super::OBNEOHHDAIP::OBNEOHHDAIP {
-        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(_)) = self.KKNBOACNCON {
-        } else {
-            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(super::OBNEOHHDAIP::OBNEOHHDAIP::new()));
-        }
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_FPJABECNFNA(&mut self) -> super::OBNEOHHDAIP::OBNEOHHDAIP {
-        if self.has_FPJABECNFNA() {
-            match self.KKNBOACNCON.take() {
-                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::OBNEOHHDAIP::OBNEOHHDAIP::new()
-        }
-    }
-
-    // .HPIPKICGABB COBNPFDHMEA = 8;
-
-    pub fn COBNPFDHMEA(&self) -> &super::HPIPKICGABB::HPIPKICGABB {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(ref v)) => v,
-            _ => <super::HPIPKICGABB::HPIPKICGABB as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_COBNPFDHMEA(&mut self) {
-        self.KKNBOACNCON = ::std::option::Option::None;
-    }
-
-    pub fn has_COBNPFDHMEA(&self) -> bool {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_COBNPFDHMEA(&mut self, v: super::HPIPKICGABB::HPIPKICGABB) {
-        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_COBNPFDHMEA(&mut self) -> &mut super::HPIPKICGABB::HPIPKICGABB {
-        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(_)) = self.KKNBOACNCON {
-        } else {
-            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(super::HPIPKICGABB::HPIPKICGABB::new()));
-        }
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_COBNPFDHMEA(&mut self) -> super::HPIPKICGABB::HPIPKICGABB {
-        if self.has_COBNPFDHMEA() {
-            match self.KKNBOACNCON.take() {
-                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::HPIPKICGABB::HPIPKICGABB::new()
-        }
-    }
-
-    // .FKOGDINOBDF JFHKDEIDMOG = 12;
-
-    pub fn JFHKDEIDMOG(&self) -> &super::FKOGDINOBDF::FKOGDINOBDF {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(ref v)) => v,
-            _ => <super::FKOGDINOBDF::FKOGDINOBDF as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_JFHKDEIDMOG(&mut self) {
-        self.KKNBOACNCON = ::std::option::Option::None;
-    }
-
-    pub fn has_JFHKDEIDMOG(&self) -> bool {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_JFHKDEIDMOG(&mut self, v: super::FKOGDINOBDF::FKOGDINOBDF) {
-        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_JFHKDEIDMOG(&mut self) -> &mut super::FKOGDINOBDF::FKOGDINOBDF {
-        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(_)) = self.KKNBOACNCON {
-        } else {
-            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(super::FKOGDINOBDF::FKOGDINOBDF::new()));
-        }
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_JFHKDEIDMOG(&mut self) -> super::FKOGDINOBDF::FKOGDINOBDF {
-        if self.has_JFHKDEIDMOG() {
-            match self.KKNBOACNCON.take() {
-                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::FKOGDINOBDF::FKOGDINOBDF::new()
-        }
-    }
-
-    // .OKFPPPBNJNH LDOFNPGNJJC = 14;
+    // .OKFPPPBNJNH LDOFNPGNJJC = 2;
 
     pub fn LDOFNPGNJJC(&self) -> &super::OKFPPPBNJNH::OKFPPPBNJNH {
         match self.KKNBOACNCON {
@@ -248,7 +101,154 @@ impl HandleRogueCommonPendingActionScRsp {
         }
     }
 
-    // .ELJDPDFMLPM PKBOEKFFMKM = 15;
+    // .FKOGDINOBDF JFHKDEIDMOG = 3;
+
+    pub fn JFHKDEIDMOG(&self) -> &super::FKOGDINOBDF::FKOGDINOBDF {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(ref v)) => v,
+            _ => <super::FKOGDINOBDF::FKOGDINOBDF as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_JFHKDEIDMOG(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+    }
+
+    pub fn has_JFHKDEIDMOG(&self) -> bool {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_JFHKDEIDMOG(&mut self, v: super::FKOGDINOBDF::FKOGDINOBDF) {
+        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_JFHKDEIDMOG(&mut self) -> &mut super::FKOGDINOBDF::FKOGDINOBDF {
+        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(_)) = self.KKNBOACNCON {
+        } else {
+            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(super::FKOGDINOBDF::FKOGDINOBDF::new()));
+        }
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_JFHKDEIDMOG(&mut self) -> super::FKOGDINOBDF::FKOGDINOBDF {
+        if self.has_JFHKDEIDMOG() {
+            match self.KKNBOACNCON.take() {
+                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::FKOGDINOBDF::FKOGDINOBDF::new()
+        }
+    }
+
+    // .OBNEOHHDAIP FPJABECNFNA = 6;
+
+    pub fn FPJABECNFNA(&self) -> &super::OBNEOHHDAIP::OBNEOHHDAIP {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(ref v)) => v,
+            _ => <super::OBNEOHHDAIP::OBNEOHHDAIP as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_FPJABECNFNA(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+    }
+
+    pub fn has_FPJABECNFNA(&self) -> bool {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_FPJABECNFNA(&mut self, v: super::OBNEOHHDAIP::OBNEOHHDAIP) {
+        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_FPJABECNFNA(&mut self) -> &mut super::OBNEOHHDAIP::OBNEOHHDAIP {
+        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(_)) = self.KKNBOACNCON {
+        } else {
+            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(super::OBNEOHHDAIP::OBNEOHHDAIP::new()));
+        }
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_FPJABECNFNA(&mut self) -> super::OBNEOHHDAIP::OBNEOHHDAIP {
+        if self.has_FPJABECNFNA() {
+            match self.KKNBOACNCON.take() {
+                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::OBNEOHHDAIP::OBNEOHHDAIP::new()
+        }
+    }
+
+    // .HPIPKICGABB COBNPFDHMEA = 7;
+
+    pub fn COBNPFDHMEA(&self) -> &super::HPIPKICGABB::HPIPKICGABB {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(ref v)) => v,
+            _ => <super::HPIPKICGABB::HPIPKICGABB as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_COBNPFDHMEA(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+    }
+
+    pub fn has_COBNPFDHMEA(&self) -> bool {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_COBNPFDHMEA(&mut self, v: super::HPIPKICGABB::HPIPKICGABB) {
+        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_COBNPFDHMEA(&mut self) -> &mut super::HPIPKICGABB::HPIPKICGABB {
+        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(_)) = self.KKNBOACNCON {
+        } else {
+            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(super::HPIPKICGABB::HPIPKICGABB::new()));
+        }
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_COBNPFDHMEA(&mut self) -> super::HPIPKICGABB::HPIPKICGABB {
+        if self.has_COBNPFDHMEA() {
+            match self.KKNBOACNCON.take() {
+                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::HPIPKICGABB::HPIPKICGABB::new()
+        }
+    }
+
+    // .ELJDPDFMLPM PKBOEKFFMKM = 10;
 
     pub fn PKBOEKFFMKM(&self) -> &super::ELJDPDFMLPM::ELJDPDFMLPM {
         match self.KKNBOACNCON {
@@ -297,48 +297,48 @@ impl HandleRogueCommonPendingActionScRsp {
         }
     }
 
-    // .FBLONDAEJMC FCGMMEPHKFD = 767;
+    // .FBLONDAEJMC FIPEBNNBAMA = 1156;
 
-    pub fn FCGMMEPHKFD(&self) -> &super::FBLONDAEJMC::FBLONDAEJMC {
+    pub fn FIPEBNNBAMA(&self) -> &super::FBLONDAEJMC::FBLONDAEJMC {
         match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(ref v)) => v,
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(ref v)) => v,
             _ => <super::FBLONDAEJMC::FBLONDAEJMC as ::protobuf::Message>::default_instance(),
         }
     }
 
-    pub fn clear_FCGMMEPHKFD(&mut self) {
+    pub fn clear_FIPEBNNBAMA(&mut self) {
         self.KKNBOACNCON = ::std::option::Option::None;
     }
 
-    pub fn has_FCGMMEPHKFD(&self) -> bool {
+    pub fn has_FIPEBNNBAMA(&self) -> bool {
         match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(..)) => true,
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
-    pub fn set_FCGMMEPHKFD(&mut self, v: super::FBLONDAEJMC::FBLONDAEJMC) {
-        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(v))
+    pub fn set_FIPEBNNBAMA(&mut self, v: super::FBLONDAEJMC::FBLONDAEJMC) {
+        self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(v))
     }
 
     // Mutable pointer to the field.
-    pub fn mut_FCGMMEPHKFD(&mut self) -> &mut super::FBLONDAEJMC::FBLONDAEJMC {
-        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(_)) = self.KKNBOACNCON {
+    pub fn mut_FIPEBNNBAMA(&mut self) -> &mut super::FBLONDAEJMC::FBLONDAEJMC {
+        if let ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(_)) = self.KKNBOACNCON {
         } else {
-            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(super::FBLONDAEJMC::FBLONDAEJMC::new()));
+            self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(super::FBLONDAEJMC::FBLONDAEJMC::new()));
         }
         match self.KKNBOACNCON {
-            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(ref mut v)) => v,
+            ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(ref mut v)) => v,
             _ => panic!(),
         }
     }
 
     // Take field
-    pub fn take_FCGMMEPHKFD(&mut self) -> super::FBLONDAEJMC::FBLONDAEJMC {
-        if self.has_FCGMMEPHKFD() {
+    pub fn take_FIPEBNNBAMA(&mut self) -> super::FBLONDAEJMC::FBLONDAEJMC {
+        if self.has_FIPEBNNBAMA() {
             match self.KKNBOACNCON.take() {
-                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(v)) => v,
+                ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -346,7 +346,7 @@ impl HandleRogueCommonPendingActionScRsp {
         }
     }
 
-    // .KLEHEHAMKLC HGBKMEHOMHA = 1351;
+    // .KLEHEHAMKLC HGBKMEHOMHA = 1811;
 
     pub fn HGBKMEHOMHA(&self) -> &super::KLEHEHAMKLC::KLEHEHAMKLC {
         match self.KKNBOACNCON {
@@ -398,20 +398,19 @@ impl HandleRogueCommonPendingActionScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(10);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BFNEPPCNOOI",
-            |m: &HandleRogueCommonPendingActionScRsp| { &m.BFNEPPCNOOI },
-            |m: &mut HandleRogueCommonPendingActionScRsp| { &mut m.BFNEPPCNOOI },
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::OKFPPPBNJNH::OKFPPPBNJNH>(
+            "LDOFNPGNJJC",
+            HandleRogueCommonPendingActionScRsp::has_LDOFNPGNJJC,
+            HandleRogueCommonPendingActionScRsp::LDOFNPGNJJC,
+            HandleRogueCommonPendingActionScRsp::mut_LDOFNPGNJJC,
+            HandleRogueCommonPendingActionScRsp::set_LDOFNPGNJJC,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &HandleRogueCommonPendingActionScRsp| { &m.retcode },
-            |m: &mut HandleRogueCommonPendingActionScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "queue_position",
-            |m: &HandleRogueCommonPendingActionScRsp| { &m.queue_position },
-            |m: &mut HandleRogueCommonPendingActionScRsp| { &mut m.queue_position },
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::FKOGDINOBDF::FKOGDINOBDF>(
+            "JFHKDEIDMOG",
+            HandleRogueCommonPendingActionScRsp::has_JFHKDEIDMOG,
+            HandleRogueCommonPendingActionScRsp::JFHKDEIDMOG,
+            HandleRogueCommonPendingActionScRsp::mut_JFHKDEIDMOG,
+            HandleRogueCommonPendingActionScRsp::set_JFHKDEIDMOG,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::OBNEOHHDAIP::OBNEOHHDAIP>(
             "FPJABECNFNA",
@@ -427,20 +426,6 @@ impl HandleRogueCommonPendingActionScRsp {
             HandleRogueCommonPendingActionScRsp::mut_COBNPFDHMEA,
             HandleRogueCommonPendingActionScRsp::set_COBNPFDHMEA,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::FKOGDINOBDF::FKOGDINOBDF>(
-            "JFHKDEIDMOG",
-            HandleRogueCommonPendingActionScRsp::has_JFHKDEIDMOG,
-            HandleRogueCommonPendingActionScRsp::JFHKDEIDMOG,
-            HandleRogueCommonPendingActionScRsp::mut_JFHKDEIDMOG,
-            HandleRogueCommonPendingActionScRsp::set_JFHKDEIDMOG,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::OKFPPPBNJNH::OKFPPPBNJNH>(
-            "LDOFNPGNJJC",
-            HandleRogueCommonPendingActionScRsp::has_LDOFNPGNJJC,
-            HandleRogueCommonPendingActionScRsp::LDOFNPGNJJC,
-            HandleRogueCommonPendingActionScRsp::mut_LDOFNPGNJJC,
-            HandleRogueCommonPendingActionScRsp::set_LDOFNPGNJJC,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ELJDPDFMLPM::ELJDPDFMLPM>(
             "PKBOEKFFMKM",
             HandleRogueCommonPendingActionScRsp::has_PKBOEKFFMKM,
@@ -449,11 +434,11 @@ impl HandleRogueCommonPendingActionScRsp {
             HandleRogueCommonPendingActionScRsp::set_PKBOEKFFMKM,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::FBLONDAEJMC::FBLONDAEJMC>(
-            "FCGMMEPHKFD",
-            HandleRogueCommonPendingActionScRsp::has_FCGMMEPHKFD,
-            HandleRogueCommonPendingActionScRsp::FCGMMEPHKFD,
-            HandleRogueCommonPendingActionScRsp::mut_FCGMMEPHKFD,
-            HandleRogueCommonPendingActionScRsp::set_FCGMMEPHKFD,
+            "FIPEBNNBAMA",
+            HandleRogueCommonPendingActionScRsp::has_FIPEBNNBAMA,
+            HandleRogueCommonPendingActionScRsp::FIPEBNNBAMA,
+            HandleRogueCommonPendingActionScRsp::mut_FIPEBNNBAMA,
+            HandleRogueCommonPendingActionScRsp::set_FIPEBNNBAMA,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::KLEHEHAMKLC::KLEHEHAMKLC>(
             "HGBKMEHOMHA",
@@ -461,6 +446,21 @@ impl HandleRogueCommonPendingActionScRsp {
             HandleRogueCommonPendingActionScRsp::HGBKMEHOMHA,
             HandleRogueCommonPendingActionScRsp::mut_HGBKMEHOMHA,
             HandleRogueCommonPendingActionScRsp::set_HGBKMEHOMHA,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BFNEPPCNOOI",
+            |m: &HandleRogueCommonPendingActionScRsp| { &m.BFNEPPCNOOI },
+            |m: &mut HandleRogueCommonPendingActionScRsp| { &mut m.BFNEPPCNOOI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "queue_position",
+            |m: &HandleRogueCommonPendingActionScRsp| { &m.queue_position },
+            |m: &mut HandleRogueCommonPendingActionScRsp| { &mut m.queue_position },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &HandleRogueCommonPendingActionScRsp| { &m.retcode },
+            |m: &mut HandleRogueCommonPendingActionScRsp| { &mut m.retcode },
         ));
         oneofs.push(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<HandleRogueCommonPendingActionScRsp>(
@@ -481,35 +481,35 @@ impl ::protobuf::Message for HandleRogueCommonPendingActionScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
-                    self.BFNEPPCNOOI = is.read_uint32()?;
-                },
-                80 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                104 => {
-                    self.queue_position = is.read_uint32()?;
-                },
-                10 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(is.read_message()?));
-                },
-                66 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(is.read_message()?));
-                },
-                98 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(is.read_message()?));
-                },
-                114 => {
+                18 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::LDOFNPGNJJC(is.read_message()?));
                 },
-                122 => {
+                26 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(is.read_message()?));
+                },
+                50 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(is.read_message()?));
+                },
+                58 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(is.read_message()?));
+                },
+                82 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::PKBOEKFFMKM(is.read_message()?));
                 },
-                6138 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(is.read_message()?));
+                9250 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(is.read_message()?));
                 },
-                10810 => {
+                14490 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::HGBKMEHOMHA(is.read_message()?));
+                },
+                32 => {
+                    self.BFNEPPCNOOI = is.read_uint32()?;
+                },
+                40 => {
+                    self.queue_position = is.read_uint32()?;
+                },
+                72 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -524,16 +524,24 @@ impl ::protobuf::Message for HandleRogueCommonPendingActionScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.BFNEPPCNOOI != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.BFNEPPCNOOI);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(4, self.BFNEPPCNOOI);
         }
         if self.queue_position != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.queue_position);
+            my_size += ::protobuf::rt::uint32_size(5, self.queue_position);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
+                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::LDOFNPGNJJC(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
                 &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -542,19 +550,11 @@ impl ::protobuf::Message for HandleRogueCommonPendingActionScRsp {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::LDOFNPGNJJC(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::PKBOEKFFMKM(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(ref v) => {
+                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -571,36 +571,36 @@ impl ::protobuf::Message for HandleRogueCommonPendingActionScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.BFNEPPCNOOI != 0 {
-            os.write_uint32(7, self.BFNEPPCNOOI)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(4, self.BFNEPPCNOOI)?;
         }
         if self.queue_position != 0 {
-            os.write_uint32(13, self.queue_position)?;
+            os.write_uint32(5, self.queue_position)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(9, self.retcode)?;
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
-                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
-                },
-                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::LDOFNPGNJJC(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
                 },
                 &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::JFHKDEIDMOG(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
                 },
-                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::LDOFNPGNJJC(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FPJABECNFNA(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+                },
+                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::COBNPFDHMEA(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
                 },
                 &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::PKBOEKFFMKM(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
                 },
-                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FCGMMEPHKFD(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(767, v, os)?;
+                &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::FIPEBNNBAMA(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(1156, v, os)?;
                 },
                 &handle_rogue_common_pending_action_sc_rsp::KKNBOACNCON::HGBKMEHOMHA(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1351, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1811, v, os)?;
                 },
             };
         }
@@ -621,24 +621,24 @@ impl ::protobuf::Message for HandleRogueCommonPendingActionScRsp {
     }
 
     fn clear(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
+        self.KKNBOACNCON = ::std::option::Option::None;
         self.BFNEPPCNOOI = 0;
-        self.retcode = 0;
         self.queue_position = 0;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
-        self.KKNBOACNCON = ::std::option::Option::None;
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HandleRogueCommonPendingActionScRsp {
         static instance: HandleRogueCommonPendingActionScRsp = HandleRogueCommonPendingActionScRsp {
             BFNEPPCNOOI: 0,
-            retcode: 0,
             queue_position: 0,
+            retcode: 0,
             KKNBOACNCON: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -670,18 +670,18 @@ pub mod handle_rogue_common_pending_action_sc_rsp {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:HandleRogueCommonPendingActionScRsp.KKNBOACNCON)
     pub enum KKNBOACNCON {
+        // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.LDOFNPGNJJC)
+        LDOFNPGNJJC(super::super::OKFPPPBNJNH::OKFPPPBNJNH),
+        // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.JFHKDEIDMOG)
+        JFHKDEIDMOG(super::super::FKOGDINOBDF::FKOGDINOBDF),
         // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.FPJABECNFNA)
         FPJABECNFNA(super::super::OBNEOHHDAIP::OBNEOHHDAIP),
         // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.COBNPFDHMEA)
         COBNPFDHMEA(super::super::HPIPKICGABB::HPIPKICGABB),
-        // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.JFHKDEIDMOG)
-        JFHKDEIDMOG(super::super::FKOGDINOBDF::FKOGDINOBDF),
-        // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.LDOFNPGNJJC)
-        LDOFNPGNJJC(super::super::OKFPPPBNJNH::OKFPPPBNJNH),
         // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.PKBOEKFFMKM)
         PKBOEKFFMKM(super::super::ELJDPDFMLPM::ELJDPDFMLPM),
-        // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.FCGMMEPHKFD)
-        FCGMMEPHKFD(super::super::FBLONDAEJMC::FBLONDAEJMC),
+        // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.FIPEBNNBAMA)
+        FIPEBNNBAMA(super::super::FBLONDAEJMC::FBLONDAEJMC),
         // @@protoc_insertion_point(oneof_field:HandleRogueCommonPendingActionScRsp.HGBKMEHOMHA)
         HGBKMEHOMHA(super::super::KLEHEHAMKLC::KLEHEHAMKLC),
     }
@@ -707,18 +707,18 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n)HandleRogueCommonPendingActionScRsp.proto\x1a\x11ELJDPDFMLPM.proto\
     \x1a\x11FBLONDAEJMC.proto\x1a\x11FKOGDINOBDF.proto\x1a\x11HPIPKICGABB.pr\
     oto\x1a\x11KLEHEHAMKLC.proto\x1a\x11OBNEOHHDAIP.proto\x1a\x11OKFPPPBNJNH\
-    .proto\"\xf7\x03\n#HandleRogueCommonPendingActionScRsp\x12\x20\n\x0bBFNE\
-    PPCNOOI\x18\x07\x20\x01(\rR\x0bBFNEPPCNOOI\x12\x18\n\x07retcode\x18\n\
-    \x20\x01(\rR\x07retcode\x12%\n\x0equeue_position\x18\r\x20\x01(\rR\rqueu\
-    ePosition\x120\n\x0bFPJABECNFNA\x18\x01\x20\x01(\x0b2\x0c.OBNEOHHDAIPH\0\
-    R\x0bFPJABECNFNA\x120\n\x0bCOBNPFDHMEA\x18\x08\x20\x01(\x0b2\x0c.HPIPKIC\
-    GABBH\0R\x0bCOBNPFDHMEA\x120\n\x0bJFHKDEIDMOG\x18\x0c\x20\x01(\x0b2\x0c.\
-    FKOGDINOBDFH\0R\x0bJFHKDEIDMOG\x120\n\x0bLDOFNPGNJJC\x18\x0e\x20\x01(\
-    \x0b2\x0c.OKFPPPBNJNHH\0R\x0bLDOFNPGNJJC\x120\n\x0bPKBOEKFFMKM\x18\x0f\
-    \x20\x01(\x0b2\x0c.ELJDPDFMLPMH\0R\x0bPKBOEKFFMKM\x121\n\x0bFCGMMEPHKFD\
-    \x18\xff\x05\x20\x01(\x0b2\x0c.FBLONDAEJMCH\0R\x0bFCGMMEPHKFD\x121\n\x0b\
-    HGBKMEHOMHA\x18\xc7\n\x20\x01(\x0b2\x0c.KLEHEHAMKLCH\0R\x0bHGBKMEHOMHAB\
-    \r\n\x0bKKNBOACNCONb\x06proto3\
+    .proto\"\xf7\x03\n#HandleRogueCommonPendingActionScRsp\x120\n\x0bLDOFNPG\
+    NJJC\x18\x02\x20\x01(\x0b2\x0c.OKFPPPBNJNHH\0R\x0bLDOFNPGNJJC\x120\n\x0b\
+    JFHKDEIDMOG\x18\x03\x20\x01(\x0b2\x0c.FKOGDINOBDFH\0R\x0bJFHKDEIDMOG\x12\
+    0\n\x0bFPJABECNFNA\x18\x06\x20\x01(\x0b2\x0c.OBNEOHHDAIPH\0R\x0bFPJABECN\
+    FNA\x120\n\x0bCOBNPFDHMEA\x18\x07\x20\x01(\x0b2\x0c.HPIPKICGABBH\0R\x0bC\
+    OBNPFDHMEA\x120\n\x0bPKBOEKFFMKM\x18\n\x20\x01(\x0b2\x0c.ELJDPDFMLPMH\0R\
+    \x0bPKBOEKFFMKM\x121\n\x0bFIPEBNNBAMA\x18\x84\t\x20\x01(\x0b2\x0c.FBLOND\
+    AEJMCH\0R\x0bFIPEBNNBAMA\x121\n\x0bHGBKMEHOMHA\x18\x93\x0e\x20\x01(\x0b2\
+    \x0c.KLEHEHAMKLCH\0R\x0bHGBKMEHOMHA\x12\x20\n\x0bBFNEPPCNOOI\x18\x04\x20\
+    \x01(\rR\x0bBFNEPPCNOOI\x12%\n\x0equeue_position\x18\x05\x20\x01(\rR\rqu\
+    euePosition\x12\x18\n\x07retcode\x18\t\x20\x01(\rR\x07retcodeB\r\n\x0bKK\
+    NBOACNCONb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

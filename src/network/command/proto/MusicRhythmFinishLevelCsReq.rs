@@ -30,10 +30,10 @@ pub struct MusicRhythmFinishLevelCsReq {
     // message fields
     // @@protoc_insertion_point(field:MusicRhythmFinishLevelCsReq.score_id)
     pub score_id: u32,
-    // @@protoc_insertion_point(field:MusicRhythmFinishLevelCsReq.full_combo)
-    pub full_combo: bool,
     // @@protoc_insertion_point(field:MusicRhythmFinishLevelCsReq.role_star)
     pub role_star: u32,
+    // @@protoc_insertion_point(field:MusicRhythmFinishLevelCsReq.full_combo)
+    pub full_combo: bool,
     // special fields
     // @@protoc_insertion_point(special_field:MusicRhythmFinishLevelCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl MusicRhythmFinishLevelCsReq {
             |m: &mut MusicRhythmFinishLevelCsReq| { &mut m.score_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "full_combo",
-            |m: &MusicRhythmFinishLevelCsReq| { &m.full_combo },
-            |m: &mut MusicRhythmFinishLevelCsReq| { &mut m.full_combo },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "role_star",
             |m: &MusicRhythmFinishLevelCsReq| { &m.role_star },
             |m: &mut MusicRhythmFinishLevelCsReq| { &mut m.role_star },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "full_combo",
+            |m: &MusicRhythmFinishLevelCsReq| { &m.full_combo },
+            |m: &mut MusicRhythmFinishLevelCsReq| { &mut m.full_combo },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MusicRhythmFinishLevelCsReq>(
             "MusicRhythmFinishLevelCsReq",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for MusicRhythmFinishLevelCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                24 => {
                     self.score_id = is.read_uint32()?;
                 },
-                56 => {
-                    self.full_combo = is.read_bool()?;
-                },
-                88 => {
+                96 => {
                     self.role_star = is.read_uint32()?;
+                },
+                112 => {
+                    self.full_combo = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for MusicRhythmFinishLevelCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.score_id);
+            my_size += ::protobuf::rt::uint32_size(3, self.score_id);
+        }
+        if self.role_star != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.role_star);
         }
         if self.full_combo != false {
             my_size += 1 + 1;
-        }
-        if self.role_star != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.role_star);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for MusicRhythmFinishLevelCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.score_id != 0 {
-            os.write_uint32(1, self.score_id)?;
-        }
-        if self.full_combo != false {
-            os.write_bool(7, self.full_combo)?;
+            os.write_uint32(3, self.score_id)?;
         }
         if self.role_star != 0 {
-            os.write_uint32(11, self.role_star)?;
+            os.write_uint32(12, self.role_star)?;
+        }
+        if self.full_combo != false {
+            os.write_bool(14, self.full_combo)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for MusicRhythmFinishLevelCsReq {
 
     fn clear(&mut self) {
         self.score_id = 0;
-        self.full_combo = false;
         self.role_star = 0;
+        self.full_combo = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MusicRhythmFinishLevelCsReq {
         static instance: MusicRhythmFinishLevelCsReq = MusicRhythmFinishLevelCsReq {
             score_id: 0,
-            full_combo: false,
             role_star: 0,
+            full_combo: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for MusicRhythmFinishLevelCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!MusicRhythmFinishLevelCsReq.proto\"t\n\x1bMusicRhythmFinishLevelCsReq\
-    \x12\x19\n\x08score_id\x18\x01\x20\x01(\rR\x07scoreId\x12\x1d\n\nfull_co\
-    mbo\x18\x07\x20\x01(\x08R\tfullCombo\x12\x1b\n\trole_star\x18\x0b\x20\
-    \x01(\rR\x08roleStarb\x06proto3\
+    \x12\x19\n\x08score_id\x18\x03\x20\x01(\rR\x07scoreId\x12\x1b\n\trole_st\
+    ar\x18\x0c\x20\x01(\rR\x08roleStar\x12\x1d\n\nfull_combo\x18\x0e\x20\x01\
+    (\x08R\tfullCombob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

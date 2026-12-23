@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetExpeditionDataScRsp {
     // message fields
-    // @@protoc_insertion_point(field:GetExpeditionDataScRsp.BJMGDBCHEAN)
-    pub BJMGDBCHEAN: i64,
     // @@protoc_insertion_point(field:GetExpeditionDataScRsp.total_expedition_count)
     pub total_expedition_count: u32,
-    // @@protoc_insertion_point(field:GetExpeditionDataScRsp.expedition_info)
-    pub expedition_info: ::std::vec::Vec<super::ExpeditionInfo::ExpeditionInfo>,
     // @@protoc_insertion_point(field:GetExpeditionDataScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:GetExpeditionDataScRsp.expedition_info)
+    pub expedition_info: ::std::vec::Vec<super::ExpeditionInfo::ExpeditionInfo>,
+    // @@protoc_insertion_point(field:GetExpeditionDataScRsp.BJMGDBCHEAN)
+    pub BJMGDBCHEAN: i64,
     // @@protoc_insertion_point(field:GetExpeditionDataScRsp.CAALNNFJIAH)
     pub CAALNNFJIAH: ::std::vec::Vec<u32>,
     // special fields
@@ -58,14 +58,14 @@ impl GetExpeditionDataScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BJMGDBCHEAN",
-            |m: &GetExpeditionDataScRsp| { &m.BJMGDBCHEAN },
-            |m: &mut GetExpeditionDataScRsp| { &mut m.BJMGDBCHEAN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "total_expedition_count",
             |m: &GetExpeditionDataScRsp| { &m.total_expedition_count },
             |m: &mut GetExpeditionDataScRsp| { &mut m.total_expedition_count },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetExpeditionDataScRsp| { &m.retcode },
+            |m: &mut GetExpeditionDataScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "expedition_info",
@@ -73,9 +73,9 @@ impl GetExpeditionDataScRsp {
             |m: &mut GetExpeditionDataScRsp| { &mut m.expedition_info },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetExpeditionDataScRsp| { &m.retcode },
-            |m: &mut GetExpeditionDataScRsp| { &mut m.retcode },
+            "BJMGDBCHEAN",
+            |m: &GetExpeditionDataScRsp| { &m.BJMGDBCHEAN },
+            |m: &mut GetExpeditionDataScRsp| { &mut m.BJMGDBCHEAN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "CAALNNFJIAH",
@@ -100,17 +100,17 @@ impl ::protobuf::Message for GetExpeditionDataScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.BJMGDBCHEAN = is.read_int64()?;
-                },
-                72 => {
+                16 => {
                     self.total_expedition_count = is.read_uint32()?;
                 },
-                90 => {
+                48 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                58 => {
                     self.expedition_info.push(is.read_message()?);
                 },
-                96 => {
-                    self.retcode = is.read_uint32()?;
+                80 => {
+                    self.BJMGDBCHEAN = is.read_int64()?;
                 },
                 114 => {
                     is.read_repeated_packed_uint32_into(&mut self.CAALNNFJIAH)?;
@@ -130,18 +130,18 @@ impl ::protobuf::Message for GetExpeditionDataScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BJMGDBCHEAN != 0 {
-            my_size += ::protobuf::rt::int64_size(4, self.BJMGDBCHEAN);
-        }
         if self.total_expedition_count != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.total_expedition_count);
+            my_size += ::protobuf::rt::uint32_size(2, self.total_expedition_count);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
         for value in &self.expedition_info {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+        if self.BJMGDBCHEAN != 0 {
+            my_size += ::protobuf::rt::int64_size(10, self.BJMGDBCHEAN);
         }
         my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.CAALNNFJIAH);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -150,17 +150,17 @@ impl ::protobuf::Message for GetExpeditionDataScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BJMGDBCHEAN != 0 {
-            os.write_int64(4, self.BJMGDBCHEAN)?;
-        }
         if self.total_expedition_count != 0 {
-            os.write_uint32(9, self.total_expedition_count)?;
+            os.write_uint32(2, self.total_expedition_count)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(6, self.retcode)?;
         }
         for v in &self.expedition_info {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         };
-        if self.retcode != 0 {
-            os.write_uint32(12, self.retcode)?;
+        if self.BJMGDBCHEAN != 0 {
+            os.write_int64(10, self.BJMGDBCHEAN)?;
         }
         os.write_repeated_packed_uint32(14, &self.CAALNNFJIAH)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
@@ -180,20 +180,20 @@ impl ::protobuf::Message for GetExpeditionDataScRsp {
     }
 
     fn clear(&mut self) {
-        self.BJMGDBCHEAN = 0;
         self.total_expedition_count = 0;
-        self.expedition_info.clear();
         self.retcode = 0;
+        self.expedition_info.clear();
+        self.BJMGDBCHEAN = 0;
         self.CAALNNFJIAH.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetExpeditionDataScRsp {
         static instance: GetExpeditionDataScRsp = GetExpeditionDataScRsp {
-            BJMGDBCHEAN: 0,
             total_expedition_count: 0,
-            expedition_info: ::std::vec::Vec::new(),
             retcode: 0,
+            expedition_info: ::std::vec::Vec::new(),
+            BJMGDBCHEAN: 0,
             CAALNNFJIAH: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -220,12 +220,12 @@ impl ::protobuf::reflect::ProtobufValue for GetExpeditionDataScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1cGetExpeditionDataScRsp.proto\x1a\x14ExpeditionInfo.proto\"\xe6\x01\
-    \n\x16GetExpeditionDataScRsp\x12\x20\n\x0bBJMGDBCHEAN\x18\x04\x20\x01(\
-    \x03R\x0bBJMGDBCHEAN\x124\n\x16total_expedition_count\x18\t\x20\x01(\rR\
-    \x14totalExpeditionCount\x128\n\x0fexpedition_info\x18\x0b\x20\x03(\x0b2\
-    \x0f.ExpeditionInfoR\x0eexpeditionInfo\x12\x18\n\x07retcode\x18\x0c\x20\
-    \x01(\rR\x07retcode\x12\x20\n\x0bCAALNNFJIAH\x18\x0e\x20\x03(\rR\x0bCAAL\
-    NNFJIAHb\x06proto3\
+    \n\x16GetExpeditionDataScRsp\x124\n\x16total_expedition_count\x18\x02\
+    \x20\x01(\rR\x14totalExpeditionCount\x12\x18\n\x07retcode\x18\x06\x20\
+    \x01(\rR\x07retcode\x128\n\x0fexpedition_info\x18\x07\x20\x03(\x0b2\x0f.\
+    ExpeditionInfoR\x0eexpeditionInfo\x12\x20\n\x0bBJMGDBCHEAN\x18\n\x20\x01\
+    (\x03R\x0bBJMGDBCHEAN\x12\x20\n\x0bCAALNNFJIAH\x18\x0e\x20\x03(\rR\x0bCA\
+    ALNNFJIAHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

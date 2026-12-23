@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EMOPGLBEHPA {
     // message fields
-    // @@protoc_insertion_point(field:EMOPGLBEHPA.retcode)
-    pub retcode: u32,
+    // @@protoc_insertion_point(field:EMOPGLBEHPA.PLDKENJLKME)
+    pub PLDKENJLKME: u32,
     // special fields
     // @@protoc_insertion_point(special_field:EMOPGLBEHPA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl EMOPGLBEHPA {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &EMOPGLBEHPA| { &m.retcode },
-            |m: &mut EMOPGLBEHPA| { &mut m.retcode },
+            "PLDKENJLKME",
+            |m: &EMOPGLBEHPA| { &m.PLDKENJLKME },
+            |m: &mut EMOPGLBEHPA| { &mut m.PLDKENJLKME },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EMOPGLBEHPA>(
             "EMOPGLBEHPA",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for EMOPGLBEHPA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                104 => {
-                    self.retcode = is.read_uint32()?;
+                48 => {
+                    self.PLDKENJLKME = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for EMOPGLBEHPA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.retcode);
+        if self.PLDKENJLKME != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.PLDKENJLKME);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for EMOPGLBEHPA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(13, self.retcode)?;
+        if self.PLDKENJLKME != 0 {
+            os.write_uint32(6, self.PLDKENJLKME)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for EMOPGLBEHPA {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
+        self.PLDKENJLKME = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EMOPGLBEHPA {
         static instance: EMOPGLBEHPA = EMOPGLBEHPA {
-            retcode: 0,
+            PLDKENJLKME: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for EMOPGLBEHPA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11EMOPGLBEHPA.proto\"'\n\x0bEMOPGLBEHPA\x12\x18\n\x07retcode\x18\r\
-    \x20\x01(\rR\x07retcodeb\x06proto3\
+    \n\x11EMOPGLBEHPA.proto\"/\n\x0bEMOPGLBEHPA\x12\x20\n\x0bPLDKENJLKME\x18\
+    \x06\x20\x01(\rR\x0bPLDKENJLKMEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

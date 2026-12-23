@@ -100,19 +100,19 @@ impl ::protobuf::Message for PAIJCBOKIFO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
                     self.PGACMFLCDID = is.read_uint32()?;
                 },
                 32 => {
                     self.MAJKFIMPOOF = is.read_uint32()?;
                 },
-                48 => {
+                80 => {
                     self.CAGDNHCOCKM = is.read_enum_or_unknown()?;
                 },
-                88 => {
+                96 => {
                     self.room_id = is.read_uint32()?;
                 },
-                112 => {
+                104 => {
                     self.FCHHPCIDNGM = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -128,19 +128,19 @@ impl ::protobuf::Message for PAIJCBOKIFO {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.PGACMFLCDID != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.PGACMFLCDID);
+            my_size += ::protobuf::rt::uint32_size(2, self.PGACMFLCDID);
         }
         if self.MAJKFIMPOOF != 0 {
             my_size += ::protobuf::rt::uint32_size(4, self.MAJKFIMPOOF);
         }
         if self.CAGDNHCOCKM != ::protobuf::EnumOrUnknown::new(super::RogueRoomStatus::RogueRoomStatus::RogueRoomStatus_None) {
-            my_size += ::protobuf::rt::int32_size(6, self.CAGDNHCOCKM.value());
+            my_size += ::protobuf::rt::int32_size(10, self.CAGDNHCOCKM.value());
         }
         if self.room_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.room_id);
+            my_size += ::protobuf::rt::uint32_size(12, self.room_id);
         }
         if self.FCHHPCIDNGM != ::protobuf::EnumOrUnknown::new(super::RogueRoomStatus::RogueRoomStatus::RogueRoomStatus_None) {
-            my_size += ::protobuf::rt::int32_size(14, self.FCHHPCIDNGM.value());
+            my_size += ::protobuf::rt::int32_size(13, self.FCHHPCIDNGM.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -149,19 +149,19 @@ impl ::protobuf::Message for PAIJCBOKIFO {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.PGACMFLCDID != 0 {
-            os.write_uint32(1, self.PGACMFLCDID)?;
+            os.write_uint32(2, self.PGACMFLCDID)?;
         }
         if self.MAJKFIMPOOF != 0 {
             os.write_uint32(4, self.MAJKFIMPOOF)?;
         }
         if self.CAGDNHCOCKM != ::protobuf::EnumOrUnknown::new(super::RogueRoomStatus::RogueRoomStatus::RogueRoomStatus_None) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.CAGDNHCOCKM))?;
+            os.write_enum(10, ::protobuf::EnumOrUnknown::value(&self.CAGDNHCOCKM))?;
         }
         if self.room_id != 0 {
-            os.write_uint32(11, self.room_id)?;
+            os.write_uint32(12, self.room_id)?;
         }
         if self.FCHHPCIDNGM != ::protobuf::EnumOrUnknown::new(super::RogueRoomStatus::RogueRoomStatus::RogueRoomStatus_None) {
-            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.FCHHPCIDNGM))?;
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.FCHHPCIDNGM))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -220,11 +220,11 @@ impl ::protobuf::reflect::ProtobufValue for PAIJCBOKIFO {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PAIJCBOKIFO.proto\x1a\x15RogueRoomStatus.proto\"\xd2\x01\n\x0bPAIJ\
-    CBOKIFO\x12\x20\n\x0bPGACMFLCDID\x18\x01\x20\x01(\rR\x0bPGACMFLCDID\x12\
+    CBOKIFO\x12\x20\n\x0bPGACMFLCDID\x18\x02\x20\x01(\rR\x0bPGACMFLCDID\x12\
     \x20\n\x0bMAJKFIMPOOF\x18\x04\x20\x01(\rR\x0bMAJKFIMPOOF\x122\n\x0bCAGDN\
-    HCOCKM\x18\x06\x20\x01(\x0e2\x10.RogueRoomStatusR\x0bCAGDNHCOCKM\x12\x17\
-    \n\x07room_id\x18\x0b\x20\x01(\rR\x06roomId\x122\n\x0bFCHHPCIDNGM\x18\
-    \x0e\x20\x01(\x0e2\x10.RogueRoomStatusR\x0bFCHHPCIDNGMb\x06proto3\
+    HCOCKM\x18\n\x20\x01(\x0e2\x10.RogueRoomStatusR\x0bCAGDNHCOCKM\x12\x17\n\
+    \x07room_id\x18\x0c\x20\x01(\rR\x06roomId\x122\n\x0bFCHHPCIDNGM\x18\r\
+    \x20\x01(\x0e2\x10.RogueRoomStatusR\x0bFCHHPCIDNGMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

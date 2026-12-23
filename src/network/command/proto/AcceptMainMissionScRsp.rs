@@ -79,10 +79,10 @@ impl ::protobuf::Message for AcceptMainMissionScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                72 => {
                     self.main_mission_id = is.read_uint32()?;
                 },
-                80 => {
+                112 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for AcceptMainMissionScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.main_mission_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.main_mission_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.main_mission_id);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for AcceptMainMissionScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.main_mission_id != 0 {
-            os.write_uint32(1, self.main_mission_id)?;
+            os.write_uint32(9, self.main_mission_id)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(14, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for AcceptMainMissionScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1cAcceptMainMissionScRsp.proto\"Z\n\x16AcceptMainMissionScRsp\x12&\n\
-    \x0fmain_mission_id\x18\x01\x20\x01(\rR\rmainMissionId\x12\x18\n\x07retc\
-    ode\x18\n\x20\x01(\rR\x07retcodeb\x06proto3\
+    \x0fmain_mission_id\x18\t\x20\x01(\rR\rmainMissionId\x12\x18\n\x07retcod\
+    e\x18\x0e\x20\x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

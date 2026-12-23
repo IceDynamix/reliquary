@@ -79,13 +79,13 @@ impl ::protobuf::Message for SwordTrainingUnlockSyncScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                34 => {
                     self.KFOFAKDPGJC.push(is.read_message()?);
                 },
-                98 => {
+                58 => {
                     is.read_repeated_packed_uint32_into(&mut self.MNIIFCOOOML)?;
                 },
-                96 => {
+                56 => {
                     self.MNIIFCOOOML.push(is.read_uint32()?);
                 },
                 tag => {
@@ -104,7 +104,7 @@ impl ::protobuf::Message for SwordTrainingUnlockSyncScNotify {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.MNIIFCOOOML);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.MNIIFCOOOML);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -112,9 +112,9 @@ impl ::protobuf::Message for SwordTrainingUnlockSyncScNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.KFOFAKDPGJC {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         };
-        os.write_repeated_packed_uint32(12, &self.MNIIFCOOOML)?;
+        os.write_repeated_packed_uint32(7, &self.MNIIFCOOOML)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -166,9 +166,9 @@ impl ::protobuf::reflect::ProtobufValue for SwordTrainingUnlockSyncScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n%SwordTrainingUnlockSyncScNotify.proto\x1a\x11FDANEJNFABF.proto\"s\n\
-    \x1fSwordTrainingUnlockSyncScNotify\x12.\n\x0bKFOFAKDPGJC\x18\x01\x20\
+    \x1fSwordTrainingUnlockSyncScNotify\x12.\n\x0bKFOFAKDPGJC\x18\x04\x20\
     \x03(\x0b2\x0c.FDANEJNFABFR\x0bKFOFAKDPGJC\x12\x20\n\x0bMNIIFCOOOML\x18\
-    \x0c\x20\x03(\rR\x0bMNIIFCOOOMLb\x06proto3\
+    \x07\x20\x03(\rR\x0bMNIIFCOOOMLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

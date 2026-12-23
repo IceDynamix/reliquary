@@ -79,13 +79,13 @@ impl ::protobuf::Message for HFKKEDPMKKF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                66 => {
+                26 => {
                     is.read_repeated_packed_uint32_into(&mut self.JBJNHJNMPAP)?;
                 },
-                64 => {
+                24 => {
                     self.JBJNHJNMPAP.push(is.read_uint32()?);
                 },
-                120 => {
+                72 => {
                     self.game_story_line_id = is.read_uint32()?;
                 },
                 tag => {
@@ -100,9 +100,9 @@ impl ::protobuf::Message for HFKKEDPMKKF {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.JBJNHJNMPAP);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.JBJNHJNMPAP);
         if self.game_story_line_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.game_story_line_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.game_story_line_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,9 +110,9 @@ impl ::protobuf::Message for HFKKEDPMKKF {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(8, &self.JBJNHJNMPAP)?;
+        os.write_repeated_packed_uint32(3, &self.JBJNHJNMPAP)?;
         if self.game_story_line_id != 0 {
-            os.write_uint32(15, self.game_story_line_id)?;
+            os.write_uint32(9, self.game_story_line_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,7 +165,7 @@ impl ::protobuf::reflect::ProtobufValue for HFKKEDPMKKF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11HFKKEDPMKKF.proto\"\\\n\x0bHFKKEDPMKKF\x12\x20\n\x0bJBJNHJNMPAP\
-    \x18\x08\x20\x03(\rR\x0bJBJNHJNMPAP\x12+\n\x12game_story_line_id\x18\x0f\
+    \x18\x03\x20\x03(\rR\x0bJBJNHJNMPAP\x12+\n\x12game_story_line_id\x18\t\
     \x20\x01(\rR\x0fgameStoryLineIdb\x06proto3\
 ";
 

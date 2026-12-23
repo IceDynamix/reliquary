@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DCMCLHJINBD {
     // message fields
-    // @@protoc_insertion_point(field:DCMCLHJINBD.MIAFMBHCMOG)
-    pub MIAFMBHCMOG: u32,
-    // @@protoc_insertion_point(field:DCMCLHJINBD.FLLPJKHOLPA)
-    pub FLLPJKHOLPA: u32,
-    // @@protoc_insertion_point(field:DCMCLHJINBD.has_passed)
-    pub has_passed: bool,
-    // @@protoc_insertion_point(field:DCMCLHJINBD.HLFEMFMHOJL)
-    pub HLFEMFMHOJL: bool,
-    // @@protoc_insertion_point(field:DCMCLHJINBD.HADFMHCMLEL)
-    pub HADFMHCMLEL: u32,
+    // @@protoc_insertion_point(field:DCMCLHJINBD.attack_add)
+    pub attack_add: u32,
     // @@protoc_insertion_point(field:DCMCLHJINBD.NKMNCCFFBAB)
     pub NKMNCCFFBAB: u32,
+    // @@protoc_insertion_point(field:DCMCLHJINBD.MIAFMBHCMOG)
+    pub MIAFMBHCMOG: u32,
     // @@protoc_insertion_point(field:DCMCLHJINBD.EICEKDBENKM)
     pub EICEKDBENKM: u32,
+    // @@protoc_insertion_point(field:DCMCLHJINBD.defence_add)
+    pub defence_add: u32,
+    // @@protoc_insertion_point(field:DCMCLHJINBD.has_passed)
+    pub has_passed: bool,
+    // @@protoc_insertion_point(field:DCMCLHJINBD.is_entered)
+    pub is_entered: bool,
     // special fields
     // @@protoc_insertion_point(special_field:DCMCLHJINBD.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -62,29 +62,9 @@ impl DCMCLHJINBD {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MIAFMBHCMOG",
-            |m: &DCMCLHJINBD| { &m.MIAFMBHCMOG },
-            |m: &mut DCMCLHJINBD| { &mut m.MIAFMBHCMOG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FLLPJKHOLPA",
-            |m: &DCMCLHJINBD| { &m.FLLPJKHOLPA },
-            |m: &mut DCMCLHJINBD| { &mut m.FLLPJKHOLPA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "has_passed",
-            |m: &DCMCLHJINBD| { &m.has_passed },
-            |m: &mut DCMCLHJINBD| { &mut m.has_passed },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HLFEMFMHOJL",
-            |m: &DCMCLHJINBD| { &m.HLFEMFMHOJL },
-            |m: &mut DCMCLHJINBD| { &mut m.HLFEMFMHOJL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HADFMHCMLEL",
-            |m: &DCMCLHJINBD| { &m.HADFMHCMLEL },
-            |m: &mut DCMCLHJINBD| { &mut m.HADFMHCMLEL },
+            "attack_add",
+            |m: &DCMCLHJINBD| { &m.attack_add },
+            |m: &mut DCMCLHJINBD| { &mut m.attack_add },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NKMNCCFFBAB",
@@ -92,9 +72,29 @@ impl DCMCLHJINBD {
             |m: &mut DCMCLHJINBD| { &mut m.NKMNCCFFBAB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MIAFMBHCMOG",
+            |m: &DCMCLHJINBD| { &m.MIAFMBHCMOG },
+            |m: &mut DCMCLHJINBD| { &mut m.MIAFMBHCMOG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "EICEKDBENKM",
             |m: &DCMCLHJINBD| { &m.EICEKDBENKM },
             |m: &mut DCMCLHJINBD| { &mut m.EICEKDBENKM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "defence_add",
+            |m: &DCMCLHJINBD| { &m.defence_add },
+            |m: &mut DCMCLHJINBD| { &mut m.defence_add },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "has_passed",
+            |m: &DCMCLHJINBD| { &m.has_passed },
+            |m: &mut DCMCLHJINBD| { &mut m.has_passed },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_entered",
+            |m: &DCMCLHJINBD| { &m.is_entered },
+            |m: &mut DCMCLHJINBD| { &mut m.is_entered },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DCMCLHJINBD>(
             "DCMCLHJINBD",
@@ -115,25 +115,25 @@ impl ::protobuf::Message for DCMCLHJINBD {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.MIAFMBHCMOG = is.read_uint32()?;
+                    self.attack_add = is.read_uint32()?;
                 },
                 16 => {
-                    self.FLLPJKHOLPA = is.read_uint32()?;
+                    self.NKMNCCFFBAB = is.read_uint32()?;
+                },
+                24 => {
+                    self.MIAFMBHCMOG = is.read_uint32()?;
+                },
+                56 => {
+                    self.EICEKDBENKM = is.read_uint32()?;
                 },
                 64 => {
+                    self.defence_add = is.read_uint32()?;
+                },
+                88 => {
                     self.has_passed = is.read_bool()?;
                 },
                 96 => {
-                    self.HLFEMFMHOJL = is.read_bool()?;
-                },
-                104 => {
-                    self.HADFMHCMLEL = is.read_uint32()?;
-                },
-                112 => {
-                    self.NKMNCCFFBAB = is.read_uint32()?;
-                },
-                120 => {
-                    self.EICEKDBENKM = is.read_uint32()?;
+                    self.is_entered = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -147,26 +147,26 @@ impl ::protobuf::Message for DCMCLHJINBD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.MIAFMBHCMOG != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.MIAFMBHCMOG);
+        if self.attack_add != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.attack_add);
         }
-        if self.FLLPJKHOLPA != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.FLLPJKHOLPA);
+        if self.NKMNCCFFBAB != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.NKMNCCFFBAB);
+        }
+        if self.MIAFMBHCMOG != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.MIAFMBHCMOG);
+        }
+        if self.EICEKDBENKM != 0 {
+            my_size += ::protobuf::rt::uint32_size(7, self.EICEKDBENKM);
+        }
+        if self.defence_add != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.defence_add);
         }
         if self.has_passed != false {
             my_size += 1 + 1;
         }
-        if self.HLFEMFMHOJL != false {
+        if self.is_entered != false {
             my_size += 1 + 1;
-        }
-        if self.HADFMHCMLEL != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.HADFMHCMLEL);
-        }
-        if self.NKMNCCFFBAB != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.NKMNCCFFBAB);
-        }
-        if self.EICEKDBENKM != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.EICEKDBENKM);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -174,26 +174,26 @@ impl ::protobuf::Message for DCMCLHJINBD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.MIAFMBHCMOG != 0 {
-            os.write_uint32(1, self.MIAFMBHCMOG)?;
-        }
-        if self.FLLPJKHOLPA != 0 {
-            os.write_uint32(2, self.FLLPJKHOLPA)?;
-        }
-        if self.has_passed != false {
-            os.write_bool(8, self.has_passed)?;
-        }
-        if self.HLFEMFMHOJL != false {
-            os.write_bool(12, self.HLFEMFMHOJL)?;
-        }
-        if self.HADFMHCMLEL != 0 {
-            os.write_uint32(13, self.HADFMHCMLEL)?;
+        if self.attack_add != 0 {
+            os.write_uint32(1, self.attack_add)?;
         }
         if self.NKMNCCFFBAB != 0 {
-            os.write_uint32(14, self.NKMNCCFFBAB)?;
+            os.write_uint32(2, self.NKMNCCFFBAB)?;
+        }
+        if self.MIAFMBHCMOG != 0 {
+            os.write_uint32(3, self.MIAFMBHCMOG)?;
         }
         if self.EICEKDBENKM != 0 {
-            os.write_uint32(15, self.EICEKDBENKM)?;
+            os.write_uint32(7, self.EICEKDBENKM)?;
+        }
+        if self.defence_add != 0 {
+            os.write_uint32(8, self.defence_add)?;
+        }
+        if self.has_passed != false {
+            os.write_bool(11, self.has_passed)?;
+        }
+        if self.is_entered != false {
+            os.write_bool(12, self.is_entered)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -212,25 +212,25 @@ impl ::protobuf::Message for DCMCLHJINBD {
     }
 
     fn clear(&mut self) {
-        self.MIAFMBHCMOG = 0;
-        self.FLLPJKHOLPA = 0;
-        self.has_passed = false;
-        self.HLFEMFMHOJL = false;
-        self.HADFMHCMLEL = 0;
+        self.attack_add = 0;
         self.NKMNCCFFBAB = 0;
+        self.MIAFMBHCMOG = 0;
         self.EICEKDBENKM = 0;
+        self.defence_add = 0;
+        self.has_passed = false;
+        self.is_entered = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DCMCLHJINBD {
         static instance: DCMCLHJINBD = DCMCLHJINBD {
-            MIAFMBHCMOG: 0,
-            FLLPJKHOLPA: 0,
-            has_passed: false,
-            HLFEMFMHOJL: false,
-            HADFMHCMLEL: 0,
+            attack_add: 0,
             NKMNCCFFBAB: 0,
+            MIAFMBHCMOG: 0,
             EICEKDBENKM: 0,
+            defence_add: 0,
+            has_passed: false,
+            is_entered: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -255,13 +255,13 @@ impl ::protobuf::reflect::ProtobufValue for DCMCLHJINBD {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DCMCLHJINBD.proto\"\xf8\x01\n\x0bDCMCLHJINBD\x12\x20\n\x0bMIAFMBHC\
-    MOG\x18\x01\x20\x01(\rR\x0bMIAFMBHCMOG\x12\x20\n\x0bFLLPJKHOLPA\x18\x02\
-    \x20\x01(\rR\x0bFLLPJKHOLPA\x12\x1d\n\nhas_passed\x18\x08\x20\x01(\x08R\
-    \thasPassed\x12\x20\n\x0bHLFEMFMHOJL\x18\x0c\x20\x01(\x08R\x0bHLFEMFMHOJ\
-    L\x12\x20\n\x0bHADFMHCMLEL\x18\r\x20\x01(\rR\x0bHADFMHCMLEL\x12\x20\n\
-    \x0bNKMNCCFFBAB\x18\x0e\x20\x01(\rR\x0bNKMNCCFFBAB\x12\x20\n\x0bEICEKDBE\
-    NKM\x18\x0f\x20\x01(\rR\x0bEICEKDBENKMb\x06proto3\
+    \n\x11DCMCLHJINBD.proto\"\xf1\x01\n\x0bDCMCLHJINBD\x12\x1d\n\nattack_add\
+    \x18\x01\x20\x01(\rR\tattackAdd\x12\x20\n\x0bNKMNCCFFBAB\x18\x02\x20\x01\
+    (\rR\x0bNKMNCCFFBAB\x12\x20\n\x0bMIAFMBHCMOG\x18\x03\x20\x01(\rR\x0bMIAF\
+    MBHCMOG\x12\x20\n\x0bEICEKDBENKM\x18\x07\x20\x01(\rR\x0bEICEKDBENKM\x12\
+    \x1f\n\x0bdefence_add\x18\x08\x20\x01(\rR\ndefenceAdd\x12\x1d\n\nhas_pas\
+    sed\x18\x0b\x20\x01(\x08R\thasPassed\x12\x1d\n\nis_entered\x18\x0c\x20\
+    \x01(\x08R\tisEnteredb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

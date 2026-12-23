@@ -28,22 +28,22 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct Avatar {
     // message fields
+    // @@protoc_insertion_point(field:Avatar.exp)
+    pub exp: u32,
+    // @@protoc_insertion_point(field:Avatar.has_taken_promotion_reward_list)
+    pub has_taken_promotion_reward_list: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:Avatar.cur_multi_path_avatar_type)
     pub cur_multi_path_avatar_type: u32,
-    // @@protoc_insertion_point(field:Avatar.first_met_time_stamp)
-    pub first_met_time_stamp: u64,
     // @@protoc_insertion_point(field:Avatar.equipment_unique_id)
     pub equipment_unique_id: u32,
     // @@protoc_insertion_point(field:Avatar.promotion)
     pub promotion: u32,
-    // @@protoc_insertion_point(field:Avatar.exp)
-    pub exp: u32,
-    // @@protoc_insertion_point(field:Avatar.level)
-    pub level: u32,
-    // @@protoc_insertion_point(field:Avatar.has_taken_promotion_reward_list)
-    pub has_taken_promotion_reward_list: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:Avatar.base_avatar_id)
     pub base_avatar_id: u32,
+    // @@protoc_insertion_point(field:Avatar.first_met_time_stamp)
+    pub first_met_time_stamp: u64,
+    // @@protoc_insertion_point(field:Avatar.level)
+    pub level: u32,
     // @@protoc_insertion_point(field:Avatar.is_marked)
     pub is_marked: bool,
     // special fields
@@ -66,14 +66,19 @@ impl Avatar {
         let mut fields = ::std::vec::Vec::with_capacity(9);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "exp",
+            |m: &Avatar| { &m.exp },
+            |m: &mut Avatar| { &mut m.exp },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "has_taken_promotion_reward_list",
+            |m: &Avatar| { &m.has_taken_promotion_reward_list },
+            |m: &mut Avatar| { &mut m.has_taken_promotion_reward_list },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "cur_multi_path_avatar_type",
             |m: &Avatar| { &m.cur_multi_path_avatar_type },
             |m: &mut Avatar| { &mut m.cur_multi_path_avatar_type },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "first_met_time_stamp",
-            |m: &Avatar| { &m.first_met_time_stamp },
-            |m: &mut Avatar| { &mut m.first_met_time_stamp },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "equipment_unique_id",
@@ -86,24 +91,19 @@ impl Avatar {
             |m: &mut Avatar| { &mut m.promotion },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "exp",
-            |m: &Avatar| { &m.exp },
-            |m: &mut Avatar| { &mut m.exp },
+            "base_avatar_id",
+            |m: &Avatar| { &m.base_avatar_id },
+            |m: &mut Avatar| { &mut m.base_avatar_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "first_met_time_stamp",
+            |m: &Avatar| { &m.first_met_time_stamp },
+            |m: &mut Avatar| { &mut m.first_met_time_stamp },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "level",
             |m: &Avatar| { &m.level },
             |m: &mut Avatar| { &mut m.level },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "has_taken_promotion_reward_list",
-            |m: &Avatar| { &m.has_taken_promotion_reward_list },
-            |m: &mut Avatar| { &mut m.has_taken_promotion_reward_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "base_avatar_id",
-            |m: &Avatar| { &m.base_avatar_id },
-            |m: &mut Avatar| { &mut m.base_avatar_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "is_marked",
@@ -128,32 +128,32 @@ impl ::protobuf::Message for Avatar {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                8 => {
+                    self.exp = is.read_uint32()?;
+                },
+                18 => {
+                    is.read_repeated_packed_uint32_into(&mut self.has_taken_promotion_reward_list)?;
+                },
+                16 => {
+                    self.has_taken_promotion_reward_list.push(is.read_uint32()?);
+                },
                 24 => {
                     self.cur_multi_path_avatar_type = is.read_uint32()?;
                 },
                 32 => {
-                    self.first_met_time_stamp = is.read_uint64()?;
-                },
-                40 => {
                     self.equipment_unique_id = is.read_uint32()?;
                 },
                 48 => {
                     self.promotion = is.read_uint32()?;
                 },
                 64 => {
-                    self.exp = is.read_uint32()?;
+                    self.base_avatar_id = is.read_uint32()?;
                 },
                 80 => {
+                    self.first_met_time_stamp = is.read_uint64()?;
+                },
+                112 => {
                     self.level = is.read_uint32()?;
-                },
-                98 => {
-                    is.read_repeated_packed_uint32_into(&mut self.has_taken_promotion_reward_list)?;
-                },
-                96 => {
-                    self.has_taken_promotion_reward_list.push(is.read_uint32()?);
-                },
-                104 => {
-                    self.base_avatar_id = is.read_uint32()?;
                 },
                 120 => {
                     self.is_marked = is.read_bool()?;
@@ -170,27 +170,27 @@ impl ::protobuf::Message for Avatar {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.exp != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.exp);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.has_taken_promotion_reward_list);
         if self.cur_multi_path_avatar_type != 0 {
             my_size += ::protobuf::rt::uint32_size(3, self.cur_multi_path_avatar_type);
         }
-        if self.first_met_time_stamp != 0 {
-            my_size += ::protobuf::rt::uint64_size(4, self.first_met_time_stamp);
-        }
         if self.equipment_unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.equipment_unique_id);
+            my_size += ::protobuf::rt::uint32_size(4, self.equipment_unique_id);
         }
         if self.promotion != 0 {
             my_size += ::protobuf::rt::uint32_size(6, self.promotion);
         }
-        if self.exp != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.exp);
+        if self.base_avatar_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.base_avatar_id);
+        }
+        if self.first_met_time_stamp != 0 {
+            my_size += ::protobuf::rt::uint64_size(10, self.first_met_time_stamp);
         }
         if self.level != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.level);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.has_taken_promotion_reward_list);
-        if self.base_avatar_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.base_avatar_id);
+            my_size += ::protobuf::rt::uint32_size(14, self.level);
         }
         if self.is_marked != false {
             my_size += 1 + 1;
@@ -201,27 +201,27 @@ impl ::protobuf::Message for Avatar {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.exp != 0 {
+            os.write_uint32(1, self.exp)?;
+        }
+        os.write_repeated_packed_uint32(2, &self.has_taken_promotion_reward_list)?;
         if self.cur_multi_path_avatar_type != 0 {
             os.write_uint32(3, self.cur_multi_path_avatar_type)?;
         }
-        if self.first_met_time_stamp != 0 {
-            os.write_uint64(4, self.first_met_time_stamp)?;
-        }
         if self.equipment_unique_id != 0 {
-            os.write_uint32(5, self.equipment_unique_id)?;
+            os.write_uint32(4, self.equipment_unique_id)?;
         }
         if self.promotion != 0 {
             os.write_uint32(6, self.promotion)?;
         }
-        if self.exp != 0 {
-            os.write_uint32(8, self.exp)?;
+        if self.base_avatar_id != 0 {
+            os.write_uint32(8, self.base_avatar_id)?;
+        }
+        if self.first_met_time_stamp != 0 {
+            os.write_uint64(10, self.first_met_time_stamp)?;
         }
         if self.level != 0 {
-            os.write_uint32(10, self.level)?;
-        }
-        os.write_repeated_packed_uint32(12, &self.has_taken_promotion_reward_list)?;
-        if self.base_avatar_id != 0 {
-            os.write_uint32(13, self.base_avatar_id)?;
+            os.write_uint32(14, self.level)?;
         }
         if self.is_marked != false {
             os.write_bool(15, self.is_marked)?;
@@ -243,28 +243,28 @@ impl ::protobuf::Message for Avatar {
     }
 
     fn clear(&mut self) {
+        self.exp = 0;
+        self.has_taken_promotion_reward_list.clear();
         self.cur_multi_path_avatar_type = 0;
-        self.first_met_time_stamp = 0;
         self.equipment_unique_id = 0;
         self.promotion = 0;
-        self.exp = 0;
-        self.level = 0;
-        self.has_taken_promotion_reward_list.clear();
         self.base_avatar_id = 0;
+        self.first_met_time_stamp = 0;
+        self.level = 0;
         self.is_marked = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static Avatar {
         static instance: Avatar = Avatar {
+            exp: 0,
+            has_taken_promotion_reward_list: ::std::vec::Vec::new(),
             cur_multi_path_avatar_type: 0,
-            first_met_time_stamp: 0,
             equipment_unique_id: 0,
             promotion: 0,
-            exp: 0,
-            level: 0,
-            has_taken_promotion_reward_list: ::std::vec::Vec::new(),
             base_avatar_id: 0,
+            first_met_time_stamp: 0,
+            level: 0,
             is_marked: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -290,15 +290,15 @@ impl ::protobuf::reflect::ProtobufValue for Avatar {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x0cAvatar.proto\"\xf4\x02\n\x06Avatar\x12:\n\x1acur_multi_path_avatar\
-    _type\x18\x03\x20\x01(\rR\x16curMultiPathAvatarType\x12/\n\x14first_met_\
-    time_stamp\x18\x04\x20\x01(\x04R\x11firstMetTimeStamp\x12.\n\x13equipmen\
-    t_unique_id\x18\x05\x20\x01(\rR\x11equipmentUniqueId\x12\x1c\n\tpromotio\
-    n\x18\x06\x20\x01(\rR\tpromotion\x12\x10\n\x03exp\x18\x08\x20\x01(\rR\
-    \x03exp\x12\x14\n\x05level\x18\n\x20\x01(\rR\x05level\x12D\n\x1fhas_take\
-    n_promotion_reward_list\x18\x0c\x20\x03(\rR\x1bhasTakenPromotionRewardLi\
-    st\x12$\n\x0ebase_avatar_id\x18\r\x20\x01(\rR\x0cbaseAvatarId\x12\x1b\n\
-    \tis_marked\x18\x0f\x20\x01(\x08R\x08isMarkedb\x06proto3\
+    \n\x0cAvatar.proto\"\xf4\x02\n\x06Avatar\x12\x10\n\x03exp\x18\x01\x20\
+    \x01(\rR\x03exp\x12D\n\x1fhas_taken_promotion_reward_list\x18\x02\x20\
+    \x03(\rR\x1bhasTakenPromotionRewardList\x12:\n\x1acur_multi_path_avatar_\
+    type\x18\x03\x20\x01(\rR\x16curMultiPathAvatarType\x12.\n\x13equipment_u\
+    nique_id\x18\x04\x20\x01(\rR\x11equipmentUniqueId\x12\x1c\n\tpromotion\
+    \x18\x06\x20\x01(\rR\tpromotion\x12$\n\x0ebase_avatar_id\x18\x08\x20\x01\
+    (\rR\x0cbaseAvatarId\x12/\n\x14first_met_time_stamp\x18\n\x20\x01(\x04R\
+    \x11firstMetTimeStamp\x12\x14\n\x05level\x18\x0e\x20\x01(\rR\x05level\
+    \x12\x1b\n\tis_marked\x18\x0f\x20\x01(\x08R\x08isMarkedb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

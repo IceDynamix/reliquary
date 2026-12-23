@@ -28,32 +28,32 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GetMonopolyInfoScRsp {
     // message fields
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.KKKMHNAPFCP)
+    pub KKKMHNAPFCP: ::protobuf::MessageField<super::DBPHHPGNMKC::DBPHHPGNMKC>,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.MALPPHCEOGB)
+    pub MALPPHCEOGB: ::protobuf::MessageField<super::BCDIFIIDPIA::BCDIFIIDPIA>,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.CANEJDOMAFA)
+    pub CANEJDOMAFA: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.CICLCCFLALE)
+    pub CICLCCFLALE: ::protobuf::MessageField<super::CCMCKOKEJNI::CCMCKOKEJNI>,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.HABJHGPFGEB)
+    pub HABJHGPFGEB: ::protobuf::MessageField<super::INGKNDHECNF::INGKNDHECNF>,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.retcode)
+    pub retcode: u32,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.COOOMDKGODF)
+    pub COOOMDKGODF: ::protobuf::MessageField<super::ILMFJKCGBCK::ILMFJKCGBCK>,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.MOMEIFPICLE)
+    pub MOMEIFPICLE: ::protobuf::MessageField<super::FIOENGOHOOJ::FIOENGOHOOJ>,
     // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.GKMKAEEDCHP)
     pub GKMKAEEDCHP: ::protobuf::MessageField<super::HDDLALFAMKO::HDDLALFAMKO>,
     // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.stt)
     pub stt: ::protobuf::MessageField<super::OCDBIMIBNCD::OCDBIMIBNCD>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.CANEJDOMAFA)
-    pub CANEJDOMAFA: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.HABJHGPFGEB)
-    pub HABJHGPFGEB: ::protobuf::MessageField<super::INGKNDHECNF::INGKNDHECNF>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.KKKMHNAPFCP)
-    pub KKKMHNAPFCP: ::protobuf::MessageField<super::DBPHHPGNMKC::DBPHHPGNMKC>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.MOMEIFPICLE)
-    pub MOMEIFPICLE: ::protobuf::MessageField<super::FIOENGOHOOJ::FIOENGOHOOJ>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.COOOMDKGODF)
-    pub COOOMDKGODF: ::protobuf::MessageField<super::ILMFJKCGBCK::ILMFJKCGBCK>,
     // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.OCHNMGMDHME)
     pub OCHNMGMDHME: ::protobuf::MessageField<super::PDNABFBLEPG::PDNABFBLEPG>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.CICLCCFLALE)
-    pub CICLCCFLALE: ::protobuf::MessageField<super::CCMCKOKEJNI::CCMCKOKEJNI>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.MALPPHCEOGB)
-    pub MALPPHCEOGB: ::protobuf::MessageField<super::BCDIFIIDPIA::BCDIFIIDPIA>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.OLAONLGLAJO)
-    pub OLAONLGLAJO: ::protobuf::MessageField<super::NJHAGKGHKJJ::NJHAGKGHKJJ>,
     // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.PNJBEPAAEOF)
     pub PNJBEPAAEOF: ::protobuf::MessageField<super::FOOFAIFPOOI::FOOFAIFPOOI>,
-    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.retcode)
-    pub retcode: u32,
+    // @@protoc_insertion_point(field:GetMonopolyInfoScRsp.OLAONLGLAJO)
+    pub OLAONLGLAJO: ::protobuf::MessageField<super::NJHAGKGHKJJ::NJHAGKGHKJJ>,
     // special fields
     // @@protoc_insertion_point(special_field:GetMonopolyInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -73,6 +73,46 @@ impl GetMonopolyInfoScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(13);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DBPHHPGNMKC::DBPHHPGNMKC>(
+            "KKKMHNAPFCP",
+            |m: &GetMonopolyInfoScRsp| { &m.KKKMHNAPFCP },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.KKKMHNAPFCP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BCDIFIIDPIA::BCDIFIIDPIA>(
+            "MALPPHCEOGB",
+            |m: &GetMonopolyInfoScRsp| { &m.MALPPHCEOGB },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.MALPPHCEOGB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "CANEJDOMAFA",
+            |m: &GetMonopolyInfoScRsp| { &m.CANEJDOMAFA },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.CANEJDOMAFA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CCMCKOKEJNI::CCMCKOKEJNI>(
+            "CICLCCFLALE",
+            |m: &GetMonopolyInfoScRsp| { &m.CICLCCFLALE },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.CICLCCFLALE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::INGKNDHECNF::INGKNDHECNF>(
+            "HABJHGPFGEB",
+            |m: &GetMonopolyInfoScRsp| { &m.HABJHGPFGEB },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.HABJHGPFGEB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &GetMonopolyInfoScRsp| { &m.retcode },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ILMFJKCGBCK::ILMFJKCGBCK>(
+            "COOOMDKGODF",
+            |m: &GetMonopolyInfoScRsp| { &m.COOOMDKGODF },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.COOOMDKGODF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::FIOENGOHOOJ::FIOENGOHOOJ>(
+            "MOMEIFPICLE",
+            |m: &GetMonopolyInfoScRsp| { &m.MOMEIFPICLE },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.MOMEIFPICLE },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::HDDLALFAMKO::HDDLALFAMKO>(
             "GKMKAEEDCHP",
             |m: &GetMonopolyInfoScRsp| { &m.GKMKAEEDCHP },
@@ -83,60 +123,20 @@ impl GetMonopolyInfoScRsp {
             |m: &GetMonopolyInfoScRsp| { &m.stt },
             |m: &mut GetMonopolyInfoScRsp| { &mut m.stt },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "CANEJDOMAFA",
-            |m: &GetMonopolyInfoScRsp| { &m.CANEJDOMAFA },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.CANEJDOMAFA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::INGKNDHECNF::INGKNDHECNF>(
-            "HABJHGPFGEB",
-            |m: &GetMonopolyInfoScRsp| { &m.HABJHGPFGEB },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.HABJHGPFGEB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::DBPHHPGNMKC::DBPHHPGNMKC>(
-            "KKKMHNAPFCP",
-            |m: &GetMonopolyInfoScRsp| { &m.KKKMHNAPFCP },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.KKKMHNAPFCP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::FIOENGOHOOJ::FIOENGOHOOJ>(
-            "MOMEIFPICLE",
-            |m: &GetMonopolyInfoScRsp| { &m.MOMEIFPICLE },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.MOMEIFPICLE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ILMFJKCGBCK::ILMFJKCGBCK>(
-            "COOOMDKGODF",
-            |m: &GetMonopolyInfoScRsp| { &m.COOOMDKGODF },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.COOOMDKGODF },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PDNABFBLEPG::PDNABFBLEPG>(
             "OCHNMGMDHME",
             |m: &GetMonopolyInfoScRsp| { &m.OCHNMGMDHME },
             |m: &mut GetMonopolyInfoScRsp| { &mut m.OCHNMGMDHME },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CCMCKOKEJNI::CCMCKOKEJNI>(
-            "CICLCCFLALE",
-            |m: &GetMonopolyInfoScRsp| { &m.CICLCCFLALE },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.CICLCCFLALE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BCDIFIIDPIA::BCDIFIIDPIA>(
-            "MALPPHCEOGB",
-            |m: &GetMonopolyInfoScRsp| { &m.MALPPHCEOGB },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.MALPPHCEOGB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NJHAGKGHKJJ::NJHAGKGHKJJ>(
-            "OLAONLGLAJO",
-            |m: &GetMonopolyInfoScRsp| { &m.OLAONLGLAJO },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.OLAONLGLAJO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::FOOFAIFPOOI::FOOFAIFPOOI>(
             "PNJBEPAAEOF",
             |m: &GetMonopolyInfoScRsp| { &m.PNJBEPAAEOF },
             |m: &mut GetMonopolyInfoScRsp| { &mut m.PNJBEPAAEOF },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &GetMonopolyInfoScRsp| { &m.retcode },
-            |m: &mut GetMonopolyInfoScRsp| { &mut m.retcode },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NJHAGKGHKJJ::NJHAGKGHKJJ>(
+            "OLAONLGLAJO",
+            |m: &GetMonopolyInfoScRsp| { &m.OLAONLGLAJO },
+            |m: &mut GetMonopolyInfoScRsp| { &mut m.OLAONLGLAJO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetMonopolyInfoScRsp>(
             "GetMonopolyInfoScRsp",
@@ -157,10 +157,10 @@ impl ::protobuf::Message for GetMonopolyInfoScRsp {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 10 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GKMKAEEDCHP)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KKKMHNAPFCP)?;
                 },
                 18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stt)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MALPPHCEOGB)?;
                 },
                 26 => {
                     is.read_repeated_packed_uint32_into(&mut self.CANEJDOMAFA)?;
@@ -169,34 +169,34 @@ impl ::protobuf::Message for GetMonopolyInfoScRsp {
                     self.CANEJDOMAFA.push(is.read_uint32()?);
                 },
                 34 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HABJHGPFGEB)?;
-                },
-                42 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KKKMHNAPFCP)?;
-                },
-                50 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MOMEIFPICLE)?;
-                },
-                58 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.COOOMDKGODF)?;
-                },
-                66 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.OCHNMGMDHME)?;
-                },
-                74 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.CICLCCFLALE)?;
                 },
+                42 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HABJHGPFGEB)?;
+                },
+                48 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                66 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.COOOMDKGODF)?;
+                },
+                74 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MOMEIFPICLE)?;
+                },
                 90 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MALPPHCEOGB)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GKMKAEEDCHP)?;
                 },
                 98 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.OLAONLGLAJO)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.stt)?;
                 },
                 106 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.OCHNMGMDHME)?;
+                },
+                114 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.PNJBEPAAEOF)?;
                 },
-                120 => {
-                    self.retcode = is.read_uint32()?;
+                122 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.OLAONLGLAJO)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -210,6 +210,34 @@ impl ::protobuf::Message for GetMonopolyInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if let Some(v) = self.KKKMHNAPFCP.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.MALPPHCEOGB.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.CANEJDOMAFA);
+        if let Some(v) = self.CICLCCFLALE.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.HABJHGPFGEB.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
+        }
+        if let Some(v) = self.COOOMDKGODF.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if let Some(v) = self.MOMEIFPICLE.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
         if let Some(v) = self.GKMKAEEDCHP.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -218,36 +246,7 @@ impl ::protobuf::Message for GetMonopolyInfoScRsp {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.CANEJDOMAFA);
-        if let Some(v) = self.HABJHGPFGEB.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.KKKMHNAPFCP.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.MOMEIFPICLE.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.COOOMDKGODF.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
         if let Some(v) = self.OCHNMGMDHME.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.CICLCCFLALE.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.MALPPHCEOGB.as_ref() {
-            let len = v.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if let Some(v) = self.OLAONLGLAJO.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -255,8 +254,9 @@ impl ::protobuf::Message for GetMonopolyInfoScRsp {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
+        if let Some(v) = self.OLAONLGLAJO.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -264,42 +264,42 @@ impl ::protobuf::Message for GetMonopolyInfoScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.GKMKAEEDCHP.as_ref() {
+        if let Some(v) = self.KKKMHNAPFCP.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
-        if let Some(v) = self.stt.as_ref() {
+        if let Some(v) = self.MALPPHCEOGB.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         os.write_repeated_packed_uint32(3, &self.CANEJDOMAFA)?;
-        if let Some(v) = self.HABJHGPFGEB.as_ref() {
+        if let Some(v) = self.CICLCCFLALE.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
-        if let Some(v) = self.KKKMHNAPFCP.as_ref() {
+        if let Some(v) = self.HABJHGPFGEB.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         }
-        if let Some(v) = self.MOMEIFPICLE.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+        if self.retcode != 0 {
+            os.write_uint32(6, self.retcode)?;
         }
         if let Some(v) = self.COOOMDKGODF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-        }
-        if let Some(v) = self.OCHNMGMDHME.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         }
-        if let Some(v) = self.CICLCCFLALE.as_ref() {
+        if let Some(v) = self.MOMEIFPICLE.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         }
-        if let Some(v) = self.MALPPHCEOGB.as_ref() {
+        if let Some(v) = self.GKMKAEEDCHP.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
-        if let Some(v) = self.OLAONLGLAJO.as_ref() {
+        if let Some(v) = self.stt.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
-        if let Some(v) = self.PNJBEPAAEOF.as_ref() {
+        if let Some(v) = self.OCHNMGMDHME.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
-        if self.retcode != 0 {
-            os.write_uint32(15, self.retcode)?;
+        if let Some(v) = self.PNJBEPAAEOF.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+        }
+        if let Some(v) = self.OLAONLGLAJO.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -318,37 +318,37 @@ impl ::protobuf::Message for GetMonopolyInfoScRsp {
     }
 
     fn clear(&mut self) {
+        self.KKKMHNAPFCP.clear();
+        self.MALPPHCEOGB.clear();
+        self.CANEJDOMAFA.clear();
+        self.CICLCCFLALE.clear();
+        self.HABJHGPFGEB.clear();
+        self.retcode = 0;
+        self.COOOMDKGODF.clear();
+        self.MOMEIFPICLE.clear();
         self.GKMKAEEDCHP.clear();
         self.stt.clear();
-        self.CANEJDOMAFA.clear();
-        self.HABJHGPFGEB.clear();
-        self.KKKMHNAPFCP.clear();
-        self.MOMEIFPICLE.clear();
-        self.COOOMDKGODF.clear();
         self.OCHNMGMDHME.clear();
-        self.CICLCCFLALE.clear();
-        self.MALPPHCEOGB.clear();
-        self.OLAONLGLAJO.clear();
         self.PNJBEPAAEOF.clear();
-        self.retcode = 0;
+        self.OLAONLGLAJO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetMonopolyInfoScRsp {
         static instance: GetMonopolyInfoScRsp = GetMonopolyInfoScRsp {
+            KKKMHNAPFCP: ::protobuf::MessageField::none(),
+            MALPPHCEOGB: ::protobuf::MessageField::none(),
+            CANEJDOMAFA: ::std::vec::Vec::new(),
+            CICLCCFLALE: ::protobuf::MessageField::none(),
+            HABJHGPFGEB: ::protobuf::MessageField::none(),
+            retcode: 0,
+            COOOMDKGODF: ::protobuf::MessageField::none(),
+            MOMEIFPICLE: ::protobuf::MessageField::none(),
             GKMKAEEDCHP: ::protobuf::MessageField::none(),
             stt: ::protobuf::MessageField::none(),
-            CANEJDOMAFA: ::std::vec::Vec::new(),
-            HABJHGPFGEB: ::protobuf::MessageField::none(),
-            KKKMHNAPFCP: ::protobuf::MessageField::none(),
-            MOMEIFPICLE: ::protobuf::MessageField::none(),
-            COOOMDKGODF: ::protobuf::MessageField::none(),
             OCHNMGMDHME: ::protobuf::MessageField::none(),
-            CICLCCFLALE: ::protobuf::MessageField::none(),
-            MALPPHCEOGB: ::protobuf::MessageField::none(),
-            OLAONLGLAJO: ::protobuf::MessageField::none(),
             PNJBEPAAEOF: ::protobuf::MessageField::none(),
-            retcode: 0,
+            OLAONLGLAJO: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -377,20 +377,20 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     EJNI.proto\x1a\x11DBPHHPGNMKC.proto\x1a\x11FIOENGOHOOJ.proto\x1a\x11FOOF\
     AIFPOOI.proto\x1a\x11HDDLALFAMKO.proto\x1a\x11ILMFJKCGBCK.proto\x1a\x11I\
     NGKNDHECNF.proto\x1a\x11NJHAGKGHKJJ.proto\x1a\x11OCDBIMIBNCD.proto\x1a\
-    \x11PDNABFBLEPG.proto\"\xd2\x04\n\x14GetMonopolyInfoScRsp\x12.\n\x0bGKMK\
-    AEEDCHP\x18\x01\x20\x01(\x0b2\x0c.HDDLALFAMKOR\x0bGKMKAEEDCHP\x12\x1e\n\
-    \x03stt\x18\x02\x20\x01(\x0b2\x0c.OCDBIMIBNCDR\x03stt\x12\x20\n\x0bCANEJ\
-    DOMAFA\x18\x03\x20\x03(\rR\x0bCANEJDOMAFA\x12.\n\x0bHABJHGPFGEB\x18\x04\
-    \x20\x01(\x0b2\x0c.INGKNDHECNFR\x0bHABJHGPFGEB\x12.\n\x0bKKKMHNAPFCP\x18\
-    \x05\x20\x01(\x0b2\x0c.DBPHHPGNMKCR\x0bKKKMHNAPFCP\x12.\n\x0bMOMEIFPICLE\
-    \x18\x06\x20\x01(\x0b2\x0c.FIOENGOHOOJR\x0bMOMEIFPICLE\x12.\n\x0bCOOOMDK\
-    GODF\x18\x07\x20\x01(\x0b2\x0c.ILMFJKCGBCKR\x0bCOOOMDKGODF\x12.\n\x0bOCH\
-    NMGMDHME\x18\x08\x20\x01(\x0b2\x0c.PDNABFBLEPGR\x0bOCHNMGMDHME\x12.\n\
-    \x0bCICLCCFLALE\x18\t\x20\x01(\x0b2\x0c.CCMCKOKEJNIR\x0bCICLCCFLALE\x12.\
-    \n\x0bMALPPHCEOGB\x18\x0b\x20\x01(\x0b2\x0c.BCDIFIIDPIAR\x0bMALPPHCEOGB\
-    \x12.\n\x0bOLAONLGLAJO\x18\x0c\x20\x01(\x0b2\x0c.NJHAGKGHKJJR\x0bOLAONLG\
-    LAJO\x12.\n\x0bPNJBEPAAEOF\x18\r\x20\x01(\x0b2\x0c.FOOFAIFPOOIR\x0bPNJBE\
-    PAAEOF\x12\x18\n\x07retcode\x18\x0f\x20\x01(\rR\x07retcodeb\x06proto3\
+    \x11PDNABFBLEPG.proto\"\xd2\x04\n\x14GetMonopolyInfoScRsp\x12.\n\x0bKKKM\
+    HNAPFCP\x18\x01\x20\x01(\x0b2\x0c.DBPHHPGNMKCR\x0bKKKMHNAPFCP\x12.\n\x0b\
+    MALPPHCEOGB\x18\x02\x20\x01(\x0b2\x0c.BCDIFIIDPIAR\x0bMALPPHCEOGB\x12\
+    \x20\n\x0bCANEJDOMAFA\x18\x03\x20\x03(\rR\x0bCANEJDOMAFA\x12.\n\x0bCICLC\
+    CFLALE\x18\x04\x20\x01(\x0b2\x0c.CCMCKOKEJNIR\x0bCICLCCFLALE\x12.\n\x0bH\
+    ABJHGPFGEB\x18\x05\x20\x01(\x0b2\x0c.INGKNDHECNFR\x0bHABJHGPFGEB\x12\x18\
+    \n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12.\n\x0bCOOOMDKGODF\x18\
+    \x08\x20\x01(\x0b2\x0c.ILMFJKCGBCKR\x0bCOOOMDKGODF\x12.\n\x0bMOMEIFPICLE\
+    \x18\t\x20\x01(\x0b2\x0c.FIOENGOHOOJR\x0bMOMEIFPICLE\x12.\n\x0bGKMKAEEDC\
+    HP\x18\x0b\x20\x01(\x0b2\x0c.HDDLALFAMKOR\x0bGKMKAEEDCHP\x12\x1e\n\x03st\
+    t\x18\x0c\x20\x01(\x0b2\x0c.OCDBIMIBNCDR\x03stt\x12.\n\x0bOCHNMGMDHME\
+    \x18\r\x20\x01(\x0b2\x0c.PDNABFBLEPGR\x0bOCHNMGMDHME\x12.\n\x0bPNJBEPAAE\
+    OF\x18\x0e\x20\x01(\x0b2\x0c.FOOFAIFPOOIR\x0bPNJBEPAAEOF\x12.\n\x0bOLAON\
+    LGLAJO\x18\x0f\x20\x01(\x0b2\x0c.NJHAGKGHKJJR\x0bOLAONLGLAJOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

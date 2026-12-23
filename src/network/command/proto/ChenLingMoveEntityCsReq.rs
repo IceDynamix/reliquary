@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingMoveEntityCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingMoveEntityCsReq.BFCNALJDHMP)
-    pub BFCNALJDHMP: u32,
-    // @@protoc_insertion_point(field:ChenLingMoveEntityCsReq.GAJFFBBMMEN)
-    pub GAJFFBBMMEN: ::protobuf::MessageField<super::PFPPACPMFDJ::PFPPACPMFDJ>,
+    // @@protoc_insertion_point(field:ChenLingMoveEntityCsReq.OJBCBIEJBOJ)
+    pub OJBCBIEJBOJ: u32,
+    // @@protoc_insertion_point(field:ChenLingMoveEntityCsReq.OCJHKKAGDCI)
+    pub OCJHKKAGDCI: ::protobuf::MessageField<super::PFPPACPMFDJ::PFPPACPMFDJ>,
     // special fields
     // @@protoc_insertion_point(special_field:ChenLingMoveEntityCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl ChenLingMoveEntityCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BFCNALJDHMP",
-            |m: &ChenLingMoveEntityCsReq| { &m.BFCNALJDHMP },
-            |m: &mut ChenLingMoveEntityCsReq| { &mut m.BFCNALJDHMP },
+            "OJBCBIEJBOJ",
+            |m: &ChenLingMoveEntityCsReq| { &m.OJBCBIEJBOJ },
+            |m: &mut ChenLingMoveEntityCsReq| { &mut m.OJBCBIEJBOJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PFPPACPMFDJ::PFPPACPMFDJ>(
-            "GAJFFBBMMEN",
-            |m: &ChenLingMoveEntityCsReq| { &m.GAJFFBBMMEN },
-            |m: &mut ChenLingMoveEntityCsReq| { &mut m.GAJFFBBMMEN },
+            "OCJHKKAGDCI",
+            |m: &ChenLingMoveEntityCsReq| { &m.OCJHKKAGDCI },
+            |m: &mut ChenLingMoveEntityCsReq| { &mut m.OCJHKKAGDCI },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingMoveEntityCsReq>(
             "ChenLingMoveEntityCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for ChenLingMoveEntityCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
-                    self.BFCNALJDHMP = is.read_uint32()?;
+                48 => {
+                    self.OJBCBIEJBOJ = is.read_uint32()?;
                 },
-                114 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.GAJFFBBMMEN)?;
+                58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.OCJHKKAGDCI)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,10 +97,10 @@ impl ::protobuf::Message for ChenLingMoveEntityCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BFCNALJDHMP != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.BFCNALJDHMP);
+        if self.OJBCBIEJBOJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.OJBCBIEJBOJ);
         }
-        if let Some(v) = self.GAJFFBBMMEN.as_ref() {
+        if let Some(v) = self.OCJHKKAGDCI.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -110,11 +110,11 @@ impl ::protobuf::Message for ChenLingMoveEntityCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BFCNALJDHMP != 0 {
-            os.write_uint32(10, self.BFCNALJDHMP)?;
+        if self.OJBCBIEJBOJ != 0 {
+            os.write_uint32(6, self.OJBCBIEJBOJ)?;
         }
-        if let Some(v) = self.GAJFFBBMMEN.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+        if let Some(v) = self.OCJHKKAGDCI.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,15 +133,15 @@ impl ::protobuf::Message for ChenLingMoveEntityCsReq {
     }
 
     fn clear(&mut self) {
-        self.BFCNALJDHMP = 0;
-        self.GAJFFBBMMEN.clear();
+        self.OJBCBIEJBOJ = 0;
+        self.OCJHKKAGDCI.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingMoveEntityCsReq {
         static instance: ChenLingMoveEntityCsReq = ChenLingMoveEntityCsReq {
-            BFCNALJDHMP: 0,
-            GAJFFBBMMEN: ::protobuf::MessageField::none(),
+            OJBCBIEJBOJ: 0,
+            OCJHKKAGDCI: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for ChenLingMoveEntityCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dChenLingMoveEntityCsReq.proto\x1a\x11PFPPACPMFDJ.proto\"k\n\x17Che\
-    nLingMoveEntityCsReq\x12\x20\n\x0bBFCNALJDHMP\x18\n\x20\x01(\rR\x0bBFCNA\
-    LJDHMP\x12.\n\x0bGAJFFBBMMEN\x18\x0e\x20\x01(\x0b2\x0c.PFPPACPMFDJR\x0bG\
-    AJFFBBMMENb\x06proto3\
+    nLingMoveEntityCsReq\x12\x20\n\x0bOJBCBIEJBOJ\x18\x06\x20\x01(\rR\x0bOJB\
+    CBIEJBOJ\x12.\n\x0bOCJHKKAGDCI\x18\x07\x20\x01(\x0b2\x0c.PFPPACPMFDJR\
+    \x0bOCJHKKAGDCIb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

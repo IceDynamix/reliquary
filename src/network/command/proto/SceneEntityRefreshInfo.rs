@@ -28,7 +28,7 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SceneEntityRefreshInfo {
     // message oneof groups
-    pub refresh_type: ::std::option::Option<scene_entity_refresh_info::Refresh_type>,
+    pub GDAKHEKABFD: ::std::option::Option<scene_entity_refresh_info::GDAKHEKABFD>,
     // special fields
     // @@protoc_insertion_point(special_field:SceneEntityRefreshInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -45,89 +45,89 @@ impl SceneEntityRefreshInfo {
         ::std::default::Default::default()
     }
 
-    // uint32 delete_entity = 4;
-
-    pub fn delete_entity(&self) -> u32 {
-        match self.refresh_type {
-            ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::DeleteEntity(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_delete_entity(&mut self) {
-        self.refresh_type = ::std::option::Option::None;
-    }
-
-    pub fn has_delete_entity(&self) -> bool {
-        match self.refresh_type {
-            ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::DeleteEntity(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_delete_entity(&mut self, v: u32) {
-        self.refresh_type = ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::DeleteEntity(v))
-    }
-
-    // uint32 BEEANADAHPL = 11;
+    // uint32 BEEANADAHPL = 2;
 
     pub fn BEEANADAHPL(&self) -> u32 {
-        match self.refresh_type {
-            ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::BEEANADAHPL(v)) => v,
+        match self.GDAKHEKABFD {
+            ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::BEEANADAHPL(v)) => v,
             _ => 0,
         }
     }
 
     pub fn clear_BEEANADAHPL(&mut self) {
-        self.refresh_type = ::std::option::Option::None;
+        self.GDAKHEKABFD = ::std::option::Option::None;
     }
 
     pub fn has_BEEANADAHPL(&self) -> bool {
-        match self.refresh_type {
-            ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::BEEANADAHPL(..)) => true,
+        match self.GDAKHEKABFD {
+            ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::BEEANADAHPL(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_BEEANADAHPL(&mut self, v: u32) {
-        self.refresh_type = ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::BEEANADAHPL(v))
+        self.GDAKHEKABFD = ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::BEEANADAHPL(v))
     }
 
-    // .SceneEntityInfo add_entity = 13;
+    // uint32 delete_entity = 4;
+
+    pub fn delete_entity(&self) -> u32 {
+        match self.GDAKHEKABFD {
+            ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::DeleteEntity(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_delete_entity(&mut self) {
+        self.GDAKHEKABFD = ::std::option::Option::None;
+    }
+
+    pub fn has_delete_entity(&self) -> bool {
+        match self.GDAKHEKABFD {
+            ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::DeleteEntity(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_delete_entity(&mut self, v: u32) {
+        self.GDAKHEKABFD = ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::DeleteEntity(v))
+    }
+
+    // .SceneEntityInfo add_entity = 5;
 
     pub fn add_entity(&self) -> &super::SceneEntityInfo::SceneEntityInfo {
-        match self.refresh_type {
-            ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(ref v)) => v,
+        match self.GDAKHEKABFD {
+            ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(ref v)) => v,
             _ => <super::SceneEntityInfo::SceneEntityInfo as ::protobuf::Message>::default_instance(),
         }
     }
 
     pub fn clear_add_entity(&mut self) {
-        self.refresh_type = ::std::option::Option::None;
+        self.GDAKHEKABFD = ::std::option::Option::None;
     }
 
     pub fn has_add_entity(&self) -> bool {
-        match self.refresh_type {
-            ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(..)) => true,
+        match self.GDAKHEKABFD {
+            ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(..)) => true,
             _ => false,
         }
     }
 
     // Param is passed by value, moved
     pub fn set_add_entity(&mut self, v: super::SceneEntityInfo::SceneEntityInfo) {
-        self.refresh_type = ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(v))
+        self.GDAKHEKABFD = ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(v))
     }
 
     // Mutable pointer to the field.
     pub fn mut_add_entity(&mut self) -> &mut super::SceneEntityInfo::SceneEntityInfo {
-        if let ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(_)) = self.refresh_type {
+        if let ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(_)) = self.GDAKHEKABFD {
         } else {
-            self.refresh_type = ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(super::SceneEntityInfo::SceneEntityInfo::new()));
+            self.GDAKHEKABFD = ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(super::SceneEntityInfo::SceneEntityInfo::new()));
         }
-        match self.refresh_type {
-            ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(ref mut v)) => v,
+        match self.GDAKHEKABFD {
+            ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(ref mut v)) => v,
             _ => panic!(),
         }
     }
@@ -135,8 +135,8 @@ impl SceneEntityRefreshInfo {
     // Take field
     pub fn take_add_entity(&mut self) -> super::SceneEntityInfo::SceneEntityInfo {
         if self.has_add_entity() {
-            match self.refresh_type.take() {
-                ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(v)) => v,
+            match self.GDAKHEKABFD.take() {
+                ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(v)) => v,
                 _ => panic!(),
             }
         } else {
@@ -148,16 +148,16 @@ impl SceneEntityRefreshInfo {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "delete_entity",
-            SceneEntityRefreshInfo::has_delete_entity,
-            SceneEntityRefreshInfo::delete_entity,
-            SceneEntityRefreshInfo::set_delete_entity,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "BEEANADAHPL",
             SceneEntityRefreshInfo::has_BEEANADAHPL,
             SceneEntityRefreshInfo::BEEANADAHPL,
             SceneEntityRefreshInfo::set_BEEANADAHPL,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "delete_entity",
+            SceneEntityRefreshInfo::has_delete_entity,
+            SceneEntityRefreshInfo::delete_entity,
+            SceneEntityRefreshInfo::set_delete_entity,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::SceneEntityInfo::SceneEntityInfo>(
             "add_entity",
@@ -166,7 +166,7 @@ impl SceneEntityRefreshInfo {
             SceneEntityRefreshInfo::mut_add_entity,
             SceneEntityRefreshInfo::set_add_entity,
         ));
-        oneofs.push(scene_entity_refresh_info::Refresh_type::generated_oneof_descriptor_data());
+        oneofs.push(scene_entity_refresh_info::GDAKHEKABFD::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SceneEntityRefreshInfo>(
             "SceneEntityRefreshInfo",
             fields,
@@ -185,14 +185,14 @@ impl ::protobuf::Message for SceneEntityRefreshInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                16 => {
+                    self.GDAKHEKABFD = ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::BEEANADAHPL(is.read_uint32()?));
+                },
                 32 => {
-                    self.refresh_type = ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::DeleteEntity(is.read_uint32()?));
+                    self.GDAKHEKABFD = ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::DeleteEntity(is.read_uint32()?));
                 },
-                88 => {
-                    self.refresh_type = ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::BEEANADAHPL(is.read_uint32()?));
-                },
-                106 => {
-                    self.refresh_type = ::std::option::Option::Some(scene_entity_refresh_info::Refresh_type::AddEntity(is.read_message()?));
+                42 => {
+                    self.GDAKHEKABFD = ::std::option::Option::Some(scene_entity_refresh_info::GDAKHEKABFD::AddEntity(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -206,15 +206,15 @@ impl ::protobuf::Message for SceneEntityRefreshInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let ::std::option::Option::Some(ref v) = self.refresh_type {
+        if let ::std::option::Option::Some(ref v) = self.GDAKHEKABFD {
             match v {
-                &scene_entity_refresh_info::Refresh_type::DeleteEntity(v) => {
+                &scene_entity_refresh_info::GDAKHEKABFD::BEEANADAHPL(v) => {
+                    my_size += ::protobuf::rt::uint32_size(2, v);
+                },
+                &scene_entity_refresh_info::GDAKHEKABFD::DeleteEntity(v) => {
                     my_size += ::protobuf::rt::uint32_size(4, v);
                 },
-                &scene_entity_refresh_info::Refresh_type::BEEANADAHPL(v) => {
-                    my_size += ::protobuf::rt::uint32_size(11, v);
-                },
-                &scene_entity_refresh_info::Refresh_type::AddEntity(ref v) => {
+                &scene_entity_refresh_info::GDAKHEKABFD::AddEntity(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -226,16 +226,16 @@ impl ::protobuf::Message for SceneEntityRefreshInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let ::std::option::Option::Some(ref v) = self.refresh_type {
+        if let ::std::option::Option::Some(ref v) = self.GDAKHEKABFD {
             match v {
-                &scene_entity_refresh_info::Refresh_type::DeleteEntity(v) => {
+                &scene_entity_refresh_info::GDAKHEKABFD::BEEANADAHPL(v) => {
+                    os.write_uint32(2, v)?;
+                },
+                &scene_entity_refresh_info::GDAKHEKABFD::DeleteEntity(v) => {
                     os.write_uint32(4, v)?;
                 },
-                &scene_entity_refresh_info::Refresh_type::BEEANADAHPL(v) => {
-                    os.write_uint32(11, v)?;
-                },
-                &scene_entity_refresh_info::Refresh_type::AddEntity(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+                &scene_entity_refresh_info::GDAKHEKABFD::AddEntity(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
                 },
             };
         }
@@ -256,15 +256,15 @@ impl ::protobuf::Message for SceneEntityRefreshInfo {
     }
 
     fn clear(&mut self) {
-        self.refresh_type = ::std::option::Option::None;
-        self.refresh_type = ::std::option::Option::None;
-        self.refresh_type = ::std::option::Option::None;
+        self.GDAKHEKABFD = ::std::option::Option::None;
+        self.GDAKHEKABFD = ::std::option::Option::None;
+        self.GDAKHEKABFD = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SceneEntityRefreshInfo {
         static instance: SceneEntityRefreshInfo = SceneEntityRefreshInfo {
-            refresh_type: ::std::option::Option::None,
+            GDAKHEKABFD: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -293,39 +293,39 @@ pub mod scene_entity_refresh_info {
 
     #[derive(Clone,PartialEq,Debug)]
     #[non_exhaustive]
-    // @@protoc_insertion_point(oneof:SceneEntityRefreshInfo.refresh_type)
-    pub enum Refresh_type {
-        // @@protoc_insertion_point(oneof_field:SceneEntityRefreshInfo.delete_entity)
-        DeleteEntity(u32),
+    // @@protoc_insertion_point(oneof:SceneEntityRefreshInfo.GDAKHEKABFD)
+    pub enum GDAKHEKABFD {
         // @@protoc_insertion_point(oneof_field:SceneEntityRefreshInfo.BEEANADAHPL)
         BEEANADAHPL(u32),
+        // @@protoc_insertion_point(oneof_field:SceneEntityRefreshInfo.delete_entity)
+        DeleteEntity(u32),
         // @@protoc_insertion_point(oneof_field:SceneEntityRefreshInfo.add_entity)
         AddEntity(super::super::SceneEntityInfo::SceneEntityInfo),
     }
 
-    impl ::protobuf::Oneof for Refresh_type {
+    impl ::protobuf::Oneof for GDAKHEKABFD {
     }
 
-    impl ::protobuf::OneofFull for Refresh_type {
+    impl ::protobuf::OneofFull for GDAKHEKABFD {
         fn descriptor() -> ::protobuf::reflect::OneofDescriptor {
             static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::OneofDescriptor> = ::protobuf::rt::Lazy::new();
-            descriptor.get(|| <super::SceneEntityRefreshInfo as ::protobuf::MessageFull>::descriptor().oneof_by_name("refresh_type").unwrap()).clone()
+            descriptor.get(|| <super::SceneEntityRefreshInfo as ::protobuf::MessageFull>::descriptor().oneof_by_name("GDAKHEKABFD").unwrap()).clone()
         }
     }
 
-    impl Refresh_type {
+    impl GDAKHEKABFD {
         pub(in super) fn generated_oneof_descriptor_data() -> ::protobuf::reflect::GeneratedOneofDescriptorData {
-            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<Refresh_type>("refresh_type")
+            ::protobuf::reflect::GeneratedOneofDescriptorData::new::<GDAKHEKABFD>("GDAKHEKABFD")
         }
     }
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1cSceneEntityRefreshInfo.proto\x1a\x15SceneEntityInfo.proto\"\xa6\
-    \x01\n\x16SceneEntityRefreshInfo\x12%\n\rdelete_entity\x18\x04\x20\x01(\
-    \rH\0R\x0cdeleteEntity\x12\"\n\x0bBEEANADAHPL\x18\x0b\x20\x01(\rH\0R\x0b\
-    BEEANADAHPL\x121\n\nadd_entity\x18\r\x20\x01(\x0b2\x10.SceneEntityInfoH\
-    \0R\taddEntityB\x0e\n\x0crefresh_typeb\x06proto3\
+    \n\x1cSceneEntityRefreshInfo.proto\x1a\x15SceneEntityInfo.proto\"\xa5\
+    \x01\n\x16SceneEntityRefreshInfo\x12\"\n\x0bBEEANADAHPL\x18\x02\x20\x01(\
+    \rH\0R\x0bBEEANADAHPL\x12%\n\rdelete_entity\x18\x04\x20\x01(\rH\0R\x0cde\
+    leteEntity\x121\n\nadd_entity\x18\x05\x20\x01(\x0b2\x10.SceneEntityInfoH\
+    \0R\taddEntityB\r\n\x0bGDAKHEKABFDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

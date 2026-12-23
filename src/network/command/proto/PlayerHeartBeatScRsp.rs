@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PlayerHeartBeatScRsp {
     // message fields
+    // @@protoc_insertion_point(field:PlayerHeartBeatScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:PlayerHeartBeatScRsp.server_time_ms)
     pub server_time_ms: u64,
     // @@protoc_insertion_point(field:PlayerHeartBeatScRsp.client_time_ms)
     pub client_time_ms: u64,
-    // @@protoc_insertion_point(field:PlayerHeartBeatScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:PlayerHeartBeatScRsp.download_data)
     pub download_data: ::protobuf::MessageField<super::ClientDownloadData::ClientDownloadData>,
     // special fields
@@ -56,6 +56,11 @@ impl PlayerHeartBeatScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &PlayerHeartBeatScRsp| { &m.retcode },
+            |m: &mut PlayerHeartBeatScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "server_time_ms",
             |m: &PlayerHeartBeatScRsp| { &m.server_time_ms },
             |m: &mut PlayerHeartBeatScRsp| { &mut m.server_time_ms },
@@ -64,11 +69,6 @@ impl PlayerHeartBeatScRsp {
             "client_time_ms",
             |m: &PlayerHeartBeatScRsp| { &m.client_time_ms },
             |m: &mut PlayerHeartBeatScRsp| { &mut m.client_time_ms },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &PlayerHeartBeatScRsp| { &m.retcode },
-            |m: &mut PlayerHeartBeatScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ClientDownloadData::ClientDownloadData>(
             "download_data",
@@ -94,15 +94,15 @@ impl ::protobuf::Message for PlayerHeartBeatScRsp {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 24 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                48 => {
                     self.server_time_ms = is.read_uint64()?;
                 },
                 72 => {
                     self.client_time_ms = is.read_uint64()?;
                 },
-                80 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                98 => {
+                114 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.download_data)?;
                 },
                 tag => {
@@ -117,14 +117,14 @@ impl ::protobuf::Message for PlayerHeartBeatScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+        }
         if self.server_time_ms != 0 {
-            my_size += ::protobuf::rt::uint64_size(3, self.server_time_ms);
+            my_size += ::protobuf::rt::uint64_size(6, self.server_time_ms);
         }
         if self.client_time_ms != 0 {
             my_size += ::protobuf::rt::uint64_size(9, self.client_time_ms);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
         }
         if let Some(v) = self.download_data.as_ref() {
             let len = v.compute_size();
@@ -136,17 +136,17 @@ impl ::protobuf::Message for PlayerHeartBeatScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.retcode != 0 {
+            os.write_uint32(3, self.retcode)?;
+        }
         if self.server_time_ms != 0 {
-            os.write_uint64(3, self.server_time_ms)?;
+            os.write_uint64(6, self.server_time_ms)?;
         }
         if self.client_time_ms != 0 {
             os.write_uint64(9, self.client_time_ms)?;
         }
-        if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
-        }
         if let Some(v) = self.download_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for PlayerHeartBeatScRsp {
     }
 
     fn clear(&mut self) {
+        self.retcode = 0;
         self.server_time_ms = 0;
         self.client_time_ms = 0;
-        self.retcode = 0;
         self.download_data.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlayerHeartBeatScRsp {
         static instance: PlayerHeartBeatScRsp = PlayerHeartBeatScRsp {
+            retcode: 0,
             server_time_ms: 0,
             client_time_ms: 0,
-            retcode: 0,
             download_data: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -203,11 +203,11 @@ impl ::protobuf::reflect::ProtobufValue for PlayerHeartBeatScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aPlayerHeartBeatScRsp.proto\x1a\x18ClientDownloadData.proto\"\xb6\
-    \x01\n\x14PlayerHeartBeatScRsp\x12$\n\x0eserver_time_ms\x18\x03\x20\x01(\
-    \x04R\x0cserverTimeMs\x12$\n\x0eclient_time_ms\x18\t\x20\x01(\x04R\x0ccl\
-    ientTimeMs\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\x128\n\rdow\
-    nload_data\x18\x0c\x20\x01(\x0b2\x13.ClientDownloadDataR\x0cdownloadData\
-    b\x06proto3\
+    \x01\n\x14PlayerHeartBeatScRsp\x12\x18\n\x07retcode\x18\x03\x20\x01(\rR\
+    \x07retcode\x12$\n\x0eserver_time_ms\x18\x06\x20\x01(\x04R\x0cserverTime\
+    Ms\x12$\n\x0eclient_time_ms\x18\t\x20\x01(\x04R\x0cclientTimeMs\x128\n\r\
+    download_data\x18\x0e\x20\x01(\x0b2\x13.ClientDownloadDataR\x0cdownloadD\
+    atab\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

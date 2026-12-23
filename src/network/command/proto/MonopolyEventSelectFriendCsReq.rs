@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct MonopolyEventSelectFriendCsReq {
     // message fields
-    // @@protoc_insertion_point(field:MonopolyEventSelectFriendCsReq.DHLLPOBKLIO)
-    pub DHLLPOBKLIO: bool,
     // @@protoc_insertion_point(field:MonopolyEventSelectFriendCsReq.LPDFMJPFGJH)
     pub LPDFMJPFGJH: u32,
+    // @@protoc_insertion_point(field:MonopolyEventSelectFriendCsReq.DHLLPOBKLIO)
+    pub DHLLPOBKLIO: bool,
     // special fields
     // @@protoc_insertion_point(special_field:MonopolyEventSelectFriendCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl MonopolyEventSelectFriendCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DHLLPOBKLIO",
-            |m: &MonopolyEventSelectFriendCsReq| { &m.DHLLPOBKLIO },
-            |m: &mut MonopolyEventSelectFriendCsReq| { &mut m.DHLLPOBKLIO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LPDFMJPFGJH",
             |m: &MonopolyEventSelectFriendCsReq| { &m.LPDFMJPFGJH },
             |m: &mut MonopolyEventSelectFriendCsReq| { &mut m.LPDFMJPFGJH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DHLLPOBKLIO",
+            |m: &MonopolyEventSelectFriendCsReq| { &m.DHLLPOBKLIO },
+            |m: &mut MonopolyEventSelectFriendCsReq| { &mut m.DHLLPOBKLIO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<MonopolyEventSelectFriendCsReq>(
             "MonopolyEventSelectFriendCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for MonopolyEventSelectFriendCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
-                    self.DHLLPOBKLIO = is.read_bool()?;
-                },
-                104 => {
+                40 => {
                     self.LPDFMJPFGJH = is.read_uint32()?;
+                },
+                120 => {
+                    self.DHLLPOBKLIO = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for MonopolyEventSelectFriendCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.LPDFMJPFGJH != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.LPDFMJPFGJH);
+        }
         if self.DHLLPOBKLIO != false {
             my_size += 1 + 1;
-        }
-        if self.LPDFMJPFGJH != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.LPDFMJPFGJH);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for MonopolyEventSelectFriendCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.DHLLPOBKLIO != false {
-            os.write_bool(10, self.DHLLPOBKLIO)?;
-        }
         if self.LPDFMJPFGJH != 0 {
-            os.write_uint32(13, self.LPDFMJPFGJH)?;
+            os.write_uint32(5, self.LPDFMJPFGJH)?;
+        }
+        if self.DHLLPOBKLIO != false {
+            os.write_bool(15, self.DHLLPOBKLIO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for MonopolyEventSelectFriendCsReq {
     }
 
     fn clear(&mut self) {
-        self.DHLLPOBKLIO = false;
         self.LPDFMJPFGJH = 0;
+        self.DHLLPOBKLIO = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static MonopolyEventSelectFriendCsReq {
         static instance: MonopolyEventSelectFriendCsReq = MonopolyEventSelectFriendCsReq {
-            DHLLPOBKLIO: false,
             LPDFMJPFGJH: 0,
+            DHLLPOBKLIO: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for MonopolyEventSelectFriendCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$MonopolyEventSelectFriendCsReq.proto\"d\n\x1eMonopolyEventSelectFrien\
-    dCsReq\x12\x20\n\x0bDHLLPOBKLIO\x18\n\x20\x01(\x08R\x0bDHLLPOBKLIO\x12\
-    \x20\n\x0bLPDFMJPFGJH\x18\r\x20\x01(\rR\x0bLPDFMJPFGJHb\x06proto3\
+    dCsReq\x12\x20\n\x0bLPDFMJPFGJH\x18\x05\x20\x01(\rR\x0bLPDFMJPFGJH\x12\
+    \x20\n\x0bDHLLPOBKLIO\x18\x0f\x20\x01(\x08R\x0bDHLLPOBKLIOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

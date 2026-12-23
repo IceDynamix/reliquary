@@ -82,7 +82,7 @@ impl ::protobuf::Message for SceneEnterStageCsReq {
                 96 => {
                     self.event_id = is.read_uint32()?;
                 },
-                112 => {
+                104 => {
                     self.NKDAAAGPCDB = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -100,8 +100,8 @@ impl ::protobuf::Message for SceneEnterStageCsReq {
         if self.event_id != 0 {
             my_size += ::protobuf::rt::uint32_size(12, self.event_id);
         }
-        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(14, self.NKDAAAGPCDB.value());
+        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE) {
+            my_size += ::protobuf::rt::int32_size(13, self.NKDAAAGPCDB.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -112,8 +112,8 @@ impl ::protobuf::Message for SceneEnterStageCsReq {
         if self.event_id != 0 {
             os.write_uint32(12, self.event_id)?;
         }
-        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ) {
-            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.NKDAAAGPCDB))?;
+        if self.NKDAAAGPCDB != ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE) {
+            os.write_enum(13, ::protobuf::EnumOrUnknown::value(&self.NKDAAAGPCDB))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,7 +133,7 @@ impl ::protobuf::Message for SceneEnterStageCsReq {
 
     fn clear(&mut self) {
         self.event_id = 0;
-        self.NKDAAAGPCDB = ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::RebattleType_NLCDGIPGFDJ);
+        self.NKDAAAGPCDB = ::protobuf::EnumOrUnknown::new(super::RebattleType::RebattleType::REBATTLE_TYPE_NONE);
         self.special_fields.clear();
     }
 
@@ -167,7 +167,7 @@ impl ::protobuf::reflect::ProtobufValue for SceneEnterStageCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aSceneEnterStageCsReq.proto\x1a\x12RebattleType.proto\"b\n\x14Scene\
     EnterStageCsReq\x12\x19\n\x08event_id\x18\x0c\x20\x01(\rR\x07eventId\x12\
-    /\n\x0bNKDAAAGPCDB\x18\x0e\x20\x01(\x0e2\r.RebattleTypeR\x0bNKDAAAGPCDBb\
+    /\n\x0bNKDAAAGPCDB\x18\r\x20\x01(\x0e2\r.RebattleTypeR\x0bNKDAAAGPCDBb\
     \x06proto3\
 ";
 

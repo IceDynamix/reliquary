@@ -32,8 +32,8 @@ pub struct StartChallengeTierceScRsp {
     pub retcode: u32,
     // @@protoc_insertion_point(field:StartChallengeTierceScRsp.scene)
     pub scene: ::protobuf::MessageField<super::SceneInfo::SceneInfo>,
-    // @@protoc_insertion_point(field:StartChallengeTierceScRsp.cur_tierce_challenge)
-    pub cur_tierce_challenge: ::protobuf::MessageField<super::CurTierceChallenge::CurTierceChallenge>,
+    // @@protoc_insertion_point(field:StartChallengeTierceScRsp.challenge_tierce_info)
+    pub challenge_tierce_info: ::protobuf::MessageField<super::ChallengeTierceChallengeInfo::ChallengeTierceChallengeInfo>,
     // special fields
     // @@protoc_insertion_point(special_field:StartChallengeTierceScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,10 +63,10 @@ impl StartChallengeTierceScRsp {
             |m: &StartChallengeTierceScRsp| { &m.scene },
             |m: &mut StartChallengeTierceScRsp| { &mut m.scene },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CurTierceChallenge::CurTierceChallenge>(
-            "cur_tierce_challenge",
-            |m: &StartChallengeTierceScRsp| { &m.cur_tierce_challenge },
-            |m: &mut StartChallengeTierceScRsp| { &mut m.cur_tierce_challenge },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ChallengeTierceChallengeInfo::ChallengeTierceChallengeInfo>(
+            "challenge_tierce_info",
+            |m: &StartChallengeTierceScRsp| { &m.challenge_tierce_info },
+            |m: &mut StartChallengeTierceScRsp| { &mut m.challenge_tierce_info },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<StartChallengeTierceScRsp>(
             "StartChallengeTierceScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for StartChallengeTierceScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
+                40 => {
                     self.retcode = is.read_uint32()?;
                 },
-                74 => {
+                50 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.scene)?;
                 },
-                122 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.cur_tierce_challenge)?;
+                58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.challenge_tierce_info)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for StartChallengeTierceScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
         }
         if let Some(v) = self.scene.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.cur_tierce_challenge.as_ref() {
+        if let Some(v) = self.challenge_tierce_info.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -125,13 +125,13 @@ impl ::protobuf::Message for StartChallengeTierceScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(3, self.retcode)?;
+            os.write_uint32(5, self.retcode)?;
         }
         if let Some(v) = self.scene.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
-        if let Some(v) = self.cur_tierce_challenge.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        if let Some(v) = self.challenge_tierce_info.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -152,7 +152,7 @@ impl ::protobuf::Message for StartChallengeTierceScRsp {
     fn clear(&mut self) {
         self.retcode = 0;
         self.scene.clear();
-        self.cur_tierce_challenge.clear();
+        self.challenge_tierce_info.clear();
         self.special_fields.clear();
     }
 
@@ -160,7 +160,7 @@ impl ::protobuf::Message for StartChallengeTierceScRsp {
         static instance: StartChallengeTierceScRsp = StartChallengeTierceScRsp {
             retcode: 0,
             scene: ::protobuf::MessageField::none(),
-            cur_tierce_challenge: ::protobuf::MessageField::none(),
+            challenge_tierce_info: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -185,12 +185,12 @@ impl ::protobuf::reflect::ProtobufValue for StartChallengeTierceScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1fStartChallengeTierceScRsp.proto\x1a\x18CurTierceChallenge.proto\
-    \x1a\x0fSceneInfo.proto\"\x9e\x01\n\x19StartChallengeTierceScRsp\x12\x18\
-    \n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12\x20\n\x05scene\x18\t\
-    \x20\x01(\x0b2\n.SceneInfoR\x05scene\x12E\n\x14cur_tierce_challenge\x18\
-    \x0f\x20\x01(\x0b2\x13.CurTierceChallengeR\x12curTierceChallengeb\x06pro\
-    to3\
+    \n\x1fStartChallengeTierceScRsp.proto\x1a\"ChallengeTierceChallengeInfo.\
+    proto\x1a\x0fSceneInfo.proto\"\xaa\x01\n\x19StartChallengeTierceScRsp\
+    \x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcode\x12\x20\n\x05scene\
+    \x18\x06\x20\x01(\x0b2\n.SceneInfoR\x05scene\x12Q\n\x15challenge_tierce_\
+    info\x18\x07\x20\x01(\x0b2\x1d.ChallengeTierceChallengeInfoR\x13challeng\
+    eTierceInfob\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -208,7 +208,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(2);
-            deps.push(super::CurTierceChallenge::file_descriptor().clone());
+            deps.push(super::ChallengeTierceChallengeInfo::file_descriptor().clone());
             deps.push(super::SceneInfo::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(StartChallengeTierceScRsp::generated_message_descriptor_data());

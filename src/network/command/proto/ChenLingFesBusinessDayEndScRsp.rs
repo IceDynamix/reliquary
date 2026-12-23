@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingFesBusinessDayEndScRsp {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndScRsp.LFKDANGNJIM)
-    pub LFKDANGNJIM: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndScRsp.business_day)
+    pub business_day: u32,
+    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndScRsp.FGGCAOAPGPA)
     pub FGGCAOAPGPA: ::std::string::String,
     // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndScRsp.FGKPIDLKALL)
     pub FGKPIDLKALL: u32,
-    // @@protoc_insertion_point(field:ChenLingFesBusinessDayEndScRsp.retcode)
-    pub retcode: u32,
     // message oneof groups
     pub FBLHECDEHEF: ::std::option::Option<chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF>,
     // special fields
@@ -52,55 +52,6 @@ impl<'a> ::std::default::Default for &'a ChenLingFesBusinessDayEndScRsp {
 impl ChenLingFesBusinessDayEndScRsp {
     pub fn new() -> ChenLingFesBusinessDayEndScRsp {
         ::std::default::Default::default()
-    }
-
-    // .MOJFFDOILBN GAAHAOGLNPJ = 3;
-
-    pub fn GAAHAOGLNPJ(&self) -> &super::MOJFFDOILBN::MOJFFDOILBN {
-        match self.FBLHECDEHEF {
-            ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref v)) => v,
-            _ => <super::MOJFFDOILBN::MOJFFDOILBN as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_GAAHAOGLNPJ(&mut self) {
-        self.FBLHECDEHEF = ::std::option::Option::None;
-    }
-
-    pub fn has_GAAHAOGLNPJ(&self) -> bool {
-        match self.FBLHECDEHEF {
-            ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_GAAHAOGLNPJ(&mut self, v: super::MOJFFDOILBN::MOJFFDOILBN) {
-        self.FBLHECDEHEF = ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_GAAHAOGLNPJ(&mut self) -> &mut super::MOJFFDOILBN::MOJFFDOILBN {
-        if let ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(_)) = self.FBLHECDEHEF {
-        } else {
-            self.FBLHECDEHEF = ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(super::MOJFFDOILBN::MOJFFDOILBN::new()));
-        }
-        match self.FBLHECDEHEF {
-            ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_GAAHAOGLNPJ(&mut self) -> super::MOJFFDOILBN::MOJFFDOILBN {
-        if self.has_GAAHAOGLNPJ() {
-            match self.FBLHECDEHEF.take() {
-                ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::MOJFFDOILBN::MOJFFDOILBN::new()
-        }
     }
 
     // .DMHADFNOIGP EHIHHFMGNHH = 4;
@@ -152,13 +103,81 @@ impl ChenLingFesBusinessDayEndScRsp {
         }
     }
 
+    // .MOJFFDOILBN GAAHAOGLNPJ = 11;
+
+    pub fn GAAHAOGLNPJ(&self) -> &super::MOJFFDOILBN::MOJFFDOILBN {
+        match self.FBLHECDEHEF {
+            ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref v)) => v,
+            _ => <super::MOJFFDOILBN::MOJFFDOILBN as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_GAAHAOGLNPJ(&mut self) {
+        self.FBLHECDEHEF = ::std::option::Option::None;
+    }
+
+    pub fn has_GAAHAOGLNPJ(&self) -> bool {
+        match self.FBLHECDEHEF {
+            ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_GAAHAOGLNPJ(&mut self, v: super::MOJFFDOILBN::MOJFFDOILBN) {
+        self.FBLHECDEHEF = ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_GAAHAOGLNPJ(&mut self) -> &mut super::MOJFFDOILBN::MOJFFDOILBN {
+        if let ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(_)) = self.FBLHECDEHEF {
+        } else {
+            self.FBLHECDEHEF = ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(super::MOJFFDOILBN::MOJFFDOILBN::new()));
+        }
+        match self.FBLHECDEHEF {
+            ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_GAAHAOGLNPJ(&mut self) -> super::MOJFFDOILBN::MOJFFDOILBN {
+        if self.has_GAAHAOGLNPJ() {
+            match self.FBLHECDEHEF.take() {
+                ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::MOJFFDOILBN::MOJFFDOILBN::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::DMHADFNOIGP::DMHADFNOIGP>(
+            "EHIHHFMGNHH",
+            ChenLingFesBusinessDayEndScRsp::has_EHIHHFMGNHH,
+            ChenLingFesBusinessDayEndScRsp::EHIHHFMGNHH,
+            ChenLingFesBusinessDayEndScRsp::mut_EHIHHFMGNHH,
+            ChenLingFesBusinessDayEndScRsp::set_EHIHHFMGNHH,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::MOJFFDOILBN::MOJFFDOILBN>(
+            "GAAHAOGLNPJ",
+            ChenLingFesBusinessDayEndScRsp::has_GAAHAOGLNPJ,
+            ChenLingFesBusinessDayEndScRsp::GAAHAOGLNPJ,
+            ChenLingFesBusinessDayEndScRsp::mut_GAAHAOGLNPJ,
+            ChenLingFesBusinessDayEndScRsp::set_GAAHAOGLNPJ,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LFKDANGNJIM",
-            |m: &ChenLingFesBusinessDayEndScRsp| { &m.LFKDANGNJIM },
-            |m: &mut ChenLingFesBusinessDayEndScRsp| { &mut m.LFKDANGNJIM },
+            "business_day",
+            |m: &ChenLingFesBusinessDayEndScRsp| { &m.business_day },
+            |m: &mut ChenLingFesBusinessDayEndScRsp| { &mut m.business_day },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &ChenLingFesBusinessDayEndScRsp| { &m.retcode },
+            |m: &mut ChenLingFesBusinessDayEndScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FGGCAOAPGPA",
@@ -169,25 +188,6 @@ impl ChenLingFesBusinessDayEndScRsp {
             "FGKPIDLKALL",
             |m: &ChenLingFesBusinessDayEndScRsp| { &m.FGKPIDLKALL },
             |m: &mut ChenLingFesBusinessDayEndScRsp| { &mut m.FGKPIDLKALL },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ChenLingFesBusinessDayEndScRsp| { &m.retcode },
-            |m: &mut ChenLingFesBusinessDayEndScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::MOJFFDOILBN::MOJFFDOILBN>(
-            "GAAHAOGLNPJ",
-            ChenLingFesBusinessDayEndScRsp::has_GAAHAOGLNPJ,
-            ChenLingFesBusinessDayEndScRsp::GAAHAOGLNPJ,
-            ChenLingFesBusinessDayEndScRsp::mut_GAAHAOGLNPJ,
-            ChenLingFesBusinessDayEndScRsp::set_GAAHAOGLNPJ,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::DMHADFNOIGP::DMHADFNOIGP>(
-            "EHIHHFMGNHH",
-            ChenLingFesBusinessDayEndScRsp::has_EHIHHFMGNHH,
-            ChenLingFesBusinessDayEndScRsp::EHIHHFMGNHH,
-            ChenLingFesBusinessDayEndScRsp::mut_EHIHHFMGNHH,
-            ChenLingFesBusinessDayEndScRsp::set_EHIHHFMGNHH,
         ));
         oneofs.push(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChenLingFesBusinessDayEndScRsp>(
@@ -208,23 +208,23 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.LFKDANGNJIM = is.read_uint32()?;
-                },
-                74 => {
-                    self.FGGCAOAPGPA = is.read_string()?;
-                },
-                80 => {
-                    self.FGKPIDLKALL = is.read_uint32()?;
-                },
-                88 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                26 => {
-                    self.FBLHECDEHEF = ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(is.read_message()?));
-                },
                 34 => {
                     self.FBLHECDEHEF = ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::EHIHHFMGNHH(is.read_message()?));
+                },
+                90 => {
+                    self.FBLHECDEHEF = ::std::option::Option::Some(chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(is.read_message()?));
+                },
+                40 => {
+                    self.business_day = is.read_uint32()?;
+                },
+                96 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                106 => {
+                    self.FGGCAOAPGPA = is.read_string()?;
+                },
+                112 => {
+                    self.FGKPIDLKALL = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -238,25 +238,25 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.LFKDANGNJIM != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.LFKDANGNJIM);
-        }
-        if !self.FGGCAOAPGPA.is_empty() {
-            my_size += ::protobuf::rt::string_size(9, &self.FGGCAOAPGPA);
-        }
-        if self.FGKPIDLKALL != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.FGKPIDLKALL);
+        if self.business_day != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.business_day);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+        }
+        if !self.FGGCAOAPGPA.is_empty() {
+            my_size += ::protobuf::rt::string_size(13, &self.FGGCAOAPGPA);
+        }
+        if self.FGKPIDLKALL != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.FGKPIDLKALL);
         }
         if let ::std::option::Option::Some(ref v) = self.FBLHECDEHEF {
             match v {
-                &chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref v) => {
+                &chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::EHIHHFMGNHH(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::EHIHHFMGNHH(ref v) => {
+                &chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -268,25 +268,25 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.LFKDANGNJIM != 0 {
-            os.write_uint32(6, self.LFKDANGNJIM)?;
-        }
-        if !self.FGGCAOAPGPA.is_empty() {
-            os.write_string(9, &self.FGGCAOAPGPA)?;
-        }
-        if self.FGKPIDLKALL != 0 {
-            os.write_uint32(10, self.FGKPIDLKALL)?;
+        if self.business_day != 0 {
+            os.write_uint32(5, self.business_day)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(11, self.retcode)?;
+            os.write_uint32(12, self.retcode)?;
+        }
+        if !self.FGGCAOAPGPA.is_empty() {
+            os.write_string(13, &self.FGGCAOAPGPA)?;
+        }
+        if self.FGKPIDLKALL != 0 {
+            os.write_uint32(14, self.FGKPIDLKALL)?;
         }
         if let ::std::option::Option::Some(ref v) = self.FBLHECDEHEF {
             match v {
-                &chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
-                },
                 &chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::EHIHHFMGNHH(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+                },
+                &chen_ling_fes_business_day_end_sc_rsp::FBLHECDEHEF::GAAHAOGLNPJ(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
                 },
             };
         }
@@ -307,21 +307,21 @@ impl ::protobuf::Message for ChenLingFesBusinessDayEndScRsp {
     }
 
     fn clear(&mut self) {
-        self.LFKDANGNJIM = 0;
+        self.FBLHECDEHEF = ::std::option::Option::None;
+        self.FBLHECDEHEF = ::std::option::Option::None;
+        self.business_day = 0;
+        self.retcode = 0;
         self.FGGCAOAPGPA.clear();
         self.FGKPIDLKALL = 0;
-        self.retcode = 0;
-        self.FBLHECDEHEF = ::std::option::Option::None;
-        self.FBLHECDEHEF = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingFesBusinessDayEndScRsp {
         static instance: ChenLingFesBusinessDayEndScRsp = ChenLingFesBusinessDayEndScRsp {
-            LFKDANGNJIM: 0,
+            business_day: 0,
+            retcode: 0,
             FGGCAOAPGPA: ::std::string::String::new(),
             FGKPIDLKALL: 0,
-            retcode: 0,
             FBLHECDEHEF: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -353,10 +353,10 @@ pub mod chen_ling_fes_business_day_end_sc_rsp {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:ChenLingFesBusinessDayEndScRsp.FBLHECDEHEF)
     pub enum FBLHECDEHEF {
-        // @@protoc_insertion_point(oneof_field:ChenLingFesBusinessDayEndScRsp.GAAHAOGLNPJ)
-        GAAHAOGLNPJ(super::super::MOJFFDOILBN::MOJFFDOILBN),
         // @@protoc_insertion_point(oneof_field:ChenLingFesBusinessDayEndScRsp.EHIHHFMGNHH)
         EHIHHFMGNHH(super::super::DMHADFNOIGP::DMHADFNOIGP),
+        // @@protoc_insertion_point(oneof_field:ChenLingFesBusinessDayEndScRsp.GAAHAOGLNPJ)
+        GAAHAOGLNPJ(super::super::MOJFFDOILBN::MOJFFDOILBN),
     }
 
     impl ::protobuf::Oneof for FBLHECDEHEF {
@@ -378,13 +378,13 @@ pub mod chen_ling_fes_business_day_end_sc_rsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$ChenLingFesBusinessDayEndScRsp.proto\x1a\x11DMHADFNOIGP.proto\x1a\x11\
-    MOJFFDOILBN.proto\"\x93\x02\n\x1eChenLingFesBusinessDayEndScRsp\x12\x20\
-    \n\x0bLFKDANGNJIM\x18\x06\x20\x01(\rR\x0bLFKDANGNJIM\x12\x20\n\x0bFGGCAO\
-    APGPA\x18\t\x20\x01(\tR\x0bFGGCAOAPGPA\x12\x20\n\x0bFGKPIDLKALL\x18\n\
-    \x20\x01(\rR\x0bFGKPIDLKALL\x12\x18\n\x07retcode\x18\x0b\x20\x01(\rR\x07\
-    retcode\x120\n\x0bGAAHAOGLNPJ\x18\x03\x20\x01(\x0b2\x0c.MOJFFDOILBNH\0R\
-    \x0bGAAHAOGLNPJ\x120\n\x0bEHIHHFMGNHH\x18\x04\x20\x01(\x0b2\x0c.DMHADFNO\
-    IGPH\0R\x0bEHIHHFMGNHHB\r\n\x0bFBLHECDEHEFb\x06proto3\
+    MOJFFDOILBN.proto\"\x94\x02\n\x1eChenLingFesBusinessDayEndScRsp\x120\n\
+    \x0bEHIHHFMGNHH\x18\x04\x20\x01(\x0b2\x0c.DMHADFNOIGPH\0R\x0bEHIHHFMGNHH\
+    \x120\n\x0bGAAHAOGLNPJ\x18\x0b\x20\x01(\x0b2\x0c.MOJFFDOILBNH\0R\x0bGAAH\
+    AOGLNPJ\x12!\n\x0cbusiness_day\x18\x05\x20\x01(\rR\x0bbusinessDay\x12\
+    \x18\n\x07retcode\x18\x0c\x20\x01(\rR\x07retcode\x12\x20\n\x0bFGGCAOAPGP\
+    A\x18\r\x20\x01(\tR\x0bFGGCAOAPGPA\x12\x20\n\x0bFGKPIDLKALL\x18\x0e\x20\
+    \x01(\rR\x0bFGKPIDLKALLB\r\n\x0bFBLHECDEHEFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

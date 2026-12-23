@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RogueTournDeleteBuildRefCsReq {
     // message fields
-    // @@protoc_insertion_point(field:RogueTournDeleteBuildRefCsReq.GGIGDJPFBBP)
-    pub GGIGDJPFBBP: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:RogueTournDeleteBuildRefCsReq.IICKCIKPOKO)
+    pub IICKCIKPOKO: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:RogueTournDeleteBuildRefCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl RogueTournDeleteBuildRefCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "GGIGDJPFBBP",
-            |m: &RogueTournDeleteBuildRefCsReq| { &m.GGIGDJPFBBP },
-            |m: &mut RogueTournDeleteBuildRefCsReq| { &mut m.GGIGDJPFBBP },
+            "IICKCIKPOKO",
+            |m: &RogueTournDeleteBuildRefCsReq| { &m.IICKCIKPOKO },
+            |m: &mut RogueTournDeleteBuildRefCsReq| { &mut m.IICKCIKPOKO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RogueTournDeleteBuildRefCsReq>(
             "RogueTournDeleteBuildRefCsReq",
@@ -72,11 +72,11 @@ impl ::protobuf::Message for RogueTournDeleteBuildRefCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                114 => {
-                    is.read_repeated_packed_uint32_into(&mut self.GGIGDJPFBBP)?;
+                122 => {
+                    is.read_repeated_packed_uint32_into(&mut self.IICKCIKPOKO)?;
                 },
-                112 => {
-                    self.GGIGDJPFBBP.push(is.read_uint32()?);
+                120 => {
+                    self.IICKCIKPOKO.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -90,14 +90,14 @@ impl ::protobuf::Message for RogueTournDeleteBuildRefCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.GGIGDJPFBBP);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.IICKCIKPOKO);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(14, &self.GGIGDJPFBBP)?;
+        os.write_repeated_packed_uint32(15, &self.IICKCIKPOKO)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -115,13 +115,13 @@ impl ::protobuf::Message for RogueTournDeleteBuildRefCsReq {
     }
 
     fn clear(&mut self) {
-        self.GGIGDJPFBBP.clear();
+        self.IICKCIKPOKO.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RogueTournDeleteBuildRefCsReq {
         static instance: RogueTournDeleteBuildRefCsReq = RogueTournDeleteBuildRefCsReq {
-            GGIGDJPFBBP: ::std::vec::Vec::new(),
+            IICKCIKPOKO: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,7 +147,7 @@ impl ::protobuf::reflect::ProtobufValue for RogueTournDeleteBuildRefCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n#RogueTournDeleteBuildRefCsReq.proto\"A\n\x1dRogueTournDeleteBuildRefC\
-    sReq\x12\x20\n\x0bGGIGDJPFBBP\x18\x0e\x20\x03(\rR\x0bGGIGDJPFBBPb\x06pro\
+    sReq\x12\x20\n\x0bIICKCIKPOKO\x18\x0f\x20\x03(\rR\x0bIICKCIKPOKOb\x06pro\
     to3\
 ";
 

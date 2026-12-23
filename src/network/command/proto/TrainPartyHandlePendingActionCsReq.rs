@@ -48,105 +48,7 @@ impl TrainPartyHandlePendingActionCsReq {
         ::std::default::Default::default()
     }
 
-    // .CKPNGMLENFA NELLGPKHIKE = 76;
-
-    pub fn NELLGPKHIKE(&self) -> &super::CKPNGMLENFA::CKPNGMLENFA {
-        match self.KILBFAAFDPD {
-            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(ref v)) => v,
-            _ => <super::CKPNGMLENFA::CKPNGMLENFA as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_NELLGPKHIKE(&mut self) {
-        self.KILBFAAFDPD = ::std::option::Option::None;
-    }
-
-    pub fn has_NELLGPKHIKE(&self) -> bool {
-        match self.KILBFAAFDPD {
-            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_NELLGPKHIKE(&mut self, v: super::CKPNGMLENFA::CKPNGMLENFA) {
-        self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_NELLGPKHIKE(&mut self) -> &mut super::CKPNGMLENFA::CKPNGMLENFA {
-        if let ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(_)) = self.KILBFAAFDPD {
-        } else {
-            self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(super::CKPNGMLENFA::CKPNGMLENFA::new()));
-        }
-        match self.KILBFAAFDPD {
-            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_NELLGPKHIKE(&mut self) -> super::CKPNGMLENFA::CKPNGMLENFA {
-        if self.has_NELLGPKHIKE() {
-            match self.KILBFAAFDPD.take() {
-                ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::CKPNGMLENFA::CKPNGMLENFA::new()
-        }
-    }
-
-    // .PFAIANENDEE LGBJDFHBIND = 466;
-
-    pub fn LGBJDFHBIND(&self) -> &super::PFAIANENDEE::PFAIANENDEE {
-        match self.KILBFAAFDPD {
-            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(ref v)) => v,
-            _ => <super::PFAIANENDEE::PFAIANENDEE as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_LGBJDFHBIND(&mut self) {
-        self.KILBFAAFDPD = ::std::option::Option::None;
-    }
-
-    pub fn has_LGBJDFHBIND(&self) -> bool {
-        match self.KILBFAAFDPD {
-            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_LGBJDFHBIND(&mut self, v: super::PFAIANENDEE::PFAIANENDEE) {
-        self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_LGBJDFHBIND(&mut self) -> &mut super::PFAIANENDEE::PFAIANENDEE {
-        if let ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(_)) = self.KILBFAAFDPD {
-        } else {
-            self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(super::PFAIANENDEE::PFAIANENDEE::new()));
-        }
-        match self.KILBFAAFDPD {
-            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_LGBJDFHBIND(&mut self) -> super::PFAIANENDEE::PFAIANENDEE {
-        if self.has_LGBJDFHBIND() {
-            match self.KILBFAAFDPD.take() {
-                ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::PFAIANENDEE::PFAIANENDEE::new()
-        }
-    }
-
-    // .MDOIMCNFDLC KLONPDNKBJF = 537;
+    // .MDOIMCNFDLC KLONPDNKBJF = 500;
 
     pub fn KLONPDNKBJF(&self) -> &super::MDOIMCNFDLC::MDOIMCNFDLC {
         match self.KILBFAAFDPD {
@@ -195,7 +97,105 @@ impl TrainPartyHandlePendingActionCsReq {
         }
     }
 
-    // .MOCNDOCEOJM NMEFKABDHAN = 1944;
+    // .CKPNGMLENFA NELLGPKHIKE = 1420;
+
+    pub fn NELLGPKHIKE(&self) -> &super::CKPNGMLENFA::CKPNGMLENFA {
+        match self.KILBFAAFDPD {
+            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(ref v)) => v,
+            _ => <super::CKPNGMLENFA::CKPNGMLENFA as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_NELLGPKHIKE(&mut self) {
+        self.KILBFAAFDPD = ::std::option::Option::None;
+    }
+
+    pub fn has_NELLGPKHIKE(&self) -> bool {
+        match self.KILBFAAFDPD {
+            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_NELLGPKHIKE(&mut self, v: super::CKPNGMLENFA::CKPNGMLENFA) {
+        self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_NELLGPKHIKE(&mut self) -> &mut super::CKPNGMLENFA::CKPNGMLENFA {
+        if let ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(_)) = self.KILBFAAFDPD {
+        } else {
+            self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(super::CKPNGMLENFA::CKPNGMLENFA::new()));
+        }
+        match self.KILBFAAFDPD {
+            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_NELLGPKHIKE(&mut self) -> super::CKPNGMLENFA::CKPNGMLENFA {
+        if self.has_NELLGPKHIKE() {
+            match self.KILBFAAFDPD.take() {
+                ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::CKPNGMLENFA::CKPNGMLENFA::new()
+        }
+    }
+
+    // .PFAIANENDEE LGBJDFHBIND = 1614;
+
+    pub fn LGBJDFHBIND(&self) -> &super::PFAIANENDEE::PFAIANENDEE {
+        match self.KILBFAAFDPD {
+            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(ref v)) => v,
+            _ => <super::PFAIANENDEE::PFAIANENDEE as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_LGBJDFHBIND(&mut self) {
+        self.KILBFAAFDPD = ::std::option::Option::None;
+    }
+
+    pub fn has_LGBJDFHBIND(&self) -> bool {
+        match self.KILBFAAFDPD {
+            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_LGBJDFHBIND(&mut self, v: super::PFAIANENDEE::PFAIANENDEE) {
+        self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_LGBJDFHBIND(&mut self) -> &mut super::PFAIANENDEE::PFAIANENDEE {
+        if let ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(_)) = self.KILBFAAFDPD {
+        } else {
+            self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(super::PFAIANENDEE::PFAIANENDEE::new()));
+        }
+        match self.KILBFAAFDPD {
+            ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_LGBJDFHBIND(&mut self) -> super::PFAIANENDEE::PFAIANENDEE {
+        if self.has_LGBJDFHBIND() {
+            match self.KILBFAAFDPD.take() {
+                ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::PFAIANENDEE::PFAIANENDEE::new()
+        }
+    }
+
+    // .MOCNDOCEOJM NMEFKABDHAN = 1630;
 
     pub fn NMEFKABDHAN(&self) -> &super::MOCNDOCEOJM::MOCNDOCEOJM {
         match self.KILBFAAFDPD {
@@ -252,6 +252,13 @@ impl TrainPartyHandlePendingActionCsReq {
             |m: &TrainPartyHandlePendingActionCsReq| { &m.queue_position },
             |m: &mut TrainPartyHandlePendingActionCsReq| { &mut m.queue_position },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::MDOIMCNFDLC::MDOIMCNFDLC>(
+            "KLONPDNKBJF",
+            TrainPartyHandlePendingActionCsReq::has_KLONPDNKBJF,
+            TrainPartyHandlePendingActionCsReq::KLONPDNKBJF,
+            TrainPartyHandlePendingActionCsReq::mut_KLONPDNKBJF,
+            TrainPartyHandlePendingActionCsReq::set_KLONPDNKBJF,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::CKPNGMLENFA::CKPNGMLENFA>(
             "NELLGPKHIKE",
             TrainPartyHandlePendingActionCsReq::has_NELLGPKHIKE,
@@ -265,13 +272,6 @@ impl TrainPartyHandlePendingActionCsReq {
             TrainPartyHandlePendingActionCsReq::LGBJDFHBIND,
             TrainPartyHandlePendingActionCsReq::mut_LGBJDFHBIND,
             TrainPartyHandlePendingActionCsReq::set_LGBJDFHBIND,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::MDOIMCNFDLC::MDOIMCNFDLC>(
-            "KLONPDNKBJF",
-            TrainPartyHandlePendingActionCsReq::has_KLONPDNKBJF,
-            TrainPartyHandlePendingActionCsReq::KLONPDNKBJF,
-            TrainPartyHandlePendingActionCsReq::mut_KLONPDNKBJF,
-            TrainPartyHandlePendingActionCsReq::set_KLONPDNKBJF,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::MOCNDOCEOJM::MOCNDOCEOJM>(
             "NMEFKABDHAN",
@@ -299,19 +299,19 @@ impl ::protobuf::Message for TrainPartyHandlePendingActionCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                120 => {
                     self.queue_position = is.read_uint32()?;
                 },
-                610 => {
-                    self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(is.read_message()?));
-                },
-                3730 => {
-                    self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(is.read_message()?));
-                },
-                4298 => {
+                4002 => {
                     self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::KLONPDNKBJF(is.read_message()?));
                 },
-                15554 => {
+                11362 => {
+                    self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(is.read_message()?));
+                },
+                12914 => {
+                    self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(is.read_message()?));
+                },
+                13042 => {
                     self.KILBFAAFDPD = ::std::option::Option::Some(train_party_handle_pending_action_cs_req::KILBFAAFDPD::NMEFKABDHAN(is.read_message()?));
                 },
                 tag => {
@@ -327,19 +327,19 @@ impl ::protobuf::Message for TrainPartyHandlePendingActionCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.queue_position != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.queue_position);
+            my_size += ::protobuf::rt::uint32_size(15, self.queue_position);
         }
         if let ::std::option::Option::Some(ref v) = self.KILBFAAFDPD {
             match v {
+                &train_party_handle_pending_action_cs_req::KILBFAAFDPD::KLONPDNKBJF(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
                 &train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &train_party_handle_pending_action_cs_req::KILBFAAFDPD::KLONPDNKBJF(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -356,21 +356,21 @@ impl ::protobuf::Message for TrainPartyHandlePendingActionCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.queue_position != 0 {
-            os.write_uint32(6, self.queue_position)?;
+            os.write_uint32(15, self.queue_position)?;
         }
         if let ::std::option::Option::Some(ref v) = self.KILBFAAFDPD {
             match v {
+                &train_party_handle_pending_action_cs_req::KILBFAAFDPD::KLONPDNKBJF(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(500, v, os)?;
+                },
                 &train_party_handle_pending_action_cs_req::KILBFAAFDPD::NELLGPKHIKE(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(76, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1420, v, os)?;
                 },
                 &train_party_handle_pending_action_cs_req::KILBFAAFDPD::LGBJDFHBIND(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(466, v, os)?;
-                },
-                &train_party_handle_pending_action_cs_req::KILBFAAFDPD::KLONPDNKBJF(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(537, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1614, v, os)?;
                 },
                 &train_party_handle_pending_action_cs_req::KILBFAAFDPD::NMEFKABDHAN(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1944, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1630, v, os)?;
                 },
             };
         }
@@ -433,12 +433,12 @@ pub mod train_party_handle_pending_action_cs_req {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:TrainPartyHandlePendingActionCsReq.KILBFAAFDPD)
     pub enum KILBFAAFDPD {
+        // @@protoc_insertion_point(oneof_field:TrainPartyHandlePendingActionCsReq.KLONPDNKBJF)
+        KLONPDNKBJF(super::super::MDOIMCNFDLC::MDOIMCNFDLC),
         // @@protoc_insertion_point(oneof_field:TrainPartyHandlePendingActionCsReq.NELLGPKHIKE)
         NELLGPKHIKE(super::super::CKPNGMLENFA::CKPNGMLENFA),
         // @@protoc_insertion_point(oneof_field:TrainPartyHandlePendingActionCsReq.LGBJDFHBIND)
         LGBJDFHBIND(super::super::PFAIANENDEE::PFAIANENDEE),
-        // @@protoc_insertion_point(oneof_field:TrainPartyHandlePendingActionCsReq.KLONPDNKBJF)
-        KLONPDNKBJF(super::super::MDOIMCNFDLC::MDOIMCNFDLC),
         // @@protoc_insertion_point(oneof_field:TrainPartyHandlePendingActionCsReq.NMEFKABDHAN)
         NMEFKABDHAN(super::super::MOCNDOCEOJM::MOCNDOCEOJM),
     }
@@ -463,13 +463,13 @@ pub mod train_party_handle_pending_action_cs_req {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n(TrainPartyHandlePendingActionCsReq.proto\x1a\x11CKPNGMLENFA.proto\x1a\
     \x11MDOIMCNFDLC.proto\x1a\x11MOCNDOCEOJM.proto\x1a\x11PFAIANENDEE.proto\
-    \"\xa5\x02\n\"TrainPartyHandlePendingActionCsReq\x12%\n\x0equeue_positio\
-    n\x18\x06\x20\x01(\rR\rqueuePosition\x120\n\x0bNELLGPKHIKE\x18L\x20\x01(\
-    \x0b2\x0c.CKPNGMLENFAH\0R\x0bNELLGPKHIKE\x121\n\x0bLGBJDFHBIND\x18\xd2\
-    \x03\x20\x01(\x0b2\x0c.PFAIANENDEEH\0R\x0bLGBJDFHBIND\x121\n\x0bKLONPDNK\
-    BJF\x18\x99\x04\x20\x01(\x0b2\x0c.MDOIMCNFDLCH\0R\x0bKLONPDNKBJF\x121\n\
-    \x0bNMEFKABDHAN\x18\x98\x0f\x20\x01(\x0b2\x0c.MOCNDOCEOJMH\0R\x0bNMEFKAB\
-    DHANB\r\n\x0bKILBFAAFDPDb\x06proto3\
+    \"\xa6\x02\n\"TrainPartyHandlePendingActionCsReq\x12%\n\x0equeue_positio\
+    n\x18\x0f\x20\x01(\rR\rqueuePosition\x121\n\x0bKLONPDNKBJF\x18\xf4\x03\
+    \x20\x01(\x0b2\x0c.MDOIMCNFDLCH\0R\x0bKLONPDNKBJF\x121\n\x0bNELLGPKHIKE\
+    \x18\x8c\x0b\x20\x01(\x0b2\x0c.CKPNGMLENFAH\0R\x0bNELLGPKHIKE\x121\n\x0b\
+    LGBJDFHBIND\x18\xce\x0c\x20\x01(\x0b2\x0c.PFAIANENDEEH\0R\x0bLGBJDFHBIND\
+    \x121\n\x0bNMEFKABDHAN\x18\xde\x0c\x20\x01(\x0b2\x0c.MOCNDOCEOJMH\0R\x0b\
+    NMEFKABDHANB\r\n\x0bKILBFAAFDPDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

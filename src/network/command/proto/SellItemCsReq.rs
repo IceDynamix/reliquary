@@ -79,10 +79,10 @@ impl ::protobuf::Message for SellItemCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
+                8 => {
                     self.HNLKAEBKKBL = is.read_bool()?;
                 },
-                114 => {
+                18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.cost_data)?;
                 },
                 tag => {
@@ -111,10 +111,10 @@ impl ::protobuf::Message for SellItemCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.HNLKAEBKKBL != false {
-            os.write_bool(10, self.HNLKAEBKKBL)?;
+            os.write_bool(1, self.HNLKAEBKKBL)?;
         }
         if let Some(v) = self.cost_data.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::reflect::ProtobufValue for SellItemCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x13SellItemCsReq.proto\x1a\x12ItemCostData.proto\"]\n\rSellItemCsReq\
-    \x12\x20\n\x0bHNLKAEBKKBL\x18\n\x20\x01(\x08R\x0bHNLKAEBKKBL\x12*\n\tcos\
-    t_data\x18\x0e\x20\x01(\x0b2\r.ItemCostDataR\x08costDatab\x06proto3\
+    \x12\x20\n\x0bHNLKAEBKKBL\x18\x01\x20\x01(\x08R\x0bHNLKAEBKKBL\x12*\n\tc\
+    ost_data\x18\x02\x20\x01(\x0b2\r.ItemCostDataR\x08costDatab\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

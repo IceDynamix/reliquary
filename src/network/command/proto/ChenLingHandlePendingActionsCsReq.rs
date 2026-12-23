@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ChenLingHandlePendingActionsCsReq {
     // message fields
-    // @@protoc_insertion_point(field:ChenLingHandlePendingActionsCsReq.unique_id)
-    pub unique_id: u32,
+    // @@protoc_insertion_point(field:ChenLingHandlePendingActionsCsReq.ONIAFLNBNPN)
+    pub ONIAFLNBNPN: u32,
     // message oneof groups
     pub FDNAJJKOHBN: ::std::option::Option<chen_ling_handle_pending_actions_cs_req::FDNAJJKOHBN>,
     // special fields
@@ -48,7 +48,7 @@ impl ChenLingHandlePendingActionsCsReq {
         ::std::default::Default::default()
     }
 
-    // .LFIONDMGCOP GFGGBLEGKGJ = 1583;
+    // .LFIONDMGCOP GFGGBLEGKGJ = 1269;
 
     pub fn GFGGBLEGKGJ(&self) -> &super::LFIONDMGCOP::LFIONDMGCOP {
         match self.FDNAJJKOHBN {
@@ -101,9 +101,9 @@ impl ChenLingHandlePendingActionsCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unique_id",
-            |m: &ChenLingHandlePendingActionsCsReq| { &m.unique_id },
-            |m: &mut ChenLingHandlePendingActionsCsReq| { &mut m.unique_id },
+            "ONIAFLNBNPN",
+            |m: &ChenLingHandlePendingActionsCsReq| { &m.ONIAFLNBNPN },
+            |m: &mut ChenLingHandlePendingActionsCsReq| { &mut m.ONIAFLNBNPN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::LFIONDMGCOP::LFIONDMGCOP>(
             "GFGGBLEGKGJ",
@@ -131,10 +131,10 @@ impl ::protobuf::Message for ChenLingHandlePendingActionsCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.unique_id = is.read_uint32()?;
+                40 => {
+                    self.ONIAFLNBNPN = is.read_uint32()?;
                 },
-                12666 => {
+                10154 => {
                     self.FDNAJJKOHBN = ::std::option::Option::Some(chen_ling_handle_pending_actions_cs_req::FDNAJJKOHBN::GFGGBLEGKGJ(is.read_message()?));
                 },
                 tag => {
@@ -149,8 +149,8 @@ impl ::protobuf::Message for ChenLingHandlePendingActionsCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.unique_id);
+        if self.ONIAFLNBNPN != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.ONIAFLNBNPN);
         }
         if let ::std::option::Option::Some(ref v) = self.FDNAJJKOHBN {
             match v {
@@ -166,13 +166,13 @@ impl ::protobuf::Message for ChenLingHandlePendingActionsCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.unique_id != 0 {
-            os.write_uint32(3, self.unique_id)?;
+        if self.ONIAFLNBNPN != 0 {
+            os.write_uint32(5, self.ONIAFLNBNPN)?;
         }
         if let ::std::option::Option::Some(ref v) = self.FDNAJJKOHBN {
             match v {
                 &chen_ling_handle_pending_actions_cs_req::FDNAJJKOHBN::GFGGBLEGKGJ(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1583, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(1269, v, os)?;
                 },
             };
         }
@@ -193,14 +193,14 @@ impl ::protobuf::Message for ChenLingHandlePendingActionsCsReq {
     }
 
     fn clear(&mut self) {
-        self.unique_id = 0;
+        self.ONIAFLNBNPN = 0;
         self.FDNAJJKOHBN = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ChenLingHandlePendingActionsCsReq {
         static instance: ChenLingHandlePendingActionsCsReq = ChenLingHandlePendingActionsCsReq {
-            unique_id: 0,
+            ONIAFLNBNPN: 0,
             FDNAJJKOHBN: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -255,9 +255,10 @@ pub mod chen_ling_handle_pending_actions_cs_req {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n'ChenLingHandlePendingActionsCsReq.proto\x1a\x11LFIONDMGCOP.proto\"\
-    \x82\x01\n!ChenLingHandlePendingActionsCsReq\x12\x1b\n\tunique_id\x18\
-    \x03\x20\x01(\rR\x08uniqueId\x121\n\x0bGFGGBLEGKGJ\x18\xaf\x0c\x20\x01(\
-    \x0b2\x0c.LFIONDMGCOPH\0R\x0bGFGGBLEGKGJB\r\n\x0bFDNAJJKOHBNb\x06proto3\
+    \x87\x01\n!ChenLingHandlePendingActionsCsReq\x12\x20\n\x0bONIAFLNBNPN\
+    \x18\x05\x20\x01(\rR\x0bONIAFLNBNPN\x121\n\x0bGFGGBLEGKGJ\x18\xf5\t\x20\
+    \x01(\x0b2\x0c.LFIONDMGCOPH\0R\x0bGFGGBLEGKGJB\r\n\x0bFDNAJJKOHBNb\x06pr\
+    oto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

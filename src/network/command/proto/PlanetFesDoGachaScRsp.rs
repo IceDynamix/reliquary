@@ -52,7 +52,7 @@ impl PlanetFesDoGachaScRsp {
         ::std::default::Default::default()
     }
 
-    // .NDPJHJOAOJE FFBDKNIHNEL = 13;
+    // .NDPJHJOAOJE FFBDKNIHNEL = 2;
 
     pub fn FFBDKNIHNEL(&self) -> &super::NDPJHJOAOJE::NDPJHJOAOJE {
         match self.BNJPPHJNKHF {
@@ -101,7 +101,7 @@ impl PlanetFesDoGachaScRsp {
         }
     }
 
-    // .NGHCOJCMJOK EHLPJELJJOO = 15;
+    // .NGHCOJCMJOK EHLPJELJJOO = 11;
 
     pub fn EHLPJELJJOO(&self) -> &super::NGHCOJCMJOK::NGHCOJCMJOK {
         match self.BNJPPHJNKHF {
@@ -153,6 +153,20 @@ impl PlanetFesDoGachaScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::NDPJHJOAOJE::NDPJHJOAOJE>(
+            "FFBDKNIHNEL",
+            PlanetFesDoGachaScRsp::has_FFBDKNIHNEL,
+            PlanetFesDoGachaScRsp::FFBDKNIHNEL,
+            PlanetFesDoGachaScRsp::mut_FFBDKNIHNEL,
+            PlanetFesDoGachaScRsp::set_FFBDKNIHNEL,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::NGHCOJCMJOK::NGHCOJCMJOK>(
+            "EHLPJELJJOO",
+            PlanetFesDoGachaScRsp::has_EHLPJELJJOO,
+            PlanetFesDoGachaScRsp::EHLPJELJJOO,
+            PlanetFesDoGachaScRsp::mut_EHLPJELJJOO,
+            PlanetFesDoGachaScRsp::set_EHLPJELJJOO,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "LGPDNIGJEKP",
             |m: &PlanetFesDoGachaScRsp| { &m.LGPDNIGJEKP },
@@ -167,20 +181,6 @@ impl PlanetFesDoGachaScRsp {
             "retcode",
             |m: &PlanetFesDoGachaScRsp| { &m.retcode },
             |m: &mut PlanetFesDoGachaScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::NDPJHJOAOJE::NDPJHJOAOJE>(
-            "FFBDKNIHNEL",
-            PlanetFesDoGachaScRsp::has_FFBDKNIHNEL,
-            PlanetFesDoGachaScRsp::FFBDKNIHNEL,
-            PlanetFesDoGachaScRsp::mut_FFBDKNIHNEL,
-            PlanetFesDoGachaScRsp::set_FFBDKNIHNEL,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::NGHCOJCMJOK::NGHCOJCMJOK>(
-            "EHLPJELJJOO",
-            PlanetFesDoGachaScRsp::has_EHLPJELJJOO,
-            PlanetFesDoGachaScRsp::EHLPJELJJOO,
-            PlanetFesDoGachaScRsp::mut_EHLPJELJJOO,
-            PlanetFesDoGachaScRsp::set_EHLPJELJJOO,
         ));
         oneofs.push(planet_fes_do_gacha_sc_rsp::BNJPPHJNKHF::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlanetFesDoGachaScRsp>(
@@ -201,20 +201,20 @@ impl ::protobuf::Message for PlanetFesDoGachaScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
-                    self.LGPDNIGJEKP.push(is.read_message()?);
-                },
-                72 => {
-                    self.gacha_id = is.read_uint32()?;
-                },
-                80 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                106 => {
+                18 => {
                     self.BNJPPHJNKHF = ::std::option::Option::Some(planet_fes_do_gacha_sc_rsp::BNJPPHJNKHF::FFBDKNIHNEL(is.read_message()?));
                 },
-                122 => {
+                90 => {
                     self.BNJPPHJNKHF = ::std::option::Option::Some(planet_fes_do_gacha_sc_rsp::BNJPPHJNKHF::EHLPJELJJOO(is.read_message()?));
+                },
+                66 => {
+                    self.LGPDNIGJEKP.push(is.read_message()?);
+                },
+                96 => {
+                    self.gacha_id = is.read_uint32()?;
+                },
+                104 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -233,10 +233,10 @@ impl ::protobuf::Message for PlanetFesDoGachaScRsp {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.gacha_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.gacha_id);
+            my_size += ::protobuf::rt::uint32_size(12, self.gacha_id);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(13, self.retcode);
         }
         if let ::std::option::Option::Some(ref v) = self.BNJPPHJNKHF {
             match v {
@@ -257,21 +257,21 @@ impl ::protobuf::Message for PlanetFesDoGachaScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.LGPDNIGJEKP {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
         if self.gacha_id != 0 {
-            os.write_uint32(9, self.gacha_id)?;
+            os.write_uint32(12, self.gacha_id)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(10, self.retcode)?;
+            os.write_uint32(13, self.retcode)?;
         }
         if let ::std::option::Option::Some(ref v) = self.BNJPPHJNKHF {
             match v {
                 &planet_fes_do_gacha_sc_rsp::BNJPPHJNKHF::FFBDKNIHNEL(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
                 },
                 &planet_fes_do_gacha_sc_rsp::BNJPPHJNKHF::EHLPJELJJOO(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
                 },
             };
         }
@@ -292,11 +292,11 @@ impl ::protobuf::Message for PlanetFesDoGachaScRsp {
     }
 
     fn clear(&mut self) {
+        self.BNJPPHJNKHF = ::std::option::Option::None;
+        self.BNJPPHJNKHF = ::std::option::Option::None;
         self.LGPDNIGJEKP.clear();
         self.gacha_id = 0;
         self.retcode = 0;
-        self.BNJPPHJNKHF = ::std::option::Option::None;
-        self.BNJPPHJNKHF = ::std::option::Option::None;
         self.special_fields.clear();
     }
 
@@ -362,11 +362,11 @@ pub mod planet_fes_do_gacha_sc_rsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bPlanetFesDoGachaScRsp.proto\x1a\x11FMKMEFMOJGJ.proto\x1a\x11NDPJHJ\
     OAOJE.proto\x1a\x11NGHCOJCMJOK.proto\"\xef\x01\n\x15PlanetFesDoGachaScRs\
-    p\x12.\n\x0bLGPDNIGJEKP\x18\x01\x20\x03(\x0b2\x0c.FMKMEFMOJGJR\x0bLGPDNI\
-    GJEKP\x12\x19\n\x08gacha_id\x18\t\x20\x01(\rR\x07gachaId\x12\x18\n\x07re\
-    tcode\x18\n\x20\x01(\rR\x07retcode\x120\n\x0bFFBDKNIHNEL\x18\r\x20\x01(\
-    \x0b2\x0c.NDPJHJOAOJEH\0R\x0bFFBDKNIHNEL\x120\n\x0bEHLPJELJJOO\x18\x0f\
-    \x20\x01(\x0b2\x0c.NGHCOJCMJOKH\0R\x0bEHLPJELJJOOB\r\n\x0bBNJPPHJNKHFb\
+    p\x120\n\x0bFFBDKNIHNEL\x18\x02\x20\x01(\x0b2\x0c.NDPJHJOAOJEH\0R\x0bFFB\
+    DKNIHNEL\x120\n\x0bEHLPJELJJOO\x18\x0b\x20\x01(\x0b2\x0c.NGHCOJCMJOKH\0R\
+    \x0bEHLPJELJJOO\x12.\n\x0bLGPDNIGJEKP\x18\x08\x20\x03(\x0b2\x0c.FMKMEFMO\
+    JGJR\x0bLGPDNIGJEKP\x12\x19\n\x08gacha_id\x18\x0c\x20\x01(\rR\x07gachaId\
+    \x12\x18\n\x07retcode\x18\r\x20\x01(\rR\x07retcodeB\r\n\x0bBNJPPHJNKHFb\
     \x06proto3\
 ";
 

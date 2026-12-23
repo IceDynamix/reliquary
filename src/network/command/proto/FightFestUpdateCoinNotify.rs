@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FightFestUpdateCoinNotify {
     // message fields
-    // @@protoc_insertion_point(field:FightFestUpdateCoinNotify.item_value)
-    pub item_value: u32,
+    // @@protoc_insertion_point(field:FightFestUpdateCoinNotify.coin)
+    pub coin: u32,
     // special fields
     // @@protoc_insertion_point(special_field:FightFestUpdateCoinNotify.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl FightFestUpdateCoinNotify {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "item_value",
-            |m: &FightFestUpdateCoinNotify| { &m.item_value },
-            |m: &mut FightFestUpdateCoinNotify| { &mut m.item_value },
+            "coin",
+            |m: &FightFestUpdateCoinNotify| { &m.coin },
+            |m: &mut FightFestUpdateCoinNotify| { &mut m.coin },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FightFestUpdateCoinNotify>(
             "FightFestUpdateCoinNotify",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for FightFestUpdateCoinNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                88 => {
-                    self.item_value = is.read_uint32()?;
+                72 => {
+                    self.coin = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for FightFestUpdateCoinNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.item_value != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.item_value);
+        if self.coin != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.coin);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for FightFestUpdateCoinNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.item_value != 0 {
-            os.write_uint32(11, self.item_value)?;
+        if self.coin != 0 {
+            os.write_uint32(9, self.coin)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for FightFestUpdateCoinNotify {
     }
 
     fn clear(&mut self) {
-        self.item_value = 0;
+        self.coin = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FightFestUpdateCoinNotify {
         static instance: FightFestUpdateCoinNotify = FightFestUpdateCoinNotify {
-            item_value: 0,
+            coin: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for FightFestUpdateCoinNotify {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1fFightFestUpdateCoinNotify.proto\":\n\x19FightFestUpdateCoinNotify\
-    \x12\x1d\n\nitem_value\x18\x0b\x20\x01(\rR\titemValueb\x06proto3\
+    \n\x1fFightFestUpdateCoinNotify.proto\"/\n\x19FightFestUpdateCoinNotify\
+    \x12\x12\n\x04coin\x18\t\x20\x01(\rR\x04coinb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

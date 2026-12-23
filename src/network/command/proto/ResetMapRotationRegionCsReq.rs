@@ -79,7 +79,7 @@ impl ::protobuf::Message for ResetMapRotationRegionCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                58 => {
+                34 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.COOOMDKGODF)?;
                 },
                 98 => {
@@ -112,7 +112,7 @@ impl ::protobuf::Message for ResetMapRotationRegionCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.COOOMDKGODF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
         }
         if let Some(v) = self.motion.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
@@ -169,7 +169,7 @@ impl ::protobuf::reflect::ProtobufValue for ResetMapRotationRegionCsReq {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n!ResetMapRotationRegionCsReq.proto\x1a\x10MotionInfo.proto\x1a\x13Rota\
     teMapInfo.proto\"t\n\x1bResetMapRotationRegionCsReq\x120\n\x0bCOOOMDKGOD\
-    F\x18\x07\x20\x01(\x0b2\x0e.RotateMapInfoR\x0bCOOOMDKGODF\x12#\n\x06moti\
+    F\x18\x04\x20\x01(\x0b2\x0e.RotateMapInfoR\x0bCOOOMDKGODF\x12#\n\x06moti\
     on\x18\x0c\x20\x01(\x0b2\x0b.MotionInfoR\x06motionb\x06proto3\
 ";
 

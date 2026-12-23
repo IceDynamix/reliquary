@@ -82,7 +82,7 @@ impl ::protobuf::Message for FKHNFMFIKGL {
                 8 => {
                     self.retcode = is.read_uint32()?;
                 },
-                42 => {
+                82 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.NEMJKLMIJOL)?;
                 },
                 tag => {
@@ -114,7 +114,7 @@ impl ::protobuf::Message for FKHNFMFIKGL {
             os.write_uint32(1, self.retcode)?;
         }
         if let Some(v) = self.NEMJKLMIJOL.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -168,7 +168,7 @@ impl ::protobuf::reflect::ProtobufValue for FKHNFMFIKGL {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FKHNFMFIKGL.proto\x1a\x11LFIKNHJBDBJ.proto\"W\n\x0bFKHNFMFIKGL\x12\
     \x18\n\x07retcode\x18\x01\x20\x01(\rR\x07retcode\x12.\n\x0bNEMJKLMIJOL\
-    \x18\x05\x20\x01(\x0b2\x0c.LFIKNHJBDBJR\x0bNEMJKLMIJOLb\x06proto3\
+    \x18\n\x20\x01(\x0b2\x0c.LFIKNHJBDBJR\x0bNEMJKLMIJOLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

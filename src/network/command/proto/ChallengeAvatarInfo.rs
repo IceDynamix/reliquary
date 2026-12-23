@@ -36,8 +36,8 @@ pub struct ChallengeAvatarInfo {
     pub level: u32,
     // @@protoc_insertion_point(field:ChallengeAvatarInfo.index)
     pub index: u32,
-    // @@protoc_insertion_point(field:ChallengeAvatarInfo.MDOJNENGCFE)
-    pub MDOJNENGCFE: u32,
+    // @@protoc_insertion_point(field:ChallengeAvatarInfo.skin_id)
+    pub skin_id: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ChallengeAvatarInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -78,9 +78,9 @@ impl ChallengeAvatarInfo {
             |m: &mut ChallengeAvatarInfo| { &mut m.index },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MDOJNENGCFE",
-            |m: &ChallengeAvatarInfo| { &m.MDOJNENGCFE },
-            |m: &mut ChallengeAvatarInfo| { &mut m.MDOJNENGCFE },
+            "skin_id",
+            |m: &ChallengeAvatarInfo| { &m.skin_id },
+            |m: &mut ChallengeAvatarInfo| { &mut m.skin_id },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChallengeAvatarInfo>(
             "ChallengeAvatarInfo",
@@ -113,7 +113,7 @@ impl ::protobuf::Message for ChallengeAvatarInfo {
                     self.index = is.read_uint32()?;
                 },
                 40 => {
-                    self.MDOJNENGCFE = is.read_uint32()?;
+                    self.skin_id = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -139,8 +139,8 @@ impl ::protobuf::Message for ChallengeAvatarInfo {
         if self.index != 0 {
             my_size += ::protobuf::rt::uint32_size(4, self.index);
         }
-        if self.MDOJNENGCFE != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.MDOJNENGCFE);
+        if self.skin_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.skin_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -160,8 +160,8 @@ impl ::protobuf::Message for ChallengeAvatarInfo {
         if self.index != 0 {
             os.write_uint32(4, self.index)?;
         }
-        if self.MDOJNENGCFE != 0 {
-            os.write_uint32(5, self.MDOJNENGCFE)?;
+        if self.skin_id != 0 {
+            os.write_uint32(5, self.skin_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,7 +184,7 @@ impl ::protobuf::Message for ChallengeAvatarInfo {
         self.id = 0;
         self.level = 0;
         self.index = 0;
-        self.MDOJNENGCFE = 0;
+        self.skin_id = 0;
         self.special_fields.clear();
     }
 
@@ -194,7 +194,7 @@ impl ::protobuf::Message for ChallengeAvatarInfo {
             id: 0,
             level: 0,
             index: 0,
-            MDOJNENGCFE: 0,
+            skin_id: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -219,12 +219,12 @@ impl ::protobuf::reflect::ProtobufValue for ChallengeAvatarInfo {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x19ChallengeAvatarInfo.proto\x1a\x10AvatarType.proto\"\xa1\x01\n\x13C\
+    \n\x19ChallengeAvatarInfo.proto\x1a\x10AvatarType.proto\"\x98\x01\n\x13C\
     hallengeAvatarInfo\x12,\n\x0bavatar_type\x18\x01\x20\x01(\x0e2\x0b.Avata\
     rTypeR\navatarType\x12\x0e\n\x02id\x18\x02\x20\x01(\rR\x02id\x12\x14\n\
     \x05level\x18\x03\x20\x01(\rR\x05level\x12\x14\n\x05index\x18\x04\x20\
-    \x01(\rR\x05index\x12\x20\n\x0bMDOJNENGCFE\x18\x05\x20\x01(\rR\x0bMDOJNE\
-    NGCFEb\x06proto3\
+    \x01(\rR\x05index\x12\x17\n\x07skin_id\x18\x05\x20\x01(\rR\x06skinIdb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -30,10 +30,10 @@ pub struct CACKKIOEOEF {
     // message fields
     // @@protoc_insertion_point(field:CACKKIOEOEF.OLJCAJMFJPO)
     pub OLJCAJMFJPO: ::protobuf::MessageField<super::LMNCBIDKHLF::LMNCBIDKHLF>,
-    // @@protoc_insertion_point(field:CACKKIOEOEF.JPPAGGPJOMO)
-    pub JPPAGGPJOMO: u32,
     // @@protoc_insertion_point(field:CACKKIOEOEF.FJCIKNAKJOG)
     pub FJCIKNAKJOG: i32,
+    // @@protoc_insertion_point(field:CACKKIOEOEF.JPPAGGPJOMO)
+    pub JPPAGGPJOMO: u32,
     // special fields
     // @@protoc_insertion_point(special_field:CACKKIOEOEF.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl CACKKIOEOEF {
             |m: &mut CACKKIOEOEF| { &mut m.OLJCAJMFJPO },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JPPAGGPJOMO",
-            |m: &CACKKIOEOEF| { &m.JPPAGGPJOMO },
-            |m: &mut CACKKIOEOEF| { &mut m.JPPAGGPJOMO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FJCIKNAKJOG",
             |m: &CACKKIOEOEF| { &m.FJCIKNAKJOG },
             |m: &mut CACKKIOEOEF| { &mut m.FJCIKNAKJOG },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "JPPAGGPJOMO",
+            |m: &CACKKIOEOEF| { &m.JPPAGGPJOMO },
+            |m: &mut CACKKIOEOEF| { &mut m.JPPAGGPJOMO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CACKKIOEOEF>(
             "CACKKIOEOEF",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for CACKKIOEOEF {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                66 => {
+                90 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.OLJCAJMFJPO)?;
-                },
-                96 => {
-                    self.JPPAGGPJOMO = is.read_uint32()?;
                 },
                 112 => {
                     self.FJCIKNAKJOG = is.read_int32()?;
+                },
+                120 => {
+                    self.JPPAGGPJOMO = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -111,11 +111,11 @@ impl ::protobuf::Message for CACKKIOEOEF {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.JPPAGGPJOMO != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.JPPAGGPJOMO);
-        }
         if self.FJCIKNAKJOG != 0 {
             my_size += ::protobuf::rt::int32_size(14, self.FJCIKNAKJOG);
+        }
+        if self.JPPAGGPJOMO != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.JPPAGGPJOMO);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -124,13 +124,13 @@ impl ::protobuf::Message for CACKKIOEOEF {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.OLJCAJMFJPO.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
-        }
-        if self.JPPAGGPJOMO != 0 {
-            os.write_uint32(12, self.JPPAGGPJOMO)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
         if self.FJCIKNAKJOG != 0 {
             os.write_int32(14, self.FJCIKNAKJOG)?;
+        }
+        if self.JPPAGGPJOMO != 0 {
+            os.write_uint32(15, self.JPPAGGPJOMO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -150,16 +150,16 @@ impl ::protobuf::Message for CACKKIOEOEF {
 
     fn clear(&mut self) {
         self.OLJCAJMFJPO.clear();
-        self.JPPAGGPJOMO = 0;
         self.FJCIKNAKJOG = 0;
+        self.JPPAGGPJOMO = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CACKKIOEOEF {
         static instance: CACKKIOEOEF = CACKKIOEOEF {
             OLJCAJMFJPO: ::protobuf::MessageField::none(),
-            JPPAGGPJOMO: 0,
             FJCIKNAKJOG: 0,
+            JPPAGGPJOMO: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for CACKKIOEOEF {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CACKKIOEOEF.proto\x1a\x11LMNCBIDKHLF.proto\"\x81\x01\n\x0bCACKKIOE\
-    OEF\x12.\n\x0bOLJCAJMFJPO\x18\x08\x20\x01(\x0b2\x0c.LMNCBIDKHLFR\x0bOLJC\
-    AJMFJPO\x12\x20\n\x0bJPPAGGPJOMO\x18\x0c\x20\x01(\rR\x0bJPPAGGPJOMO\x12\
-    \x20\n\x0bFJCIKNAKJOG\x18\x0e\x20\x01(\x05R\x0bFJCIKNAKJOGb\x06proto3\
+    OEF\x12.\n\x0bOLJCAJMFJPO\x18\x0b\x20\x01(\x0b2\x0c.LMNCBIDKHLFR\x0bOLJC\
+    AJMFJPO\x12\x20\n\x0bFJCIKNAKJOG\x18\x0e\x20\x01(\x05R\x0bFJCIKNAKJOG\
+    \x12\x20\n\x0bJPPAGGPJOMO\x18\x0f\x20\x01(\rR\x0bJPPAGGPJOMOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

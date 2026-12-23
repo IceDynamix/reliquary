@@ -30,10 +30,10 @@ pub struct SelectPamSkinScRsp {
     // message fields
     // @@protoc_insertion_point(field:SelectPamSkinScRsp.cur_skin)
     pub cur_skin: u32,
-    // @@protoc_insertion_point(field:SelectPamSkinScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:SelectPamSkinScRsp.set_skin)
     pub set_skin: u32,
+    // @@protoc_insertion_point(field:SelectPamSkinScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:SelectPamSkinScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl SelectPamSkinScRsp {
             |m: &mut SelectPamSkinScRsp| { &mut m.cur_skin },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &SelectPamSkinScRsp| { &m.retcode },
-            |m: &mut SelectPamSkinScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "set_skin",
             |m: &SelectPamSkinScRsp| { &m.set_skin },
             |m: &mut SelectPamSkinScRsp| { &mut m.set_skin },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &SelectPamSkinScRsp| { &m.retcode },
+            |m: &mut SelectPamSkinScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SelectPamSkinScRsp>(
             "SelectPamSkinScRsp",
@@ -89,11 +89,11 @@ impl ::protobuf::Message for SelectPamSkinScRsp {
                 16 => {
                     self.cur_skin = is.read_uint32()?;
                 },
-                32 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                96 => {
+                48 => {
                     self.set_skin = is.read_uint32()?;
+                },
+                64 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -110,11 +110,11 @@ impl ::protobuf::Message for SelectPamSkinScRsp {
         if self.cur_skin != 0 {
             my_size += ::protobuf::rt::uint32_size(2, self.cur_skin);
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
-        }
         if self.set_skin != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.set_skin);
+            my_size += ::protobuf::rt::uint32_size(6, self.set_skin);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -125,11 +125,11 @@ impl ::protobuf::Message for SelectPamSkinScRsp {
         if self.cur_skin != 0 {
             os.write_uint32(2, self.cur_skin)?;
         }
-        if self.retcode != 0 {
-            os.write_uint32(4, self.retcode)?;
-        }
         if self.set_skin != 0 {
-            os.write_uint32(12, self.set_skin)?;
+            os.write_uint32(6, self.set_skin)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(8, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for SelectPamSkinScRsp {
 
     fn clear(&mut self) {
         self.cur_skin = 0;
-        self.retcode = 0;
         self.set_skin = 0;
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SelectPamSkinScRsp {
         static instance: SelectPamSkinScRsp = SelectPamSkinScRsp {
             cur_skin: 0,
-            retcode: 0,
             set_skin: 0,
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for SelectPamSkinScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x18SelectPamSkinScRsp.proto\"d\n\x12SelectPamSkinScRsp\x12\x19\n\x08c\
-    ur_skin\x18\x02\x20\x01(\rR\x07curSkin\x12\x18\n\x07retcode\x18\x04\x20\
-    \x01(\rR\x07retcode\x12\x19\n\x08set_skin\x18\x0c\x20\x01(\rR\x07setSkin\
-    b\x06proto3\
+    ur_skin\x18\x02\x20\x01(\rR\x07curSkin\x12\x19\n\x08set_skin\x18\x06\x20\
+    \x01(\rR\x07setSkin\x12\x18\n\x07retcode\x18\x08\x20\x01(\rR\x07retcodeb\
+    \x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

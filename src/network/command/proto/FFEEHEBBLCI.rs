@@ -30,18 +30,18 @@ pub struct FFEEHEBBLCI {
     // message fields
     // @@protoc_insertion_point(field:FFEEHEBBLCI.DAHOMKDLEGI)
     pub DAHOMKDLEGI: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:FFEEHEBBLCI.OMILGFHKGBC)
-    pub OMILGFHKGBC: u32,
-    // @@protoc_insertion_point(field:FFEEHEBBLCI.event_id)
-    pub event_id: u32,
-    // @@protoc_insertion_point(field:FFEEHEBBLCI.JGPIOFGPBGE)
-    pub JGPIOFGPBGE: u32,
-    // @@protoc_insertion_point(field:FFEEHEBBLCI.PKDANDJFAON)
-    pub PKDANDJFAON: u32,
-    // @@protoc_insertion_point(field:FFEEHEBBLCI.JJBKGGDAGIM)
-    pub JJBKGGDAGIM: u32,
     // @@protoc_insertion_point(field:FFEEHEBBLCI.state)
     pub state: ::protobuf::EnumOrUnknown<super::MuseumRandomEventState::MuseumRandomEventState>,
+    // @@protoc_insertion_point(field:FFEEHEBBLCI.OMILGFHKGBC)
+    pub OMILGFHKGBC: u32,
+    // @@protoc_insertion_point(field:FFEEHEBBLCI.JJBKGGDAGIM)
+    pub JJBKGGDAGIM: u32,
+    // @@protoc_insertion_point(field:FFEEHEBBLCI.JGPIOFGPBGE)
+    pub JGPIOFGPBGE: u32,
+    // @@protoc_insertion_point(field:FFEEHEBBLCI.event_id)
+    pub event_id: u32,
+    // @@protoc_insertion_point(field:FFEEHEBBLCI.PKDANDJFAON)
+    pub PKDANDJFAON: u32,
     // special fields
     // @@protoc_insertion_point(special_field:FFEEHEBBLCI.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -67,24 +67,14 @@ impl FFEEHEBBLCI {
             |m: &mut FFEEHEBBLCI| { &mut m.DAHOMKDLEGI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "state",
+            |m: &FFEEHEBBLCI| { &m.state },
+            |m: &mut FFEEHEBBLCI| { &mut m.state },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "OMILGFHKGBC",
             |m: &FFEEHEBBLCI| { &m.OMILGFHKGBC },
             |m: &mut FFEEHEBBLCI| { &mut m.OMILGFHKGBC },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "event_id",
-            |m: &FFEEHEBBLCI| { &m.event_id },
-            |m: &mut FFEEHEBBLCI| { &mut m.event_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JGPIOFGPBGE",
-            |m: &FFEEHEBBLCI| { &m.JGPIOFGPBGE },
-            |m: &mut FFEEHEBBLCI| { &mut m.JGPIOFGPBGE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PKDANDJFAON",
-            |m: &FFEEHEBBLCI| { &m.PKDANDJFAON },
-            |m: &mut FFEEHEBBLCI| { &mut m.PKDANDJFAON },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JJBKGGDAGIM",
@@ -92,9 +82,19 @@ impl FFEEHEBBLCI {
             |m: &mut FFEEHEBBLCI| { &mut m.JJBKGGDAGIM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "state",
-            |m: &FFEEHEBBLCI| { &m.state },
-            |m: &mut FFEEHEBBLCI| { &mut m.state },
+            "JGPIOFGPBGE",
+            |m: &FFEEHEBBLCI| { &m.JGPIOFGPBGE },
+            |m: &mut FFEEHEBBLCI| { &mut m.JGPIOFGPBGE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "event_id",
+            |m: &FFEEHEBBLCI| { &m.event_id },
+            |m: &mut FFEEHEBBLCI| { &mut m.event_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "PKDANDJFAON",
+            |m: &FFEEHEBBLCI| { &m.PKDANDJFAON },
+            |m: &mut FFEEHEBBLCI| { &mut m.PKDANDJFAON },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FFEEHEBBLCI>(
             "FFEEHEBBLCI",
@@ -120,23 +120,23 @@ impl ::protobuf::Message for FFEEHEBBLCI {
                 8 => {
                     self.DAHOMKDLEGI.push(is.read_uint32()?);
                 },
-                32 => {
-                    self.OMILGFHKGBC = is.read_uint32()?;
-                },
                 40 => {
-                    self.event_id = is.read_uint32()?;
-                },
-                48 => {
-                    self.JGPIOFGPBGE = is.read_uint32()?;
+                    self.state = is.read_enum_or_unknown()?;
                 },
                 56 => {
-                    self.PKDANDJFAON = is.read_uint32()?;
+                    self.OMILGFHKGBC = is.read_uint32()?;
                 },
                 64 => {
                     self.JJBKGGDAGIM = is.read_uint32()?;
                 },
-                80 => {
-                    self.state = is.read_enum_or_unknown()?;
+                72 => {
+                    self.JGPIOFGPBGE = is.read_uint32()?;
+                },
+                88 => {
+                    self.event_id = is.read_uint32()?;
+                },
+                96 => {
+                    self.PKDANDJFAON = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -151,23 +151,23 @@ impl ::protobuf::Message for FFEEHEBBLCI {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.DAHOMKDLEGI);
+        if self.state != ::protobuf::EnumOrUnknown::new(super::MuseumRandomEventState::MuseumRandomEventState::MuseumRandomEventState_None) {
+            my_size += ::protobuf::rt::int32_size(5, self.state.value());
+        }
         if self.OMILGFHKGBC != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.OMILGFHKGBC);
-        }
-        if self.event_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.event_id);
-        }
-        if self.JGPIOFGPBGE != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.JGPIOFGPBGE);
-        }
-        if self.PKDANDJFAON != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.PKDANDJFAON);
+            my_size += ::protobuf::rt::uint32_size(7, self.OMILGFHKGBC);
         }
         if self.JJBKGGDAGIM != 0 {
             my_size += ::protobuf::rt::uint32_size(8, self.JJBKGGDAGIM);
         }
-        if self.state != ::protobuf::EnumOrUnknown::new(super::MuseumRandomEventState::MuseumRandomEventState::MuseumRandomEventState_None) {
-            my_size += ::protobuf::rt::int32_size(10, self.state.value());
+        if self.JGPIOFGPBGE != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.JGPIOFGPBGE);
+        }
+        if self.event_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.event_id);
+        }
+        if self.PKDANDJFAON != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.PKDANDJFAON);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -176,23 +176,23 @@ impl ::protobuf::Message for FFEEHEBBLCI {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         os.write_repeated_packed_uint32(1, &self.DAHOMKDLEGI)?;
+        if self.state != ::protobuf::EnumOrUnknown::new(super::MuseumRandomEventState::MuseumRandomEventState::MuseumRandomEventState_None) {
+            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.state))?;
+        }
         if self.OMILGFHKGBC != 0 {
-            os.write_uint32(4, self.OMILGFHKGBC)?;
-        }
-        if self.event_id != 0 {
-            os.write_uint32(5, self.event_id)?;
-        }
-        if self.JGPIOFGPBGE != 0 {
-            os.write_uint32(6, self.JGPIOFGPBGE)?;
-        }
-        if self.PKDANDJFAON != 0 {
-            os.write_uint32(7, self.PKDANDJFAON)?;
+            os.write_uint32(7, self.OMILGFHKGBC)?;
         }
         if self.JJBKGGDAGIM != 0 {
             os.write_uint32(8, self.JJBKGGDAGIM)?;
         }
-        if self.state != ::protobuf::EnumOrUnknown::new(super::MuseumRandomEventState::MuseumRandomEventState::MuseumRandomEventState_None) {
-            os.write_enum(10, ::protobuf::EnumOrUnknown::value(&self.state))?;
+        if self.JGPIOFGPBGE != 0 {
+            os.write_uint32(9, self.JGPIOFGPBGE)?;
+        }
+        if self.event_id != 0 {
+            os.write_uint32(11, self.event_id)?;
+        }
+        if self.PKDANDJFAON != 0 {
+            os.write_uint32(12, self.PKDANDJFAON)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -212,24 +212,24 @@ impl ::protobuf::Message for FFEEHEBBLCI {
 
     fn clear(&mut self) {
         self.DAHOMKDLEGI.clear();
-        self.OMILGFHKGBC = 0;
-        self.event_id = 0;
-        self.JGPIOFGPBGE = 0;
-        self.PKDANDJFAON = 0;
-        self.JJBKGGDAGIM = 0;
         self.state = ::protobuf::EnumOrUnknown::new(super::MuseumRandomEventState::MuseumRandomEventState::MuseumRandomEventState_None);
+        self.OMILGFHKGBC = 0;
+        self.JJBKGGDAGIM = 0;
+        self.JGPIOFGPBGE = 0;
+        self.event_id = 0;
+        self.PKDANDJFAON = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FFEEHEBBLCI {
         static instance: FFEEHEBBLCI = FFEEHEBBLCI {
             DAHOMKDLEGI: ::std::vec::Vec::new(),
-            OMILGFHKGBC: 0,
-            event_id: 0,
-            JGPIOFGPBGE: 0,
-            PKDANDJFAON: 0,
-            JJBKGGDAGIM: 0,
             state: ::protobuf::EnumOrUnknown::from_i32(0),
+            OMILGFHKGBC: 0,
+            JJBKGGDAGIM: 0,
+            JGPIOFGPBGE: 0,
+            event_id: 0,
+            PKDANDJFAON: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -256,12 +256,12 @@ impl ::protobuf::reflect::ProtobufValue for FFEEHEBBLCI {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FFEEHEBBLCI.proto\x1a\x1cMuseumRandomEventState.proto\"\x81\x02\n\
     \x0bFFEEHEBBLCI\x12\x20\n\x0bDAHOMKDLEGI\x18\x01\x20\x03(\rR\x0bDAHOMKDL\
-    EGI\x12\x20\n\x0bOMILGFHKGBC\x18\x04\x20\x01(\rR\x0bOMILGFHKGBC\x12\x19\
-    \n\x08event_id\x18\x05\x20\x01(\rR\x07eventId\x12\x20\n\x0bJGPIOFGPBGE\
-    \x18\x06\x20\x01(\rR\x0bJGPIOFGPBGE\x12\x20\n\x0bPKDANDJFAON\x18\x07\x20\
-    \x01(\rR\x0bPKDANDJFAON\x12\x20\n\x0bJJBKGGDAGIM\x18\x08\x20\x01(\rR\x0b\
-    JJBKGGDAGIM\x12-\n\x05state\x18\n\x20\x01(\x0e2\x17.MuseumRandomEventSta\
-    teR\x05stateb\x06proto3\
+    EGI\x12-\n\x05state\x18\x05\x20\x01(\x0e2\x17.MuseumRandomEventStateR\
+    \x05state\x12\x20\n\x0bOMILGFHKGBC\x18\x07\x20\x01(\rR\x0bOMILGFHKGBC\
+    \x12\x20\n\x0bJJBKGGDAGIM\x18\x08\x20\x01(\rR\x0bJJBKGGDAGIM\x12\x20\n\
+    \x0bJGPIOFGPBGE\x18\t\x20\x01(\rR\x0bJGPIOFGPBGE\x12\x19\n\x08event_id\
+    \x18\x0b\x20\x01(\rR\x07eventId\x12\x20\n\x0bPKDANDJFAON\x18\x0c\x20\x01\
+    (\rR\x0bPKDANDJFAONb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

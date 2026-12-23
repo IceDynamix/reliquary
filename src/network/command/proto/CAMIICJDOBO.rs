@@ -45,7 +45,7 @@ impl CAMIICJDOBO {
         ::std::default::Default::default()
     }
 
-    // .MLAENDOFBCK NCGOOEMOBIC = 9;
+    // .MLAENDOFBCK NCGOOEMOBIC = 13;
 
     pub fn NCGOOEMOBIC(&self) -> &super::MLAENDOFBCK::MLAENDOFBCK {
         match self.FFBBOFAGGDI {
@@ -94,7 +94,7 @@ impl CAMIICJDOBO {
         }
     }
 
-    // .EFIEAIJBHIB ECDACDNDHGO = 10;
+    // .EFIEAIJBHIB ECDACDNDHGO = 15;
 
     pub fn ECDACDNDHGO(&self) -> &super::EFIEAIJBHIB::EFIEAIJBHIB {
         match self.FFBBOFAGGDI {
@@ -179,10 +179,10 @@ impl ::protobuf::Message for CAMIICJDOBO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                74 => {
+                106 => {
                     self.FFBBOFAGGDI = ::std::option::Option::Some(camiicjdobo::FFBBOFAGGDI::NCGOOEMOBIC(is.read_message()?));
                 },
-                82 => {
+                122 => {
                     self.FFBBOFAGGDI = ::std::option::Option::Some(camiicjdobo::FFBBOFAGGDI::ECDACDNDHGO(is.read_message()?));
                 },
                 tag => {
@@ -218,10 +218,10 @@ impl ::protobuf::Message for CAMIICJDOBO {
         if let ::std::option::Option::Some(ref v) = self.FFBBOFAGGDI {
             match v {
                 &camiicjdobo::FFBBOFAGGDI::NCGOOEMOBIC(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
                 },
                 &camiicjdobo::FFBBOFAGGDI::ECDACDNDHGO(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
                 },
             };
         }
@@ -305,9 +305,10 @@ pub mod camiicjdobo {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CAMIICJDOBO.proto\x1a\x11EFIEAIJBHIB.proto\x1a\x11MLAENDOFBCK.prot\
-    o\"\x80\x01\n\x0bCAMIICJDOBO\x120\n\x0bNCGOOEMOBIC\x18\t\x20\x01(\x0b2\
-    \x0c.MLAENDOFBCKH\0R\x0bNCGOOEMOBIC\x120\n\x0bECDACDNDHGO\x18\n\x20\x01(\
-    \x0b2\x0c.EFIEAIJBHIBH\0R\x0bECDACDNDHGOB\r\n\x0bFFBBOFAGGDIb\x06proto3\
+    o\"\x80\x01\n\x0bCAMIICJDOBO\x120\n\x0bNCGOOEMOBIC\x18\r\x20\x01(\x0b2\
+    \x0c.MLAENDOFBCKH\0R\x0bNCGOOEMOBIC\x120\n\x0bECDACDNDHGO\x18\x0f\x20\
+    \x01(\x0b2\x0c.EFIEAIJBHIBH\0R\x0bECDACDNDHGOB\r\n\x0bFFBBOFAGGDIb\x06pr\
+    oto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

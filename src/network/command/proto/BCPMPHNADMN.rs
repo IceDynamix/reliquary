@@ -86,16 +86,16 @@ impl ::protobuf::Message for BCPMPHNADMN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                56 => {
                     self.LMEDKDNNNKL = is.read_uint32()?;
                 },
-                56 => {
+                72 => {
                     self.GMANNHPPFPK = is.read_uint32()?;
                 },
-                122 => {
+                114 => {
                     is.read_repeated_packed_uint32_into(&mut self.PGBJIJPACCE)?;
                 },
-                120 => {
+                112 => {
                     self.PGBJIJPACCE.push(is.read_uint32()?);
                 },
                 tag => {
@@ -111,12 +111,12 @@ impl ::protobuf::Message for BCPMPHNADMN {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.LMEDKDNNNKL != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.LMEDKDNNNKL);
+            my_size += ::protobuf::rt::uint32_size(7, self.LMEDKDNNNKL);
         }
         if self.GMANNHPPFPK != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.GMANNHPPFPK);
+            my_size += ::protobuf::rt::uint32_size(9, self.GMANNHPPFPK);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.PGBJIJPACCE);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.PGBJIJPACCE);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -124,12 +124,12 @@ impl ::protobuf::Message for BCPMPHNADMN {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.LMEDKDNNNKL != 0 {
-            os.write_uint32(2, self.LMEDKDNNNKL)?;
+            os.write_uint32(7, self.LMEDKDNNNKL)?;
         }
         if self.GMANNHPPFPK != 0 {
-            os.write_uint32(7, self.GMANNHPPFPK)?;
+            os.write_uint32(9, self.GMANNHPPFPK)?;
         }
-        os.write_repeated_packed_uint32(15, &self.PGBJIJPACCE)?;
+        os.write_repeated_packed_uint32(14, &self.PGBJIJPACCE)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -183,9 +183,9 @@ impl ::protobuf::reflect::ProtobufValue for BCPMPHNADMN {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BCPMPHNADMN.proto\"s\n\x0bBCPMPHNADMN\x12\x20\n\x0bLMEDKDNNNKL\x18\
-    \x02\x20\x01(\rR\x0bLMEDKDNNNKL\x12\x20\n\x0bGMANNHPPFPK\x18\x07\x20\x01\
-    (\rR\x0bGMANNHPPFPK\x12\x20\n\x0bPGBJIJPACCE\x18\x0f\x20\x03(\rR\x0bPGBJ\
-    IJPACCEb\x06proto3\
+    \x07\x20\x01(\rR\x0bLMEDKDNNNKL\x12\x20\n\x0bGMANNHPPFPK\x18\t\x20\x01(\
+    \rR\x0bGMANNHPPFPK\x12\x20\n\x0bPGBJIJPACCE\x18\x0e\x20\x03(\rR\x0bPGBJI\
+    JPACCEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

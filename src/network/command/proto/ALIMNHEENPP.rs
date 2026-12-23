@@ -31,7 +31,7 @@ pub struct ALIMNHEENPP {
     // @@protoc_insertion_point(field:ALIMNHEENPP.role_star)
     pub role_star: u32,
     // @@protoc_insertion_point(field:ALIMNHEENPP.IEBNOGOOEMO)
-    pub IEBNOGOOEMO: ::std::vec::Vec<super::BCCONKJHDJL::BCCONKJHDJL>,
+    pub IEBNOGOOEMO: ::std::vec::Vec<super::GridFightDropEntry::GridFightDropEntry>,
     // @@protoc_insertion_point(field:ALIMNHEENPP.ININNFJHJCM)
     pub ININNFJHJCM: u32,
     // @@protoc_insertion_point(field:ALIMNHEENPP.LNGPEJNADAH)
@@ -203,12 +203,12 @@ impl ::protobuf::reflect::ProtobufValue for ALIMNHEENPP {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ALIMNHEENPP.proto\x1a\x11BCCONKJHDJL.proto\x1a\x11BDNAPDDNGFL.prot\
-    o\"\xac\x01\n\x0bALIMNHEENPP\x12\x1b\n\trole_star\x18\x01\x20\x01(\rR\
-    \x08roleStar\x12.\n\x0bIEBNOGOOEMO\x18\x02\x20\x03(\x0b2\x0c.BCCONKJHDJL\
-    R\x0bIEBNOGOOEMO\x12\x20\n\x0bININNFJHJCM\x18\x03\x20\x01(\rR\x0bININNFJ\
-    HJCM\x12.\n\x0bLNGPEJNADAH\x18\x04\x20\x03(\x0b2\x0c.BDNAPDDNGFLR\x0bLNG\
-    PEJNADAHb\x06proto3\
+    \n\x11ALIMNHEENPP.proto\x1a\x11BDNAPDDNGFL.proto\x1a\x18GridFightDropEnt\
+    ry.proto\"\xb3\x01\n\x0bALIMNHEENPP\x12\x1b\n\trole_star\x18\x01\x20\x01\
+    (\rR\x08roleStar\x125\n\x0bIEBNOGOOEMO\x18\x02\x20\x03(\x0b2\x13.GridFig\
+    htDropEntryR\x0bIEBNOGOOEMO\x12\x20\n\x0bININNFJHJCM\x18\x03\x20\x01(\rR\
+    \x0bININNFJHJCM\x12.\n\x0bLNGPEJNADAH\x18\x04\x20\x03(\x0b2\x0c.BDNAPDDN\
+    GFLR\x0bLNGPEJNADAHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -226,8 +226,8 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(2);
-            deps.push(super::BCCONKJHDJL::file_descriptor().clone());
             deps.push(super::BDNAPDDNGFL::file_descriptor().clone());
+            deps.push(super::GridFightDropEntry::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(ALIMNHEENPP::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

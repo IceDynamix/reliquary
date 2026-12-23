@@ -28,48 +28,48 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct GFHCKBHCNDF {
     // message fields
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.FKDFHHLLDEB)
-    pub FKDFHHLLDEB: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.FDBNNLFJGPD)
-    pub FDBNNLFJGPD: bool,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.level_id)
-    pub level_id: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.AIJJAKIFABF)
-    pub AIJJAKIFABF: bool,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.CJJMDMOCPDJ)
+    pub CJJMDMOCPDJ: u32,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.MBNNIKFMLDG)
     pub MBNNIKFMLDG: ::protobuf::EnumOrUnknown<super::EJLGEOKIJKH::EJLGEOKIJKH>,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.IHPLBMKACIP)
     pub IHPLBMKACIP: u32,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.level_id)
+    pub level_id: u32,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.DNOLEOMJHLH)
     pub DNOLEOMJHLH: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.OIBCHBJCHJE)
-    pub OIBCHBJCHJE: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.CJJMDMOCPDJ)
-    pub CJJMDMOCPDJ: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.GNAMNBDIEKG)
-    pub GNAMNBDIEKG: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.DDPBFAENJJN)
-    pub DDPBFAENJJN: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.FHDBCDEPBAK)
-    pub FHDBCDEPBAK: u32,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.NFPLNBKIFCF)
-    pub NFPLNBKIFCF: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.DOJGFCKAGKB)
     pub DOJGFCKAGKB: ::protobuf::EnumOrUnknown<super::EJLGEOKIJKH::EJLGEOKIJKH>,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.PCJGJAEHCND)
-    pub PCJGJAEHCND: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.phase)
-    pub phase: ::protobuf::EnumOrUnknown<super::DNLHKFILMLB::DNLHKFILMLB>,
-    // @@protoc_insertion_point(field:GFHCKBHCNDF.INAFGKBABFA)
-    pub INAFGKBABFA: ::protobuf::MessageField<super::NMOPLIGAKGM::NMOPLIGAKGM>,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.AIJJAKIFABF)
+    pub AIJJAKIFABF: bool,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.match_id)
+    pub match_id: u32,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.DDPBFAENJJN)
+    pub DDPBFAENJJN: u32,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.FKDFHHLLDEB)
+    pub FKDFHHLLDEB: u32,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.NFPLNBKIFCF)
+    pub NFPLNBKIFCF: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.FDBNNLFJGPD)
+    pub FDBNNLFJGPD: bool,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.FHDBCDEPBAK)
+    pub FHDBCDEPBAK: u32,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.OIBCHBJCHJE)
+    pub OIBCHBJCHJE: u32,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.team_a)
+    pub team_a: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.DFLEOIGPLNM)
     pub DFLEOIGPLNM: ::std::vec::Vec<super::LMLNNHKJEIP::LMLNNHKJEIP>,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.PGJIJDGABEH)
     pub PGJIJDGABEH: u32,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.NDPPLFOMONL)
     pub NDPPLFOMONL: ::std::vec::Vec<super::CABIEDFJFBI::CABIEDFJFBI>,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.INAFGKBABFA)
+    pub INAFGKBABFA: ::protobuf::MessageField<super::NMOPLIGAKGM::NMOPLIGAKGM>,
     // @@protoc_insertion_point(field:GFHCKBHCNDF.KHJNMEGOKOM)
     pub KHJNMEGOKOM: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:GFHCKBHCNDF.phase)
+    pub phase: ::protobuf::EnumOrUnknown<super::DNLHKFILMLB::DNLHKFILMLB>,
     // special fields
     // @@protoc_insertion_point(special_field:GFHCKBHCNDF.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -90,24 +90,9 @@ impl GFHCKBHCNDF {
         let mut fields = ::std::vec::Vec::with_capacity(21);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FKDFHHLLDEB",
-            |m: &GFHCKBHCNDF| { &m.FKDFHHLLDEB },
-            |m: &mut GFHCKBHCNDF| { &mut m.FKDFHHLLDEB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FDBNNLFJGPD",
-            |m: &GFHCKBHCNDF| { &m.FDBNNLFJGPD },
-            |m: &mut GFHCKBHCNDF| { &mut m.FDBNNLFJGPD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "level_id",
-            |m: &GFHCKBHCNDF| { &m.level_id },
-            |m: &mut GFHCKBHCNDF| { &mut m.level_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AIJJAKIFABF",
-            |m: &GFHCKBHCNDF| { &m.AIJJAKIFABF },
-            |m: &mut GFHCKBHCNDF| { &mut m.AIJJAKIFABF },
+            "CJJMDMOCPDJ",
+            |m: &GFHCKBHCNDF| { &m.CJJMDMOCPDJ },
+            |m: &mut GFHCKBHCNDF| { &mut m.CJJMDMOCPDJ },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MBNNIKFMLDG",
@@ -120,24 +105,29 @@ impl GFHCKBHCNDF {
             |m: &mut GFHCKBHCNDF| { &mut m.IHPLBMKACIP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "level_id",
+            |m: &GFHCKBHCNDF| { &m.level_id },
+            |m: &mut GFHCKBHCNDF| { &mut m.level_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DNOLEOMJHLH",
             |m: &GFHCKBHCNDF| { &m.DNOLEOMJHLH },
             |m: &mut GFHCKBHCNDF| { &mut m.DNOLEOMJHLH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OIBCHBJCHJE",
-            |m: &GFHCKBHCNDF| { &m.OIBCHBJCHJE },
-            |m: &mut GFHCKBHCNDF| { &mut m.OIBCHBJCHJE },
+            "DOJGFCKAGKB",
+            |m: &GFHCKBHCNDF| { &m.DOJGFCKAGKB },
+            |m: &mut GFHCKBHCNDF| { &mut m.DOJGFCKAGKB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CJJMDMOCPDJ",
-            |m: &GFHCKBHCNDF| { &m.CJJMDMOCPDJ },
-            |m: &mut GFHCKBHCNDF| { &mut m.CJJMDMOCPDJ },
+            "AIJJAKIFABF",
+            |m: &GFHCKBHCNDF| { &m.AIJJAKIFABF },
+            |m: &mut GFHCKBHCNDF| { &mut m.AIJJAKIFABF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GNAMNBDIEKG",
-            |m: &GFHCKBHCNDF| { &m.GNAMNBDIEKG },
-            |m: &mut GFHCKBHCNDF| { &mut m.GNAMNBDIEKG },
+            "match_id",
+            |m: &GFHCKBHCNDF| { &m.match_id },
+            |m: &mut GFHCKBHCNDF| { &mut m.match_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DDPBFAENJJN",
@@ -145,9 +135,9 @@ impl GFHCKBHCNDF {
             |m: &mut GFHCKBHCNDF| { &mut m.DDPBFAENJJN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FHDBCDEPBAK",
-            |m: &GFHCKBHCNDF| { &m.FHDBCDEPBAK },
-            |m: &mut GFHCKBHCNDF| { &mut m.FHDBCDEPBAK },
+            "FKDFHHLLDEB",
+            |m: &GFHCKBHCNDF| { &m.FKDFHHLLDEB },
+            |m: &mut GFHCKBHCNDF| { &mut m.FKDFHHLLDEB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "NFPLNBKIFCF",
@@ -155,24 +145,24 @@ impl GFHCKBHCNDF {
             |m: &mut GFHCKBHCNDF| { &mut m.NFPLNBKIFCF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DOJGFCKAGKB",
-            |m: &GFHCKBHCNDF| { &m.DOJGFCKAGKB },
-            |m: &mut GFHCKBHCNDF| { &mut m.DOJGFCKAGKB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "PCJGJAEHCND",
-            |m: &GFHCKBHCNDF| { &m.PCJGJAEHCND },
-            |m: &mut GFHCKBHCNDF| { &mut m.PCJGJAEHCND },
+            "FDBNNLFJGPD",
+            |m: &GFHCKBHCNDF| { &m.FDBNNLFJGPD },
+            |m: &mut GFHCKBHCNDF| { &mut m.FDBNNLFJGPD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "phase",
-            |m: &GFHCKBHCNDF| { &m.phase },
-            |m: &mut GFHCKBHCNDF| { &mut m.phase },
+            "FHDBCDEPBAK",
+            |m: &GFHCKBHCNDF| { &m.FHDBCDEPBAK },
+            |m: &mut GFHCKBHCNDF| { &mut m.FHDBCDEPBAK },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NMOPLIGAKGM::NMOPLIGAKGM>(
-            "INAFGKBABFA",
-            |m: &GFHCKBHCNDF| { &m.INAFGKBABFA },
-            |m: &mut GFHCKBHCNDF| { &mut m.INAFGKBABFA },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "OIBCHBJCHJE",
+            |m: &GFHCKBHCNDF| { &m.OIBCHBJCHJE },
+            |m: &mut GFHCKBHCNDF| { &mut m.OIBCHBJCHJE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "team_a",
+            |m: &GFHCKBHCNDF| { &m.team_a },
+            |m: &mut GFHCKBHCNDF| { &mut m.team_a },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "DFLEOIGPLNM",
@@ -189,10 +179,20 @@ impl GFHCKBHCNDF {
             |m: &GFHCKBHCNDF| { &m.NDPPLFOMONL },
             |m: &mut GFHCKBHCNDF| { &mut m.NDPPLFOMONL },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::NMOPLIGAKGM::NMOPLIGAKGM>(
+            "INAFGKBABFA",
+            |m: &GFHCKBHCNDF| { &m.INAFGKBABFA },
+            |m: &mut GFHCKBHCNDF| { &mut m.INAFGKBABFA },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "KHJNMEGOKOM",
             |m: &GFHCKBHCNDF| { &m.KHJNMEGOKOM },
             |m: &mut GFHCKBHCNDF| { &mut m.KHJNMEGOKOM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "phase",
+            |m: &GFHCKBHCNDF| { &m.phase },
+            |m: &mut GFHCKBHCNDF| { &mut m.phase },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GFHCKBHCNDF>(
             "GFHCKBHCNDF",
@@ -213,76 +213,76 @@ impl ::protobuf::Message for GFHCKBHCNDF {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.FKDFHHLLDEB = is.read_uint32()?;
-                },
-                16 => {
-                    self.FDBNNLFJGPD = is.read_bool()?;
-                },
-                24 => {
-                    self.level_id = is.read_uint32()?;
-                },
-                32 => {
-                    self.AIJJAKIFABF = is.read_bool()?;
-                },
-                40 => {
-                    self.MBNNIKFMLDG = is.read_enum_or_unknown()?;
-                },
-                48 => {
-                    self.IHPLBMKACIP = is.read_uint32()?;
-                },
-                56 => {
-                    self.DNOLEOMJHLH = is.read_uint32()?;
-                },
-                64 => {
-                    self.OIBCHBJCHJE = is.read_uint32()?;
-                },
-                72 => {
                     self.CJJMDMOCPDJ = is.read_uint32()?;
                 },
-                80 => {
-                    self.GNAMNBDIEKG = is.read_uint32()?;
+                16 => {
+                    self.MBNNIKFMLDG = is.read_enum_or_unknown()?;
                 },
-                88 => {
-                    self.DDPBFAENJJN = is.read_uint32()?;
+                24 => {
+                    self.IHPLBMKACIP = is.read_uint32()?;
                 },
-                96 => {
-                    self.FHDBCDEPBAK = is.read_uint32()?;
+                32 => {
+                    self.level_id = is.read_uint32()?;
                 },
-                106 => {
-                    is.read_repeated_packed_uint32_into(&mut self.NFPLNBKIFCF)?;
+                40 => {
+                    self.DNOLEOMJHLH = is.read_uint32()?;
                 },
-                104 => {
-                    self.NFPLNBKIFCF.push(is.read_uint32()?);
-                },
-                112 => {
+                48 => {
                     self.DOJGFCKAGKB = is.read_enum_or_unknown()?;
                 },
+                56 => {
+                    self.AIJJAKIFABF = is.read_bool()?;
+                },
+                64 => {
+                    self.match_id = is.read_uint32()?;
+                },
+                72 => {
+                    self.DDPBFAENJJN = is.read_uint32()?;
+                },
+                80 => {
+                    self.FKDFHHLLDEB = is.read_uint32()?;
+                },
+                90 => {
+                    is.read_repeated_packed_uint32_into(&mut self.NFPLNBKIFCF)?;
+                },
+                88 => {
+                    self.NFPLNBKIFCF.push(is.read_uint32()?);
+                },
+                96 => {
+                    self.FDBNNLFJGPD = is.read_bool()?;
+                },
+                104 => {
+                    self.FHDBCDEPBAK = is.read_uint32()?;
+                },
+                112 => {
+                    self.OIBCHBJCHJE = is.read_uint32()?;
+                },
                 122 => {
-                    is.read_repeated_packed_uint32_into(&mut self.PCJGJAEHCND)?;
+                    is.read_repeated_packed_uint32_into(&mut self.team_a)?;
                 },
                 120 => {
-                    self.PCJGJAEHCND.push(is.read_uint32()?);
+                    self.team_a.push(is.read_uint32()?);
                 },
-                1960 => {
-                    self.phase = is.read_enum_or_unknown()?;
-                },
-                3378 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.INAFGKBABFA)?;
-                },
-                4226 => {
+                522 => {
                     self.DFLEOIGPLNM.push(is.read_message()?);
                 },
-                4800 => {
+                6808 => {
                     self.PGJIJDGABEH = is.read_uint32()?;
                 },
-                7114 => {
+                9338 => {
                     self.NDPPLFOMONL.push(is.read_message()?);
                 },
-                15730 => {
+                14090 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.INAFGKBABFA)?;
+                },
+                14154 => {
                     is.read_repeated_packed_uint32_into(&mut self.KHJNMEGOKOM)?;
                 },
-                15728 => {
+                14152 => {
                     self.KHJNMEGOKOM.push(is.read_uint32()?);
+                },
+                14400 => {
+                    self.phase = is.read_enum_or_unknown()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -296,129 +296,129 @@ impl ::protobuf::Message for GFHCKBHCNDF {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.FKDFHHLLDEB != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.FKDFHHLLDEB);
+        if self.CJJMDMOCPDJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.CJJMDMOCPDJ);
         }
-        if self.FDBNNLFJGPD != false {
-            my_size += 1 + 1;
+        if self.MBNNIKFMLDG != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
+            my_size += ::protobuf::rt::int32_size(2, self.MBNNIKFMLDG.value());
+        }
+        if self.IHPLBMKACIP != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.IHPLBMKACIP);
         }
         if self.level_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.level_id);
+            my_size += ::protobuf::rt::uint32_size(4, self.level_id);
+        }
+        if self.DNOLEOMJHLH != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.DNOLEOMJHLH);
+        }
+        if self.DOJGFCKAGKB != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
+            my_size += ::protobuf::rt::int32_size(6, self.DOJGFCKAGKB.value());
         }
         if self.AIJJAKIFABF != false {
             my_size += 1 + 1;
         }
-        if self.MBNNIKFMLDG != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
-            my_size += ::protobuf::rt::int32_size(5, self.MBNNIKFMLDG.value());
-        }
-        if self.IHPLBMKACIP != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.IHPLBMKACIP);
-        }
-        if self.DNOLEOMJHLH != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.DNOLEOMJHLH);
-        }
-        if self.OIBCHBJCHJE != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.OIBCHBJCHJE);
-        }
-        if self.CJJMDMOCPDJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.CJJMDMOCPDJ);
-        }
-        if self.GNAMNBDIEKG != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.GNAMNBDIEKG);
+        if self.match_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.match_id);
         }
         if self.DDPBFAENJJN != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.DDPBFAENJJN);
+            my_size += ::protobuf::rt::uint32_size(9, self.DDPBFAENJJN);
+        }
+        if self.FKDFHHLLDEB != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.FKDFHHLLDEB);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.NFPLNBKIFCF);
+        if self.FDBNNLFJGPD != false {
+            my_size += 1 + 1;
         }
         if self.FHDBCDEPBAK != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.FHDBCDEPBAK);
+            my_size += ::protobuf::rt::uint32_size(13, self.FHDBCDEPBAK);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.NFPLNBKIFCF);
-        if self.DOJGFCKAGKB != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
-            my_size += ::protobuf::rt::int32_size(14, self.DOJGFCKAGKB.value());
+        if self.OIBCHBJCHJE != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.OIBCHBJCHJE);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.PCJGJAEHCND);
-        if self.phase != ::protobuf::EnumOrUnknown::new(super::DNLHKFILMLB::DNLHKFILMLB::DNLHKFILMLB_JHICPCLLELB) {
-            my_size += ::protobuf::rt::int32_size(245, self.phase.value());
-        }
-        if let Some(v) = self.INAFGKBABFA.as_ref() {
-            let len = v.compute_size();
-            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.team_a);
         for value in &self.DFLEOIGPLNM {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.PGJIJDGABEH != 0 {
-            my_size += ::protobuf::rt::uint32_size(600, self.PGJIJDGABEH);
+            my_size += ::protobuf::rt::uint32_size(851, self.PGJIJDGABEH);
         }
         for value in &self.NDPPLFOMONL {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(1966, &self.KHJNMEGOKOM);
+        if let Some(v) = self.INAFGKBABFA.as_ref() {
+            let len = v.compute_size();
+            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(1769, &self.KHJNMEGOKOM);
+        if self.phase != ::protobuf::EnumOrUnknown::new(super::DNLHKFILMLB::DNLHKFILMLB::DNLHKFILMLB_JHICPCLLELB) {
+            my_size += ::protobuf::rt::int32_size(1800, self.phase.value());
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.FKDFHHLLDEB != 0 {
-            os.write_uint32(1, self.FKDFHHLLDEB)?;
-        }
-        if self.FDBNNLFJGPD != false {
-            os.write_bool(2, self.FDBNNLFJGPD)?;
-        }
-        if self.level_id != 0 {
-            os.write_uint32(3, self.level_id)?;
-        }
-        if self.AIJJAKIFABF != false {
-            os.write_bool(4, self.AIJJAKIFABF)?;
+        if self.CJJMDMOCPDJ != 0 {
+            os.write_uint32(1, self.CJJMDMOCPDJ)?;
         }
         if self.MBNNIKFMLDG != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
-            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.MBNNIKFMLDG))?;
+            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.MBNNIKFMLDG))?;
         }
         if self.IHPLBMKACIP != 0 {
-            os.write_uint32(6, self.IHPLBMKACIP)?;
+            os.write_uint32(3, self.IHPLBMKACIP)?;
+        }
+        if self.level_id != 0 {
+            os.write_uint32(4, self.level_id)?;
         }
         if self.DNOLEOMJHLH != 0 {
-            os.write_uint32(7, self.DNOLEOMJHLH)?;
+            os.write_uint32(5, self.DNOLEOMJHLH)?;
         }
-        if self.OIBCHBJCHJE != 0 {
-            os.write_uint32(8, self.OIBCHBJCHJE)?;
+        if self.DOJGFCKAGKB != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
+            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.DOJGFCKAGKB))?;
         }
-        if self.CJJMDMOCPDJ != 0 {
-            os.write_uint32(9, self.CJJMDMOCPDJ)?;
+        if self.AIJJAKIFABF != false {
+            os.write_bool(7, self.AIJJAKIFABF)?;
         }
-        if self.GNAMNBDIEKG != 0 {
-            os.write_uint32(10, self.GNAMNBDIEKG)?;
+        if self.match_id != 0 {
+            os.write_uint32(8, self.match_id)?;
         }
         if self.DDPBFAENJJN != 0 {
-            os.write_uint32(11, self.DDPBFAENJJN)?;
+            os.write_uint32(9, self.DDPBFAENJJN)?;
+        }
+        if self.FKDFHHLLDEB != 0 {
+            os.write_uint32(10, self.FKDFHHLLDEB)?;
+        }
+        os.write_repeated_packed_uint32(11, &self.NFPLNBKIFCF)?;
+        if self.FDBNNLFJGPD != false {
+            os.write_bool(12, self.FDBNNLFJGPD)?;
         }
         if self.FHDBCDEPBAK != 0 {
-            os.write_uint32(12, self.FHDBCDEPBAK)?;
+            os.write_uint32(13, self.FHDBCDEPBAK)?;
         }
-        os.write_repeated_packed_uint32(13, &self.NFPLNBKIFCF)?;
-        if self.DOJGFCKAGKB != ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL) {
-            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.DOJGFCKAGKB))?;
+        if self.OIBCHBJCHJE != 0 {
+            os.write_uint32(14, self.OIBCHBJCHJE)?;
         }
-        os.write_repeated_packed_uint32(15, &self.PCJGJAEHCND)?;
-        if self.phase != ::protobuf::EnumOrUnknown::new(super::DNLHKFILMLB::DNLHKFILMLB::DNLHKFILMLB_JHICPCLLELB) {
-            os.write_enum(245, ::protobuf::EnumOrUnknown::value(&self.phase))?;
-        }
-        if let Some(v) = self.INAFGKBABFA.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(422, v, os)?;
-        }
+        os.write_repeated_packed_uint32(15, &self.team_a)?;
         for v in &self.DFLEOIGPLNM {
-            ::protobuf::rt::write_message_field_with_cached_size(528, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(65, v, os)?;
         };
         if self.PGJIJDGABEH != 0 {
-            os.write_uint32(600, self.PGJIJDGABEH)?;
+            os.write_uint32(851, self.PGJIJDGABEH)?;
         }
         for v in &self.NDPPLFOMONL {
-            ::protobuf::rt::write_message_field_with_cached_size(889, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1167, v, os)?;
         };
-        os.write_repeated_packed_uint32(1966, &self.KHJNMEGOKOM)?;
+        if let Some(v) = self.INAFGKBABFA.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1761, v, os)?;
+        }
+        os.write_repeated_packed_uint32(1769, &self.KHJNMEGOKOM)?;
+        if self.phase != ::protobuf::EnumOrUnknown::new(super::DNLHKFILMLB::DNLHKFILMLB::DNLHKFILMLB_JHICPCLLELB) {
+            os.write_enum(1800, ::protobuf::EnumOrUnknown::value(&self.phase))?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -436,53 +436,53 @@ impl ::protobuf::Message for GFHCKBHCNDF {
     }
 
     fn clear(&mut self) {
-        self.FKDFHHLLDEB = 0;
-        self.FDBNNLFJGPD = false;
-        self.level_id = 0;
-        self.AIJJAKIFABF = false;
+        self.CJJMDMOCPDJ = 0;
         self.MBNNIKFMLDG = ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL);
         self.IHPLBMKACIP = 0;
+        self.level_id = 0;
         self.DNOLEOMJHLH = 0;
-        self.OIBCHBJCHJE = 0;
-        self.CJJMDMOCPDJ = 0;
-        self.GNAMNBDIEKG = 0;
-        self.DDPBFAENJJN = 0;
-        self.FHDBCDEPBAK = 0;
-        self.NFPLNBKIFCF.clear();
         self.DOJGFCKAGKB = ::protobuf::EnumOrUnknown::new(super::EJLGEOKIJKH::EJLGEOKIJKH::EJLGEOKIJKH_FOFDFIOGIDL);
-        self.PCJGJAEHCND.clear();
-        self.phase = ::protobuf::EnumOrUnknown::new(super::DNLHKFILMLB::DNLHKFILMLB::DNLHKFILMLB_JHICPCLLELB);
-        self.INAFGKBABFA.clear();
+        self.AIJJAKIFABF = false;
+        self.match_id = 0;
+        self.DDPBFAENJJN = 0;
+        self.FKDFHHLLDEB = 0;
+        self.NFPLNBKIFCF.clear();
+        self.FDBNNLFJGPD = false;
+        self.FHDBCDEPBAK = 0;
+        self.OIBCHBJCHJE = 0;
+        self.team_a.clear();
         self.DFLEOIGPLNM.clear();
         self.PGJIJDGABEH = 0;
         self.NDPPLFOMONL.clear();
+        self.INAFGKBABFA.clear();
         self.KHJNMEGOKOM.clear();
+        self.phase = ::protobuf::EnumOrUnknown::new(super::DNLHKFILMLB::DNLHKFILMLB::DNLHKFILMLB_JHICPCLLELB);
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GFHCKBHCNDF {
         static instance: GFHCKBHCNDF = GFHCKBHCNDF {
-            FKDFHHLLDEB: 0,
-            FDBNNLFJGPD: false,
-            level_id: 0,
-            AIJJAKIFABF: false,
+            CJJMDMOCPDJ: 0,
             MBNNIKFMLDG: ::protobuf::EnumOrUnknown::from_i32(0),
             IHPLBMKACIP: 0,
+            level_id: 0,
             DNOLEOMJHLH: 0,
-            OIBCHBJCHJE: 0,
-            CJJMDMOCPDJ: 0,
-            GNAMNBDIEKG: 0,
-            DDPBFAENJJN: 0,
-            FHDBCDEPBAK: 0,
-            NFPLNBKIFCF: ::std::vec::Vec::new(),
             DOJGFCKAGKB: ::protobuf::EnumOrUnknown::from_i32(0),
-            PCJGJAEHCND: ::std::vec::Vec::new(),
-            phase: ::protobuf::EnumOrUnknown::from_i32(0),
-            INAFGKBABFA: ::protobuf::MessageField::none(),
+            AIJJAKIFABF: false,
+            match_id: 0,
+            DDPBFAENJJN: 0,
+            FKDFHHLLDEB: 0,
+            NFPLNBKIFCF: ::std::vec::Vec::new(),
+            FDBNNLFJGPD: false,
+            FHDBCDEPBAK: 0,
+            OIBCHBJCHJE: 0,
+            team_a: ::std::vec::Vec::new(),
             DFLEOIGPLNM: ::std::vec::Vec::new(),
             PGJIJDGABEH: 0,
             NDPPLFOMONL: ::std::vec::Vec::new(),
+            INAFGKBABFA: ::protobuf::MessageField::none(),
             KHJNMEGOKOM: ::std::vec::Vec::new(),
+            phase: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -509,26 +509,26 @@ impl ::protobuf::reflect::ProtobufValue for GFHCKBHCNDF {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GFHCKBHCNDF.proto\x1a\x11CABIEDFJFBI.proto\x1a\x11DNLHKFILMLB.prot\
     o\x1a\x11EJLGEOKIJKH.proto\x1a\x11LMLNNHKJEIP.proto\x1a\x11NMOPLIGAKGM.p\
-    roto\"\x9e\x06\n\x0bGFHCKBHCNDF\x12\x20\n\x0bFKDFHHLLDEB\x18\x01\x20\x01\
-    (\rR\x0bFKDFHHLLDEB\x12\x20\n\x0bFDBNNLFJGPD\x18\x02\x20\x01(\x08R\x0bFD\
-    BNNLFJGPD\x12\x19\n\x08level_id\x18\x03\x20\x01(\rR\x07levelId\x12\x20\n\
-    \x0bAIJJAKIFABF\x18\x04\x20\x01(\x08R\x0bAIJJAKIFABF\x12.\n\x0bMBNNIKFML\
-    DG\x18\x05\x20\x01(\x0e2\x0c.EJLGEOKIJKHR\x0bMBNNIKFMLDG\x12\x20\n\x0bIH\
-    PLBMKACIP\x18\x06\x20\x01(\rR\x0bIHPLBMKACIP\x12\x20\n\x0bDNOLEOMJHLH\
-    \x18\x07\x20\x01(\rR\x0bDNOLEOMJHLH\x12\x20\n\x0bOIBCHBJCHJE\x18\x08\x20\
-    \x01(\rR\x0bOIBCHBJCHJE\x12\x20\n\x0bCJJMDMOCPDJ\x18\t\x20\x01(\rR\x0bCJ\
-    JMDMOCPDJ\x12\x20\n\x0bGNAMNBDIEKG\x18\n\x20\x01(\rR\x0bGNAMNBDIEKG\x12\
-    \x20\n\x0bDDPBFAENJJN\x18\x0b\x20\x01(\rR\x0bDDPBFAENJJN\x12\x20\n\x0bFH\
-    DBCDEPBAK\x18\x0c\x20\x01(\rR\x0bFHDBCDEPBAK\x12\x20\n\x0bNFPLNBKIFCF\
-    \x18\r\x20\x03(\rR\x0bNFPLNBKIFCF\x12.\n\x0bDOJGFCKAGKB\x18\x0e\x20\x01(\
-    \x0e2\x0c.EJLGEOKIJKHR\x0bDOJGFCKAGKB\x12\x20\n\x0bPCJGJAEHCND\x18\x0f\
-    \x20\x03(\rR\x0bPCJGJAEHCND\x12#\n\x05phase\x18\xf5\x01\x20\x01(\x0e2\
-    \x0c.DNLHKFILMLBR\x05phase\x12/\n\x0bINAFGKBABFA\x18\xa6\x03\x20\x01(\
-    \x0b2\x0c.NMOPLIGAKGMR\x0bINAFGKBABFA\x12/\n\x0bDFLEOIGPLNM\x18\x90\x04\
-    \x20\x03(\x0b2\x0c.LMLNNHKJEIPR\x0bDFLEOIGPLNM\x12!\n\x0bPGJIJDGABEH\x18\
-    \xd8\x04\x20\x01(\rR\x0bPGJIJDGABEH\x12/\n\x0bNDPPLFOMONL\x18\xf9\x06\
-    \x20\x03(\x0b2\x0c.CABIEDFJFBIR\x0bNDPPLFOMONL\x12!\n\x0bKHJNMEGOKOM\x18\
-    \xae\x0f\x20\x03(\rR\x0bKHJNMEGOKOMb\x06proto3\
+    roto\"\x8b\x06\n\x0bGFHCKBHCNDF\x12\x20\n\x0bCJJMDMOCPDJ\x18\x01\x20\x01\
+    (\rR\x0bCJJMDMOCPDJ\x12.\n\x0bMBNNIKFMLDG\x18\x02\x20\x01(\x0e2\x0c.EJLG\
+    EOKIJKHR\x0bMBNNIKFMLDG\x12\x20\n\x0bIHPLBMKACIP\x18\x03\x20\x01(\rR\x0b\
+    IHPLBMKACIP\x12\x19\n\x08level_id\x18\x04\x20\x01(\rR\x07levelId\x12\x20\
+    \n\x0bDNOLEOMJHLH\x18\x05\x20\x01(\rR\x0bDNOLEOMJHLH\x12.\n\x0bDOJGFCKAG\
+    KB\x18\x06\x20\x01(\x0e2\x0c.EJLGEOKIJKHR\x0bDOJGFCKAGKB\x12\x20\n\x0bAI\
+    JJAKIFABF\x18\x07\x20\x01(\x08R\x0bAIJJAKIFABF\x12\x19\n\x08match_id\x18\
+    \x08\x20\x01(\rR\x07matchId\x12\x20\n\x0bDDPBFAENJJN\x18\t\x20\x01(\rR\
+    \x0bDDPBFAENJJN\x12\x20\n\x0bFKDFHHLLDEB\x18\n\x20\x01(\rR\x0bFKDFHHLLDE\
+    B\x12\x20\n\x0bNFPLNBKIFCF\x18\x0b\x20\x03(\rR\x0bNFPLNBKIFCF\x12\x20\n\
+    \x0bFDBNNLFJGPD\x18\x0c\x20\x01(\x08R\x0bFDBNNLFJGPD\x12\x20\n\x0bFHDBCD\
+    EPBAK\x18\r\x20\x01(\rR\x0bFHDBCDEPBAK\x12\x20\n\x0bOIBCHBJCHJE\x18\x0e\
+    \x20\x01(\rR\x0bOIBCHBJCHJE\x12\x15\n\x06team_a\x18\x0f\x20\x03(\rR\x05t\
+    eamA\x12.\n\x0bDFLEOIGPLNM\x18A\x20\x03(\x0b2\x0c.LMLNNHKJEIPR\x0bDFLEOI\
+    GPLNM\x12!\n\x0bPGJIJDGABEH\x18\xd3\x06\x20\x01(\rR\x0bPGJIJDGABEH\x12/\
+    \n\x0bNDPPLFOMONL\x18\x8f\t\x20\x03(\x0b2\x0c.CABIEDFJFBIR\x0bNDPPLFOMON\
+    L\x12/\n\x0bINAFGKBABFA\x18\xe1\r\x20\x01(\x0b2\x0c.NMOPLIGAKGMR\x0bINAF\
+    GKBABFA\x12!\n\x0bKHJNMEGOKOM\x18\xe9\r\x20\x03(\rR\x0bKHJNMEGOKOM\x12#\
+    \n\x05phase\x18\x88\x0e\x20\x01(\x0e2\x0c.DNLHKFILMLBR\x05phaseb\x06prot\
+    o3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

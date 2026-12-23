@@ -45,7 +45,7 @@ impl OEJKAOKHPPL {
         ::std::default::Default::default()
     }
 
-    // uint32 OKGGFNJJLNG = 570;
+    // uint32 OKGGFNJJLNG = 1679;
 
     pub fn OKGGFNJJLNG(&self) -> u32 {
         match self.MNIMLAPCGFJ {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for OEJKAOKHPPL {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                4560 => {
+                13432 => {
                     self.MNIMLAPCGFJ = ::std::option::Option::Some(oejkaokhppl::MNIMLAPCGFJ::OKGGFNJJLNG(is.read_uint32()?));
                 },
                 tag => {
@@ -116,7 +116,7 @@ impl ::protobuf::Message for OEJKAOKHPPL {
         if let ::std::option::Option::Some(ref v) = self.MNIMLAPCGFJ {
             match v {
                 &oejkaokhppl::MNIMLAPCGFJ::OKGGFNJJLNG(v) => {
-                    my_size += ::protobuf::rt::uint32_size(570, v);
+                    my_size += ::protobuf::rt::uint32_size(1679, v);
                 },
             };
         }
@@ -129,7 +129,7 @@ impl ::protobuf::Message for OEJKAOKHPPL {
         if let ::std::option::Option::Some(ref v) = self.MNIMLAPCGFJ {
             match v {
                 &oejkaokhppl::MNIMLAPCGFJ::OKGGFNJJLNG(v) => {
-                    os.write_uint32(570, v)?;
+                    os.write_uint32(1679, v)?;
                 },
             };
         }
@@ -210,7 +210,7 @@ pub mod oejkaokhppl {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OEJKAOKHPPL.proto\"A\n\x0bOEJKAOKHPPL\x12#\n\x0bOKGGFNJJLNG\x18\
-    \xba\x04\x20\x01(\rH\0R\x0bOKGGFNJJLNGB\r\n\x0bMNIMLAPCGFJb\x06proto3\
+    \x8f\r\x20\x01(\rH\0R\x0bOKGGFNJJLNGB\r\n\x0bMNIMLAPCGFJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

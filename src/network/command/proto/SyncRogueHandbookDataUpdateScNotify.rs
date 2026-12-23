@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SyncRogueHandbookDataUpdateScNotify {
     // message fields
+    // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.BFDFABHMCNE)
+    pub BFDFABHMCNE: ::std::vec::Vec<super::CIGDBCKOFBN::CIGDBCKOFBN>,
+    // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.LMDKIJFDLEO)
+    pub LMDKIJFDLEO: ::std::vec::Vec<super::ONMFMINNBEB::ONMFMINNBEB>,
+    // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.IPNAAGCMNLB)
+    pub IPNAAGCMNLB: ::std::vec::Vec<super::BPHIKPCNBHM::BPHIKPCNBHM>,
     // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.JEAGPFDBJDH)
     pub JEAGPFDBJDH: ::std::vec::Vec<super::LGFOKKPICEH::LGFOKKPICEH>,
     // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.BOJGAEJNCFP)
     pub BOJGAEJNCFP: ::std::vec::Vec<super::NMHMGHEHHCM::NMHMGHEHHCM>,
-    // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.LMDKIJFDLEO)
-    pub LMDKIJFDLEO: ::std::vec::Vec<super::ONMFMINNBEB::ONMFMINNBEB>,
-    // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.BFDFABHMCNE)
-    pub BFDFABHMCNE: ::std::vec::Vec<super::CIGDBCKOFBN::CIGDBCKOFBN>,
-    // @@protoc_insertion_point(field:SyncRogueHandbookDataUpdateScNotify.IPNAAGCMNLB)
-    pub IPNAAGCMNLB: ::std::vec::Vec<super::BPHIKPCNBHM::BPHIKPCNBHM>,
     // special fields
     // @@protoc_insertion_point(special_field:SyncRogueHandbookDataUpdateScNotify.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,6 +58,21 @@ impl SyncRogueHandbookDataUpdateScNotify {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "BFDFABHMCNE",
+            |m: &SyncRogueHandbookDataUpdateScNotify| { &m.BFDFABHMCNE },
+            |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.BFDFABHMCNE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "LMDKIJFDLEO",
+            |m: &SyncRogueHandbookDataUpdateScNotify| { &m.LMDKIJFDLEO },
+            |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.LMDKIJFDLEO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "IPNAAGCMNLB",
+            |m: &SyncRogueHandbookDataUpdateScNotify| { &m.IPNAAGCMNLB },
+            |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.IPNAAGCMNLB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "JEAGPFDBJDH",
             |m: &SyncRogueHandbookDataUpdateScNotify| { &m.JEAGPFDBJDH },
             |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.JEAGPFDBJDH },
@@ -66,21 +81,6 @@ impl SyncRogueHandbookDataUpdateScNotify {
             "BOJGAEJNCFP",
             |m: &SyncRogueHandbookDataUpdateScNotify| { &m.BOJGAEJNCFP },
             |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.BOJGAEJNCFP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LMDKIJFDLEO",
-            |m: &SyncRogueHandbookDataUpdateScNotify| { &m.LMDKIJFDLEO },
-            |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.LMDKIJFDLEO },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BFDFABHMCNE",
-            |m: &SyncRogueHandbookDataUpdateScNotify| { &m.BFDFABHMCNE },
-            |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.BFDFABHMCNE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "IPNAAGCMNLB",
-            |m: &SyncRogueHandbookDataUpdateScNotify| { &m.IPNAAGCMNLB },
-            |m: &mut SyncRogueHandbookDataUpdateScNotify| { &mut m.IPNAAGCMNLB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SyncRogueHandbookDataUpdateScNotify>(
             "SyncRogueHandbookDataUpdateScNotify",
@@ -100,20 +100,20 @@ impl ::protobuf::Message for SyncRogueHandbookDataUpdateScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    self.JEAGPFDBJDH.push(is.read_message()?);
-                },
-                26 => {
-                    self.BOJGAEJNCFP.push(is.read_message()?);
-                },
-                42 => {
-                    self.LMDKIJFDLEO.push(is.read_message()?);
-                },
-                66 => {
+                10 => {
                     self.BFDFABHMCNE.push(is.read_message()?);
+                },
+                74 => {
+                    self.LMDKIJFDLEO.push(is.read_message()?);
                 },
                 82 => {
                     self.IPNAAGCMNLB.push(is.read_message()?);
+                },
+                90 => {
+                    self.JEAGPFDBJDH.push(is.read_message()?);
+                },
+                98 => {
+                    self.BOJGAEJNCFP.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -127,11 +127,7 @@ impl ::protobuf::Message for SyncRogueHandbookDataUpdateScNotify {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        for value in &self.JEAGPFDBJDH {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        for value in &self.BOJGAEJNCFP {
+        for value in &self.BFDFABHMCNE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -139,11 +135,15 @@ impl ::protobuf::Message for SyncRogueHandbookDataUpdateScNotify {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for value in &self.BFDFABHMCNE {
+        for value in &self.IPNAAGCMNLB {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for value in &self.IPNAAGCMNLB {
+        for value in &self.JEAGPFDBJDH {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
+        for value in &self.BOJGAEJNCFP {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -153,20 +153,20 @@ impl ::protobuf::Message for SyncRogueHandbookDataUpdateScNotify {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        for v in &self.JEAGPFDBJDH {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        };
-        for v in &self.BOJGAEJNCFP {
-            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+        for v in &self.BFDFABHMCNE {
+            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         };
         for v in &self.LMDKIJFDLEO {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        };
-        for v in &self.BFDFABHMCNE {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         };
         for v in &self.IPNAAGCMNLB {
             ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+        };
+        for v in &self.JEAGPFDBJDH {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+        };
+        for v in &self.BOJGAEJNCFP {
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,21 +185,21 @@ impl ::protobuf::Message for SyncRogueHandbookDataUpdateScNotify {
     }
 
     fn clear(&mut self) {
+        self.BFDFABHMCNE.clear();
+        self.LMDKIJFDLEO.clear();
+        self.IPNAAGCMNLB.clear();
         self.JEAGPFDBJDH.clear();
         self.BOJGAEJNCFP.clear();
-        self.LMDKIJFDLEO.clear();
-        self.BFDFABHMCNE.clear();
-        self.IPNAAGCMNLB.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SyncRogueHandbookDataUpdateScNotify {
         static instance: SyncRogueHandbookDataUpdateScNotify = SyncRogueHandbookDataUpdateScNotify {
+            BFDFABHMCNE: ::std::vec::Vec::new(),
+            LMDKIJFDLEO: ::std::vec::Vec::new(),
+            IPNAAGCMNLB: ::std::vec::Vec::new(),
             JEAGPFDBJDH: ::std::vec::Vec::new(),
             BOJGAEJNCFP: ::std::vec::Vec::new(),
-            LMDKIJFDLEO: ::std::vec::Vec::new(),
-            BFDFABHMCNE: ::std::vec::Vec::new(),
-            IPNAAGCMNLB: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -227,12 +227,12 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n)SyncRogueHandbookDataUpdateScNotify.proto\x1a\x11BPHIKPCNBHM.proto\
     \x1a\x11CIGDBCKOFBN.proto\x1a\x11LGFOKKPICEH.proto\x1a\x11NMHMGHEHHCM.pr\
     oto\x1a\x11ONMFMINNBEB.proto\"\x95\x02\n#SyncRogueHandbookDataUpdateScNo\
-    tify\x12.\n\x0bJEAGPFDBJDH\x18\x02\x20\x03(\x0b2\x0c.LGFOKKPICEHR\x0bJEA\
-    GPFDBJDH\x12.\n\x0bBOJGAEJNCFP\x18\x03\x20\x03(\x0b2\x0c.NMHMGHEHHCMR\
-    \x0bBOJGAEJNCFP\x12.\n\x0bLMDKIJFDLEO\x18\x05\x20\x03(\x0b2\x0c.ONMFMINN\
-    BEBR\x0bLMDKIJFDLEO\x12.\n\x0bBFDFABHMCNE\x18\x08\x20\x03(\x0b2\x0c.CIGD\
-    BCKOFBNR\x0bBFDFABHMCNE\x12.\n\x0bIPNAAGCMNLB\x18\n\x20\x03(\x0b2\x0c.BP\
-    HIKPCNBHMR\x0bIPNAAGCMNLBb\x06proto3\
+    tify\x12.\n\x0bBFDFABHMCNE\x18\x01\x20\x03(\x0b2\x0c.CIGDBCKOFBNR\x0bBFD\
+    FABHMCNE\x12.\n\x0bLMDKIJFDLEO\x18\t\x20\x03(\x0b2\x0c.ONMFMINNBEBR\x0bL\
+    MDKIJFDLEO\x12.\n\x0bIPNAAGCMNLB\x18\n\x20\x03(\x0b2\x0c.BPHIKPCNBHMR\
+    \x0bIPNAAGCMNLB\x12.\n\x0bJEAGPFDBJDH\x18\x0b\x20\x03(\x0b2\x0c.LGFOKKPI\
+    CEHR\x0bJEAGPFDBJDH\x12.\n\x0bBOJGAEJNCFP\x18\x0c\x20\x03(\x0b2\x0c.NMHM\
+    GHEHHCMR\x0bBOJGAEJNCFPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

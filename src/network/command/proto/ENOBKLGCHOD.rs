@@ -86,19 +86,19 @@ impl ::protobuf::Message for ENOBKLGCHOD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                98 => {
+                42 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.MFEODNJNGDP)?;
                 },
-                114 => {
+                66 => {
                     is.read_repeated_packed_uint32_into(&mut self.unfinished_story_line_id_list)?;
                 },
-                112 => {
+                64 => {
                     self.unfinished_story_line_id_list.push(is.read_uint32()?);
                 },
-                122 => {
+                74 => {
                     is.read_repeated_packed_uint32_into(&mut self.NOEPBNMJFGL)?;
                 },
-                120 => {
+                72 => {
                     self.NOEPBNMJFGL.push(is.read_uint32()?);
                 },
                 tag => {
@@ -117,8 +117,8 @@ impl ::protobuf::Message for ENOBKLGCHOD {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.unfinished_story_line_id_list);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.NOEPBNMJFGL);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.unfinished_story_line_id_list);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.NOEPBNMJFGL);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -126,10 +126,10 @@ impl ::protobuf::Message for ENOBKLGCHOD {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let Some(v) = self.MFEODNJNGDP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
         }
-        os.write_repeated_packed_uint32(14, &self.unfinished_story_line_id_list)?;
-        os.write_repeated_packed_uint32(15, &self.NOEPBNMJFGL)?;
+        os.write_repeated_packed_uint32(8, &self.unfinished_story_line_id_list)?;
+        os.write_repeated_packed_uint32(9, &self.NOEPBNMJFGL)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for ENOBKLGCHOD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11ENOBKLGCHOD.proto\x1a\x11KCMFAIBMOHB.proto\"\xa1\x01\n\x0bENOBKLGC\
-    HOD\x12.\n\x0bMFEODNJNGDP\x18\x0c\x20\x01(\x0b2\x0c.KCMFAIBMOHBR\x0bMFEO\
-    DNJNGDP\x12@\n\x1dunfinished_story_line_id_list\x18\x0e\x20\x03(\rR\x19u\
-    nfinishedStoryLineIdList\x12\x20\n\x0bNOEPBNMJFGL\x18\x0f\x20\x03(\rR\
-    \x0bNOEPBNMJFGLb\x06proto3\
+    HOD\x12.\n\x0bMFEODNJNGDP\x18\x05\x20\x01(\x0b2\x0c.KCMFAIBMOHBR\x0bMFEO\
+    DNJNGDP\x12@\n\x1dunfinished_story_line_id_list\x18\x08\x20\x03(\rR\x19u\
+    nfinishedStoryLineIdList\x12\x20\n\x0bNOEPBNMJFGL\x18\t\x20\x03(\rR\x0bN\
+    OEPBNMJFGLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

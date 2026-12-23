@@ -30,10 +30,10 @@ pub struct ComposeItemScRsp {
     // message fields
     // @@protoc_insertion_point(field:ComposeItemScRsp.compose_id)
     pub compose_id: u32,
-    // @@protoc_insertion_point(field:ComposeItemScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:ComposeItemScRsp.count)
     pub count: u32,
+    // @@protoc_insertion_point(field:ComposeItemScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:ComposeItemScRsp.return_item_list)
     pub return_item_list: ::protobuf::MessageField<super::ItemList::ItemList>,
     // special fields
@@ -61,14 +61,14 @@ impl ComposeItemScRsp {
             |m: &mut ComposeItemScRsp| { &mut m.compose_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &ComposeItemScRsp| { &m.retcode },
-            |m: &mut ComposeItemScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "count",
             |m: &ComposeItemScRsp| { &m.count },
             |m: &mut ComposeItemScRsp| { &mut m.count },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &ComposeItemScRsp| { &m.retcode },
+            |m: &mut ComposeItemScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "return_item_list",
@@ -93,16 +93,16 @@ impl ::protobuf::Message for ComposeItemScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
                     self.compose_id = is.read_uint32()?;
                 },
-                64 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                72 => {
+                80 => {
                     self.count = is.read_uint32()?;
                 },
-                90 => {
+                88 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                106 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.return_item_list)?;
                 },
                 tag => {
@@ -118,13 +118,13 @@ impl ::protobuf::Message for ComposeItemScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.compose_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.compose_id);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(2, self.compose_id);
         }
         if self.count != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.count);
+            my_size += ::protobuf::rt::uint32_size(10, self.count);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
         }
         if let Some(v) = self.return_item_list.as_ref() {
             let len = v.compute_size();
@@ -137,16 +137,16 @@ impl ::protobuf::Message for ComposeItemScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.compose_id != 0 {
-            os.write_uint32(1, self.compose_id)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(8, self.retcode)?;
+            os.write_uint32(2, self.compose_id)?;
         }
         if self.count != 0 {
-            os.write_uint32(9, self.count)?;
+            os.write_uint32(10, self.count)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(11, self.retcode)?;
         }
         if let Some(v) = self.return_item_list.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::Message for ComposeItemScRsp {
 
     fn clear(&mut self) {
         self.compose_id = 0;
-        self.retcode = 0;
         self.count = 0;
+        self.retcode = 0;
         self.return_item_list.clear();
         self.special_fields.clear();
     }
@@ -175,8 +175,8 @@ impl ::protobuf::Message for ComposeItemScRsp {
     fn default_instance() -> &'static ComposeItemScRsp {
         static instance: ComposeItemScRsp = ComposeItemScRsp {
             compose_id: 0,
-            retcode: 0,
             count: 0,
+            retcode: 0,
             return_item_list: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -203,10 +203,10 @@ impl ::protobuf::reflect::ProtobufValue for ComposeItemScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16ComposeItemScRsp.proto\x1a\x0eItemList.proto\"\x96\x01\n\x10Compos\
-    eItemScRsp\x12\x1d\n\ncompose_id\x18\x01\x20\x01(\rR\tcomposeId\x12\x18\
-    \n\x07retcode\x18\x08\x20\x01(\rR\x07retcode\x12\x14\n\x05count\x18\t\
-    \x20\x01(\rR\x05count\x123\n\x10return_item_list\x18\x0b\x20\x01(\x0b2\t\
-    .ItemListR\x0ereturnItemListb\x06proto3\
+    eItemScRsp\x12\x1d\n\ncompose_id\x18\x02\x20\x01(\rR\tcomposeId\x12\x14\
+    \n\x05count\x18\n\x20\x01(\rR\x05count\x12\x18\n\x07retcode\x18\x0b\x20\
+    \x01(\rR\x07retcode\x123\n\x10return_item_list\x18\r\x20\x01(\x0b2\t.Ite\
+    mListR\x0ereturnItemListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

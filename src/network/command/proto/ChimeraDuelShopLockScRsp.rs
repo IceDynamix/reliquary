@@ -50,32 +50,7 @@ impl ChimeraDuelShopLockScRsp {
         ::std::default::Default::default()
     }
 
-    // uint32 NDJGKJMPPHJ = 5;
-
-    pub fn NDJGKJMPPHJ(&self) -> u32 {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v)) => v,
-            _ => 0,
-        }
-    }
-
-    pub fn clear_NDJGKJMPPHJ(&mut self) {
-        self.KKNBOACNCON = ::std::option::Option::None;
-    }
-
-    pub fn has_NDJGKJMPPHJ(&self) -> bool {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_NDJGKJMPPHJ(&mut self, v: u32) {
-        self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v))
-    }
-
-    // uint32 AGBAIFPNKII = 7;
+    // uint32 AGBAIFPNKII = 12;
 
     pub fn AGBAIFPNKII(&self) -> u32 {
         match self.KKNBOACNCON {
@@ -100,6 +75,31 @@ impl ChimeraDuelShopLockScRsp {
         self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::AGBAIFPNKII(v))
     }
 
+    // uint32 NDJGKJMPPHJ = 14;
+
+    pub fn NDJGKJMPPHJ(&self) -> u32 {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v)) => v,
+            _ => 0,
+        }
+    }
+
+    pub fn clear_NDJGKJMPPHJ(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+    }
+
+    pub fn has_NDJGKJMPPHJ(&self) -> bool {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_NDJGKJMPPHJ(&mut self, v: u32) {
+        self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v))
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
@@ -114,16 +114,16 @@ impl ChimeraDuelShopLockScRsp {
             |m: &mut ChimeraDuelShopLockScRsp| { &mut m.is_locked },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
-            "NDJGKJMPPHJ",
-            ChimeraDuelShopLockScRsp::has_NDJGKJMPPHJ,
-            ChimeraDuelShopLockScRsp::NDJGKJMPPHJ,
-            ChimeraDuelShopLockScRsp::set_NDJGKJMPPHJ,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
             "AGBAIFPNKII",
             ChimeraDuelShopLockScRsp::has_AGBAIFPNKII,
             ChimeraDuelShopLockScRsp::AGBAIFPNKII,
             ChimeraDuelShopLockScRsp::set_AGBAIFPNKII,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_copy_has_get_set_simpler_accessors::<_, _>(
+            "NDJGKJMPPHJ",
+            ChimeraDuelShopLockScRsp::has_NDJGKJMPPHJ,
+            ChimeraDuelShopLockScRsp::NDJGKJMPPHJ,
+            ChimeraDuelShopLockScRsp::set_NDJGKJMPPHJ,
         ));
         oneofs.push(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ChimeraDuelShopLockScRsp>(
@@ -144,17 +144,17 @@ impl ::protobuf::Message for ChimeraDuelShopLockScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                56 => {
                     self.retcode = is.read_uint32()?;
                 },
-                104 => {
+                88 => {
                     self.is_locked = is.read_bool()?;
                 },
-                40 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(is.read_uint32()?));
-                },
-                56 => {
+                96 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::AGBAIFPNKII(is.read_uint32()?));
+                },
+                112 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(is.read_uint32()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -169,18 +169,18 @@ impl ::protobuf::Message for ChimeraDuelShopLockScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
         }
         if self.is_locked != false {
             my_size += 1 + 1;
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
-                &chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v) => {
-                    my_size += ::protobuf::rt::uint32_size(5, v);
-                },
                 &chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::AGBAIFPNKII(v) => {
-                    my_size += ::protobuf::rt::uint32_size(7, v);
+                    my_size += ::protobuf::rt::uint32_size(12, v);
+                },
+                &chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v) => {
+                    my_size += ::protobuf::rt::uint32_size(14, v);
                 },
             };
         }
@@ -191,18 +191,18 @@ impl ::protobuf::Message for ChimeraDuelShopLockScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(4, self.retcode)?;
+            os.write_uint32(7, self.retcode)?;
         }
         if self.is_locked != false {
-            os.write_bool(13, self.is_locked)?;
+            os.write_bool(11, self.is_locked)?;
         }
         if let ::std::option::Option::Some(ref v) = self.KKNBOACNCON {
             match v {
-                &chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v) => {
-                    os.write_uint32(5, v)?;
-                },
                 &chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::AGBAIFPNKII(v) => {
-                    os.write_uint32(7, v)?;
+                    os.write_uint32(12, v)?;
+                },
+                &chimera_duel_shop_lock_sc_rsp::KKNBOACNCON::NDJGKJMPPHJ(v) => {
+                    os.write_uint32(14, v)?;
                 },
             };
         }
@@ -265,10 +265,10 @@ pub mod chimera_duel_shop_lock_sc_rsp {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:ChimeraDuelShopLockScRsp.KKNBOACNCON)
     pub enum KKNBOACNCON {
-        // @@protoc_insertion_point(oneof_field:ChimeraDuelShopLockScRsp.NDJGKJMPPHJ)
-        NDJGKJMPPHJ(u32),
         // @@protoc_insertion_point(oneof_field:ChimeraDuelShopLockScRsp.AGBAIFPNKII)
         AGBAIFPNKII(u32),
+        // @@protoc_insertion_point(oneof_field:ChimeraDuelShopLockScRsp.NDJGKJMPPHJ)
+        NDJGKJMPPHJ(u32),
     }
 
     impl ::protobuf::Oneof for KKNBOACNCON {
@@ -290,10 +290,10 @@ pub mod chimera_duel_shop_lock_sc_rsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1eChimeraDuelShopLockScRsp.proto\"\xa8\x01\n\x18ChimeraDuelShopLockS\
-    cRsp\x12\x18\n\x07retcode\x18\x04\x20\x01(\rR\x07retcode\x12\x1b\n\tis_l\
-    ocked\x18\r\x20\x01(\x08R\x08isLocked\x12\"\n\x0bNDJGKJMPPHJ\x18\x05\x20\
-    \x01(\rH\0R\x0bNDJGKJMPPHJ\x12\"\n\x0bAGBAIFPNKII\x18\x07\x20\x01(\rH\0R\
-    \x0bAGBAIFPNKIIB\r\n\x0bKKNBOACNCONb\x06proto3\
+    cRsp\x12\x18\n\x07retcode\x18\x07\x20\x01(\rR\x07retcode\x12\x1b\n\tis_l\
+    ocked\x18\x0b\x20\x01(\x08R\x08isLocked\x12\"\n\x0bAGBAIFPNKII\x18\x0c\
+    \x20\x01(\rH\0R\x0bAGBAIFPNKII\x12\"\n\x0bNDJGKJMPPHJ\x18\x0e\x20\x01(\r\
+    H\0R\x0bNDJGKJMPPHJB\r\n\x0bKKNBOACNCONb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

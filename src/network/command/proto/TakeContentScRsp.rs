@@ -32,10 +32,10 @@ pub struct TakeContentScRsp {
     pub content_id: u32,
     // @@protoc_insertion_point(field:TakeContentScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:TakeContentScRsp.content_type)
+    pub content_type: ::protobuf::EnumOrUnknown<super::LPPKGHJGOCC::LPPKGHJGOCC>,
     // @@protoc_insertion_point(field:TakeContentScRsp.reward)
     pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
-    // @@protoc_insertion_point(field:TakeContentScRsp.MMNJODIJPOE)
-    pub MMNJODIJPOE: ::protobuf::EnumOrUnknown<super::LPPKGHJGOCC::LPPKGHJGOCC>,
     // special fields
     // @@protoc_insertion_point(special_field:TakeContentScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -65,15 +65,15 @@ impl TakeContentScRsp {
             |m: &TakeContentScRsp| { &m.retcode },
             |m: &mut TakeContentScRsp| { &mut m.retcode },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "content_type",
+            |m: &TakeContentScRsp| { &m.content_type },
+            |m: &mut TakeContentScRsp| { &mut m.content_type },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "reward",
             |m: &TakeContentScRsp| { &m.reward },
             |m: &mut TakeContentScRsp| { &mut m.reward },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MMNJODIJPOE",
-            |m: &TakeContentScRsp| { &m.MMNJODIJPOE },
-            |m: &mut TakeContentScRsp| { &mut m.MMNJODIJPOE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TakeContentScRsp>(
             "TakeContentScRsp",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for TakeContentScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                56 => {
                     self.content_id = is.read_uint32()?;
                 },
-                48 => {
+                64 => {
                     self.retcode = is.read_uint32()?;
                 },
-                74 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
+                72 => {
+                    self.content_type = is.read_enum_or_unknown()?;
                 },
-                112 => {
-                    self.MMNJODIJPOE = is.read_enum_or_unknown()?;
+                82 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -118,17 +118,17 @@ impl ::protobuf::Message for TakeContentScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.content_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.content_id);
+            my_size += ::protobuf::rt::uint32_size(7, self.content_id);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
+        }
+        if self.content_type != ::protobuf::EnumOrUnknown::new(super::LPPKGHJGOCC::LPPKGHJGOCC::LPPKGHJGOCC_NLCDGIPGFDJ) {
+            my_size += ::protobuf::rt::int32_size(9, self.content_type.value());
         }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.MMNJODIJPOE != ::protobuf::EnumOrUnknown::new(super::LPPKGHJGOCC::LPPKGHJGOCC::LPPKGHJGOCC_NLCDGIPGFDJ) {
-            my_size += ::protobuf::rt::int32_size(14, self.MMNJODIJPOE.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -137,16 +137,16 @@ impl ::protobuf::Message for TakeContentScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.content_id != 0 {
-            os.write_uint32(1, self.content_id)?;
+            os.write_uint32(7, self.content_id)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(6, self.retcode)?;
+            os.write_uint32(8, self.retcode)?;
+        }
+        if self.content_type != ::protobuf::EnumOrUnknown::new(super::LPPKGHJGOCC::LPPKGHJGOCC::LPPKGHJGOCC_NLCDGIPGFDJ) {
+            os.write_enum(9, ::protobuf::EnumOrUnknown::value(&self.content_type))?;
         }
         if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        }
-        if self.MMNJODIJPOE != ::protobuf::EnumOrUnknown::new(super::LPPKGHJGOCC::LPPKGHJGOCC::LPPKGHJGOCC_NLCDGIPGFDJ) {
-            os.write_enum(14, ::protobuf::EnumOrUnknown::value(&self.MMNJODIJPOE))?;
+            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -167,8 +167,8 @@ impl ::protobuf::Message for TakeContentScRsp {
     fn clear(&mut self) {
         self.content_id = 0;
         self.retcode = 0;
+        self.content_type = ::protobuf::EnumOrUnknown::new(super::LPPKGHJGOCC::LPPKGHJGOCC::LPPKGHJGOCC_NLCDGIPGFDJ);
         self.reward.clear();
-        self.MMNJODIJPOE = ::protobuf::EnumOrUnknown::new(super::LPPKGHJGOCC::LPPKGHJGOCC::LPPKGHJGOCC_NLCDGIPGFDJ);
         self.special_fields.clear();
     }
 
@@ -176,8 +176,8 @@ impl ::protobuf::Message for TakeContentScRsp {
         static instance: TakeContentScRsp = TakeContentScRsp {
             content_id: 0,
             retcode: 0,
+            content_type: ::protobuf::EnumOrUnknown::from_i32(0),
             reward: ::protobuf::MessageField::none(),
-            MMNJODIJPOE: ::protobuf::EnumOrUnknown::from_i32(0),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -203,11 +203,11 @@ impl ::protobuf::reflect::ProtobufValue for TakeContentScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x16TakeContentScRsp.proto\x1a\x0eItemList.proto\x1a\x11LPPKGHJGOCC.pr\
-    oto\"\x9e\x01\n\x10TakeContentScRsp\x12\x1d\n\ncontent_id\x18\x01\x20\
-    \x01(\rR\tcontentId\x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\
-    \x12!\n\x06reward\x18\t\x20\x01(\x0b2\t.ItemListR\x06reward\x12.\n\x0bMM\
-    NJODIJPOE\x18\x0e\x20\x01(\x0e2\x0c.LPPKGHJGOCCR\x0bMMNJODIJPOEb\x06prot\
-    o3\
+    oto\"\x9f\x01\n\x10TakeContentScRsp\x12\x1d\n\ncontent_id\x18\x07\x20\
+    \x01(\rR\tcontentId\x12\x18\n\x07retcode\x18\x08\x20\x01(\rR\x07retcode\
+    \x12/\n\x0ccontent_type\x18\t\x20\x01(\x0e2\x0c.LPPKGHJGOCCR\x0bcontentT\
+    ype\x12!\n\x06reward\x18\n\x20\x01(\x0b2\t.ItemListR\x06rewardb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

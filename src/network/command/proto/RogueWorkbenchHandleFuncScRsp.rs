@@ -86,10 +86,10 @@ impl ::protobuf::Message for RogueWorkbenchHandleFuncScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                72 => {
                     self.func_id = is.read_uint32()?;
                 },
-                50 => {
+                90 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.JNPALDKNHKM)?;
                 },
                 120 => {
@@ -108,7 +108,7 @@ impl ::protobuf::Message for RogueWorkbenchHandleFuncScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.func_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.func_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.func_id);
         }
         if let Some(v) = self.JNPALDKNHKM.as_ref() {
             let len = v.compute_size();
@@ -124,10 +124,10 @@ impl ::protobuf::Message for RogueWorkbenchHandleFuncScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.func_id != 0 {
-            os.write_uint32(5, self.func_id)?;
+            os.write_uint32(9, self.func_id)?;
         }
         if let Some(v) = self.JNPALDKNHKM.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
         if self.retcode != 0 {
             os.write_uint32(15, self.retcode)?;
@@ -185,8 +185,8 @@ impl ::protobuf::reflect::ProtobufValue for RogueWorkbenchHandleFuncScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n#RogueWorkbenchHandleFuncScRsp.proto\x1a\x11BCOEGNBGJFC.proto\"\x82\
-    \x01\n\x1dRogueWorkbenchHandleFuncScRsp\x12\x17\n\x07func_id\x18\x05\x20\
-    \x01(\rR\x06funcId\x12.\n\x0bJNPALDKNHKM\x18\x06\x20\x01(\x0b2\x0c.BCOEG\
+    \x01\n\x1dRogueWorkbenchHandleFuncScRsp\x12\x17\n\x07func_id\x18\t\x20\
+    \x01(\rR\x06funcId\x12.\n\x0bJNPALDKNHKM\x18\x0b\x20\x01(\x0b2\x0c.BCOEG\
     NBGJFCR\x0bJNPALDKNHKM\x12\x18\n\x07retcode\x18\x0f\x20\x01(\rR\x07retco\
     deb\x06proto3\
 ";

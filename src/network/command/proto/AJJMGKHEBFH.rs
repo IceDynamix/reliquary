@@ -31,7 +31,7 @@ pub struct AJJMGKHEBFH {
     // @@protoc_insertion_point(field:AJJMGKHEBFH.FJKDOIDEBJC)
     pub FJKDOIDEBJC: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:AJJMGKHEBFH.DIEDPKCLDBF)
-    pub DIEDPKCLDBF: ::protobuf::MessageField<super::COMJKPOMILA::COMJKPOMILA>,
+    pub DIEDPKCLDBF: ::protobuf::MessageField<super::FightGeneralScNotify::FightGeneralScNotify>,
     // special fields
     // @@protoc_insertion_point(special_field:AJJMGKHEBFH.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,7 +56,7 @@ impl AJJMGKHEBFH {
             |m: &AJJMGKHEBFH| { &m.FJKDOIDEBJC },
             |m: &mut AJJMGKHEBFH| { &mut m.FJKDOIDEBJC },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::COMJKPOMILA::COMJKPOMILA>(
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::FightGeneralScNotify::FightGeneralScNotify>(
             "DIEDPKCLDBF",
             |m: &AJJMGKHEBFH| { &m.DIEDPKCLDBF },
             |m: &mut AJJMGKHEBFH| { &mut m.DIEDPKCLDBF },
@@ -79,13 +79,13 @@ impl ::protobuf::Message for AJJMGKHEBFH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                82 => {
+                74 => {
                     is.read_repeated_packed_uint32_into(&mut self.FJKDOIDEBJC)?;
                 },
-                80 => {
+                72 => {
                     self.FJKDOIDEBJC.push(is.read_uint32()?);
                 },
-                122 => {
+                98 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.DIEDPKCLDBF)?;
                 },
                 tag => {
@@ -100,7 +100,7 @@ impl ::protobuf::Message for AJJMGKHEBFH {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.FJKDOIDEBJC);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.FJKDOIDEBJC);
         if let Some(v) = self.DIEDPKCLDBF.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -111,9 +111,9 @@ impl ::protobuf::Message for AJJMGKHEBFH {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(10, &self.FJKDOIDEBJC)?;
+        os.write_repeated_packed_uint32(9, &self.FJKDOIDEBJC)?;
         if let Some(v) = self.DIEDPKCLDBF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,9 +165,10 @@ impl ::protobuf::reflect::ProtobufValue for AJJMGKHEBFH {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11AJJMGKHEBFH.proto\x1a\x11COMJKPOMILA.proto\"_\n\x0bAJJMGKHEBFH\x12\
-    \x20\n\x0bFJKDOIDEBJC\x18\n\x20\x03(\rR\x0bFJKDOIDEBJC\x12.\n\x0bDIEDPKC\
-    LDBF\x18\x0f\x20\x01(\x0b2\x0c.COMJKPOMILAR\x0bDIEDPKCLDBFb\x06proto3\
+    \n\x11AJJMGKHEBFH.proto\x1a\x1aFightGeneralScNotify.proto\"h\n\x0bAJJMGK\
+    HEBFH\x12\x20\n\x0bFJKDOIDEBJC\x18\t\x20\x03(\rR\x0bFJKDOIDEBJC\x127\n\
+    \x0bDIEDPKCLDBF\x18\x0c\x20\x01(\x0b2\x15.FightGeneralScNotifyR\x0bDIEDP\
+    KCLDBFb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -185,7 +186,7 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::COMJKPOMILA::file_descriptor().clone());
+            deps.push(super::FightGeneralScNotify::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(AJJMGKHEBFH::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

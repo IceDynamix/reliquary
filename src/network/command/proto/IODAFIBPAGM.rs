@@ -86,10 +86,10 @@ impl ::protobuf::Message for IODAFIBPAGM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                32 => {
                     self.cost_time = is.read_uint32()?;
                 },
-                50 => {
+                74 => {
                     self.JNGNGMJCAAI.push(is.read_message()?);
                 },
                 80 => {
@@ -108,7 +108,7 @@ impl ::protobuf::Message for IODAFIBPAGM {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.cost_time != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.cost_time);
+            my_size += ::protobuf::rt::uint32_size(4, self.cost_time);
         }
         for value in &self.JNGNGMJCAAI {
             let len = value.compute_size();
@@ -124,10 +124,10 @@ impl ::protobuf::Message for IODAFIBPAGM {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.cost_time != 0 {
-            os.write_uint32(5, self.cost_time)?;
+            os.write_uint32(4, self.cost_time)?;
         }
         for v in &self.JNGNGMJCAAI {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         };
         if self.map_id != 0 {
             os.write_uint32(10, self.map_id)?;
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for IODAFIBPAGM {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11IODAFIBPAGM.proto\x1a\x11JOMEGNGJKJK.proto\"q\n\x0bIODAFIBPAGM\x12\
-    \x1b\n\tcost_time\x18\x05\x20\x01(\rR\x08costTime\x12.\n\x0bJNGNGMJCAAI\
-    \x18\x06\x20\x03(\x0b2\x0c.JOMEGNGJKJKR\x0bJNGNGMJCAAI\x12\x15\n\x06map_\
-    id\x18\n\x20\x01(\rR\x05mapIdb\x06proto3\
+    \x1b\n\tcost_time\x18\x04\x20\x01(\rR\x08costTime\x12.\n\x0bJNGNGMJCAAI\
+    \x18\t\x20\x03(\x0b2\x0c.JOMEGNGJKJKR\x0bJNGNGMJCAAI\x12\x15\n\x06map_id\
+    \x18\n\x20\x01(\rR\x05mapIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

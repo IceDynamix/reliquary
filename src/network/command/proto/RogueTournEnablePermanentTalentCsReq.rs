@@ -72,7 +72,7 @@ impl ::protobuf::Message for RogueTournEnablePermanentTalentCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                96 => {
+                72 => {
                     self.CKHCLKOALKE = is.read_uint32()?;
                 },
                 tag => {
@@ -88,7 +88,7 @@ impl ::protobuf::Message for RogueTournEnablePermanentTalentCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.CKHCLKOALKE != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.CKHCLKOALKE);
+            my_size += ::protobuf::rt::uint32_size(9, self.CKHCLKOALKE);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -97,7 +97,7 @@ impl ::protobuf::Message for RogueTournEnablePermanentTalentCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.CKHCLKOALKE != 0 {
-            os.write_uint32(12, self.CKHCLKOALKE)?;
+            os.write_uint32(9, self.CKHCLKOALKE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,8 +148,8 @@ impl ::protobuf::reflect::ProtobufValue for RogueTournEnablePermanentTalentCsReq
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n*RogueTournEnablePermanentTalentCsReq.proto\"H\n$RogueTournEnablePerma\
-    nentTalentCsReq\x12\x20\n\x0bCKHCLKOALKE\x18\x0c\x20\x01(\rR\x0bCKHCLKOA\
-    LKEb\x06proto3\
+    nentTalentCsReq\x12\x20\n\x0bCKHCLKOALKE\x18\t\x20\x01(\rR\x0bCKHCLKOALK\
+    Eb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

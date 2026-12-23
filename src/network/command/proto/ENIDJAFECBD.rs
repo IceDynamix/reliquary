@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct ENIDJAFECBD {
     // message fields
-    // @@protoc_insertion_point(field:ENIDJAFECBD.BKFICFMMGIN)
-    pub BKFICFMMGIN: u32,
     // @@protoc_insertion_point(field:ENIDJAFECBD.is_taken_reward)
     pub is_taken_reward: bool,
+    // @@protoc_insertion_point(field:ENIDJAFECBD.BKFICFMMGIN)
+    pub BKFICFMMGIN: u32,
     // special fields
     // @@protoc_insertion_point(special_field:ENIDJAFECBD.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl ENIDJAFECBD {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BKFICFMMGIN",
-            |m: &ENIDJAFECBD| { &m.BKFICFMMGIN },
-            |m: &mut ENIDJAFECBD| { &mut m.BKFICFMMGIN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "is_taken_reward",
             |m: &ENIDJAFECBD| { &m.is_taken_reward },
             |m: &mut ENIDJAFECBD| { &mut m.is_taken_reward },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BKFICFMMGIN",
+            |m: &ENIDJAFECBD| { &m.BKFICFMMGIN },
+            |m: &mut ENIDJAFECBD| { &mut m.BKFICFMMGIN },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<ENIDJAFECBD>(
             "ENIDJAFECBD",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for ENIDJAFECBD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
-                    self.BKFICFMMGIN = is.read_uint32()?;
-                },
-                80 => {
+                24 => {
                     self.is_taken_reward = is.read_bool()?;
+                },
+                32 => {
+                    self.BKFICFMMGIN = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for ENIDJAFECBD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BKFICFMMGIN != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.BKFICFMMGIN);
-        }
         if self.is_taken_reward != false {
             my_size += 1 + 1;
+        }
+        if self.BKFICFMMGIN != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.BKFICFMMGIN);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for ENIDJAFECBD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BKFICFMMGIN != 0 {
-            os.write_uint32(5, self.BKFICFMMGIN)?;
-        }
         if self.is_taken_reward != false {
-            os.write_bool(10, self.is_taken_reward)?;
+            os.write_bool(3, self.is_taken_reward)?;
+        }
+        if self.BKFICFMMGIN != 0 {
+            os.write_uint32(4, self.BKFICFMMGIN)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for ENIDJAFECBD {
     }
 
     fn clear(&mut self) {
-        self.BKFICFMMGIN = 0;
         self.is_taken_reward = false;
+        self.BKFICFMMGIN = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static ENIDJAFECBD {
         static instance: ENIDJAFECBD = ENIDJAFECBD {
-            BKFICFMMGIN: 0,
             is_taken_reward: false,
+            BKFICFMMGIN: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for ENIDJAFECBD {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11ENIDJAFECBD.proto\"W\n\x0bENIDJAFECBD\x12\x20\n\x0bBKFICFMMGIN\x18\
-    \x05\x20\x01(\rR\x0bBKFICFMMGIN\x12&\n\x0fis_taken_reward\x18\n\x20\x01(\
-    \x08R\risTakenRewardb\x06proto3\
+    \n\x11ENIDJAFECBD.proto\"W\n\x0bENIDJAFECBD\x12&\n\x0fis_taken_reward\
+    \x18\x03\x20\x01(\x08R\risTakenReward\x12\x20\n\x0bBKFICFMMGIN\x18\x04\
+    \x20\x01(\rR\x0bBKFICFMMGINb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

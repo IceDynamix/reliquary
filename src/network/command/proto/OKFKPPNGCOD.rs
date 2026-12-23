@@ -86,16 +86,16 @@ impl ::protobuf::Message for OKFKPPNGCOD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                18 => {
                     self.avatar_list.push(is.read_message()?);
                 },
-                74 => {
+                66 => {
                     is.read_repeated_packed_uint32_into(&mut self.finished_target_list)?;
                 },
-                72 => {
+                64 => {
                     self.finished_target_list.push(is.read_uint32()?);
                 },
-                120 => {
+                72 => {
                     self.peak_id = is.read_uint32()?;
                 },
                 tag => {
@@ -114,9 +114,9 @@ impl ::protobuf::Message for OKFKPPNGCOD {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.finished_target_list);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.finished_target_list);
         if self.peak_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.peak_id);
+            my_size += ::protobuf::rt::uint32_size(9, self.peak_id);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -125,11 +125,11 @@ impl ::protobuf::Message for OKFKPPNGCOD {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
-        os.write_repeated_packed_uint32(9, &self.finished_target_list)?;
+        os.write_repeated_packed_uint32(8, &self.finished_target_list)?;
         if self.peak_id != 0 {
-            os.write_uint32(15, self.peak_id)?;
+            os.write_uint32(9, self.peak_id)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for OKFKPPNGCOD {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OKFKPPNGCOD.proto\x1a\x11ONKDAPOKGAC.proto\"\x87\x01\n\x0bOKFKPPNG\
-    COD\x12-\n\x0bavatar_list\x18\x01\x20\x03(\x0b2\x0c.ONKDAPOKGACR\navatar\
-    List\x120\n\x14finished_target_list\x18\t\x20\x03(\rR\x12finishedTargetL\
-    ist\x12\x17\n\x07peak_id\x18\x0f\x20\x01(\rR\x06peakIdb\x06proto3\
+    COD\x12-\n\x0bavatar_list\x18\x02\x20\x03(\x0b2\x0c.ONKDAPOKGACR\navatar\
+    List\x120\n\x14finished_target_list\x18\x08\x20\x03(\rR\x12finishedTarge\
+    tList\x12\x17\n\x07peak_id\x18\t\x20\x01(\rR\x06peakIdb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

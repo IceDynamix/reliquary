@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct KDPGIMOOLON {
     // message fields
-    // @@protoc_insertion_point(field:KDPGIMOOLON.BDEFAFFDBCC)
-    pub BDEFAFFDBCC: bool,
-    // @@protoc_insertion_point(field:KDPGIMOOLON.PGMHMPEHPHP)
-    pub PGMHMPEHPHP: ::std::vec::Vec<u32>,
-    // @@protoc_insertion_point(field:KDPGIMOOLON.KNJMPBHKHCJ)
-    pub KNJMPBHKHCJ: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:KDPGIMOOLON.PEDFLGGDHDP)
     pub PEDFLGGDHDP: u32,
+    // @@protoc_insertion_point(field:KDPGIMOOLON.BDEFAFFDBCC)
+    pub BDEFAFFDBCC: bool,
     // @@protoc_insertion_point(field:KDPGIMOOLON.JKOOLMNHPHI)
     pub JKOOLMNHPHI: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:KDPGIMOOLON.KNJMPBHKHCJ)
+    pub KNJMPBHKHCJ: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:KDPGIMOOLON.PGMHMPEHPHP)
+    pub PGMHMPEHPHP: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:KDPGIMOOLON.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,29 +58,29 @@ impl KDPGIMOOLON {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "PEDFLGGDHDP",
+            |m: &KDPGIMOOLON| { &m.PEDFLGGDHDP },
+            |m: &mut KDPGIMOOLON| { &mut m.PEDFLGGDHDP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BDEFAFFDBCC",
             |m: &KDPGIMOOLON| { &m.BDEFAFFDBCC },
             |m: &mut KDPGIMOOLON| { &mut m.BDEFAFFDBCC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "PGMHMPEHPHP",
-            |m: &KDPGIMOOLON| { &m.PGMHMPEHPHP },
-            |m: &mut KDPGIMOOLON| { &mut m.PGMHMPEHPHP },
+            "JKOOLMNHPHI",
+            |m: &KDPGIMOOLON| { &m.JKOOLMNHPHI },
+            |m: &mut KDPGIMOOLON| { &mut m.JKOOLMNHPHI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "KNJMPBHKHCJ",
             |m: &KDPGIMOOLON| { &m.KNJMPBHKHCJ },
             |m: &mut KDPGIMOOLON| { &mut m.KNJMPBHKHCJ },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "PEDFLGGDHDP",
-            |m: &KDPGIMOOLON| { &m.PEDFLGGDHDP },
-            |m: &mut KDPGIMOOLON| { &mut m.PEDFLGGDHDP },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "JKOOLMNHPHI",
-            |m: &KDPGIMOOLON| { &m.JKOOLMNHPHI },
-            |m: &mut KDPGIMOOLON| { &mut m.JKOOLMNHPHI },
+            "PGMHMPEHPHP",
+            |m: &KDPGIMOOLON| { &m.PGMHMPEHPHP },
+            |m: &mut KDPGIMOOLON| { &mut m.PGMHMPEHPHP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<KDPGIMOOLON>(
             "KDPGIMOOLON",
@@ -100,29 +100,29 @@ impl ::protobuf::Message for KDPGIMOOLON {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.BDEFAFFDBCC = is.read_bool()?;
-                },
-                42 => {
-                    is.read_repeated_packed_uint32_into(&mut self.PGMHMPEHPHP)?;
-                },
-                40 => {
-                    self.PGMHMPEHPHP.push(is.read_uint32()?);
-                },
-                106 => {
-                    is.read_repeated_packed_uint32_into(&mut self.KNJMPBHKHCJ)?;
-                },
-                104 => {
-                    self.KNJMPBHKHCJ.push(is.read_uint32()?);
-                },
-                112 => {
+                16 => {
                     self.PEDFLGGDHDP = is.read_uint32()?;
                 },
-                122 => {
+                40 => {
+                    self.BDEFAFFDBCC = is.read_bool()?;
+                },
+                82 => {
                     is.read_repeated_packed_uint32_into(&mut self.JKOOLMNHPHI)?;
                 },
-                120 => {
+                80 => {
                     self.JKOOLMNHPHI.push(is.read_uint32()?);
+                },
+                90 => {
+                    is.read_repeated_packed_uint32_into(&mut self.KNJMPBHKHCJ)?;
+                },
+                88 => {
+                    self.KNJMPBHKHCJ.push(is.read_uint32()?);
+                },
+                98 => {
+                    is.read_repeated_packed_uint32_into(&mut self.PGMHMPEHPHP)?;
+                },
+                96 => {
+                    self.PGMHMPEHPHP.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -136,30 +136,30 @@ impl ::protobuf::Message for KDPGIMOOLON {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.PEDFLGGDHDP != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.PEDFLGGDHDP);
+        }
         if self.BDEFAFFDBCC != false {
             my_size += 1 + 1;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(5, &self.PGMHMPEHPHP);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.KNJMPBHKHCJ);
-        if self.PEDFLGGDHDP != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.PEDFLGGDHDP);
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.JKOOLMNHPHI);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.JKOOLMNHPHI);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(11, &self.KNJMPBHKHCJ);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.PGMHMPEHPHP);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BDEFAFFDBCC != false {
-            os.write_bool(4, self.BDEFAFFDBCC)?;
-        }
-        os.write_repeated_packed_uint32(5, &self.PGMHMPEHPHP)?;
-        os.write_repeated_packed_uint32(13, &self.KNJMPBHKHCJ)?;
         if self.PEDFLGGDHDP != 0 {
-            os.write_uint32(14, self.PEDFLGGDHDP)?;
+            os.write_uint32(2, self.PEDFLGGDHDP)?;
         }
-        os.write_repeated_packed_uint32(15, &self.JKOOLMNHPHI)?;
+        if self.BDEFAFFDBCC != false {
+            os.write_bool(5, self.BDEFAFFDBCC)?;
+        }
+        os.write_repeated_packed_uint32(10, &self.JKOOLMNHPHI)?;
+        os.write_repeated_packed_uint32(11, &self.KNJMPBHKHCJ)?;
+        os.write_repeated_packed_uint32(12, &self.PGMHMPEHPHP)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -177,21 +177,21 @@ impl ::protobuf::Message for KDPGIMOOLON {
     }
 
     fn clear(&mut self) {
-        self.BDEFAFFDBCC = false;
-        self.PGMHMPEHPHP.clear();
-        self.KNJMPBHKHCJ.clear();
         self.PEDFLGGDHDP = 0;
+        self.BDEFAFFDBCC = false;
         self.JKOOLMNHPHI.clear();
+        self.KNJMPBHKHCJ.clear();
+        self.PGMHMPEHPHP.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static KDPGIMOOLON {
         static instance: KDPGIMOOLON = KDPGIMOOLON {
-            BDEFAFFDBCC: false,
-            PGMHMPEHPHP: ::std::vec::Vec::new(),
-            KNJMPBHKHCJ: ::std::vec::Vec::new(),
             PEDFLGGDHDP: 0,
+            BDEFAFFDBCC: false,
             JKOOLMNHPHI: ::std::vec::Vec::new(),
+            KNJMPBHKHCJ: ::std::vec::Vec::new(),
+            PGMHMPEHPHP: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -216,12 +216,12 @@ impl ::protobuf::reflect::ProtobufValue for KDPGIMOOLON {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11KDPGIMOOLON.proto\"\xb7\x01\n\x0bKDPGIMOOLON\x12\x20\n\x0bBDEFAFFD\
-    BCC\x18\x04\x20\x01(\x08R\x0bBDEFAFFDBCC\x12\x20\n\x0bPGMHMPEHPHP\x18\
-    \x05\x20\x03(\rR\x0bPGMHMPEHPHP\x12\x20\n\x0bKNJMPBHKHCJ\x18\r\x20\x03(\
-    \rR\x0bKNJMPBHKHCJ\x12\x20\n\x0bPEDFLGGDHDP\x18\x0e\x20\x01(\rR\x0bPEDFL\
-    GGDHDP\x12\x20\n\x0bJKOOLMNHPHI\x18\x0f\x20\x03(\rR\x0bJKOOLMNHPHIb\x06p\
-    roto3\
+    \n\x11KDPGIMOOLON.proto\"\xb7\x01\n\x0bKDPGIMOOLON\x12\x20\n\x0bPEDFLGGD\
+    HDP\x18\x02\x20\x01(\rR\x0bPEDFLGGDHDP\x12\x20\n\x0bBDEFAFFDBCC\x18\x05\
+    \x20\x01(\x08R\x0bBDEFAFFDBCC\x12\x20\n\x0bJKOOLMNHPHI\x18\n\x20\x03(\rR\
+    \x0bJKOOLMNHPHI\x12\x20\n\x0bKNJMPBHKHCJ\x18\x0b\x20\x03(\rR\x0bKNJMPBHK\
+    HCJ\x12\x20\n\x0bPGMHMPEHPHP\x18\x0c\x20\x03(\rR\x0bPGMHMPEHPHPb\x06prot\
+    o3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

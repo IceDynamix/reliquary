@@ -86,13 +86,13 @@ impl ::protobuf::Message for BJALEHOMFKH {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                64 => {
                     self.trait_id = is.read_uint32()?;
                 },
-                26 => {
+                106 => {
                     is.read_repeated_packed_uint32_into(&mut self.OLPPMEAMFFO)?;
                 },
-                24 => {
+                104 => {
                     self.OLPPMEAMFFO.push(is.read_uint32()?);
                 },
                 120 => {
@@ -111,9 +111,9 @@ impl ::protobuf::Message for BJALEHOMFKH {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.trait_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.trait_id);
+            my_size += ::protobuf::rt::uint32_size(8, self.trait_id);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(3, &self.OLPPMEAMFFO);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(13, &self.OLPPMEAMFFO);
         if self.effect_id != 0 {
             my_size += ::protobuf::rt::uint32_size(15, self.effect_id);
         }
@@ -124,9 +124,9 @@ impl ::protobuf::Message for BJALEHOMFKH {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.trait_id != 0 {
-            os.write_uint32(2, self.trait_id)?;
+            os.write_uint32(8, self.trait_id)?;
         }
-        os.write_repeated_packed_uint32(3, &self.OLPPMEAMFFO)?;
+        os.write_repeated_packed_uint32(13, &self.OLPPMEAMFFO)?;
         if self.effect_id != 0 {
             os.write_uint32(15, self.effect_id)?;
         }
@@ -183,7 +183,7 @@ impl ::protobuf::reflect::ProtobufValue for BJALEHOMFKH {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11BJALEHOMFKH.proto\"g\n\x0bBJALEHOMFKH\x12\x19\n\x08trait_id\x18\
-    \x02\x20\x01(\rR\x07traitId\x12\x20\n\x0bOLPPMEAMFFO\x18\x03\x20\x03(\rR\
+    \x08\x20\x01(\rR\x07traitId\x12\x20\n\x0bOLPPMEAMFFO\x18\r\x20\x03(\rR\
     \x0bOLPPMEAMFFO\x12\x1b\n\teffect_id\x18\x0f\x20\x01(\rR\x08effectIdb\
     \x06proto3\
 ";

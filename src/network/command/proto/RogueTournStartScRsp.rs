@@ -30,10 +30,10 @@ pub struct RogueTournStartScRsp {
     // message fields
     // @@protoc_insertion_point(field:RogueTournStartScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:RogueTournStartScRsp.IDCMACCPCBH)
-    pub IDCMACCPCBH: ::protobuf::MessageField<super::JGAMMPGMCNI::JGAMMPGMCNI>,
     // @@protoc_insertion_point(field:RogueTournStartScRsp.PHGJIJELKDB)
     pub PHGJIJELKDB: ::protobuf::MessageField<super::PFLOIHLLMEE::PFLOIHLLMEE>,
+    // @@protoc_insertion_point(field:RogueTournStartScRsp.IDCMACCPCBH)
+    pub IDCMACCPCBH: ::protobuf::MessageField<super::JGAMMPGMCNI::JGAMMPGMCNI>,
     // special fields
     // @@protoc_insertion_point(special_field:RogueTournStartScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,15 +58,15 @@ impl RogueTournStartScRsp {
             |m: &RogueTournStartScRsp| { &m.retcode },
             |m: &mut RogueTournStartScRsp| { &mut m.retcode },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::JGAMMPGMCNI::JGAMMPGMCNI>(
-            "IDCMACCPCBH",
-            |m: &RogueTournStartScRsp| { &m.IDCMACCPCBH },
-            |m: &mut RogueTournStartScRsp| { &mut m.IDCMACCPCBH },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PFLOIHLLMEE::PFLOIHLLMEE>(
             "PHGJIJELKDB",
             |m: &RogueTournStartScRsp| { &m.PHGJIJELKDB },
             |m: &mut RogueTournStartScRsp| { &mut m.PHGJIJELKDB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::JGAMMPGMCNI::JGAMMPGMCNI>(
+            "IDCMACCPCBH",
+            |m: &RogueTournStartScRsp| { &m.IDCMACCPCBH },
+            |m: &mut RogueTournStartScRsp| { &mut m.IDCMACCPCBH },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RogueTournStartScRsp>(
             "RogueTournStartScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for RogueTournStartScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                72 => {
+                48 => {
                     self.retcode = is.read_uint32()?;
+                },
+                58 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.PHGJIJELKDB)?;
                 },
                 98 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.IDCMACCPCBH)?;
-                },
-                106 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.PHGJIJELKDB)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for RogueTournStartScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
         }
-        if let Some(v) = self.IDCMACCPCBH.as_ref() {
+        if let Some(v) = self.PHGJIJELKDB.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if let Some(v) = self.PHGJIJELKDB.as_ref() {
+        if let Some(v) = self.IDCMACCPCBH.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -125,13 +125,13 @@ impl ::protobuf::Message for RogueTournStartScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.retcode != 0 {
-            os.write_uint32(9, self.retcode)?;
+            os.write_uint32(6, self.retcode)?;
+        }
+        if let Some(v) = self.PHGJIJELKDB.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         }
         if let Some(v) = self.IDCMACCPCBH.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
-        }
-        if let Some(v) = self.PHGJIJELKDB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -151,16 +151,16 @@ impl ::protobuf::Message for RogueTournStartScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
-        self.IDCMACCPCBH.clear();
         self.PHGJIJELKDB.clear();
+        self.IDCMACCPCBH.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RogueTournStartScRsp {
         static instance: RogueTournStartScRsp = RogueTournStartScRsp {
             retcode: 0,
-            IDCMACCPCBH: ::protobuf::MessageField::none(),
             PHGJIJELKDB: ::protobuf::MessageField::none(),
+            IDCMACCPCBH: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -187,9 +187,9 @@ impl ::protobuf::reflect::ProtobufValue for RogueTournStartScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aRogueTournStartScRsp.proto\x1a\x11JGAMMPGMCNI.proto\x1a\x11PFLOIHL\
     LMEE.proto\"\x90\x01\n\x14RogueTournStartScRsp\x12\x18\n\x07retcode\x18\
-    \t\x20\x01(\rR\x07retcode\x12.\n\x0bIDCMACCPCBH\x18\x0c\x20\x01(\x0b2\
-    \x0c.JGAMMPGMCNIR\x0bIDCMACCPCBH\x12.\n\x0bPHGJIJELKDB\x18\r\x20\x01(\
-    \x0b2\x0c.PFLOIHLLMEER\x0bPHGJIJELKDBb\x06proto3\
+    \x06\x20\x01(\rR\x07retcode\x12.\n\x0bPHGJIJELKDB\x18\x07\x20\x01(\x0b2\
+    \x0c.PFLOIHLLMEER\x0bPHGJIJELKDB\x12.\n\x0bIDCMACCPCBH\x18\x0c\x20\x01(\
+    \x0b2\x0c.JGAMMPGMCNIR\x0bIDCMACCPCBHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

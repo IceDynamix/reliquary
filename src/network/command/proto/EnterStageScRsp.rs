@@ -79,10 +79,10 @@ impl ::protobuf::Message for EnterStageScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                82 => {
+                18 => {
                     self.CCPKFOKOLJB = is.read_string()?;
                 },
-                120 => {
+                104 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -98,10 +98,10 @@ impl ::protobuf::Message for EnterStageScRsp {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if !self.CCPKFOKOLJB.is_empty() {
-            my_size += ::protobuf::rt::string_size(10, &self.CCPKFOKOLJB);
+            my_size += ::protobuf::rt::string_size(2, &self.CCPKFOKOLJB);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(13, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for EnterStageScRsp {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if !self.CCPKFOKOLJB.is_empty() {
-            os.write_string(10, &self.CCPKFOKOLJB)?;
+            os.write_string(2, &self.CCPKFOKOLJB)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(15, self.retcode)?;
+            os.write_uint32(13, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,7 +166,7 @@ impl ::protobuf::reflect::ProtobufValue for EnterStageScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x15EnterStageScRsp.proto\"M\n\x0fEnterStageScRsp\x12\x20\n\x0bCCPKFOK\
-    OLJB\x18\n\x20\x01(\tR\x0bCCPKFOKOLJB\x12\x18\n\x07retcode\x18\x0f\x20\
+    OLJB\x18\x02\x20\x01(\tR\x0bCCPKFOKOLJB\x12\x18\n\x07retcode\x18\r\x20\
     \x01(\rR\x07retcodeb\x06proto3\
 ";
 

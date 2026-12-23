@@ -28,26 +28,26 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct AHHMLENLDEF {
     // message fields
-    // @@protoc_insertion_point(field:AHHMLENLDEF.DJEIMGGHMGM)
-    pub DJEIMGGHMGM: u32,
-    // @@protoc_insertion_point(field:AHHMLENLDEF.LICJODMHBHA)
-    pub LICJODMHBHA: ::std::vec::Vec<super::CPKCMMPFCGE::CPKCMMPFCGE>,
-    // @@protoc_insertion_point(field:AHHMLENLDEF.JHFBMEKEMMK)
-    pub JHFBMEKEMMK: ::std::vec::Vec<super::BDGGEHGLFAC::BDGGEHGLFAC>,
+    // @@protoc_insertion_point(field:AHHMLENLDEF.score_id)
+    pub score_id: u32,
     // @@protoc_insertion_point(field:AHHMLENLDEF.EEOEFLKFNIM)
     pub EEOEFLKFNIM: ::std::vec::Vec<super::ELBILFGFDHA::ELBILFGFDHA>,
-    // @@protoc_insertion_point(field:AHHMLENLDEF.KNMADMBFEDB)
-    pub KNMADMBFEDB: ::protobuf::MessageField<super::ECDINHEHKOJ::ECDINHEHKOJ>,
+    // @@protoc_insertion_point(field:AHHMLENLDEF.LICJODMHBHA)
+    pub LICJODMHBHA: ::std::vec::Vec<super::CPKCMMPFCGE::CPKCMMPFCGE>,
     // @@protoc_insertion_point(field:AHHMLENLDEF.KIOEJHHABKC)
     pub KIOEJHHABKC: ::protobuf::MessageField<super::CAIHACOKAJO::CAIHACOKAJO>,
     // @@protoc_insertion_point(field:AHHMLENLDEF.COBENBOBPKD)
     pub COBENBOBPKD: ::std::vec::Vec<super::DKIGCLFPGFO::DKIGCLFPGFO>,
-    // @@protoc_insertion_point(field:AHHMLENLDEF.score_id)
-    pub score_id: u32,
+    // @@protoc_insertion_point(field:AHHMLENLDEF.category)
+    pub category: ::protobuf::EnumOrUnknown<super::BGPPDMIPDDH::BGPPDMIPDDH>,
+    // @@protoc_insertion_point(field:AHHMLENLDEF.total_score)
+    pub total_score: u32,
     // @@protoc_insertion_point(field:AHHMLENLDEF.CELHPMMLHGL)
     pub CELHPMMLHGL: u32,
-    // @@protoc_insertion_point(field:AHHMLENLDEF.OOMBNFMJLEO)
-    pub OOMBNFMJLEO: ::protobuf::EnumOrUnknown<super::BGPPDMIPDDH::BGPPDMIPDDH>,
+    // @@protoc_insertion_point(field:AHHMLENLDEF.KNMADMBFEDB)
+    pub KNMADMBFEDB: ::protobuf::MessageField<super::ECDINHEHKOJ::ECDINHEHKOJ>,
+    // @@protoc_insertion_point(field:AHHMLENLDEF.JHFBMEKEMMK)
+    pub JHFBMEKEMMK: ::std::vec::Vec<super::BDGGEHGLFAC::BDGGEHGLFAC>,
     // special fields
     // @@protoc_insertion_point(special_field:AHHMLENLDEF.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -68,29 +68,19 @@ impl AHHMLENLDEF {
         let mut fields = ::std::vec::Vec::with_capacity(10);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DJEIMGGHMGM",
-            |m: &AHHMLENLDEF| { &m.DJEIMGGHMGM },
-            |m: &mut AHHMLENLDEF| { &mut m.DJEIMGGHMGM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "LICJODMHBHA",
-            |m: &AHHMLENLDEF| { &m.LICJODMHBHA },
-            |m: &mut AHHMLENLDEF| { &mut m.LICJODMHBHA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "JHFBMEKEMMK",
-            |m: &AHHMLENLDEF| { &m.JHFBMEKEMMK },
-            |m: &mut AHHMLENLDEF| { &mut m.JHFBMEKEMMK },
+            "score_id",
+            |m: &AHHMLENLDEF| { &m.score_id },
+            |m: &mut AHHMLENLDEF| { &mut m.score_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "EEOEFLKFNIM",
             |m: &AHHMLENLDEF| { &m.EEOEFLKFNIM },
             |m: &mut AHHMLENLDEF| { &mut m.EEOEFLKFNIM },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ECDINHEHKOJ::ECDINHEHKOJ>(
-            "KNMADMBFEDB",
-            |m: &AHHMLENLDEF| { &m.KNMADMBFEDB },
-            |m: &mut AHHMLENLDEF| { &mut m.KNMADMBFEDB },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "LICJODMHBHA",
+            |m: &AHHMLENLDEF| { &m.LICJODMHBHA },
+            |m: &mut AHHMLENLDEF| { &mut m.LICJODMHBHA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CAIHACOKAJO::CAIHACOKAJO>(
             "KIOEJHHABKC",
@@ -103,19 +93,29 @@ impl AHHMLENLDEF {
             |m: &mut AHHMLENLDEF| { &mut m.COBENBOBPKD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "score_id",
-            |m: &AHHMLENLDEF| { &m.score_id },
-            |m: &mut AHHMLENLDEF| { &mut m.score_id },
+            "category",
+            |m: &AHHMLENLDEF| { &m.category },
+            |m: &mut AHHMLENLDEF| { &mut m.category },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "total_score",
+            |m: &AHHMLENLDEF| { &m.total_score },
+            |m: &mut AHHMLENLDEF| { &mut m.total_score },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "CELHPMMLHGL",
             |m: &AHHMLENLDEF| { &m.CELHPMMLHGL },
             |m: &mut AHHMLENLDEF| { &mut m.CELHPMMLHGL },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OOMBNFMJLEO",
-            |m: &AHHMLENLDEF| { &m.OOMBNFMJLEO },
-            |m: &mut AHHMLENLDEF| { &mut m.OOMBNFMJLEO },
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ECDINHEHKOJ::ECDINHEHKOJ>(
+            "KNMADMBFEDB",
+            |m: &AHHMLENLDEF| { &m.KNMADMBFEDB },
+            |m: &mut AHHMLENLDEF| { &mut m.KNMADMBFEDB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "JHFBMEKEMMK",
+            |m: &AHHMLENLDEF| { &m.JHFBMEKEMMK },
+            |m: &mut AHHMLENLDEF| { &mut m.JHFBMEKEMMK },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<AHHMLENLDEF>(
             "AHHMLENLDEF",
@@ -136,34 +136,34 @@ impl ::protobuf::Message for AHHMLENLDEF {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.DJEIMGGHMGM = is.read_uint32()?;
+                    self.score_id = is.read_uint32()?;
+                },
+                18 => {
+                    self.EEOEFLKFNIM.push(is.read_message()?);
                 },
                 26 => {
                     self.LICJODMHBHA.push(is.read_message()?);
                 },
-                34 => {
-                    self.JHFBMEKEMMK.push(is.read_message()?);
-                },
-                42 => {
-                    self.EEOEFLKFNIM.push(is.read_message()?);
-                },
                 50 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KNMADMBFEDB)?;
-                },
-                58 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.KIOEJHHABKC)?;
                 },
-                66 => {
+                58 => {
                     self.COBENBOBPKD.push(is.read_message()?);
                 },
-                72 => {
-                    self.score_id = is.read_uint32()?;
+                64 => {
+                    self.category = is.read_enum_or_unknown()?;
                 },
-                104 => {
+                72 => {
+                    self.total_score = is.read_uint32()?;
+                },
+                88 => {
                     self.CELHPMMLHGL = is.read_uint32()?;
                 },
-                120 => {
-                    self.OOMBNFMJLEO = is.read_enum_or_unknown()?;
+                114 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KNMADMBFEDB)?;
+                },
+                122 => {
+                    self.JHFBMEKEMMK.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -177,25 +177,17 @@ impl ::protobuf::Message for AHHMLENLDEF {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.DJEIMGGHMGM != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.DJEIMGGHMGM);
+        if self.score_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.score_id);
         }
-        for value in &self.LICJODMHBHA {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
-        for value in &self.JHFBMEKEMMK {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
         for value in &self.EEOEFLKFNIM {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if let Some(v) = self.KNMADMBFEDB.as_ref() {
-            let len = v.compute_size();
+        for value in &self.LICJODMHBHA {
+            let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
+        };
         if let Some(v) = self.KIOEJHHABKC.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -204,51 +196,59 @@ impl ::protobuf::Message for AHHMLENLDEF {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.score_id);
+        if self.category != ::protobuf::EnumOrUnknown::new(super::BGPPDMIPDDH::BGPPDMIPDDH::BGPPDMIPDDH_IIHEIDCFALE) {
+            my_size += ::protobuf::rt::int32_size(8, self.category.value());
+        }
+        if self.total_score != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.total_score);
         }
         if self.CELHPMMLHGL != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.CELHPMMLHGL);
+            my_size += ::protobuf::rt::uint32_size(11, self.CELHPMMLHGL);
         }
-        if self.OOMBNFMJLEO != ::protobuf::EnumOrUnknown::new(super::BGPPDMIPDDH::BGPPDMIPDDH::BGPPDMIPDDH_IIHEIDCFALE) {
-            my_size += ::protobuf::rt::int32_size(15, self.OOMBNFMJLEO.value());
+        if let Some(v) = self.KNMADMBFEDB.as_ref() {
+            let len = v.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
+        for value in &self.JHFBMEKEMMK {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.DJEIMGGHMGM != 0 {
-            os.write_uint32(1, self.DJEIMGGHMGM)?;
+        if self.score_id != 0 {
+            os.write_uint32(1, self.score_id)?;
         }
+        for v in &self.EEOEFLKFNIM {
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+        };
         for v in &self.LICJODMHBHA {
             ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         };
-        for v in &self.JHFBMEKEMMK {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-        };
-        for v in &self.EEOEFLKFNIM {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
-        };
-        if let Some(v) = self.KNMADMBFEDB.as_ref() {
+        if let Some(v) = self.KIOEJHHABKC.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
-        if let Some(v) = self.KIOEJHHABKC.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-        }
         for v in &self.COBENBOBPKD {
-            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         };
-        if self.score_id != 0 {
-            os.write_uint32(9, self.score_id)?;
+        if self.category != ::protobuf::EnumOrUnknown::new(super::BGPPDMIPDDH::BGPPDMIPDDH::BGPPDMIPDDH_IIHEIDCFALE) {
+            os.write_enum(8, ::protobuf::EnumOrUnknown::value(&self.category))?;
+        }
+        if self.total_score != 0 {
+            os.write_uint32(9, self.total_score)?;
         }
         if self.CELHPMMLHGL != 0 {
-            os.write_uint32(13, self.CELHPMMLHGL)?;
+            os.write_uint32(11, self.CELHPMMLHGL)?;
         }
-        if self.OOMBNFMJLEO != ::protobuf::EnumOrUnknown::new(super::BGPPDMIPDDH::BGPPDMIPDDH::BGPPDMIPDDH_IIHEIDCFALE) {
-            os.write_enum(15, ::protobuf::EnumOrUnknown::value(&self.OOMBNFMJLEO))?;
+        if let Some(v) = self.KNMADMBFEDB.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         }
+        for v in &self.JHFBMEKEMMK {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -266,31 +266,31 @@ impl ::protobuf::Message for AHHMLENLDEF {
     }
 
     fn clear(&mut self) {
-        self.DJEIMGGHMGM = 0;
-        self.LICJODMHBHA.clear();
-        self.JHFBMEKEMMK.clear();
+        self.score_id = 0;
         self.EEOEFLKFNIM.clear();
-        self.KNMADMBFEDB.clear();
+        self.LICJODMHBHA.clear();
         self.KIOEJHHABKC.clear();
         self.COBENBOBPKD.clear();
-        self.score_id = 0;
+        self.category = ::protobuf::EnumOrUnknown::new(super::BGPPDMIPDDH::BGPPDMIPDDH::BGPPDMIPDDH_IIHEIDCFALE);
+        self.total_score = 0;
         self.CELHPMMLHGL = 0;
-        self.OOMBNFMJLEO = ::protobuf::EnumOrUnknown::new(super::BGPPDMIPDDH::BGPPDMIPDDH::BGPPDMIPDDH_IIHEIDCFALE);
+        self.KNMADMBFEDB.clear();
+        self.JHFBMEKEMMK.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static AHHMLENLDEF {
         static instance: AHHMLENLDEF = AHHMLENLDEF {
-            DJEIMGGHMGM: 0,
-            LICJODMHBHA: ::std::vec::Vec::new(),
-            JHFBMEKEMMK: ::std::vec::Vec::new(),
+            score_id: 0,
             EEOEFLKFNIM: ::std::vec::Vec::new(),
-            KNMADMBFEDB: ::protobuf::MessageField::none(),
+            LICJODMHBHA: ::std::vec::Vec::new(),
             KIOEJHHABKC: ::protobuf::MessageField::none(),
             COBENBOBPKD: ::std::vec::Vec::new(),
-            score_id: 0,
+            category: ::protobuf::EnumOrUnknown::from_i32(0),
+            total_score: 0,
             CELHPMMLHGL: 0,
-            OOMBNFMJLEO: ::protobuf::EnumOrUnknown::from_i32(0),
+            KNMADMBFEDB: ::protobuf::MessageField::none(),
+            JHFBMEKEMMK: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -317,18 +317,18 @@ impl ::protobuf::reflect::ProtobufValue for AHHMLENLDEF {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11AHHMLENLDEF.proto\x1a\x11BDGGEHGLFAC.proto\x1a\x11BGPPDMIPDDH.prot\
     o\x1a\x11CAIHACOKAJO.proto\x1a\x11CPKCMMPFCGE.proto\x1a\x11DKIGCLFPGFO.p\
-    roto\x1a\x11ECDINHEHKOJ.proto\x1a\x11ELBILFGFDHA.proto\"\xbc\x03\n\x0bAH\
-    HMLENLDEF\x12\x20\n\x0bDJEIMGGHMGM\x18\x01\x20\x01(\rR\x0bDJEIMGGHMGM\
+    roto\x1a\x11ECDINHEHKOJ.proto\x1a\x11ELBILFGFDHA.proto\"\xb5\x03\n\x0bAH\
+    HMLENLDEF\x12\x19\n\x08score_id\x18\x01\x20\x01(\rR\x07scoreId\x12.\n\
+    \x0bEEOEFLKFNIM\x18\x02\x20\x03(\x0b2\x0c.ELBILFGFDHAR\x0bEEOEFLKFNIM\
     \x12.\n\x0bLICJODMHBHA\x18\x03\x20\x03(\x0b2\x0c.CPKCMMPFCGER\x0bLICJODM\
-    HBHA\x12.\n\x0bJHFBMEKEMMK\x18\x04\x20\x03(\x0b2\x0c.BDGGEHGLFACR\x0bJHF\
-    BMEKEMMK\x12.\n\x0bEEOEFLKFNIM\x18\x05\x20\x03(\x0b2\x0c.ELBILFGFDHAR\
-    \x0bEEOEFLKFNIM\x12.\n\x0bKNMADMBFEDB\x18\x06\x20\x01(\x0b2\x0c.ECDINHEH\
-    KOJR\x0bKNMADMBFEDB\x12.\n\x0bKIOEJHHABKC\x18\x07\x20\x01(\x0b2\x0c.CAIH\
-    ACOKAJOR\x0bKIOEJHHABKC\x12.\n\x0bCOBENBOBPKD\x18\x08\x20\x03(\x0b2\x0c.\
-    DKIGCLFPGFOR\x0bCOBENBOBPKD\x12\x19\n\x08score_id\x18\t\x20\x01(\rR\x07s\
-    coreId\x12\x20\n\x0bCELHPMMLHGL\x18\r\x20\x01(\rR\x0bCELHPMMLHGL\x12.\n\
-    \x0bOOMBNFMJLEO\x18\x0f\x20\x01(\x0e2\x0c.BGPPDMIPDDHR\x0bOOMBNFMJLEOb\
-    \x06proto3\
+    HBHA\x12.\n\x0bKIOEJHHABKC\x18\x06\x20\x01(\x0b2\x0c.CAIHACOKAJOR\x0bKIO\
+    EJHHABKC\x12.\n\x0bCOBENBOBPKD\x18\x07\x20\x03(\x0b2\x0c.DKIGCLFPGFOR\
+    \x0bCOBENBOBPKD\x12(\n\x08category\x18\x08\x20\x01(\x0e2\x0c.BGPPDMIPDDH\
+    R\x08category\x12\x1f\n\x0btotal_score\x18\t\x20\x01(\rR\ntotalScore\x12\
+    \x20\n\x0bCELHPMMLHGL\x18\x0b\x20\x01(\rR\x0bCELHPMMLHGL\x12.\n\x0bKNMAD\
+    MBFEDB\x18\x0e\x20\x01(\x0b2\x0c.ECDINHEHKOJR\x0bKNMADMBFEDB\x12.\n\x0bJ\
+    HFBMEKEMMK\x18\x0f\x20\x03(\x0b2\x0c.BDGGEHGLFACR\x0bJHFBMEKEMMKb\x06pro\
+    to3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

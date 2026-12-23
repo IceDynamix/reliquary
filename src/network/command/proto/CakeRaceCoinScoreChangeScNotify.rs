@@ -86,13 +86,13 @@ impl ::protobuf::Message for CakeRaceCoinScoreChangeScNotify {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                64 => {
+                32 => {
                     self.score_id = is.read_uint32()?;
                 },
-                72 => {
+                56 => {
                     self.JNBEGEOPGFJ = is.read_uint32()?;
                 },
-                80 => {
+                112 => {
                     self.item_value = is.read_uint32()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for CakeRaceCoinScoreChangeScNotify {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.score_id);
+            my_size += ::protobuf::rt::uint32_size(4, self.score_id);
         }
         if self.JNBEGEOPGFJ != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.JNBEGEOPGFJ);
+            my_size += ::protobuf::rt::uint32_size(7, self.JNBEGEOPGFJ);
         }
         if self.item_value != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.item_value);
+            my_size += ::protobuf::rt::uint32_size(14, self.item_value);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for CakeRaceCoinScoreChangeScNotify {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.score_id != 0 {
-            os.write_uint32(8, self.score_id)?;
+            os.write_uint32(4, self.score_id)?;
         }
         if self.JNBEGEOPGFJ != 0 {
-            os.write_uint32(9, self.JNBEGEOPGFJ)?;
+            os.write_uint32(7, self.JNBEGEOPGFJ)?;
         }
         if self.item_value != 0 {
-            os.write_uint32(10, self.item_value)?;
+            os.write_uint32(14, self.item_value)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for CakeRaceCoinScoreChangeScNotify {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n%CakeRaceCoinScoreChangeScNotify.proto\"}\n\x1fCakeRaceCoinScoreChange\
-    ScNotify\x12\x19\n\x08score_id\x18\x08\x20\x01(\rR\x07scoreId\x12\x20\n\
-    \x0bJNBEGEOPGFJ\x18\t\x20\x01(\rR\x0bJNBEGEOPGFJ\x12\x1d\n\nitem_value\
-    \x18\n\x20\x01(\rR\titemValueb\x06proto3\
+    ScNotify\x12\x19\n\x08score_id\x18\x04\x20\x01(\rR\x07scoreId\x12\x20\n\
+    \x0bJNBEGEOPGFJ\x18\x07\x20\x01(\rR\x0bJNBEGEOPGFJ\x12\x1d\n\nitem_value\
+    \x18\x0e\x20\x01(\rR\titemValueb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

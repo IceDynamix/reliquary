@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct HIMPJFMPEPA {
     // message fields
-    // @@protoc_insertion_point(field:HIMPJFMPEPA.dice_slot_id)
-    pub dice_slot_id: u32,
+    // @@protoc_insertion_point(field:HIMPJFMPEPA.slot_id)
+    pub slot_id: u32,
     // @@protoc_insertion_point(field:HIMPJFMPEPA.KFECKHCLIFL)
     pub KFECKHCLIFL: ::protobuf::MessageField<super::KBGKLKLKLFG::KBGKLKLKLFG>,
     // special fields
@@ -52,9 +52,9 @@ impl HIMPJFMPEPA {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "dice_slot_id",
-            |m: &HIMPJFMPEPA| { &m.dice_slot_id },
-            |m: &mut HIMPJFMPEPA| { &mut m.dice_slot_id },
+            "slot_id",
+            |m: &HIMPJFMPEPA| { &m.slot_id },
+            |m: &mut HIMPJFMPEPA| { &mut m.slot_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::KBGKLKLKLFG::KBGKLKLKLFG>(
             "KFECKHCLIFL",
@@ -80,7 +80,7 @@ impl ::protobuf::Message for HIMPJFMPEPA {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.dice_slot_id = is.read_uint32()?;
+                    self.slot_id = is.read_uint32()?;
                 },
                 18 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.KFECKHCLIFL)?;
@@ -97,8 +97,8 @@ impl ::protobuf::Message for HIMPJFMPEPA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.dice_slot_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.dice_slot_id);
+        if self.slot_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.slot_id);
         }
         if let Some(v) = self.KFECKHCLIFL.as_ref() {
             let len = v.compute_size();
@@ -110,8 +110,8 @@ impl ::protobuf::Message for HIMPJFMPEPA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.dice_slot_id != 0 {
-            os.write_uint32(1, self.dice_slot_id)?;
+        if self.slot_id != 0 {
+            os.write_uint32(1, self.slot_id)?;
         }
         if let Some(v) = self.KFECKHCLIFL.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
@@ -133,14 +133,14 @@ impl ::protobuf::Message for HIMPJFMPEPA {
     }
 
     fn clear(&mut self) {
-        self.dice_slot_id = 0;
+        self.slot_id = 0;
         self.KFECKHCLIFL.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static HIMPJFMPEPA {
         static instance: HIMPJFMPEPA = HIMPJFMPEPA {
-            dice_slot_id: 0,
+            slot_id: 0,
             KFECKHCLIFL: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -166,9 +166,9 @@ impl ::protobuf::reflect::ProtobufValue for HIMPJFMPEPA {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11HIMPJFMPEPA.proto\x1a\x11KBGKLKLKLFG.proto\"_\n\x0bHIMPJFMPEPA\x12\
-    \x20\n\x0cdice_slot_id\x18\x01\x20\x01(\rR\ndiceSlotId\x12.\n\x0bKFECKHC\
-    LIFL\x18\x02\x20\x01(\x0b2\x0c.KBGKLKLKLFGR\x0bKFECKHCLIFLb\x06proto3\
+    \n\x11HIMPJFMPEPA.proto\x1a\x11KBGKLKLKLFG.proto\"V\n\x0bHIMPJFMPEPA\x12\
+    \x17\n\x07slot_id\x18\x01\x20\x01(\rR\x06slotId\x12.\n\x0bKFECKHCLIFL\
+    \x18\x02\x20\x01(\x0b2\x0c.KBGKLKLKLFGR\x0bKFECKHCLIFLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

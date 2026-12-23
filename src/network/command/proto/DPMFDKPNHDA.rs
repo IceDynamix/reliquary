@@ -29,7 +29,7 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 pub struct DPMFDKPNHDA {
     // message fields
     // @@protoc_insertion_point(field:DPMFDKPNHDA.op_type)
-    pub op_type: ::protobuf::EnumOrUnknown<dpmfdkpnhda::pbjejccfndg::PBNJKJBIHKC>,
+    pub op_type: ::protobuf::EnumOrUnknown<super::ADONMICAGJF::ADONMICAGJF>,
     // special fields
     // @@protoc_insertion_point(special_field:DPMFDKPNHDA.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -72,7 +72,7 @@ impl ::protobuf::Message for DPMFDKPNHDA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                56 => {
+                8 => {
                     self.op_type = is.read_enum_or_unknown()?;
                 },
                 tag => {
@@ -87,8 +87,8 @@ impl ::protobuf::Message for DPMFDKPNHDA {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.op_type != ::protobuf::EnumOrUnknown::new(dpmfdkpnhda::pbjejccfndg::PBNJKJBIHKC::PBNJKJBIHKC_EEFPODDLKLJ) {
-            my_size += ::protobuf::rt::int32_size(7, self.op_type.value());
+        if self.op_type != ::protobuf::EnumOrUnknown::new(super::ADONMICAGJF::ADONMICAGJF::ADONMICAGJF_EEFPODDLKLJ) {
+            my_size += ::protobuf::rt::int32_size(1, self.op_type.value());
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for DPMFDKPNHDA {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.op_type != ::protobuf::EnumOrUnknown::new(dpmfdkpnhda::pbjejccfndg::PBNJKJBIHKC::PBNJKJBIHKC_EEFPODDLKLJ) {
-            os.write_enum(7, ::protobuf::EnumOrUnknown::value(&self.op_type))?;
+        if self.op_type != ::protobuf::EnumOrUnknown::new(super::ADONMICAGJF::ADONMICAGJF::ADONMICAGJF_EEFPODDLKLJ) {
+            os.write_enum(1, ::protobuf::EnumOrUnknown::value(&self.op_type))?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,7 +116,7 @@ impl ::protobuf::Message for DPMFDKPNHDA {
     }
 
     fn clear(&mut self) {
-        self.op_type = ::protobuf::EnumOrUnknown::new(dpmfdkpnhda::pbjejccfndg::PBNJKJBIHKC::PBNJKJBIHKC_EEFPODDLKLJ);
+        self.op_type = ::protobuf::EnumOrUnknown::new(super::ADONMICAGJF::ADONMICAGJF::ADONMICAGJF_EEFPODDLKLJ);
         self.special_fields.clear();
     }
 
@@ -146,183 +146,10 @@ impl ::protobuf::reflect::ProtobufValue for DPMFDKPNHDA {
     type RuntimeType = ::protobuf::reflect::rt::RuntimeTypeMessage<Self>;
 }
 
-/// Nested message and enums of message `DPMFDKPNHDA`
-pub mod dpmfdkpnhda {
-    // @@protoc_insertion_point(message:DPMFDKPNHDA.PBJEJCCFNDG)
-    #[derive(PartialEq,Clone,Default,Debug)]
-    pub struct PBJEJCCFNDG {
-        // special fields
-        // @@protoc_insertion_point(special_field:DPMFDKPNHDA.PBJEJCCFNDG.special_fields)
-        pub special_fields: ::protobuf::SpecialFields,
-    }
-
-    impl<'a> ::std::default::Default for &'a PBJEJCCFNDG {
-        fn default() -> &'a PBJEJCCFNDG {
-            <PBJEJCCFNDG as ::protobuf::Message>::default_instance()
-        }
-    }
-
-    impl PBJEJCCFNDG {
-        pub fn new() -> PBJEJCCFNDG {
-            ::std::default::Default::default()
-        }
-
-        pub(in super) fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
-            let mut fields = ::std::vec::Vec::with_capacity(0);
-            let mut oneofs = ::std::vec::Vec::with_capacity(0);
-            ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PBJEJCCFNDG>(
-                "DPMFDKPNHDA.PBJEJCCFNDG",
-                fields,
-                oneofs,
-            )
-        }
-    }
-
-    impl ::protobuf::Message for PBJEJCCFNDG {
-        const NAME: &'static str = "PBJEJCCFNDG";
-
-        fn is_initialized(&self) -> bool {
-            true
-        }
-
-        fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
-            while let Some(tag) = is.read_raw_tag_or_eof()? {
-                match tag {
-                    tag => {
-                        ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
-                    },
-                };
-            }
-            ::std::result::Result::Ok(())
-        }
-
-        // Compute sizes of nested messages
-        #[allow(unused_variables)]
-        fn compute_size(&self) -> u64 {
-            let mut my_size = 0;
-            my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
-            self.special_fields.cached_size().set(my_size as u32);
-            my_size
-        }
-
-        fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-            os.write_unknown_fields(self.special_fields.unknown_fields())?;
-            ::std::result::Result::Ok(())
-        }
-
-        fn special_fields(&self) -> &::protobuf::SpecialFields {
-            &self.special_fields
-        }
-
-        fn mut_special_fields(&mut self) -> &mut ::protobuf::SpecialFields {
-            &mut self.special_fields
-        }
-
-        fn new() -> PBJEJCCFNDG {
-            PBJEJCCFNDG::new()
-        }
-
-        fn clear(&mut self) {
-            self.special_fields.clear();
-        }
-
-        fn default_instance() -> &'static PBJEJCCFNDG {
-            static instance: PBJEJCCFNDG = PBJEJCCFNDG {
-                special_fields: ::protobuf::SpecialFields::new(),
-            };
-            &instance
-        }
-    }
-
-    impl ::protobuf::MessageFull for PBJEJCCFNDG {
-        fn descriptor() -> ::protobuf::reflect::MessageDescriptor {
-            static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::MessageDescriptor> = ::protobuf::rt::Lazy::new();
-            descriptor.get(|| super::file_descriptor().message_by_package_relative_name("DPMFDKPNHDA.PBJEJCCFNDG").unwrap()).clone()
-        }
-    }
-
-    impl ::std::fmt::Display for PBJEJCCFNDG {
-        fn fmt(&self, f: &mut ::std::fmt::Formatter<'_>) -> ::std::fmt::Result {
-            ::protobuf::text_format::fmt(self, f)
-        }
-    }
-
-    impl ::protobuf::reflect::ProtobufValue for PBJEJCCFNDG {
-        type RuntimeType = ::protobuf::reflect::rt::RuntimeTypeMessage<Self>;
-    }
-
-    /// Nested message and enums of message `PBJEJCCFNDG`
-    pub mod pbjejccfndg {
-        #[derive(Clone,Copy,PartialEq,Eq,Debug,Hash)]
-        // @@protoc_insertion_point(enum:DPMFDKPNHDA.PBJEJCCFNDG.PBNJKJBIHKC)
-        pub enum PBNJKJBIHKC {
-            // @@protoc_insertion_point(enum_value:DPMFDKPNHDA.PBJEJCCFNDG.PBNJKJBIHKC.PBNJKJBIHKC_EEFPODDLKLJ)
-            PBNJKJBIHKC_EEFPODDLKLJ = 0,
-            // @@protoc_insertion_point(enum_value:DPMFDKPNHDA.PBJEJCCFNDG.PBNJKJBIHKC.PBNJKJBIHKC_PBHKKAHPKGB)
-            PBNJKJBIHKC_PBHKKAHPKGB = 1,
-        }
-
-        impl ::protobuf::Enum for PBNJKJBIHKC {
-            const NAME: &'static str = "PBNJKJBIHKC";
-
-            fn value(&self) -> i32 {
-                *self as i32
-            }
-
-            fn from_i32(value: i32) -> ::std::option::Option<PBNJKJBIHKC> {
-                match value {
-                    0 => ::std::option::Option::Some(PBNJKJBIHKC::PBNJKJBIHKC_EEFPODDLKLJ),
-                    1 => ::std::option::Option::Some(PBNJKJBIHKC::PBNJKJBIHKC_PBHKKAHPKGB),
-                    _ => ::std::option::Option::None
-                }
-            }
-
-            fn from_str(str: &str) -> ::std::option::Option<PBNJKJBIHKC> {
-                match str {
-                    "PBNJKJBIHKC_EEFPODDLKLJ" => ::std::option::Option::Some(PBNJKJBIHKC::PBNJKJBIHKC_EEFPODDLKLJ),
-                    "PBNJKJBIHKC_PBHKKAHPKGB" => ::std::option::Option::Some(PBNJKJBIHKC::PBNJKJBIHKC_PBHKKAHPKGB),
-                    _ => ::std::option::Option::None
-                }
-            }
-
-            const VALUES: &'static [PBNJKJBIHKC] = &[
-                PBNJKJBIHKC::PBNJKJBIHKC_EEFPODDLKLJ,
-                PBNJKJBIHKC::PBNJKJBIHKC_PBHKKAHPKGB,
-            ];
-        }
-
-        impl ::protobuf::EnumFull for PBNJKJBIHKC {
-            fn enum_descriptor() -> ::protobuf::reflect::EnumDescriptor {
-                static descriptor: ::protobuf::rt::Lazy<::protobuf::reflect::EnumDescriptor> = ::protobuf::rt::Lazy::new();
-                descriptor.get(|| super::super::file_descriptor().enum_by_package_relative_name("DPMFDKPNHDA.PBJEJCCFNDG.PBNJKJBIHKC").unwrap()).clone()
-            }
-
-            fn descriptor(&self) -> ::protobuf::reflect::EnumValueDescriptor {
-                let index = *self as usize;
-                Self::enum_descriptor().value_by_index(index)
-            }
-        }
-
-        impl ::std::default::Default for PBNJKJBIHKC {
-            fn default() -> Self {
-                PBNJKJBIHKC::PBNJKJBIHKC_EEFPODDLKLJ
-            }
-        }
-
-        impl PBNJKJBIHKC {
-            pub(in super::super) fn generated_enum_descriptor_data() -> ::protobuf::reflect::GeneratedEnumDescriptorData {
-                ::protobuf::reflect::GeneratedEnumDescriptorData::new::<PBNJKJBIHKC>("DPMFDKPNHDA.PBJEJCCFNDG.PBNJKJBIHKC")
-            }
-        }
-    }
-}
-
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DPMFDKPNHDA.proto\x1a\x11PBNJKJBIHKC.proto\"\xa4\x01\n\x0bDPMFDKPN\
-    HDA\x12=\n\x07op_type\x18\x07\x20\x01(\x0e2$.DPMFDKPNHDA.PBJEJCCFNDG.PBN\
-    JKJBIHKCR\x06opType\x1aV\n\x0bPBJEJCCFNDG\"G\n\x0bPBNJKJBIHKC\x12\x1b\n\
-    \x17PBNJKJBIHKC_EEFPODDLKLJ\x10\0\x12\x1b\n\x17PBNJKJBIHKC_PBHKKAHPKGB\
-    \x10\x01b\x06proto3\
+    \n\x11DPMFDKPNHDA.proto\x1a\x11ADONMICAGJF.proto\"4\n\x0bDPMFDKPNHDA\x12\
+    %\n\x07op_type\x18\x01\x20\x01(\x0e2\x0c.ADONMICAGJFR\x06opTypeb\x06prot\
+    o3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -340,12 +167,10 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(1);
-            deps.push(super::PBNJKJBIHKC::file_descriptor().clone());
-            let mut messages = ::std::vec::Vec::with_capacity(2);
+            deps.push(super::ADONMICAGJF::file_descriptor().clone());
+            let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(DPMFDKPNHDA::generated_message_descriptor_data());
-            messages.push(dpmfdkpnhda::PBJEJCCFNDG::generated_message_descriptor_data());
-            let mut enums = ::std::vec::Vec::with_capacity(1);
-            enums.push(dpmfdkpnhda::pbjejccfndg::PBNJKJBIHKC::generated_enum_descriptor_data());
+            let mut enums = ::std::vec::Vec::with_capacity(0);
             ::protobuf::reflect::GeneratedFileDescriptor::new_generated(
                 file_descriptor_proto(),
                 deps,

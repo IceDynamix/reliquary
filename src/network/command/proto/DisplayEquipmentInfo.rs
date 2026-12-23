@@ -103,16 +103,16 @@ impl ::protobuf::Message for DisplayEquipmentInfo {
                 8 => {
                     self.level = is.read_uint32()?;
                 },
-                32 => {
+                40 => {
                     self.exp = is.read_uint32()?;
                 },
-                64 => {
+                48 => {
                     self.promotion = is.read_uint32()?;
                 },
                 88 => {
                     self.tid = is.read_uint32()?;
                 },
-                96 => {
+                104 => {
                     self.rank = is.read_uint32()?;
                 },
                 tag => {
@@ -131,16 +131,16 @@ impl ::protobuf::Message for DisplayEquipmentInfo {
             my_size += ::protobuf::rt::uint32_size(1, self.level);
         }
         if self.exp != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.exp);
+            my_size += ::protobuf::rt::uint32_size(5, self.exp);
         }
         if self.promotion != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.promotion);
+            my_size += ::protobuf::rt::uint32_size(6, self.promotion);
         }
         if self.tid != 0 {
             my_size += ::protobuf::rt::uint32_size(11, self.tid);
         }
         if self.rank != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.rank);
+            my_size += ::protobuf::rt::uint32_size(13, self.rank);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -152,16 +152,16 @@ impl ::protobuf::Message for DisplayEquipmentInfo {
             os.write_uint32(1, self.level)?;
         }
         if self.exp != 0 {
-            os.write_uint32(4, self.exp)?;
+            os.write_uint32(5, self.exp)?;
         }
         if self.promotion != 0 {
-            os.write_uint32(8, self.promotion)?;
+            os.write_uint32(6, self.promotion)?;
         }
         if self.tid != 0 {
             os.write_uint32(11, self.tid)?;
         }
         if self.rank != 0 {
-            os.write_uint32(12, self.rank)?;
+            os.write_uint32(13, self.rank)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -220,10 +220,10 @@ impl ::protobuf::reflect::ProtobufValue for DisplayEquipmentInfo {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1aDisplayEquipmentInfo.proto\"\x82\x01\n\x14DisplayEquipmentInfo\x12\
-    \x14\n\x05level\x18\x01\x20\x01(\rR\x05level\x12\x10\n\x03exp\x18\x04\
-    \x20\x01(\rR\x03exp\x12\x1c\n\tpromotion\x18\x08\x20\x01(\rR\tpromotion\
-    \x12\x10\n\x03tid\x18\x0b\x20\x01(\rR\x03tid\x12\x12\n\x04rank\x18\x0c\
-    \x20\x01(\rR\x04rankb\x06proto3\
+    \x14\n\x05level\x18\x01\x20\x01(\rR\x05level\x12\x10\n\x03exp\x18\x05\
+    \x20\x01(\rR\x03exp\x12\x1c\n\tpromotion\x18\x06\x20\x01(\rR\tpromotion\
+    \x12\x10\n\x03tid\x18\x0b\x20\x01(\rR\x03tid\x12\x12\n\x04rank\x18\r\x20\
+    \x01(\rR\x04rankb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SelectPhoneCaseScRsp {
     // message fields
-    // @@protoc_insertion_point(field:SelectPhoneCaseScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:SelectPhoneCaseScRsp.NAMPHKPIOBA)
-    pub NAMPHKPIOBA: u32,
     // @@protoc_insertion_point(field:SelectPhoneCaseScRsp.cur_phone_case)
     pub cur_phone_case: u32,
+    // @@protoc_insertion_point(field:SelectPhoneCaseScRsp.NAMPHKPIOBA)
+    pub NAMPHKPIOBA: u32,
+    // @@protoc_insertion_point(field:SelectPhoneCaseScRsp.retcode)
+    pub retcode: u32,
     // special fields
     // @@protoc_insertion_point(special_field:SelectPhoneCaseScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl SelectPhoneCaseScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &SelectPhoneCaseScRsp| { &m.retcode },
-            |m: &mut SelectPhoneCaseScRsp| { &mut m.retcode },
+            "cur_phone_case",
+            |m: &SelectPhoneCaseScRsp| { &m.cur_phone_case },
+            |m: &mut SelectPhoneCaseScRsp| { &mut m.cur_phone_case },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NAMPHKPIOBA",
@@ -64,9 +64,9 @@ impl SelectPhoneCaseScRsp {
             |m: &mut SelectPhoneCaseScRsp| { &mut m.NAMPHKPIOBA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "cur_phone_case",
-            |m: &SelectPhoneCaseScRsp| { &m.cur_phone_case },
-            |m: &mut SelectPhoneCaseScRsp| { &mut m.cur_phone_case },
+            "retcode",
+            |m: &SelectPhoneCaseScRsp| { &m.retcode },
+            |m: &mut SelectPhoneCaseScRsp| { &mut m.retcode },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<SelectPhoneCaseScRsp>(
             "SelectPhoneCaseScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for SelectPhoneCaseScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.retcode = is.read_uint32()?;
+                16 => {
+                    self.cur_phone_case = is.read_uint32()?;
                 },
-                80 => {
+                56 => {
                     self.NAMPHKPIOBA = is.read_uint32()?;
                 },
-                120 => {
-                    self.cur_phone_case = is.read_uint32()?;
+                112 => {
+                    self.retcode = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for SelectPhoneCaseScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
+        if self.cur_phone_case != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.cur_phone_case);
         }
         if self.NAMPHKPIOBA != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.NAMPHKPIOBA);
+            my_size += ::protobuf::rt::uint32_size(7, self.NAMPHKPIOBA);
         }
-        if self.cur_phone_case != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.cur_phone_case);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for SelectPhoneCaseScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(6, self.retcode)?;
+        if self.cur_phone_case != 0 {
+            os.write_uint32(2, self.cur_phone_case)?;
         }
         if self.NAMPHKPIOBA != 0 {
-            os.write_uint32(10, self.NAMPHKPIOBA)?;
+            os.write_uint32(7, self.NAMPHKPIOBA)?;
         }
-        if self.cur_phone_case != 0 {
-            os.write_uint32(15, self.cur_phone_case)?;
+        if self.retcode != 0 {
+            os.write_uint32(14, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for SelectPhoneCaseScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
-        self.NAMPHKPIOBA = 0;
         self.cur_phone_case = 0;
+        self.NAMPHKPIOBA = 0;
+        self.retcode = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SelectPhoneCaseScRsp {
         static instance: SelectPhoneCaseScRsp = SelectPhoneCaseScRsp {
-            retcode: 0,
-            NAMPHKPIOBA: 0,
             cur_phone_case: 0,
+            NAMPHKPIOBA: 0,
+            retcode: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for SelectPhoneCaseScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1aSelectPhoneCaseScRsp.proto\"x\n\x14SelectPhoneCaseScRsp\x12\x18\n\
-    \x07retcode\x18\x06\x20\x01(\rR\x07retcode\x12\x20\n\x0bNAMPHKPIOBA\x18\
-    \n\x20\x01(\rR\x0bNAMPHKPIOBA\x12$\n\x0ecur_phone_case\x18\x0f\x20\x01(\
-    \rR\x0ccurPhoneCaseb\x06proto3\
+    \n\x1aSelectPhoneCaseScRsp.proto\"x\n\x14SelectPhoneCaseScRsp\x12$\n\x0e\
+    cur_phone_case\x18\x02\x20\x01(\rR\x0ccurPhoneCase\x12\x20\n\x0bNAMPHKPI\
+    OBA\x18\x07\x20\x01(\rR\x0bNAMPHKPIOBA\x12\x18\n\x07retcode\x18\x0e\x20\
+    \x01(\rR\x07retcodeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FriendChallengeClearanceInfo {
     // message fields
-    // @@protoc_insertion_point(field:FriendChallengeClearanceInfo.MEGBIPBAFBP)
-    pub MEGBIPBAFBP: ::protobuf::MessageField<super::BBBIAPEHABA::BBBIAPEHABA>,
     // @@protoc_insertion_point(field:FriendChallengeClearanceInfo.group_id)
     pub group_id: u32,
+    // @@protoc_insertion_point(field:FriendChallengeClearanceInfo.MEGBIPBAFBP)
+    pub MEGBIPBAFBP: ::protobuf::MessageField<super::PlayerChallengeTierceRecord::PlayerChallengeTierceRecord>,
     // @@protoc_insertion_point(field:FriendChallengeClearanceInfo.LMPPDGOFOMF)
     pub LMPPDGOFOMF: u32,
     // message oneof groups
@@ -52,56 +52,7 @@ impl FriendChallengeClearanceInfo {
         ::std::default::Default::default()
     }
 
-    // .ChallengeStoryStatistics challenge_story = 458;
-
-    pub fn challenge_story(&self) -> &super::ChallengeStoryStatistics::ChallengeStoryStatistics {
-        match self.EDKOHAAMONH {
-            ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref v)) => v,
-            _ => <super::ChallengeStoryStatistics::ChallengeStoryStatistics as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_challenge_story(&mut self) {
-        self.EDKOHAAMONH = ::std::option::Option::None;
-    }
-
-    pub fn has_challenge_story(&self) -> bool {
-        match self.EDKOHAAMONH {
-            ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_challenge_story(&mut self, v: super::ChallengeStoryStatistics::ChallengeStoryStatistics) {
-        self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_challenge_story(&mut self) -> &mut super::ChallengeStoryStatistics::ChallengeStoryStatistics {
-        if let ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(_)) = self.EDKOHAAMONH {
-        } else {
-            self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(super::ChallengeStoryStatistics::ChallengeStoryStatistics::new()));
-        }
-        match self.EDKOHAAMONH {
-            ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_challenge_story(&mut self) -> super::ChallengeStoryStatistics::ChallengeStoryStatistics {
-        if self.has_challenge_story() {
-            match self.EDKOHAAMONH.take() {
-                ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::ChallengeStoryStatistics::ChallengeStoryStatistics::new()
-        }
-    }
-
-    // .ChallengeBossStatistics challenge_boss = 1487;
+    // .ChallengeBossStatistics challenge_boss = 118;
 
     pub fn challenge_boss(&self) -> &super::ChallengeBossStatistics::ChallengeBossStatistics {
         match self.EDKOHAAMONH {
@@ -150,7 +101,7 @@ impl FriendChallengeClearanceInfo {
         }
     }
 
-    // .ChallengeStatistics challenge_default = 1733;
+    // .ChallengeStatistics challenge_default = 979;
 
     pub fn challenge_default(&self) -> &super::ChallengeStatistics::ChallengeStatistics {
         match self.EDKOHAAMONH {
@@ -199,30 +150,72 @@ impl FriendChallengeClearanceInfo {
         }
     }
 
+    // .ChallengeStoryStatistics challenge_story = 1883;
+
+    pub fn challenge_story(&self) -> &super::ChallengeStoryStatistics::ChallengeStoryStatistics {
+        match self.EDKOHAAMONH {
+            ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref v)) => v,
+            _ => <super::ChallengeStoryStatistics::ChallengeStoryStatistics as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_challenge_story(&mut self) {
+        self.EDKOHAAMONH = ::std::option::Option::None;
+    }
+
+    pub fn has_challenge_story(&self) -> bool {
+        match self.EDKOHAAMONH {
+            ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_challenge_story(&mut self, v: super::ChallengeStoryStatistics::ChallengeStoryStatistics) {
+        self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_challenge_story(&mut self) -> &mut super::ChallengeStoryStatistics::ChallengeStoryStatistics {
+        if let ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(_)) = self.EDKOHAAMONH {
+        } else {
+            self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(super::ChallengeStoryStatistics::ChallengeStoryStatistics::new()));
+        }
+        match self.EDKOHAAMONH {
+            ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_challenge_story(&mut self) -> super::ChallengeStoryStatistics::ChallengeStoryStatistics {
+        if self.has_challenge_story() {
+            match self.EDKOHAAMONH.take() {
+                ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::ChallengeStoryStatistics::ChallengeStoryStatistics::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::BBBIAPEHABA::BBBIAPEHABA>(
-            "MEGBIPBAFBP",
-            |m: &FriendChallengeClearanceInfo| { &m.MEGBIPBAFBP },
-            |m: &mut FriendChallengeClearanceInfo| { &mut m.MEGBIPBAFBP },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "group_id",
             |m: &FriendChallengeClearanceInfo| { &m.group_id },
             |m: &mut FriendChallengeClearanceInfo| { &mut m.group_id },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PlayerChallengeTierceRecord::PlayerChallengeTierceRecord>(
+            "MEGBIPBAFBP",
+            |m: &FriendChallengeClearanceInfo| { &m.MEGBIPBAFBP },
+            |m: &mut FriendChallengeClearanceInfo| { &mut m.MEGBIPBAFBP },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LMPPDGOFOMF",
             |m: &FriendChallengeClearanceInfo| { &m.LMPPDGOFOMF },
             |m: &mut FriendChallengeClearanceInfo| { &mut m.LMPPDGOFOMF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ChallengeStoryStatistics::ChallengeStoryStatistics>(
-            "challenge_story",
-            FriendChallengeClearanceInfo::has_challenge_story,
-            FriendChallengeClearanceInfo::challenge_story,
-            FriendChallengeClearanceInfo::mut_challenge_story,
-            FriendChallengeClearanceInfo::set_challenge_story,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ChallengeBossStatistics::ChallengeBossStatistics>(
             "challenge_boss",
@@ -237,6 +230,13 @@ impl FriendChallengeClearanceInfo {
             FriendChallengeClearanceInfo::challenge_default,
             FriendChallengeClearanceInfo::mut_challenge_default,
             FriendChallengeClearanceInfo::set_challenge_default,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ChallengeStoryStatistics::ChallengeStoryStatistics>(
+            "challenge_story",
+            FriendChallengeClearanceInfo::has_challenge_story,
+            FriendChallengeClearanceInfo::challenge_story,
+            FriendChallengeClearanceInfo::mut_challenge_story,
+            FriendChallengeClearanceInfo::set_challenge_story,
         ));
         oneofs.push(friend_challenge_clearance_info::EDKOHAAMONH::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FriendChallengeClearanceInfo>(
@@ -257,23 +257,23 @@ impl ::protobuf::Message for FriendChallengeClearanceInfo {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MEGBIPBAFBP)?;
-                },
-                64 => {
+                40 => {
                     self.group_id = is.read_uint32()?;
                 },
-                112 => {
+                50 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.MEGBIPBAFBP)?;
+                },
+                88 => {
                     self.LMPPDGOFOMF = is.read_uint32()?;
                 },
-                3666 => {
-                    self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(is.read_message()?));
-                },
-                11898 => {
+                946 => {
                     self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeBoss(is.read_message()?));
                 },
-                13866 => {
+                7834 => {
                     self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeDefault(is.read_message()?));
+                },
+                15066 => {
+                    self.EDKOHAAMONH = ::std::option::Option::Some(friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -287,27 +287,27 @@ impl ::protobuf::Message for FriendChallengeClearanceInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.group_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.group_id);
+        }
         if let Some(v) = self.MEGBIPBAFBP.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.group_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.group_id);
-        }
         if self.LMPPDGOFOMF != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.LMPPDGOFOMF);
+            my_size += ::protobuf::rt::uint32_size(11, self.LMPPDGOFOMF);
         }
         if let ::std::option::Option::Some(ref v) = self.EDKOHAAMONH {
             match v {
-                &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeBoss(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeDefault(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref v) => {
                     let len = v.compute_size();
                     my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -319,25 +319,25 @@ impl ::protobuf::Message for FriendChallengeClearanceInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.MEGBIPBAFBP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
-        }
         if self.group_id != 0 {
-            os.write_uint32(8, self.group_id)?;
+            os.write_uint32(5, self.group_id)?;
+        }
+        if let Some(v) = self.MEGBIPBAFBP.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
         }
         if self.LMPPDGOFOMF != 0 {
-            os.write_uint32(14, self.LMPPDGOFOMF)?;
+            os.write_uint32(11, self.LMPPDGOFOMF)?;
         }
         if let ::std::option::Option::Some(ref v) = self.EDKOHAAMONH {
             match v {
-                &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(458, v, os)?;
-                },
                 &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeBoss(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1487, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(118, v, os)?;
                 },
                 &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeDefault(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(1733, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(979, v, os)?;
+                },
+                &friend_challenge_clearance_info::EDKOHAAMONH::ChallengeStory(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(1883, v, os)?;
                 },
             };
         }
@@ -358,8 +358,8 @@ impl ::protobuf::Message for FriendChallengeClearanceInfo {
     }
 
     fn clear(&mut self) {
-        self.MEGBIPBAFBP.clear();
         self.group_id = 0;
+        self.MEGBIPBAFBP.clear();
         self.LMPPDGOFOMF = 0;
         self.EDKOHAAMONH = ::std::option::Option::None;
         self.EDKOHAAMONH = ::std::option::Option::None;
@@ -369,8 +369,8 @@ impl ::protobuf::Message for FriendChallengeClearanceInfo {
 
     fn default_instance() -> &'static FriendChallengeClearanceInfo {
         static instance: FriendChallengeClearanceInfo = FriendChallengeClearanceInfo {
-            MEGBIPBAFBP: ::protobuf::MessageField::none(),
             group_id: 0,
+            MEGBIPBAFBP: ::protobuf::MessageField::none(),
             LMPPDGOFOMF: 0,
             EDKOHAAMONH: ::std::option::Option::None,
             special_fields: ::protobuf::SpecialFields::new(),
@@ -403,12 +403,12 @@ pub mod friend_challenge_clearance_info {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:FriendChallengeClearanceInfo.EDKOHAAMONH)
     pub enum EDKOHAAMONH {
-        // @@protoc_insertion_point(oneof_field:FriendChallengeClearanceInfo.challenge_story)
-        ChallengeStory(super::super::ChallengeStoryStatistics::ChallengeStoryStatistics),
         // @@protoc_insertion_point(oneof_field:FriendChallengeClearanceInfo.challenge_boss)
         ChallengeBoss(super::super::ChallengeBossStatistics::ChallengeBossStatistics),
         // @@protoc_insertion_point(oneof_field:FriendChallengeClearanceInfo.challenge_default)
         ChallengeDefault(super::super::ChallengeStatistics::ChallengeStatistics),
+        // @@protoc_insertion_point(oneof_field:FriendChallengeClearanceInfo.challenge_story)
+        ChallengeStory(super::super::ChallengeStoryStatistics::ChallengeStoryStatistics),
     }
 
     impl ::protobuf::Oneof for EDKOHAAMONH {
@@ -429,17 +429,17 @@ pub mod friend_challenge_clearance_info {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\"FriendChallengeClearanceInfo.proto\x1a\x11BBBIAPEHABA.proto\x1a\x1dC\
-    hallengeBossStatistics.proto\x1a\x19ChallengeStatistics.proto\x1a\x1eCha\
-    llengeStoryStatistics.proto\"\xeb\x02\n\x1cFriendChallengeClearanceInfo\
-    \x12.\n\x0bMEGBIPBAFBP\x18\x02\x20\x01(\x0b2\x0c.BBBIAPEHABAR\x0bMEGBIPB\
-    AFBP\x12\x19\n\x08group_id\x18\x08\x20\x01(\rR\x07groupId\x12\x20\n\x0bL\
-    MPPDGOFOMF\x18\x0e\x20\x01(\rR\x0bLMPPDGOFOMF\x12E\n\x0fchallenge_story\
-    \x18\xca\x03\x20\x01(\x0b2\x19.ChallengeStoryStatisticsH\0R\x0echallenge\
-    Story\x12B\n\x0echallenge_boss\x18\xcf\x0b\x20\x01(\x0b2\x18.ChallengeBo\
-    ssStatisticsH\0R\rchallengeBoss\x12D\n\x11challenge_default\x18\xc5\r\
-    \x20\x01(\x0b2\x14.ChallengeStatisticsH\0R\x10challengeDefaultB\r\n\x0bE\
-    DKOHAAMONHb\x06proto3\
+    \n\"FriendChallengeClearanceInfo.proto\x1a\x1dChallengeBossStatistics.pr\
+    oto\x1a\x19ChallengeStatistics.proto\x1a\x1eChallengeStoryStatistics.pro\
+    to\x1a!PlayerChallengeTierceRecord.proto\"\xfa\x02\n\x1cFriendChallengeC\
+    learanceInfo\x12\x19\n\x08group_id\x18\x05\x20\x01(\rR\x07groupId\x12>\n\
+    \x0bMEGBIPBAFBP\x18\x06\x20\x01(\x0b2\x1c.PlayerChallengeTierceRecordR\
+    \x0bMEGBIPBAFBP\x12\x20\n\x0bLMPPDGOFOMF\x18\x0b\x20\x01(\rR\x0bLMPPDGOF\
+    OMF\x12A\n\x0echallenge_boss\x18v\x20\x01(\x0b2\x18.ChallengeBossStatist\
+    icsH\0R\rchallengeBoss\x12D\n\x11challenge_default\x18\xd3\x07\x20\x01(\
+    \x0b2\x14.ChallengeStatisticsH\0R\x10challengeDefault\x12E\n\x0fchalleng\
+    e_story\x18\xdb\x0e\x20\x01(\x0b2\x19.ChallengeStoryStatisticsH\0R\x0ech\
+    allengeStoryB\r\n\x0bEDKOHAAMONHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
@@ -457,10 +457,10 @@ pub fn file_descriptor() -> &'static ::protobuf::reflect::FileDescriptor {
     file_descriptor.get(|| {
         let generated_file_descriptor = generated_file_descriptor_lazy.get(|| {
             let mut deps = ::std::vec::Vec::with_capacity(4);
-            deps.push(super::BBBIAPEHABA::file_descriptor().clone());
             deps.push(super::ChallengeBossStatistics::file_descriptor().clone());
             deps.push(super::ChallengeStatistics::file_descriptor().clone());
             deps.push(super::ChallengeStoryStatistics::file_descriptor().clone());
+            deps.push(super::PlayerChallengeTierceRecord::file_descriptor().clone());
             let mut messages = ::std::vec::Vec::with_capacity(1);
             messages.push(FriendChallengeClearanceInfo::generated_message_descriptor_data());
             let mut enums = ::std::vec::Vec::with_capacity(0);

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct WorldUnlockCsReq {
     // message fields
-    // @@protoc_insertion_point(field:WorldUnlockCsReq.train_world_id)
-    pub train_world_id: u32,
+    // @@protoc_insertion_point(field:WorldUnlockCsReq.CFDCEEMIOCO)
+    pub CFDCEEMIOCO: u32,
     // special fields
     // @@protoc_insertion_point(special_field:WorldUnlockCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl WorldUnlockCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "train_world_id",
-            |m: &WorldUnlockCsReq| { &m.train_world_id },
-            |m: &mut WorldUnlockCsReq| { &mut m.train_world_id },
+            "CFDCEEMIOCO",
+            |m: &WorldUnlockCsReq| { &m.CFDCEEMIOCO },
+            |m: &mut WorldUnlockCsReq| { &mut m.CFDCEEMIOCO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<WorldUnlockCsReq>(
             "WorldUnlockCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for WorldUnlockCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                96 => {
-                    self.train_world_id = is.read_uint32()?;
+                120 => {
+                    self.CFDCEEMIOCO = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for WorldUnlockCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.train_world_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.train_world_id);
+        if self.CFDCEEMIOCO != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.CFDCEEMIOCO);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for WorldUnlockCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.train_world_id != 0 {
-            os.write_uint32(12, self.train_world_id)?;
+        if self.CFDCEEMIOCO != 0 {
+            os.write_uint32(15, self.CFDCEEMIOCO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for WorldUnlockCsReq {
     }
 
     fn clear(&mut self) {
-        self.train_world_id = 0;
+        self.CFDCEEMIOCO = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static WorldUnlockCsReq {
         static instance: WorldUnlockCsReq = WorldUnlockCsReq {
-            train_world_id: 0,
+            CFDCEEMIOCO: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for WorldUnlockCsReq {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x16WorldUnlockCsReq.proto\"8\n\x10WorldUnlockCsReq\x12$\n\x0etrain_wo\
-    rld_id\x18\x0c\x20\x01(\rR\x0ctrainWorldIdb\x06proto3\
+    \n\x16WorldUnlockCsReq.proto\"4\n\x10WorldUnlockCsReq\x12\x20\n\x0bCFDCE\
+    EMIOCO\x18\x0f\x20\x01(\rR\x0bCFDCEEMIOCOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

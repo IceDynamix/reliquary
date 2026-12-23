@@ -30,8 +30,8 @@ pub struct BDOBLDOOICE {
     // message fields
     // @@protoc_insertion_point(field:BDOBLDOOICE.end_time)
     pub end_time: i64,
-    // @@protoc_insertion_point(field:BDOBLDOOICE.unlocked_pet_id)
-    pub unlocked_pet_id: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:BDOBLDOOICE.EPENKGKBOAP)
+    pub EPENKGKBOAP: ::std::vec::Vec<u32>,
     // special fields
     // @@protoc_insertion_point(special_field:BDOBLDOOICE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl BDOBLDOOICE {
             |m: &mut BDOBLDOOICE| { &mut m.end_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "unlocked_pet_id",
-            |m: &BDOBLDOOICE| { &m.unlocked_pet_id },
-            |m: &mut BDOBLDOOICE| { &mut m.unlocked_pet_id },
+            "EPENKGKBOAP",
+            |m: &BDOBLDOOICE| { &m.EPENKGKBOAP },
+            |m: &mut BDOBLDOOICE| { &mut m.EPENKGKBOAP },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<BDOBLDOOICE>(
             "BDOBLDOOICE",
@@ -79,14 +79,14 @@ impl ::protobuf::Message for BDOBLDOOICE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                16 => {
                     self.end_time = is.read_int64()?;
                 },
-                122 => {
-                    is.read_repeated_packed_uint32_into(&mut self.unlocked_pet_id)?;
+                66 => {
+                    is.read_repeated_packed_uint32_into(&mut self.EPENKGKBOAP)?;
                 },
-                120 => {
-                    self.unlocked_pet_id.push(is.read_uint32()?);
+                64 => {
+                    self.EPENKGKBOAP.push(is.read_uint32()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -101,9 +101,9 @@ impl ::protobuf::Message for BDOBLDOOICE {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.end_time != 0 {
-            my_size += ::protobuf::rt::int64_size(5, self.end_time);
+            my_size += ::protobuf::rt::int64_size(2, self.end_time);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.unlocked_pet_id);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(8, &self.EPENKGKBOAP);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -111,9 +111,9 @@ impl ::protobuf::Message for BDOBLDOOICE {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.end_time != 0 {
-            os.write_int64(5, self.end_time)?;
+            os.write_int64(2, self.end_time)?;
         }
-        os.write_repeated_packed_uint32(15, &self.unlocked_pet_id)?;
+        os.write_repeated_packed_uint32(8, &self.EPENKGKBOAP)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -132,14 +132,14 @@ impl ::protobuf::Message for BDOBLDOOICE {
 
     fn clear(&mut self) {
         self.end_time = 0;
-        self.unlocked_pet_id.clear();
+        self.EPENKGKBOAP.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static BDOBLDOOICE {
         static instance: BDOBLDOOICE = BDOBLDOOICE {
             end_time: 0,
-            unlocked_pet_id: ::std::vec::Vec::new(),
+            EPENKGKBOAP: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -164,9 +164,9 @@ impl ::protobuf::reflect::ProtobufValue for BDOBLDOOICE {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11BDOBLDOOICE.proto\"P\n\x0bBDOBLDOOICE\x12\x19\n\x08end_time\x18\
-    \x05\x20\x01(\x03R\x07endTime\x12&\n\x0funlocked_pet_id\x18\x0f\x20\x03(\
-    \rR\runlockedPetIdb\x06proto3\
+    \n\x11BDOBLDOOICE.proto\"J\n\x0bBDOBLDOOICE\x12\x19\n\x08end_time\x18\
+    \x02\x20\x01(\x03R\x07endTime\x12\x20\n\x0bEPENKGKBOAP\x18\x08\x20\x03(\
+    \rR\x0bEPENKGKBOAPb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

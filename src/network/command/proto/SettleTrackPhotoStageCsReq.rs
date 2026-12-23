@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct SettleTrackPhotoStageCsReq {
     // message fields
-    // @@protoc_insertion_point(field:SettleTrackPhotoStageCsReq.cost_time)
-    pub cost_time: u32,
     // @@protoc_insertion_point(field:SettleTrackPhotoStageCsReq.stage_id)
     pub stage_id: u32,
+    // @@protoc_insertion_point(field:SettleTrackPhotoStageCsReq.cost_time)
+    pub cost_time: u32,
     // @@protoc_insertion_point(field:SettleTrackPhotoStageCsReq.PIGLHELGMIJ)
     pub PIGLHELGMIJ: ::std::vec::Vec<super::PNICDFFMDDB::PNICDFFMDDB>,
     // special fields
@@ -54,14 +54,14 @@ impl SettleTrackPhotoStageCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "cost_time",
-            |m: &SettleTrackPhotoStageCsReq| { &m.cost_time },
-            |m: &mut SettleTrackPhotoStageCsReq| { &mut m.cost_time },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "stage_id",
             |m: &SettleTrackPhotoStageCsReq| { &m.stage_id },
             |m: &mut SettleTrackPhotoStageCsReq| { &mut m.stage_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "cost_time",
+            |m: &SettleTrackPhotoStageCsReq| { &m.cost_time },
+            |m: &mut SettleTrackPhotoStageCsReq| { &mut m.cost_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "PIGLHELGMIJ",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for SettleTrackPhotoStageCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.cost_time = is.read_uint32()?;
-                },
-                56 => {
+                32 => {
                     self.stage_id = is.read_uint32()?;
                 },
-                122 => {
+                40 => {
+                    self.cost_time = is.read_uint32()?;
+                },
+                58 => {
                     self.PIGLHELGMIJ.push(is.read_message()?);
                 },
                 tag => {
@@ -107,11 +107,11 @@ impl ::protobuf::Message for SettleTrackPhotoStageCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.cost_time != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.cost_time);
-        }
         if self.stage_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.stage_id);
+            my_size += ::protobuf::rt::uint32_size(4, self.stage_id);
+        }
+        if self.cost_time != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.cost_time);
         }
         for value in &self.PIGLHELGMIJ {
             let len = value.compute_size();
@@ -123,14 +123,14 @@ impl ::protobuf::Message for SettleTrackPhotoStageCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.cost_time != 0 {
-            os.write_uint32(2, self.cost_time)?;
-        }
         if self.stage_id != 0 {
-            os.write_uint32(7, self.stage_id)?;
+            os.write_uint32(4, self.stage_id)?;
+        }
+        if self.cost_time != 0 {
+            os.write_uint32(5, self.cost_time)?;
         }
         for v in &self.PIGLHELGMIJ {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for SettleTrackPhotoStageCsReq {
     }
 
     fn clear(&mut self) {
-        self.cost_time = 0;
         self.stage_id = 0;
+        self.cost_time = 0;
         self.PIGLHELGMIJ.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static SettleTrackPhotoStageCsReq {
         static instance: SettleTrackPhotoStageCsReq = SettleTrackPhotoStageCsReq {
-            cost_time: 0,
             stage_id: 0,
+            cost_time: 0,
             PIGLHELGMIJ: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -185,10 +185,10 @@ impl ::protobuf::reflect::ProtobufValue for SettleTrackPhotoStageCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20SettleTrackPhotoStageCsReq.proto\x1a\x11PNICDFFMDDB.proto\"\x84\
-    \x01\n\x1aSettleTrackPhotoStageCsReq\x12\x1b\n\tcost_time\x18\x02\x20\
-    \x01(\rR\x08costTime\x12\x19\n\x08stage_id\x18\x07\x20\x01(\rR\x07stageI\
-    d\x12.\n\x0bPIGLHELGMIJ\x18\x0f\x20\x03(\x0b2\x0c.PNICDFFMDDBR\x0bPIGLHE\
-    LGMIJb\x06proto3\
+    \x01\n\x1aSettleTrackPhotoStageCsReq\x12\x19\n\x08stage_id\x18\x04\x20\
+    \x01(\rR\x07stageId\x12\x1b\n\tcost_time\x18\x05\x20\x01(\rR\x08costTime\
+    \x12.\n\x0bPIGLHELGMIJ\x18\x07\x20\x03(\x0b2\x0c.PNICDFFMDDBR\x0bPIGLHEL\
+    GMIJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

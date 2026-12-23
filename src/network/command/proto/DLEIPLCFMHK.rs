@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DLEIPLCFMHK {
     // message fields
-    // @@protoc_insertion_point(field:DLEIPLCFMHK.monster_battle_type)
-    pub monster_battle_type: u32,
+    // @@protoc_insertion_point(field:DLEIPLCFMHK.PLBHBPFBAAM)
+    pub PLBHBPFBAAM: u32,
     // @@protoc_insertion_point(field:DLEIPLCFMHK.DNNENFNLHGB)
     pub DNNENFNLHGB: u32,
     // @@protoc_insertion_point(field:DLEIPLCFMHK.JNBIALMKFCL)
@@ -72,9 +72,9 @@ impl DLEIPLCFMHK {
         let mut fields = ::std::vec::Vec::with_capacity(12);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "monster_battle_type",
-            |m: &DLEIPLCFMHK| { &m.monster_battle_type },
-            |m: &mut DLEIPLCFMHK| { &mut m.monster_battle_type },
+            "PLBHBPFBAAM",
+            |m: &DLEIPLCFMHK| { &m.PLBHBPFBAAM },
+            |m: &mut DLEIPLCFMHK| { &mut m.PLBHBPFBAAM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DNNENFNLHGB",
@@ -150,7 +150,7 @@ impl ::protobuf::Message for DLEIPLCFMHK {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.monster_battle_type = is.read_uint32()?;
+                    self.PLBHBPFBAAM = is.read_uint32()?;
                 },
                 16 => {
                     self.DNNENFNLHGB = is.read_uint32()?;
@@ -197,8 +197,8 @@ impl ::protobuf::Message for DLEIPLCFMHK {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.monster_battle_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.monster_battle_type);
+        if self.PLBHBPFBAAM != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.PLBHBPFBAAM);
         }
         if self.DNNENFNLHGB != 0 {
             my_size += ::protobuf::rt::uint32_size(2, self.DNNENFNLHGB);
@@ -244,8 +244,8 @@ impl ::protobuf::Message for DLEIPLCFMHK {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.monster_battle_type != 0 {
-            os.write_uint32(1, self.monster_battle_type)?;
+        if self.PLBHBPFBAAM != 0 {
+            os.write_uint32(1, self.PLBHBPFBAAM)?;
         }
         if self.DNNENFNLHGB != 0 {
             os.write_uint32(2, self.DNNENFNLHGB)?;
@@ -297,7 +297,7 @@ impl ::protobuf::Message for DLEIPLCFMHK {
     }
 
     fn clear(&mut self) {
-        self.monster_battle_type = 0;
+        self.PLBHBPFBAAM = 0;
         self.DNNENFNLHGB = 0;
         self.JNBIALMKFCL = 0;
         self.room_id = 0;
@@ -314,7 +314,7 @@ impl ::protobuf::Message for DLEIPLCFMHK {
 
     fn default_instance() -> &'static DLEIPLCFMHK {
         static instance: DLEIPLCFMHK = DLEIPLCFMHK {
-            monster_battle_type: 0,
+            PLBHBPFBAAM: 0,
             DNNENFNLHGB: 0,
             JNBIALMKFCL: 0,
             room_id: 0,
@@ -351,18 +351,18 @@ impl ::protobuf::reflect::ProtobufValue for DLEIPLCFMHK {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DLEIPLCFMHK.proto\x1a\x11GFFDMPOCAIP.proto\x1a\x11NAGIOAKDDMJ.prot\
-    o\"\xf0\x03\n\x0bDLEIPLCFMHK\x12.\n\x13monster_battle_type\x18\x01\x20\
-    \x01(\rR\x11monsterBattleType\x12\x20\n\x0bDNNENFNLHGB\x18\x02\x20\x01(\
-    \rR\x0bDNNENFNLHGB\x12\x20\n\x0bJNBIALMKFCL\x18\x03\x20\x01(\rR\x0bJNBIA\
-    LMKFCL\x12\x17\n\x07room_id\x18\x04\x20\x01(\x04R\x06roomId\x12\x20\n\
-    \x0bMCIIFLCKMKL\x18\x05\x20\x01(\tR\x0bMCIIFLCKMKL\x12.\n\x0bCHEKBELPMPG\
-    \x18\x06\x20\x01(\x0b2\x0c.GFFDMPOCAIPR\x0bCHEKBELPMPG\x12.\n\x0bGJPOPBN\
-    KOPJ\x18\x07\x20\x01(\x0b2\x0c.GFFDMPOCAIPR\x0bGJPOPBNKOPJ\x12.\n\x0bFKF\
-    DKGOMJHB\x18\x08\x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bFKFDKGOMJHB\x12.\n\
-    \x0bMJJONMBGJDO\x18\t\x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bMJJONMBGJDO\x12.\
-    \n\x0bAEPKHNDKMJC\x18\n\x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bAEPKHNDKMJC\
-    \x12\x20\n\x0bMIJLMLCMINL\x18\x0b\x20\x01(\rR\x0bMIJLMLCMINL\x12\x20\n\
-    \x0bLLMLOGNFFCD\x18\x0c\x20\x01(\x08R\x0bLLMLOGNFFCDb\x06proto3\
+    o\"\xe2\x03\n\x0bDLEIPLCFMHK\x12\x20\n\x0bPLBHBPFBAAM\x18\x01\x20\x01(\r\
+    R\x0bPLBHBPFBAAM\x12\x20\n\x0bDNNENFNLHGB\x18\x02\x20\x01(\rR\x0bDNNENFN\
+    LHGB\x12\x20\n\x0bJNBIALMKFCL\x18\x03\x20\x01(\rR\x0bJNBIALMKFCL\x12\x17\
+    \n\x07room_id\x18\x04\x20\x01(\x04R\x06roomId\x12\x20\n\x0bMCIIFLCKMKL\
+    \x18\x05\x20\x01(\tR\x0bMCIIFLCKMKL\x12.\n\x0bCHEKBELPMPG\x18\x06\x20\
+    \x01(\x0b2\x0c.GFFDMPOCAIPR\x0bCHEKBELPMPG\x12.\n\x0bGJPOPBNKOPJ\x18\x07\
+    \x20\x01(\x0b2\x0c.GFFDMPOCAIPR\x0bGJPOPBNKOPJ\x12.\n\x0bFKFDKGOMJHB\x18\
+    \x08\x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bFKFDKGOMJHB\x12.\n\x0bMJJONMBGJDO\
+    \x18\t\x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bMJJONMBGJDO\x12.\n\x0bAEPKHNDKM\
+    JC\x18\n\x20\x03(\x0b2\x0c.NAGIOAKDDMJR\x0bAEPKHNDKMJC\x12\x20\n\x0bMIJL\
+    MLCMINL\x18\x0b\x20\x01(\rR\x0bMIJLMLCMINL\x12\x20\n\x0bLLMLOGNFFCD\x18\
+    \x0c\x20\x01(\x08R\x0bLLMLOGNFFCDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

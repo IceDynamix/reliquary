@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FMBACDOFCAL {
     // message fields
-    // @@protoc_insertion_point(field:FMBACDOFCAL.IHHNLLAJAGB)
-    pub IHHNLLAJAGB: u32,
-    // @@protoc_insertion_point(field:FMBACDOFCAL.unique_id)
-    pub unique_id: u32,
-    // @@protoc_insertion_point(field:FMBACDOFCAL.MDNAGANGNKK)
-    pub MDNAGANGNKK: u32,
     // @@protoc_insertion_point(field:FMBACDOFCAL.ELBPNDIENDL)
     pub ELBPNDIENDL: bool,
-    // @@protoc_insertion_point(field:FMBACDOFCAL.role_id)
-    pub role_id: u32,
+    // @@protoc_insertion_point(field:FMBACDOFCAL.unique_id)
+    pub unique_id: u32,
     // @@protoc_insertion_point(field:FMBACDOFCAL.PHDNJGJLPOP)
     pub PHDNJGJLPOP: ::std::vec::Vec<u64>,
+    // @@protoc_insertion_point(field:FMBACDOFCAL.IHHNLLAJAGB)
+    pub IHHNLLAJAGB: u32,
+    // @@protoc_insertion_point(field:FMBACDOFCAL.role_id)
+    pub role_id: u32,
+    // @@protoc_insertion_point(field:FMBACDOFCAL.MDNAGANGNKK)
+    pub MDNAGANGNKK: u32,
     // special fields
     // @@protoc_insertion_point(special_field:FMBACDOFCAL.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -60,34 +60,34 @@ impl FMBACDOFCAL {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IHHNLLAJAGB",
-            |m: &FMBACDOFCAL| { &m.IHHNLLAJAGB },
-            |m: &mut FMBACDOFCAL| { &mut m.IHHNLLAJAGB },
+            "ELBPNDIENDL",
+            |m: &FMBACDOFCAL| { &m.ELBPNDIENDL },
+            |m: &mut FMBACDOFCAL| { &mut m.ELBPNDIENDL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "unique_id",
             |m: &FMBACDOFCAL| { &m.unique_id },
             |m: &mut FMBACDOFCAL| { &mut m.unique_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MDNAGANGNKK",
-            |m: &FMBACDOFCAL| { &m.MDNAGANGNKK },
-            |m: &mut FMBACDOFCAL| { &mut m.MDNAGANGNKK },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "PHDNJGJLPOP",
+            |m: &FMBACDOFCAL| { &m.PHDNJGJLPOP },
+            |m: &mut FMBACDOFCAL| { &mut m.PHDNJGJLPOP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ELBPNDIENDL",
-            |m: &FMBACDOFCAL| { &m.ELBPNDIENDL },
-            |m: &mut FMBACDOFCAL| { &mut m.ELBPNDIENDL },
+            "IHHNLLAJAGB",
+            |m: &FMBACDOFCAL| { &m.IHHNLLAJAGB },
+            |m: &mut FMBACDOFCAL| { &mut m.IHHNLLAJAGB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "role_id",
             |m: &FMBACDOFCAL| { &m.role_id },
             |m: &mut FMBACDOFCAL| { &mut m.role_id },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "PHDNJGJLPOP",
-            |m: &FMBACDOFCAL| { &m.PHDNJGJLPOP },
-            |m: &mut FMBACDOFCAL| { &mut m.PHDNJGJLPOP },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MDNAGANGNKK",
+            |m: &FMBACDOFCAL| { &m.MDNAGANGNKK },
+            |m: &mut FMBACDOFCAL| { &mut m.MDNAGANGNKK },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FMBACDOFCAL>(
             "FMBACDOFCAL",
@@ -108,25 +108,25 @@ impl ::protobuf::Message for FMBACDOFCAL {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.IHHNLLAJAGB = is.read_uint32()?;
-                },
-                16 => {
-                    self.unique_id = is.read_uint32()?;
-                },
-                72 => {
-                    self.MDNAGANGNKK = is.read_uint32()?;
-                },
-                88 => {
                     self.ELBPNDIENDL = is.read_bool()?;
                 },
-                104 => {
-                    self.role_id = is.read_uint32()?;
+                64 => {
+                    self.unique_id = is.read_uint32()?;
                 },
-                114 => {
+                74 => {
                     is.read_repeated_packed_uint64_into(&mut self.PHDNJGJLPOP)?;
                 },
-                112 => {
+                72 => {
                     self.PHDNJGJLPOP.push(is.read_uint64()?);
+                },
+                88 => {
+                    self.IHHNLLAJAGB = is.read_uint32()?;
+                },
+                96 => {
+                    self.role_id = is.read_uint32()?;
+                },
+                120 => {
+                    self.MDNAGANGNKK = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -140,44 +140,44 @@ impl ::protobuf::Message for FMBACDOFCAL {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.IHHNLLAJAGB != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.IHHNLLAJAGB);
-        }
-        if self.unique_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.unique_id);
-        }
-        if self.MDNAGANGNKK != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.MDNAGANGNKK);
-        }
         if self.ELBPNDIENDL != false {
             my_size += 1 + 1;
         }
-        if self.role_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.role_id);
+        if self.unique_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(8, self.unique_id);
         }
-        my_size += ::protobuf::rt::vec_packed_uint64_size(14, &self.PHDNJGJLPOP);
+        my_size += ::protobuf::rt::vec_packed_uint64_size(9, &self.PHDNJGJLPOP);
+        if self.IHHNLLAJAGB != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.IHHNLLAJAGB);
+        }
+        if self.role_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.role_id);
+        }
+        if self.MDNAGANGNKK != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.MDNAGANGNKK);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.IHHNLLAJAGB != 0 {
-            os.write_uint32(1, self.IHHNLLAJAGB)?;
+        if self.ELBPNDIENDL != false {
+            os.write_bool(1, self.ELBPNDIENDL)?;
         }
         if self.unique_id != 0 {
-            os.write_uint32(2, self.unique_id)?;
+            os.write_uint32(8, self.unique_id)?;
         }
-        if self.MDNAGANGNKK != 0 {
-            os.write_uint32(9, self.MDNAGANGNKK)?;
-        }
-        if self.ELBPNDIENDL != false {
-            os.write_bool(11, self.ELBPNDIENDL)?;
+        os.write_repeated_packed_uint64(9, &self.PHDNJGJLPOP)?;
+        if self.IHHNLLAJAGB != 0 {
+            os.write_uint32(11, self.IHHNLLAJAGB)?;
         }
         if self.role_id != 0 {
-            os.write_uint32(13, self.role_id)?;
+            os.write_uint32(12, self.role_id)?;
         }
-        os.write_repeated_packed_uint64(14, &self.PHDNJGJLPOP)?;
+        if self.MDNAGANGNKK != 0 {
+            os.write_uint32(15, self.MDNAGANGNKK)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -195,23 +195,23 @@ impl ::protobuf::Message for FMBACDOFCAL {
     }
 
     fn clear(&mut self) {
-        self.IHHNLLAJAGB = 0;
-        self.unique_id = 0;
-        self.MDNAGANGNKK = 0;
         self.ELBPNDIENDL = false;
-        self.role_id = 0;
+        self.unique_id = 0;
         self.PHDNJGJLPOP.clear();
+        self.IHHNLLAJAGB = 0;
+        self.role_id = 0;
+        self.MDNAGANGNKK = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FMBACDOFCAL {
         static instance: FMBACDOFCAL = FMBACDOFCAL {
-            IHHNLLAJAGB: 0,
-            unique_id: 0,
-            MDNAGANGNKK: 0,
             ELBPNDIENDL: false,
-            role_id: 0,
+            unique_id: 0,
             PHDNJGJLPOP: ::std::vec::Vec::new(),
+            IHHNLLAJAGB: 0,
+            role_id: 0,
+            MDNAGANGNKK: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -236,12 +236,12 @@ impl ::protobuf::reflect::ProtobufValue for FMBACDOFCAL {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11FMBACDOFCAL.proto\"\xcb\x01\n\x0bFMBACDOFCAL\x12\x20\n\x0bIHHNLLAJ\
-    AGB\x18\x01\x20\x01(\rR\x0bIHHNLLAJAGB\x12\x1b\n\tunique_id\x18\x02\x20\
-    \x01(\rR\x08uniqueId\x12\x20\n\x0bMDNAGANGNKK\x18\t\x20\x01(\rR\x0bMDNAG\
-    ANGNKK\x12\x20\n\x0bELBPNDIENDL\x18\x0b\x20\x01(\x08R\x0bELBPNDIENDL\x12\
-    \x17\n\x07role_id\x18\r\x20\x01(\rR\x06roleId\x12\x20\n\x0bPHDNJGJLPOP\
-    \x18\x0e\x20\x03(\x04R\x0bPHDNJGJLPOPb\x06proto3\
+    \n\x11FMBACDOFCAL.proto\"\xcb\x01\n\x0bFMBACDOFCAL\x12\x20\n\x0bELBPNDIE\
+    NDL\x18\x01\x20\x01(\x08R\x0bELBPNDIENDL\x12\x1b\n\tunique_id\x18\x08\
+    \x20\x01(\rR\x08uniqueId\x12\x20\n\x0bPHDNJGJLPOP\x18\t\x20\x03(\x04R\
+    \x0bPHDNJGJLPOP\x12\x20\n\x0bIHHNLLAJAGB\x18\x0b\x20\x01(\rR\x0bIHHNLLAJ\
+    AGB\x12\x17\n\x07role_id\x18\x0c\x20\x01(\rR\x06roleId\x12\x20\n\x0bMDNA\
+    GANGNKK\x18\x0f\x20\x01(\rR\x0bMDNAGANGNKKb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

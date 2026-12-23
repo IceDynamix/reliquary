@@ -72,10 +72,10 @@ impl ::protobuf::Message for GetMatchPlayDataCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                88 => {
+                72 => {
                     self.LCCHAKBKAHL.push(is.read_enum_or_unknown()?);
                 },
-                90 => {
+                74 => {
                     ::protobuf::rt::read_repeated_packed_enum_or_unknown_into(is, &mut self.LCCHAKBKAHL)?
                 },
                 tag => {
@@ -90,14 +90,14 @@ impl ::protobuf::Message for GetMatchPlayDataCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(11, &self.LCCHAKBKAHL);
+        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(9, &self.LCCHAKBKAHL);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_enum_or_unknown(11, &self.LCCHAKBKAHL)?;
+        os.write_repeated_packed_enum_or_unknown(9, &self.LCCHAKBKAHL)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for GetMatchPlayDataCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bGetMatchPlayDataCsReq.proto\x1a\x13FightGameMode.proto\"I\n\x15Get\
-    MatchPlayDataCsReq\x120\n\x0bLCCHAKBKAHL\x18\x0b\x20\x03(\x0e2\x0e.Fight\
-    GameModeR\x0bLCCHAKBKAHLb\x06proto3\
+    MatchPlayDataCsReq\x120\n\x0bLCCHAKBKAHL\x18\t\x20\x03(\x0e2\x0e.FightGa\
+    meModeR\x0bLCCHAKBKAHLb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

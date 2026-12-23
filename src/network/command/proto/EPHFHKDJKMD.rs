@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EPHFHKDJKMD {
     // message fields
-    // @@protoc_insertion_point(field:EPHFHKDJKMD.JGCCIMMEDIJ)
-    pub JGCCIMMEDIJ: u32,
     // @@protoc_insertion_point(field:EPHFHKDJKMD.APHIOEALOGI)
     pub APHIOEALOGI: u32,
+    // @@protoc_insertion_point(field:EPHFHKDJKMD.JGCCIMMEDIJ)
+    pub JGCCIMMEDIJ: u32,
     // special fields
     // @@protoc_insertion_point(special_field:EPHFHKDJKMD.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl EPHFHKDJKMD {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JGCCIMMEDIJ",
-            |m: &EPHFHKDJKMD| { &m.JGCCIMMEDIJ },
-            |m: &mut EPHFHKDJKMD| { &mut m.JGCCIMMEDIJ },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "APHIOEALOGI",
             |m: &EPHFHKDJKMD| { &m.APHIOEALOGI },
             |m: &mut EPHFHKDJKMD| { &mut m.APHIOEALOGI },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "JGCCIMMEDIJ",
+            |m: &EPHFHKDJKMD| { &m.JGCCIMMEDIJ },
+            |m: &mut EPHFHKDJKMD| { &mut m.JGCCIMMEDIJ },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EPHFHKDJKMD>(
             "EPHFHKDJKMD",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for EPHFHKDJKMD {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
+                24 => {
+                    self.APHIOEALOGI = is.read_uint32()?;
+                },
                 32 => {
                     self.JGCCIMMEDIJ = is.read_uint32()?;
-                },
-                64 => {
-                    self.APHIOEALOGI = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for EPHFHKDJKMD {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.APHIOEALOGI != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.APHIOEALOGI);
+        }
         if self.JGCCIMMEDIJ != 0 {
             my_size += ::protobuf::rt::uint32_size(4, self.JGCCIMMEDIJ);
-        }
-        if self.APHIOEALOGI != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.APHIOEALOGI);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for EPHFHKDJKMD {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.APHIOEALOGI != 0 {
+            os.write_uint32(3, self.APHIOEALOGI)?;
+        }
         if self.JGCCIMMEDIJ != 0 {
             os.write_uint32(4, self.JGCCIMMEDIJ)?;
-        }
-        if self.APHIOEALOGI != 0 {
-            os.write_uint32(8, self.APHIOEALOGI)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for EPHFHKDJKMD {
     }
 
     fn clear(&mut self) {
-        self.JGCCIMMEDIJ = 0;
         self.APHIOEALOGI = 0;
+        self.JGCCIMMEDIJ = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EPHFHKDJKMD {
         static instance: EPHFHKDJKMD = EPHFHKDJKMD {
-            JGCCIMMEDIJ: 0,
             APHIOEALOGI: 0,
+            JGCCIMMEDIJ: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for EPHFHKDJKMD {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11EPHFHKDJKMD.proto\"Q\n\x0bEPHFHKDJKMD\x12\x20\n\x0bJGCCIMMEDIJ\x18\
-    \x04\x20\x01(\rR\x0bJGCCIMMEDIJ\x12\x20\n\x0bAPHIOEALOGI\x18\x08\x20\x01\
-    (\rR\x0bAPHIOEALOGIb\x06proto3\
+    \n\x11EPHFHKDJKMD.proto\"Q\n\x0bEPHFHKDJKMD\x12\x20\n\x0bAPHIOEALOGI\x18\
+    \x03\x20\x01(\rR\x0bAPHIOEALOGI\x12\x20\n\x0bJGCCIMMEDIJ\x18\x04\x20\x01\
+    (\rR\x0bJGCCIMMEDIJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

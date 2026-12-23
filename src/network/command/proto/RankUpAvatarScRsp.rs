@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct RankUpAvatarScRsp {
     // message fields
-    // @@protoc_insertion_point(field:RankUpAvatarScRsp.retcode)
-    pub retcode: u32,
+    // @@protoc_insertion_point(field:RankUpAvatarScRsp.PLDKENJLKME)
+    pub PLDKENJLKME: u32,
     // special fields
     // @@protoc_insertion_point(special_field:RankUpAvatarScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl RankUpAvatarScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &RankUpAvatarScRsp| { &m.retcode },
-            |m: &mut RankUpAvatarScRsp| { &mut m.retcode },
+            "PLDKENJLKME",
+            |m: &RankUpAvatarScRsp| { &m.PLDKENJLKME },
+            |m: &mut RankUpAvatarScRsp| { &mut m.PLDKENJLKME },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RankUpAvatarScRsp>(
             "RankUpAvatarScRsp",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for RankUpAvatarScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.retcode = is.read_uint32()?;
+                24 => {
+                    self.PLDKENJLKME = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for RankUpAvatarScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.retcode);
+        if self.PLDKENJLKME != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.PLDKENJLKME);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for RankUpAvatarScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(1, self.retcode)?;
+        if self.PLDKENJLKME != 0 {
+            os.write_uint32(3, self.PLDKENJLKME)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for RankUpAvatarScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
+        self.PLDKENJLKME = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static RankUpAvatarScRsp {
         static instance: RankUpAvatarScRsp = RankUpAvatarScRsp {
-            retcode: 0,
+            PLDKENJLKME: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -147,8 +147,8 @@ impl ::protobuf::reflect::ProtobufValue for RankUpAvatarScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x17RankUpAvatarScRsp.proto\"-\n\x11RankUpAvatarScRsp\x12\x18\n\x07ret\
-    code\x18\x01\x20\x01(\rR\x07retcodeb\x06proto3\
+    \n\x17RankUpAvatarScRsp.proto\"5\n\x11RankUpAvatarScRsp\x12\x20\n\x0bPLD\
+    KENJLKME\x18\x03\x20\x01(\rR\x0bPLDKENJLKMEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

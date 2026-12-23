@@ -45,7 +45,56 @@ impl GBKOBPDKFOA {
         ::std::default::Default::default()
     }
 
-    // .HOKMNINJPBP box_relic = 7;
+    // .GJJNNBKCJKF FNJBFPALOAO = 3;
+
+    pub fn FNJBFPALOAO(&self) -> &super::GJJNNBKCJKF::GJJNNBKCJKF {
+        match self.FJIANHMABAB {
+            ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref v)) => v,
+            _ => <super::GJJNNBKCJKF::GJJNNBKCJKF as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_FNJBFPALOAO(&mut self) {
+        self.FJIANHMABAB = ::std::option::Option::None;
+    }
+
+    pub fn has_FNJBFPALOAO(&self) -> bool {
+        match self.FJIANHMABAB {
+            ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_FNJBFPALOAO(&mut self, v: super::GJJNNBKCJKF::GJJNNBKCJKF) {
+        self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_FNJBFPALOAO(&mut self) -> &mut super::GJJNNBKCJKF::GJJNNBKCJKF {
+        if let ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(_)) = self.FJIANHMABAB {
+        } else {
+            self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(super::GJJNNBKCJKF::GJJNNBKCJKF::new()));
+        }
+        match self.FJIANHMABAB {
+            ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_FNJBFPALOAO(&mut self) -> super::GJJNNBKCJKF::GJJNNBKCJKF {
+        if self.has_FNJBFPALOAO() {
+            match self.FJIANHMABAB.take() {
+                ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::GJJNNBKCJKF::GJJNNBKCJKF::new()
+        }
+    }
+
+    // .HOKMNINJPBP box_relic = 12;
 
     pub fn box_relic(&self) -> &super::HOKMNINJPBP::HOKMNINJPBP {
         match self.FJIANHMABAB {
@@ -143,58 +192,16 @@ impl GBKOBPDKFOA {
         }
     }
 
-    // .GJJNNBKCJKF FNJBFPALOAO = 14;
-
-    pub fn FNJBFPALOAO(&self) -> &super::GJJNNBKCJKF::GJJNNBKCJKF {
-        match self.FJIANHMABAB {
-            ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref v)) => v,
-            _ => <super::GJJNNBKCJKF::GJJNNBKCJKF as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_FNJBFPALOAO(&mut self) {
-        self.FJIANHMABAB = ::std::option::Option::None;
-    }
-
-    pub fn has_FNJBFPALOAO(&self) -> bool {
-        match self.FJIANHMABAB {
-            ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_FNJBFPALOAO(&mut self, v: super::GJJNNBKCJKF::GJJNNBKCJKF) {
-        self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_FNJBFPALOAO(&mut self) -> &mut super::GJJNNBKCJKF::GJJNNBKCJKF {
-        if let ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(_)) = self.FJIANHMABAB {
-        } else {
-            self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(super::GJJNNBKCJKF::GJJNNBKCJKF::new()));
-        }
-        match self.FJIANHMABAB {
-            ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_FNJBFPALOAO(&mut self) -> super::GJJNNBKCJKF::GJJNNBKCJKF {
-        if self.has_FNJBFPALOAO() {
-            match self.FJIANHMABAB.take() {
-                ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::GJJNNBKCJKF::GJJNNBKCJKF::new()
-        }
-    }
-
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GJJNNBKCJKF::GJJNNBKCJKF>(
+            "FNJBFPALOAO",
+            GBKOBPDKFOA::has_FNJBFPALOAO,
+            GBKOBPDKFOA::FNJBFPALOAO,
+            GBKOBPDKFOA::mut_FNJBFPALOAO,
+            GBKOBPDKFOA::set_FNJBFPALOAO,
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::HOKMNINJPBP::HOKMNINJPBP>(
             "box_relic",
             GBKOBPDKFOA::has_box_relic,
@@ -208,13 +215,6 @@ impl GBKOBPDKFOA {
             GBKOBPDKFOA::PAGPNOKLNOM,
             GBKOBPDKFOA::mut_PAGPNOKLNOM,
             GBKOBPDKFOA::set_PAGPNOKLNOM,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::GJJNNBKCJKF::GJJNNBKCJKF>(
-            "FNJBFPALOAO",
-            GBKOBPDKFOA::has_FNJBFPALOAO,
-            GBKOBPDKFOA::FNJBFPALOAO,
-            GBKOBPDKFOA::mut_FNJBFPALOAO,
-            GBKOBPDKFOA::set_FNJBFPALOAO,
         ));
         oneofs.push(gbkobpdkfoa::FJIANHMABAB::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GBKOBPDKFOA>(
@@ -235,14 +235,14 @@ impl ::protobuf::Message for GBKOBPDKFOA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                58 => {
+                26 => {
+                    self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(is.read_message()?));
+                },
+                98 => {
                     self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::BoxRelic(is.read_message()?));
                 },
                 106 => {
                     self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::PAGPNOKLNOM(is.read_message()?));
-                },
-                114 => {
-                    self.FJIANHMABAB = ::std::option::Option::Some(gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -258,15 +258,15 @@ impl ::protobuf::Message for GBKOBPDKFOA {
         let mut my_size = 0;
         if let ::std::option::Option::Some(ref v) = self.FJIANHMABAB {
             match v {
+                &gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
                 &gbkobpdkfoa::FJIANHMABAB::BoxRelic(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
                 &gbkobpdkfoa::FJIANHMABAB::PAGPNOKLNOM(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -280,14 +280,14 @@ impl ::protobuf::Message for GBKOBPDKFOA {
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if let ::std::option::Option::Some(ref v) = self.FJIANHMABAB {
             match v {
+                &gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
+                },
                 &gbkobpdkfoa::FJIANHMABAB::BoxRelic(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
                 },
                 &gbkobpdkfoa::FJIANHMABAB::PAGPNOKLNOM(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
-                },
-                &gbkobpdkfoa::FJIANHMABAB::FNJBFPALOAO(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
                 },
             };
         }
@@ -347,12 +347,12 @@ pub mod gbkobpdkfoa {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:GBKOBPDKFOA.FJIANHMABAB)
     pub enum FJIANHMABAB {
+        // @@protoc_insertion_point(oneof_field:GBKOBPDKFOA.FNJBFPALOAO)
+        FNJBFPALOAO(super::super::GJJNNBKCJKF::GJJNNBKCJKF),
         // @@protoc_insertion_point(oneof_field:GBKOBPDKFOA.box_relic)
         BoxRelic(super::super::HOKMNINJPBP::HOKMNINJPBP),
         // @@protoc_insertion_point(oneof_field:GBKOBPDKFOA.PAGPNOKLNOM)
         PAGPNOKLNOM(super::super::NJPJKJBMKGB::NJPJKJBMKGB),
-        // @@protoc_insertion_point(oneof_field:GBKOBPDKFOA.FNJBFPALOAO)
-        FNJBFPALOAO(super::super::GJJNNBKCJKF::GJJNNBKCJKF),
     }
 
     impl ::protobuf::Oneof for FJIANHMABAB {
@@ -374,10 +374,10 @@ pub mod gbkobpdkfoa {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11GBKOBPDKFOA.proto\x1a\x11GJJNNBKCJKF.proto\x1a\x11HOKMNINJPBP.prot\
-    o\x1a\x11NJPJKJBMKGB.proto\"\xad\x01\n\x0bGBKOBPDKFOA\x12+\n\tbox_relic\
-    \x18\x07\x20\x01(\x0b2\x0c.HOKMNINJPBPH\0R\x08boxRelic\x120\n\x0bPAGPNOK\
-    LNOM\x18\r\x20\x01(\x0b2\x0c.NJPJKJBMKGBH\0R\x0bPAGPNOKLNOM\x120\n\x0bFN\
-    JBFPALOAO\x18\x0e\x20\x01(\x0b2\x0c.GJJNNBKCJKFH\0R\x0bFNJBFPALOAOB\r\n\
+    o\x1a\x11NJPJKJBMKGB.proto\"\xad\x01\n\x0bGBKOBPDKFOA\x120\n\x0bFNJBFPAL\
+    OAO\x18\x03\x20\x01(\x0b2\x0c.GJJNNBKCJKFH\0R\x0bFNJBFPALOAO\x12+\n\tbox\
+    _relic\x18\x0c\x20\x01(\x0b2\x0c.HOKMNINJPBPH\0R\x08boxRelic\x120\n\x0bP\
+    AGPNOKLNOM\x18\r\x20\x01(\x0b2\x0c.NJPJKJBMKGBH\0R\x0bPAGPNOKLNOMB\r\n\
     \x0bFJIANHMABABb\x06proto3\
 ";
 

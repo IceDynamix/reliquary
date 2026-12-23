@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct JHCEEAPHHGK {
     // message fields
-    // @@protoc_insertion_point(field:JHCEEAPHHGK.NHLBAOGCIAN)
-    pub NHLBAOGCIAN: u32,
-    // @@protoc_insertion_point(field:JHCEEAPHHGK.GNACLLNFHFD)
-    pub GNACLLNFHFD: bool,
     // @@protoc_insertion_point(field:JHCEEAPHHGK.ACAPGLCONJH)
     pub ACAPGLCONJH: u32,
-    // @@protoc_insertion_point(field:JHCEEAPHHGK.pos_index)
-    pub pos_index: u32,
+    // @@protoc_insertion_point(field:JHCEEAPHHGK.NHLBAOGCIAN)
+    pub NHLBAOGCIAN: u32,
+    // @@protoc_insertion_point(field:JHCEEAPHHGK.is_unlock)
+    pub is_unlock: bool,
+    // @@protoc_insertion_point(field:JHCEEAPHHGK.pos)
+    pub pos: u32,
     // special fields
     // @@protoc_insertion_point(special_field:JHCEEAPHHGK.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,24 +56,24 @@ impl JHCEEAPHHGK {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NHLBAOGCIAN",
-            |m: &JHCEEAPHHGK| { &m.NHLBAOGCIAN },
-            |m: &mut JHCEEAPHHGK| { &mut m.NHLBAOGCIAN },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GNACLLNFHFD",
-            |m: &JHCEEAPHHGK| { &m.GNACLLNFHFD },
-            |m: &mut JHCEEAPHHGK| { &mut m.GNACLLNFHFD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "ACAPGLCONJH",
             |m: &JHCEEAPHHGK| { &m.ACAPGLCONJH },
             |m: &mut JHCEEAPHHGK| { &mut m.ACAPGLCONJH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "pos_index",
-            |m: &JHCEEAPHHGK| { &m.pos_index },
-            |m: &mut JHCEEAPHHGK| { &mut m.pos_index },
+            "NHLBAOGCIAN",
+            |m: &JHCEEAPHHGK| { &m.NHLBAOGCIAN },
+            |m: &mut JHCEEAPHHGK| { &mut m.NHLBAOGCIAN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "is_unlock",
+            |m: &JHCEEAPHHGK| { &m.is_unlock },
+            |m: &mut JHCEEAPHHGK| { &mut m.is_unlock },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "pos",
+            |m: &JHCEEAPHHGK| { &m.pos },
+            |m: &mut JHCEEAPHHGK| { &mut m.pos },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<JHCEEAPHHGK>(
             "JHCEEAPHHGK",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for JHCEEAPHHGK {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.NHLBAOGCIAN = is.read_uint32()?;
-                },
-                32 => {
-                    self.GNACLLNFHFD = is.read_bool()?;
-                },
-                40 => {
+                16 => {
                     self.ACAPGLCONJH = is.read_uint32()?;
                 },
-                120 => {
-                    self.pos_index = is.read_uint32()?;
+                40 => {
+                    self.NHLBAOGCIAN = is.read_uint32()?;
+                },
+                64 => {
+                    self.is_unlock = is.read_bool()?;
+                },
+                72 => {
+                    self.pos = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,17 +117,17 @@ impl ::protobuf::Message for JHCEEAPHHGK {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.NHLBAOGCIAN != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.NHLBAOGCIAN);
+        if self.ACAPGLCONJH != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.ACAPGLCONJH);
         }
-        if self.GNACLLNFHFD != false {
+        if self.NHLBAOGCIAN != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.NHLBAOGCIAN);
+        }
+        if self.is_unlock != false {
             my_size += 1 + 1;
         }
-        if self.ACAPGLCONJH != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.ACAPGLCONJH);
-        }
-        if self.pos_index != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.pos_index);
+        if self.pos != 0 {
+            my_size += ::protobuf::rt::uint32_size(9, self.pos);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -135,17 +135,17 @@ impl ::protobuf::Message for JHCEEAPHHGK {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.NHLBAOGCIAN != 0 {
-            os.write_uint32(1, self.NHLBAOGCIAN)?;
-        }
-        if self.GNACLLNFHFD != false {
-            os.write_bool(4, self.GNACLLNFHFD)?;
-        }
         if self.ACAPGLCONJH != 0 {
-            os.write_uint32(5, self.ACAPGLCONJH)?;
+            os.write_uint32(2, self.ACAPGLCONJH)?;
         }
-        if self.pos_index != 0 {
-            os.write_uint32(15, self.pos_index)?;
+        if self.NHLBAOGCIAN != 0 {
+            os.write_uint32(5, self.NHLBAOGCIAN)?;
+        }
+        if self.is_unlock != false {
+            os.write_bool(8, self.is_unlock)?;
+        }
+        if self.pos != 0 {
+            os.write_uint32(9, self.pos)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,19 +164,19 @@ impl ::protobuf::Message for JHCEEAPHHGK {
     }
 
     fn clear(&mut self) {
-        self.NHLBAOGCIAN = 0;
-        self.GNACLLNFHFD = false;
         self.ACAPGLCONJH = 0;
-        self.pos_index = 0;
+        self.NHLBAOGCIAN = 0;
+        self.is_unlock = false;
+        self.pos = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JHCEEAPHHGK {
         static instance: JHCEEAPHHGK = JHCEEAPHHGK {
-            NHLBAOGCIAN: 0,
-            GNACLLNFHFD: false,
             ACAPGLCONJH: 0,
-            pos_index: 0,
+            NHLBAOGCIAN: 0,
+            is_unlock: false,
+            pos: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,10 @@ impl ::protobuf::reflect::ProtobufValue for JHCEEAPHHGK {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11JHCEEAPHHGK.proto\"\x90\x01\n\x0bJHCEEAPHHGK\x12\x20\n\x0bNHLBAOGC\
-    IAN\x18\x01\x20\x01(\rR\x0bNHLBAOGCIAN\x12\x20\n\x0bGNACLLNFHFD\x18\x04\
-    \x20\x01(\x08R\x0bGNACLLNFHFD\x12\x20\n\x0bACAPGLCONJH\x18\x05\x20\x01(\
-    \rR\x0bACAPGLCONJH\x12\x1b\n\tpos_index\x18\x0f\x20\x01(\rR\x08posIndexb\
-    \x06proto3\
+    \n\x11JHCEEAPHHGK.proto\"\x80\x01\n\x0bJHCEEAPHHGK\x12\x20\n\x0bACAPGLCO\
+    NJH\x18\x02\x20\x01(\rR\x0bACAPGLCONJH\x12\x20\n\x0bNHLBAOGCIAN\x18\x05\
+    \x20\x01(\rR\x0bNHLBAOGCIAN\x12\x1b\n\tis_unlock\x18\x08\x20\x01(\x08R\
+    \x08isUnlock\x12\x10\n\x03pos\x18\t\x20\x01(\rR\x03posb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

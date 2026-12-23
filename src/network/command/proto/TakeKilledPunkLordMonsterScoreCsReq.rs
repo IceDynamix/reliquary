@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TakeKilledPunkLordMonsterScoreCsReq {
     // message fields
-    // @@protoc_insertion_point(field:TakeKilledPunkLordMonsterScoreCsReq.KHOLBEGBFOM)
-    pub KHOLBEGBFOM: ::protobuf::MessageField<super::CDCCPHILOCC::CDCCPHILOCC>,
-    // @@protoc_insertion_point(field:TakeKilledPunkLordMonsterScoreCsReq.LOMGNMFAPGE)
-    pub LOMGNMFAPGE: bool,
+    // @@protoc_insertion_point(field:TakeKilledPunkLordMonsterScoreCsReq.EKNOELBGANH)
+    pub EKNOELBGANH: bool,
+    // @@protoc_insertion_point(field:TakeKilledPunkLordMonsterScoreCsReq.HMOKDPHFBFM)
+    pub HMOKDPHFBFM: ::protobuf::MessageField<super::CDCCPHILOCC::CDCCPHILOCC>,
     // special fields
     // @@protoc_insertion_point(special_field:TakeKilledPunkLordMonsterScoreCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -51,15 +51,15 @@ impl TakeKilledPunkLordMonsterScoreCsReq {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CDCCPHILOCC::CDCCPHILOCC>(
-            "KHOLBEGBFOM",
-            |m: &TakeKilledPunkLordMonsterScoreCsReq| { &m.KHOLBEGBFOM },
-            |m: &mut TakeKilledPunkLordMonsterScoreCsReq| { &mut m.KHOLBEGBFOM },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LOMGNMFAPGE",
-            |m: &TakeKilledPunkLordMonsterScoreCsReq| { &m.LOMGNMFAPGE },
-            |m: &mut TakeKilledPunkLordMonsterScoreCsReq| { &mut m.LOMGNMFAPGE },
+            "EKNOELBGANH",
+            |m: &TakeKilledPunkLordMonsterScoreCsReq| { &m.EKNOELBGANH },
+            |m: &mut TakeKilledPunkLordMonsterScoreCsReq| { &mut m.EKNOELBGANH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::CDCCPHILOCC::CDCCPHILOCC>(
+            "HMOKDPHFBFM",
+            |m: &TakeKilledPunkLordMonsterScoreCsReq| { &m.HMOKDPHFBFM },
+            |m: &mut TakeKilledPunkLordMonsterScoreCsReq| { &mut m.HMOKDPHFBFM },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<TakeKilledPunkLordMonsterScoreCsReq>(
             "TakeKilledPunkLordMonsterScoreCsReq",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for TakeKilledPunkLordMonsterScoreCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.KHOLBEGBFOM)?;
+                56 => {
+                    self.EKNOELBGANH = is.read_bool()?;
                 },
-                64 => {
-                    self.LOMGNMFAPGE = is.read_bool()?;
+                74 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.HMOKDPHFBFM)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,12 +97,12 @@ impl ::protobuf::Message for TakeKilledPunkLordMonsterScoreCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if let Some(v) = self.KHOLBEGBFOM.as_ref() {
+        if self.EKNOELBGANH != false {
+            my_size += 1 + 1;
+        }
+        if let Some(v) = self.HMOKDPHFBFM.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.LOMGNMFAPGE != false {
-            my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,11 +110,11 @@ impl ::protobuf::Message for TakeKilledPunkLordMonsterScoreCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.KHOLBEGBFOM.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+        if self.EKNOELBGANH != false {
+            os.write_bool(7, self.EKNOELBGANH)?;
         }
-        if self.LOMGNMFAPGE != false {
-            os.write_bool(8, self.LOMGNMFAPGE)?;
+        if let Some(v) = self.HMOKDPHFBFM.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,15 +133,15 @@ impl ::protobuf::Message for TakeKilledPunkLordMonsterScoreCsReq {
     }
 
     fn clear(&mut self) {
-        self.KHOLBEGBFOM.clear();
-        self.LOMGNMFAPGE = false;
+        self.EKNOELBGANH = false;
+        self.HMOKDPHFBFM.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TakeKilledPunkLordMonsterScoreCsReq {
         static instance: TakeKilledPunkLordMonsterScoreCsReq = TakeKilledPunkLordMonsterScoreCsReq {
-            KHOLBEGBFOM: ::protobuf::MessageField::none(),
-            LOMGNMFAPGE: false,
+            EKNOELBGANH: false,
+            HMOKDPHFBFM: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for TakeKilledPunkLordMonsterScoreCsReq 
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n)TakeKilledPunkLordMonsterScoreCsReq.proto\x1a\x11CDCCPHILOCC.proto\"w\
-    \n#TakeKilledPunkLordMonsterScoreCsReq\x12.\n\x0bKHOLBEGBFOM\x18\x02\x20\
-    \x01(\x0b2\x0c.CDCCPHILOCCR\x0bKHOLBEGBFOM\x12\x20\n\x0bLOMGNMFAPGE\x18\
-    \x08\x20\x01(\x08R\x0bLOMGNMFAPGEb\x06proto3\
+    \n#TakeKilledPunkLordMonsterScoreCsReq\x12\x20\n\x0bEKNOELBGANH\x18\x07\
+    \x20\x01(\x08R\x0bEKNOELBGANH\x12.\n\x0bHMOKDPHFBFM\x18\t\x20\x01(\x0b2\
+    \x0c.CDCCPHILOCCR\x0bHMOKDPHFBFMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

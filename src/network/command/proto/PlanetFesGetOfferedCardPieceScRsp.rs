@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PlanetFesGetOfferedCardPieceScRsp {
     // message fields
-    // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.FOGGEJIIJCM)
-    pub FOGGEJIIJCM: bool,
-    // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.MAFLGLLOKBB)
-    pub MAFLGLLOKBB: i64,
     // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.MAFLGLLOKBB)
+    pub MAFLGLLOKBB: i64,
     // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.EOMINOCGLJF)
     pub EOMINOCGLJF: ::std::vec::Vec<super::FMKMEFMOJGJ::FMKMEFMOJGJ>,
-    // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.CBMBOBNCKMO)
-    pub CBMBOBNCKMO: u64,
+    // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.FOGGEJIIJCM)
+    pub FOGGEJIIJCM: bool,
     // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.CBPKFDJMGBH)
     pub CBPKFDJMGBH: ::std::vec::Vec<super::IEDPDDJAAIH::IEDPDDJAAIH>,
+    // @@protoc_insertion_point(field:PlanetFesGetOfferedCardPieceScRsp.CBMBOBNCKMO)
+    pub CBMBOBNCKMO: u64,
     // special fields
     // @@protoc_insertion_point(special_field:PlanetFesGetOfferedCardPieceScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -60,19 +60,14 @@ impl PlanetFesGetOfferedCardPieceScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FOGGEJIIJCM",
-            |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.FOGGEJIIJCM },
-            |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.FOGGEJIIJCM },
+            "retcode",
+            |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.retcode },
+            |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "MAFLGLLOKBB",
             |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.MAFLGLLOKBB },
             |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.MAFLGLLOKBB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.retcode },
-            |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "EOMINOCGLJF",
@@ -80,14 +75,19 @@ impl PlanetFesGetOfferedCardPieceScRsp {
             |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.EOMINOCGLJF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CBMBOBNCKMO",
-            |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.CBMBOBNCKMO },
-            |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.CBMBOBNCKMO },
+            "FOGGEJIIJCM",
+            |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.FOGGEJIIJCM },
+            |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.FOGGEJIIJCM },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "CBPKFDJMGBH",
             |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.CBPKFDJMGBH },
             |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.CBPKFDJMGBH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CBMBOBNCKMO",
+            |m: &PlanetFesGetOfferedCardPieceScRsp| { &m.CBMBOBNCKMO },
+            |m: &mut PlanetFesGetOfferedCardPieceScRsp| { &mut m.CBMBOBNCKMO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlanetFesGetOfferedCardPieceScRsp>(
             "PlanetFesGetOfferedCardPieceScRsp",
@@ -107,23 +107,23 @@ impl ::protobuf::Message for PlanetFesGetOfferedCardPieceScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
-                    self.FOGGEJIIJCM = is.read_bool()?;
-                },
-                40 => {
-                    self.MAFLGLLOKBB = is.read_int64()?;
-                },
-                56 => {
+                24 => {
                     self.retcode = is.read_uint32()?;
                 },
-                74 => {
+                32 => {
+                    self.MAFLGLLOKBB = is.read_int64()?;
+                },
+                58 => {
                     self.EOMINOCGLJF.push(is.read_message()?);
+                },
+                80 => {
+                    self.FOGGEJIIJCM = is.read_bool()?;
+                },
+                90 => {
+                    self.CBPKFDJMGBH.push(is.read_message()?);
                 },
                 112 => {
                     self.CBMBOBNCKMO = is.read_uint64()?;
-                },
-                122 => {
-                    self.CBPKFDJMGBH.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -137,50 +137,50 @@ impl ::protobuf::Message for PlanetFesGetOfferedCardPieceScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(3, self.retcode);
+        }
+        if self.MAFLGLLOKBB != 0 {
+            my_size += ::protobuf::rt::int64_size(4, self.MAFLGLLOKBB);
+        }
+        for value in &self.EOMINOCGLJF {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         if self.FOGGEJIIJCM != false {
             my_size += 1 + 1;
         }
-        if self.MAFLGLLOKBB != 0 {
-            my_size += ::protobuf::rt::int64_size(5, self.MAFLGLLOKBB);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.retcode);
-        }
-        for value in &self.EOMINOCGLJF {
+        for value in &self.CBPKFDJMGBH {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
         if self.CBMBOBNCKMO != 0 {
             my_size += ::protobuf::rt::uint64_size(14, self.CBMBOBNCKMO);
         }
-        for value in &self.CBPKFDJMGBH {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.FOGGEJIIJCM != false {
-            os.write_bool(4, self.FOGGEJIIJCM)?;
+        if self.retcode != 0 {
+            os.write_uint32(3, self.retcode)?;
         }
         if self.MAFLGLLOKBB != 0 {
-            os.write_int64(5, self.MAFLGLLOKBB)?;
-        }
-        if self.retcode != 0 {
-            os.write_uint32(7, self.retcode)?;
+            os.write_int64(4, self.MAFLGLLOKBB)?;
         }
         for v in &self.EOMINOCGLJF {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+        };
+        if self.FOGGEJIIJCM != false {
+            os.write_bool(10, self.FOGGEJIIJCM)?;
+        }
+        for v in &self.CBPKFDJMGBH {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         };
         if self.CBMBOBNCKMO != 0 {
             os.write_uint64(14, self.CBMBOBNCKMO)?;
         }
-        for v in &self.CBPKFDJMGBH {
-            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
-        };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -198,23 +198,23 @@ impl ::protobuf::Message for PlanetFesGetOfferedCardPieceScRsp {
     }
 
     fn clear(&mut self) {
-        self.FOGGEJIIJCM = false;
-        self.MAFLGLLOKBB = 0;
         self.retcode = 0;
+        self.MAFLGLLOKBB = 0;
         self.EOMINOCGLJF.clear();
-        self.CBMBOBNCKMO = 0;
+        self.FOGGEJIIJCM = false;
         self.CBPKFDJMGBH.clear();
+        self.CBMBOBNCKMO = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlanetFesGetOfferedCardPieceScRsp {
         static instance: PlanetFesGetOfferedCardPieceScRsp = PlanetFesGetOfferedCardPieceScRsp {
-            FOGGEJIIJCM: false,
-            MAFLGLLOKBB: 0,
             retcode: 0,
+            MAFLGLLOKBB: 0,
             EOMINOCGLJF: ::std::vec::Vec::new(),
-            CBMBOBNCKMO: 0,
+            FOGGEJIIJCM: false,
             CBPKFDJMGBH: ::std::vec::Vec::new(),
+            CBMBOBNCKMO: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -241,12 +241,12 @@ impl ::protobuf::reflect::ProtobufValue for PlanetFesGetOfferedCardPieceScRsp {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n'PlanetFesGetOfferedCardPieceScRsp.proto\x1a\x11FMKMEFMOJGJ.proto\x1a\
     \x11IEDPDDJAAIH.proto\"\x83\x02\n!PlanetFesGetOfferedCardPieceScRsp\x12\
-    \x20\n\x0bFOGGEJIIJCM\x18\x04\x20\x01(\x08R\x0bFOGGEJIIJCM\x12\x20\n\x0b\
-    MAFLGLLOKBB\x18\x05\x20\x01(\x03R\x0bMAFLGLLOKBB\x12\x18\n\x07retcode\
-    \x18\x07\x20\x01(\rR\x07retcode\x12.\n\x0bEOMINOCGLJF\x18\t\x20\x03(\x0b\
-    2\x0c.FMKMEFMOJGJR\x0bEOMINOCGLJF\x12\x20\n\x0bCBMBOBNCKMO\x18\x0e\x20\
-    \x01(\x04R\x0bCBMBOBNCKMO\x12.\n\x0bCBPKFDJMGBH\x18\x0f\x20\x03(\x0b2\
-    \x0c.IEDPDDJAAIHR\x0bCBPKFDJMGBHb\x06proto3\
+    \x18\n\x07retcode\x18\x03\x20\x01(\rR\x07retcode\x12\x20\n\x0bMAFLGLLOKB\
+    B\x18\x04\x20\x01(\x03R\x0bMAFLGLLOKBB\x12.\n\x0bEOMINOCGLJF\x18\x07\x20\
+    \x03(\x0b2\x0c.FMKMEFMOJGJR\x0bEOMINOCGLJF\x12\x20\n\x0bFOGGEJIIJCM\x18\
+    \n\x20\x01(\x08R\x0bFOGGEJIIJCM\x12.\n\x0bCBPKFDJMGBH\x18\x0b\x20\x03(\
+    \x0b2\x0c.IEDPDDJAAIHR\x0bCBPKFDJMGBH\x12\x20\n\x0bCBMBOBNCKMO\x18\x0e\
+    \x20\x01(\x04R\x0bCBMBOBNCKMOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

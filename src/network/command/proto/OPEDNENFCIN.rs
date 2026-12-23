@@ -28,20 +28,20 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct OPEDNENFCIN {
     // message fields
-    // @@protoc_insertion_point(field:OPEDNENFCIN.ILKMDMAHPIL)
-    pub ILKMDMAHPIL: u32,
-    // @@protoc_insertion_point(field:OPEDNENFCIN.DHJANOFGDNP)
-    pub DHJANOFGDNP: u32,
-    // @@protoc_insertion_point(field:OPEDNENFCIN.IPDDIKPHGPE)
-    pub IPDDIKPHGPE: ::protobuf::EnumOrUnknown<super::DILHPBMCOFK::DILHPBMCOFK>,
     // @@protoc_insertion_point(field:OPEDNENFCIN.HFADPMMFNCK)
     pub HFADPMMFNCK: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:OPEDNENFCIN.IPDDIKPHGPE)
+    pub IPDDIKPHGPE: ::protobuf::EnumOrUnknown<super::DILHPBMCOFK::DILHPBMCOFK>,
+    // @@protoc_insertion_point(field:OPEDNENFCIN.DHJANOFGDNP)
+    pub DHJANOFGDNP: u32,
     // @@protoc_insertion_point(field:OPEDNENFCIN.BKCELHNLPMN)
     pub BKCELHNLPMN: u32,
-    // @@protoc_insertion_point(field:OPEDNENFCIN.MAJNGJCJNNH)
-    pub MAJNGJCJNNH: ::std::vec::Vec<u32>,
     // @@protoc_insertion_point(field:OPEDNENFCIN.BIHMGJNKEOH)
     pub BIHMGJNKEOH: ::std::vec::Vec<super::KVP::KVP>,
+    // @@protoc_insertion_point(field:OPEDNENFCIN.MAJNGJCJNNH)
+    pub MAJNGJCJNNH: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:OPEDNENFCIN.add_score)
+    pub add_score: u32,
     // special fields
     // @@protoc_insertion_point(special_field:OPEDNENFCIN.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,10 +61,15 @@ impl OPEDNENFCIN {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "HFADPMMFNCK",
+            |m: &OPEDNENFCIN| { &m.HFADPMMFNCK },
+            |m: &mut OPEDNENFCIN| { &mut m.HFADPMMFNCK },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "ILKMDMAHPIL",
-            |m: &OPEDNENFCIN| { &m.ILKMDMAHPIL },
-            |m: &mut OPEDNENFCIN| { &mut m.ILKMDMAHPIL },
+            "IPDDIKPHGPE",
+            |m: &OPEDNENFCIN| { &m.IPDDIKPHGPE },
+            |m: &mut OPEDNENFCIN| { &mut m.IPDDIKPHGPE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DHJANOFGDNP",
@@ -72,29 +77,24 @@ impl OPEDNENFCIN {
             |m: &mut OPEDNENFCIN| { &mut m.DHJANOFGDNP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IPDDIKPHGPE",
-            |m: &OPEDNENFCIN| { &m.IPDDIKPHGPE },
-            |m: &mut OPEDNENFCIN| { &mut m.IPDDIKPHGPE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "HFADPMMFNCK",
-            |m: &OPEDNENFCIN| { &m.HFADPMMFNCK },
-            |m: &mut OPEDNENFCIN| { &mut m.HFADPMMFNCK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BKCELHNLPMN",
             |m: &OPEDNENFCIN| { &m.BKCELHNLPMN },
             |m: &mut OPEDNENFCIN| { &mut m.BKCELHNLPMN },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "BIHMGJNKEOH",
+            |m: &OPEDNENFCIN| { &m.BIHMGJNKEOH },
+            |m: &mut OPEDNENFCIN| { &mut m.BIHMGJNKEOH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "MAJNGJCJNNH",
             |m: &OPEDNENFCIN| { &m.MAJNGJCJNNH },
             |m: &mut OPEDNENFCIN| { &mut m.MAJNGJCJNNH },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "BIHMGJNKEOH",
-            |m: &OPEDNENFCIN| { &m.BIHMGJNKEOH },
-            |m: &mut OPEDNENFCIN| { &mut m.BIHMGJNKEOH },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "add_score",
+            |m: &OPEDNENFCIN| { &m.add_score },
+            |m: &mut OPEDNENFCIN| { &mut m.add_score },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<OPEDNENFCIN>(
             "OPEDNENFCIN",
@@ -114,23 +114,23 @@ impl ::protobuf::Message for OPEDNENFCIN {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.ILKMDMAHPIL = is.read_uint32()?;
-                },
-                32 => {
-                    self.DHJANOFGDNP = is.read_uint32()?;
-                },
-                40 => {
-                    self.IPDDIKPHGPE = is.read_enum_or_unknown()?;
-                },
-                58 => {
+                10 => {
                     is.read_repeated_packed_uint32_into(&mut self.HFADPMMFNCK)?;
                 },
-                56 => {
+                8 => {
                     self.HFADPMMFNCK.push(is.read_uint32()?);
                 },
-                80 => {
+                16 => {
+                    self.IPDDIKPHGPE = is.read_enum_or_unknown()?;
+                },
+                24 => {
+                    self.DHJANOFGDNP = is.read_uint32()?;
+                },
+                32 => {
                     self.BKCELHNLPMN = is.read_uint32()?;
+                },
+                74 => {
+                    self.BIHMGJNKEOH.push(is.read_message()?);
                 },
                 98 => {
                     is.read_repeated_packed_uint32_into(&mut self.MAJNGJCJNNH)?;
@@ -138,8 +138,8 @@ impl ::protobuf::Message for OPEDNENFCIN {
                 96 => {
                     self.MAJNGJCJNNH.push(is.read_uint32()?);
                 },
-                114 => {
-                    self.BIHMGJNKEOH.push(is.read_message()?);
+                112 => {
+                    self.add_score = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -153,47 +153,47 @@ impl ::protobuf::Message for OPEDNENFCIN {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.ILKMDMAHPIL != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.ILKMDMAHPIL);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(1, &self.HFADPMMFNCK);
+        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
+            my_size += ::protobuf::rt::int32_size(2, self.IPDDIKPHGPE.value());
         }
         if self.DHJANOFGDNP != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.DHJANOFGDNP);
+            my_size += ::protobuf::rt::uint32_size(3, self.DHJANOFGDNP);
         }
-        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
-            my_size += ::protobuf::rt::int32_size(5, self.IPDDIKPHGPE.value());
-        }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(7, &self.HFADPMMFNCK);
         if self.BKCELHNLPMN != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.BKCELHNLPMN);
+            my_size += ::protobuf::rt::uint32_size(4, self.BKCELHNLPMN);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.MAJNGJCJNNH);
         for value in &self.BIHMGJNKEOH {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.MAJNGJCJNNH);
+        if self.add_score != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.add_score);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.ILKMDMAHPIL != 0 {
-            os.write_uint32(1, self.ILKMDMAHPIL)?;
+        os.write_repeated_packed_uint32(1, &self.HFADPMMFNCK)?;
+        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
+            os.write_enum(2, ::protobuf::EnumOrUnknown::value(&self.IPDDIKPHGPE))?;
         }
         if self.DHJANOFGDNP != 0 {
-            os.write_uint32(4, self.DHJANOFGDNP)?;
+            os.write_uint32(3, self.DHJANOFGDNP)?;
         }
-        if self.IPDDIKPHGPE != ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE) {
-            os.write_enum(5, ::protobuf::EnumOrUnknown::value(&self.IPDDIKPHGPE))?;
-        }
-        os.write_repeated_packed_uint32(7, &self.HFADPMMFNCK)?;
         if self.BKCELHNLPMN != 0 {
-            os.write_uint32(10, self.BKCELHNLPMN)?;
+            os.write_uint32(4, self.BKCELHNLPMN)?;
         }
-        os.write_repeated_packed_uint32(12, &self.MAJNGJCJNNH)?;
         for v in &self.BIHMGJNKEOH {
-            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
         };
+        os.write_repeated_packed_uint32(12, &self.MAJNGJCJNNH)?;
+        if self.add_score != 0 {
+            os.write_uint32(14, self.add_score)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -211,25 +211,25 @@ impl ::protobuf::Message for OPEDNENFCIN {
     }
 
     fn clear(&mut self) {
-        self.ILKMDMAHPIL = 0;
-        self.DHJANOFGDNP = 0;
-        self.IPDDIKPHGPE = ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE);
         self.HFADPMMFNCK.clear();
+        self.IPDDIKPHGPE = ::protobuf::EnumOrUnknown::new(super::DILHPBMCOFK::DILHPBMCOFK::DILHPBMCOFK_GPODJJOHNNE);
+        self.DHJANOFGDNP = 0;
         self.BKCELHNLPMN = 0;
-        self.MAJNGJCJNNH.clear();
         self.BIHMGJNKEOH.clear();
+        self.MAJNGJCJNNH.clear();
+        self.add_score = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static OPEDNENFCIN {
         static instance: OPEDNENFCIN = OPEDNENFCIN {
-            ILKMDMAHPIL: 0,
-            DHJANOFGDNP: 0,
-            IPDDIKPHGPE: ::protobuf::EnumOrUnknown::from_i32(0),
             HFADPMMFNCK: ::std::vec::Vec::new(),
+            IPDDIKPHGPE: ::protobuf::EnumOrUnknown::from_i32(0),
+            DHJANOFGDNP: 0,
             BKCELHNLPMN: 0,
-            MAJNGJCJNNH: ::std::vec::Vec::new(),
             BIHMGJNKEOH: ::std::vec::Vec::new(),
+            MAJNGJCJNNH: ::std::vec::Vec::new(),
+            add_score: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -254,14 +254,14 @@ impl ::protobuf::reflect::ProtobufValue for OPEDNENFCIN {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11OPEDNENFCIN.proto\x1a\x11DILHPBMCOFK.proto\x1a\tKVP.proto\"\x8f\
-    \x02\n\x0bOPEDNENFCIN\x12\x20\n\x0bILKMDMAHPIL\x18\x01\x20\x01(\rR\x0bIL\
-    KMDMAHPIL\x12\x20\n\x0bDHJANOFGDNP\x18\x04\x20\x01(\rR\x0bDHJANOFGDNP\
-    \x12.\n\x0bIPDDIKPHGPE\x18\x05\x20\x01(\x0e2\x0c.DILHPBMCOFKR\x0bIPDDIKP\
-    HGPE\x12\x20\n\x0bHFADPMMFNCK\x18\x07\x20\x03(\rR\x0bHFADPMMFNCK\x12\x20\
-    \n\x0bBKCELHNLPMN\x18\n\x20\x01(\rR\x0bBKCELHNLPMN\x12\x20\n\x0bMAJNGJCJ\
-    NNH\x18\x0c\x20\x03(\rR\x0bMAJNGJCJNNH\x12&\n\x0bBIHMGJNKEOH\x18\x0e\x20\
-    \x03(\x0b2\x04.KVPR\x0bBIHMGJNKEOHb\x06proto3\
+    \n\x11OPEDNENFCIN.proto\x1a\x11DILHPBMCOFK.proto\x1a\tKVP.proto\"\x8a\
+    \x02\n\x0bOPEDNENFCIN\x12\x20\n\x0bHFADPMMFNCK\x18\x01\x20\x03(\rR\x0bHF\
+    ADPMMFNCK\x12.\n\x0bIPDDIKPHGPE\x18\x02\x20\x01(\x0e2\x0c.DILHPBMCOFKR\
+    \x0bIPDDIKPHGPE\x12\x20\n\x0bDHJANOFGDNP\x18\x03\x20\x01(\rR\x0bDHJANOFG\
+    DNP\x12\x20\n\x0bBKCELHNLPMN\x18\x04\x20\x01(\rR\x0bBKCELHNLPMN\x12&\n\
+    \x0bBIHMGJNKEOH\x18\t\x20\x03(\x0b2\x04.KVPR\x0bBIHMGJNKEOH\x12\x20\n\
+    \x0bMAJNGJCJNNH\x18\x0c\x20\x03(\rR\x0bMAJNGJCJNNH\x12\x1b\n\tadd_score\
+    \x18\x0e\x20\x01(\rR\x08addScoreb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

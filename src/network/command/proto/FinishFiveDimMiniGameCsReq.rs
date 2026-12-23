@@ -28,28 +28,28 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FinishFiveDimMiniGameCsReq {
     // message fields
-    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.score_id)
-    pub score_id: u32,
     // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.JAPBBDENKGM)
     pub JAPBBDENKGM: f32,
-    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.CHMBABEJKGE)
-    pub CHMBABEJKGE: u32,
-    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.uuid)
-    pub uuid: ::std::string::String,
-    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.BAJHKGJPFED)
-    pub BAJHKGJPFED: u32,
-    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.OCFCOJMIMFD)
-    pub OCFCOJMIMFD: u32,
-    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.AKCLEAJAEPA)
-    pub AKCLEAJAEPA: u32,
-    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.MGBDFKKMNOL)
-    pub MGBDFKKMNOL: u32,
     // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.IPDDIKPHGPE)
     pub IPDDIKPHGPE: u32,
+    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.BAJHKGJPFED)
+    pub BAJHKGJPFED: u32,
+    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.score_id)
+    pub score_id: u32,
+    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.MGBDFKKMNOL)
+    pub MGBDFKKMNOL: u32,
     // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.FKFGIGAPJNF)
     pub FKFGIGAPJNF: u32,
+    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.AKCLEAJAEPA)
+    pub AKCLEAJAEPA: u32,
+    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.CHMBABEJKGE)
+    pub CHMBABEJKGE: u32,
+    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.OCFCOJMIMFD)
+    pub OCFCOJMIMFD: u32,
     // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.gold)
     pub gold: u32,
+    // @@protoc_insertion_point(field:FinishFiveDimMiniGameCsReq.uuid)
+    pub uuid: ::std::string::String,
     // special fields
     // @@protoc_insertion_point(special_field:FinishFiveDimMiniGameCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -70,44 +70,9 @@ impl FinishFiveDimMiniGameCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(11);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "score_id",
-            |m: &FinishFiveDimMiniGameCsReq| { &m.score_id },
-            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.score_id },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JAPBBDENKGM",
             |m: &FinishFiveDimMiniGameCsReq| { &m.JAPBBDENKGM },
             |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.JAPBBDENKGM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CHMBABEJKGE",
-            |m: &FinishFiveDimMiniGameCsReq| { &m.CHMBABEJKGE },
-            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.CHMBABEJKGE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "uuid",
-            |m: &FinishFiveDimMiniGameCsReq| { &m.uuid },
-            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.uuid },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BAJHKGJPFED",
-            |m: &FinishFiveDimMiniGameCsReq| { &m.BAJHKGJPFED },
-            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.BAJHKGJPFED },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OCFCOJMIMFD",
-            |m: &FinishFiveDimMiniGameCsReq| { &m.OCFCOJMIMFD },
-            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.OCFCOJMIMFD },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AKCLEAJAEPA",
-            |m: &FinishFiveDimMiniGameCsReq| { &m.AKCLEAJAEPA },
-            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.AKCLEAJAEPA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MGBDFKKMNOL",
-            |m: &FinishFiveDimMiniGameCsReq| { &m.MGBDFKKMNOL },
-            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.MGBDFKKMNOL },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IPDDIKPHGPE",
@@ -115,14 +80,49 @@ impl FinishFiveDimMiniGameCsReq {
             |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.IPDDIKPHGPE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BAJHKGJPFED",
+            |m: &FinishFiveDimMiniGameCsReq| { &m.BAJHKGJPFED },
+            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.BAJHKGJPFED },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "score_id",
+            |m: &FinishFiveDimMiniGameCsReq| { &m.score_id },
+            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.score_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MGBDFKKMNOL",
+            |m: &FinishFiveDimMiniGameCsReq| { &m.MGBDFKKMNOL },
+            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.MGBDFKKMNOL },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FKFGIGAPJNF",
             |m: &FinishFiveDimMiniGameCsReq| { &m.FKFGIGAPJNF },
             |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.FKFGIGAPJNF },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "AKCLEAJAEPA",
+            |m: &FinishFiveDimMiniGameCsReq| { &m.AKCLEAJAEPA },
+            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.AKCLEAJAEPA },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "CHMBABEJKGE",
+            |m: &FinishFiveDimMiniGameCsReq| { &m.CHMBABEJKGE },
+            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.CHMBABEJKGE },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "OCFCOJMIMFD",
+            |m: &FinishFiveDimMiniGameCsReq| { &m.OCFCOJMIMFD },
+            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.OCFCOJMIMFD },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "gold",
             |m: &FinishFiveDimMiniGameCsReq| { &m.gold },
             |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.gold },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "uuid",
+            |m: &FinishFiveDimMiniGameCsReq| { &m.uuid },
+            |m: &mut FinishFiveDimMiniGameCsReq| { &mut m.uuid },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FinishFiveDimMiniGameCsReq>(
             "FinishFiveDimMiniGameCsReq",
@@ -142,38 +142,38 @@ impl ::protobuf::Message for FinishFiveDimMiniGameCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.score_id = is.read_uint32()?;
-                },
-                29 => {
+                13 => {
                     self.JAPBBDENKGM = is.read_float()?;
                 },
-                32 => {
-                    self.CHMBABEJKGE = is.read_uint32()?;
-                },
-                42 => {
-                    self.uuid = is.read_string()?;
-                },
-                48 => {
-                    self.BAJHKGJPFED = is.read_uint32()?;
-                },
-                56 => {
-                    self.OCFCOJMIMFD = is.read_uint32()?;
-                },
-                64 => {
-                    self.AKCLEAJAEPA = is.read_uint32()?;
-                },
-                72 => {
-                    self.MGBDFKKMNOL = is.read_uint32()?;
-                },
-                80 => {
+                16 => {
                     self.IPDDIKPHGPE = is.read_uint32()?;
                 },
-                96 => {
+                24 => {
+                    self.BAJHKGJPFED = is.read_uint32()?;
+                },
+                32 => {
+                    self.score_id = is.read_uint32()?;
+                },
+                48 => {
+                    self.MGBDFKKMNOL = is.read_uint32()?;
+                },
+                72 => {
                     self.FKFGIGAPJNF = is.read_uint32()?;
                 },
+                88 => {
+                    self.AKCLEAJAEPA = is.read_uint32()?;
+                },
+                96 => {
+                    self.CHMBABEJKGE = is.read_uint32()?;
+                },
                 104 => {
+                    self.OCFCOJMIMFD = is.read_uint32()?;
+                },
+                112 => {
                     self.gold = is.read_uint32()?;
+                },
+                122 => {
+                    self.uuid = is.read_string()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -187,38 +187,38 @@ impl ::protobuf::Message for FinishFiveDimMiniGameCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.score_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.score_id);
-        }
         if self.JAPBBDENKGM != 0. {
             my_size += 1 + 4;
         }
-        if self.CHMBABEJKGE != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.CHMBABEJKGE);
-        }
-        if !self.uuid.is_empty() {
-            my_size += ::protobuf::rt::string_size(5, &self.uuid);
+        if self.IPDDIKPHGPE != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.IPDDIKPHGPE);
         }
         if self.BAJHKGJPFED != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.BAJHKGJPFED);
+            my_size += ::protobuf::rt::uint32_size(3, self.BAJHKGJPFED);
         }
-        if self.OCFCOJMIMFD != 0 {
-            my_size += ::protobuf::rt::uint32_size(7, self.OCFCOJMIMFD);
-        }
-        if self.AKCLEAJAEPA != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.AKCLEAJAEPA);
+        if self.score_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.score_id);
         }
         if self.MGBDFKKMNOL != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.MGBDFKKMNOL);
-        }
-        if self.IPDDIKPHGPE != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.IPDDIKPHGPE);
+            my_size += ::protobuf::rt::uint32_size(6, self.MGBDFKKMNOL);
         }
         if self.FKFGIGAPJNF != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.FKFGIGAPJNF);
+            my_size += ::protobuf::rt::uint32_size(9, self.FKFGIGAPJNF);
+        }
+        if self.AKCLEAJAEPA != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.AKCLEAJAEPA);
+        }
+        if self.CHMBABEJKGE != 0 {
+            my_size += ::protobuf::rt::uint32_size(12, self.CHMBABEJKGE);
+        }
+        if self.OCFCOJMIMFD != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.OCFCOJMIMFD);
         }
         if self.gold != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.gold);
+            my_size += ::protobuf::rt::uint32_size(14, self.gold);
+        }
+        if !self.uuid.is_empty() {
+            my_size += ::protobuf::rt::string_size(15, &self.uuid);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -226,38 +226,38 @@ impl ::protobuf::Message for FinishFiveDimMiniGameCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.score_id != 0 {
-            os.write_uint32(2, self.score_id)?;
-        }
         if self.JAPBBDENKGM != 0. {
-            os.write_float(3, self.JAPBBDENKGM)?;
-        }
-        if self.CHMBABEJKGE != 0 {
-            os.write_uint32(4, self.CHMBABEJKGE)?;
-        }
-        if !self.uuid.is_empty() {
-            os.write_string(5, &self.uuid)?;
-        }
-        if self.BAJHKGJPFED != 0 {
-            os.write_uint32(6, self.BAJHKGJPFED)?;
-        }
-        if self.OCFCOJMIMFD != 0 {
-            os.write_uint32(7, self.OCFCOJMIMFD)?;
-        }
-        if self.AKCLEAJAEPA != 0 {
-            os.write_uint32(8, self.AKCLEAJAEPA)?;
-        }
-        if self.MGBDFKKMNOL != 0 {
-            os.write_uint32(9, self.MGBDFKKMNOL)?;
+            os.write_float(1, self.JAPBBDENKGM)?;
         }
         if self.IPDDIKPHGPE != 0 {
-            os.write_uint32(10, self.IPDDIKPHGPE)?;
+            os.write_uint32(2, self.IPDDIKPHGPE)?;
+        }
+        if self.BAJHKGJPFED != 0 {
+            os.write_uint32(3, self.BAJHKGJPFED)?;
+        }
+        if self.score_id != 0 {
+            os.write_uint32(4, self.score_id)?;
+        }
+        if self.MGBDFKKMNOL != 0 {
+            os.write_uint32(6, self.MGBDFKKMNOL)?;
         }
         if self.FKFGIGAPJNF != 0 {
-            os.write_uint32(12, self.FKFGIGAPJNF)?;
+            os.write_uint32(9, self.FKFGIGAPJNF)?;
+        }
+        if self.AKCLEAJAEPA != 0 {
+            os.write_uint32(11, self.AKCLEAJAEPA)?;
+        }
+        if self.CHMBABEJKGE != 0 {
+            os.write_uint32(12, self.CHMBABEJKGE)?;
+        }
+        if self.OCFCOJMIMFD != 0 {
+            os.write_uint32(13, self.OCFCOJMIMFD)?;
         }
         if self.gold != 0 {
-            os.write_uint32(13, self.gold)?;
+            os.write_uint32(14, self.gold)?;
+        }
+        if !self.uuid.is_empty() {
+            os.write_string(15, &self.uuid)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -276,33 +276,33 @@ impl ::protobuf::Message for FinishFiveDimMiniGameCsReq {
     }
 
     fn clear(&mut self) {
-        self.score_id = 0;
         self.JAPBBDENKGM = 0.;
-        self.CHMBABEJKGE = 0;
-        self.uuid.clear();
-        self.BAJHKGJPFED = 0;
-        self.OCFCOJMIMFD = 0;
-        self.AKCLEAJAEPA = 0;
-        self.MGBDFKKMNOL = 0;
         self.IPDDIKPHGPE = 0;
+        self.BAJHKGJPFED = 0;
+        self.score_id = 0;
+        self.MGBDFKKMNOL = 0;
         self.FKFGIGAPJNF = 0;
+        self.AKCLEAJAEPA = 0;
+        self.CHMBABEJKGE = 0;
+        self.OCFCOJMIMFD = 0;
         self.gold = 0;
+        self.uuid.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FinishFiveDimMiniGameCsReq {
         static instance: FinishFiveDimMiniGameCsReq = FinishFiveDimMiniGameCsReq {
-            score_id: 0,
             JAPBBDENKGM: 0.,
-            CHMBABEJKGE: 0,
-            uuid: ::std::string::String::new(),
-            BAJHKGJPFED: 0,
-            OCFCOJMIMFD: 0,
-            AKCLEAJAEPA: 0,
-            MGBDFKKMNOL: 0,
             IPDDIKPHGPE: 0,
+            BAJHKGJPFED: 0,
+            score_id: 0,
+            MGBDFKKMNOL: 0,
             FKFGIGAPJNF: 0,
+            AKCLEAJAEPA: 0,
+            CHMBABEJKGE: 0,
+            OCFCOJMIMFD: 0,
             gold: 0,
+            uuid: ::std::string::String::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -328,15 +328,16 @@ impl ::protobuf::reflect::ProtobufValue for FinishFiveDimMiniGameCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20FinishFiveDimMiniGameCsReq.proto\"\xef\x02\n\x1aFinishFiveDimMiniG\
-    ameCsReq\x12\x19\n\x08score_id\x18\x02\x20\x01(\rR\x07scoreId\x12\x20\n\
-    \x0bJAPBBDENKGM\x18\x03\x20\x01(\x02R\x0bJAPBBDENKGM\x12\x20\n\x0bCHMBAB\
-    EJKGE\x18\x04\x20\x01(\rR\x0bCHMBABEJKGE\x12\x12\n\x04uuid\x18\x05\x20\
-    \x01(\tR\x04uuid\x12\x20\n\x0bBAJHKGJPFED\x18\x06\x20\x01(\rR\x0bBAJHKGJ\
-    PFED\x12\x20\n\x0bOCFCOJMIMFD\x18\x07\x20\x01(\rR\x0bOCFCOJMIMFD\x12\x20\
-    \n\x0bAKCLEAJAEPA\x18\x08\x20\x01(\rR\x0bAKCLEAJAEPA\x12\x20\n\x0bMGBDFK\
-    KMNOL\x18\t\x20\x01(\rR\x0bMGBDFKKMNOL\x12\x20\n\x0bIPDDIKPHGPE\x18\n\
-    \x20\x01(\rR\x0bIPDDIKPHGPE\x12\x20\n\x0bFKFGIGAPJNF\x18\x0c\x20\x01(\rR\
-    \x0bFKFGIGAPJNF\x12\x12\n\x04gold\x18\r\x20\x01(\rR\x04goldb\x06proto3\
+    ameCsReq\x12\x20\n\x0bJAPBBDENKGM\x18\x01\x20\x01(\x02R\x0bJAPBBDENKGM\
+    \x12\x20\n\x0bIPDDIKPHGPE\x18\x02\x20\x01(\rR\x0bIPDDIKPHGPE\x12\x20\n\
+    \x0bBAJHKGJPFED\x18\x03\x20\x01(\rR\x0bBAJHKGJPFED\x12\x19\n\x08score_id\
+    \x18\x04\x20\x01(\rR\x07scoreId\x12\x20\n\x0bMGBDFKKMNOL\x18\x06\x20\x01\
+    (\rR\x0bMGBDFKKMNOL\x12\x20\n\x0bFKFGIGAPJNF\x18\t\x20\x01(\rR\x0bFKFGIG\
+    APJNF\x12\x20\n\x0bAKCLEAJAEPA\x18\x0b\x20\x01(\rR\x0bAKCLEAJAEPA\x12\
+    \x20\n\x0bCHMBABEJKGE\x18\x0c\x20\x01(\rR\x0bCHMBABEJKGE\x12\x20\n\x0bOC\
+    FCOJMIMFD\x18\r\x20\x01(\rR\x0bOCFCOJMIMFD\x12\x12\n\x04gold\x18\x0e\x20\
+    \x01(\rR\x04gold\x12\x12\n\x04uuid\x18\x0f\x20\x01(\tR\x04uuidb\x06proto\
+    3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

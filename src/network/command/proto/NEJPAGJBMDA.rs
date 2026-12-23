@@ -50,55 +50,6 @@ impl NEJPAGJBMDA {
         ::std::default::Default::default()
     }
 
-    // .FEGKCMBHHJP NGALCDKBGBK = 7;
-
-    pub fn NGALCDKBGBK(&self) -> &super::FEGKCMBHHJP::FEGKCMBHHJP {
-        match self.MOKOADHEBBA {
-            ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref v)) => v,
-            _ => <super::FEGKCMBHHJP::FEGKCMBHHJP as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_NGALCDKBGBK(&mut self) {
-        self.MOKOADHEBBA = ::std::option::Option::None;
-    }
-
-    pub fn has_NGALCDKBGBK(&self) -> bool {
-        match self.MOKOADHEBBA {
-            ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_NGALCDKBGBK(&mut self, v: super::FEGKCMBHHJP::FEGKCMBHHJP) {
-        self.MOKOADHEBBA = ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_NGALCDKBGBK(&mut self) -> &mut super::FEGKCMBHHJP::FEGKCMBHHJP {
-        if let ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(_)) = self.MOKOADHEBBA {
-        } else {
-            self.MOKOADHEBBA = ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(super::FEGKCMBHHJP::FEGKCMBHHJP::new()));
-        }
-        match self.MOKOADHEBBA {
-            ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_NGALCDKBGBK(&mut self) -> super::FEGKCMBHHJP::FEGKCMBHHJP {
-        if self.has_NGALCDKBGBK() {
-            match self.MOKOADHEBBA.take() {
-                ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::FEGKCMBHHJP::FEGKCMBHHJP::new()
-        }
-    }
-
     // .HJDCJNOFBHH AOLFPJFJPEO = 14;
 
     pub fn AOLFPJFJPEO(&self) -> &super::HJDCJNOFBHH::HJDCJNOFBHH {
@@ -148,6 +99,55 @@ impl NEJPAGJBMDA {
         }
     }
 
+    // .FEGKCMBHHJP NGALCDKBGBK = 15;
+
+    pub fn NGALCDKBGBK(&self) -> &super::FEGKCMBHHJP::FEGKCMBHHJP {
+        match self.MOKOADHEBBA {
+            ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref v)) => v,
+            _ => <super::FEGKCMBHHJP::FEGKCMBHHJP as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_NGALCDKBGBK(&mut self) {
+        self.MOKOADHEBBA = ::std::option::Option::None;
+    }
+
+    pub fn has_NGALCDKBGBK(&self) -> bool {
+        match self.MOKOADHEBBA {
+            ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_NGALCDKBGBK(&mut self, v: super::FEGKCMBHHJP::FEGKCMBHHJP) {
+        self.MOKOADHEBBA = ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_NGALCDKBGBK(&mut self) -> &mut super::FEGKCMBHHJP::FEGKCMBHHJP {
+        if let ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(_)) = self.MOKOADHEBBA {
+        } else {
+            self.MOKOADHEBBA = ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(super::FEGKCMBHHJP::FEGKCMBHHJP::new()));
+        }
+        match self.MOKOADHEBBA {
+            ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_NGALCDKBGBK(&mut self) -> super::FEGKCMBHHJP::FEGKCMBHHJP {
+        if self.has_NGALCDKBGBK() {
+            match self.MOKOADHEBBA.take() {
+                ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::FEGKCMBHHJP::FEGKCMBHHJP::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
@@ -161,19 +161,19 @@ impl NEJPAGJBMDA {
             |m: &NEJPAGJBMDA| { &m.FGFFLBHLKDF },
             |m: &mut NEJPAGJBMDA| { &mut m.FGFFLBHLKDF },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::FEGKCMBHHJP::FEGKCMBHHJP>(
-            "NGALCDKBGBK",
-            NEJPAGJBMDA::has_NGALCDKBGBK,
-            NEJPAGJBMDA::NGALCDKBGBK,
-            NEJPAGJBMDA::mut_NGALCDKBGBK,
-            NEJPAGJBMDA::set_NGALCDKBGBK,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::HJDCJNOFBHH::HJDCJNOFBHH>(
             "AOLFPJFJPEO",
             NEJPAGJBMDA::has_AOLFPJFJPEO,
             NEJPAGJBMDA::AOLFPJFJPEO,
             NEJPAGJBMDA::mut_AOLFPJFJPEO,
             NEJPAGJBMDA::set_AOLFPJFJPEO,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::FEGKCMBHHJP::FEGKCMBHHJP>(
+            "NGALCDKBGBK",
+            NEJPAGJBMDA::has_NGALCDKBGBK,
+            NEJPAGJBMDA::NGALCDKBGBK,
+            NEJPAGJBMDA::mut_NGALCDKBGBK,
+            NEJPAGJBMDA::set_NGALCDKBGBK,
         ));
         oneofs.push(nejpagjbmda::MOKOADHEBBA::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<NEJPAGJBMDA>(
@@ -194,17 +194,17 @@ impl ::protobuf::Message for NEJPAGJBMDA {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                32 => {
                     self.OGNBANANFCC = is.read_bool()?;
                 },
-                80 => {
+                40 => {
                     self.FGFFLBHLKDF = is.read_uint32()?;
-                },
-                58 => {
-                    self.MOKOADHEBBA = ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(is.read_message()?));
                 },
                 114 => {
                     self.MOKOADHEBBA = ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::AOLFPJFJPEO(is.read_message()?));
+                },
+                122 => {
+                    self.MOKOADHEBBA = ::std::option::Option::Some(nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -222,15 +222,15 @@ impl ::protobuf::Message for NEJPAGJBMDA {
             my_size += 1 + 1;
         }
         if self.FGFFLBHLKDF != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.FGFFLBHLKDF);
+            my_size += ::protobuf::rt::uint32_size(5, self.FGFFLBHLKDF);
         }
         if let ::std::option::Option::Some(ref v) = self.MOKOADHEBBA {
             match v {
-                &nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref v) => {
+                &nejpagjbmda::MOKOADHEBBA::AOLFPJFJPEO(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &nejpagjbmda::MOKOADHEBBA::AOLFPJFJPEO(ref v) => {
+                &nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -243,18 +243,18 @@ impl ::protobuf::Message for NEJPAGJBMDA {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.OGNBANANFCC != false {
-            os.write_bool(2, self.OGNBANANFCC)?;
+            os.write_bool(4, self.OGNBANANFCC)?;
         }
         if self.FGFFLBHLKDF != 0 {
-            os.write_uint32(10, self.FGFFLBHLKDF)?;
+            os.write_uint32(5, self.FGFFLBHLKDF)?;
         }
         if let ::std::option::Option::Some(ref v) = self.MOKOADHEBBA {
             match v {
-                &nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
-                },
                 &nejpagjbmda::MOKOADHEBBA::AOLFPJFJPEO(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
+                },
+                &nejpagjbmda::MOKOADHEBBA::NGALCDKBGBK(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
                 },
             };
         }
@@ -317,10 +317,10 @@ pub mod nejpagjbmda {
     #[non_exhaustive]
     // @@protoc_insertion_point(oneof:NEJPAGJBMDA.MOKOADHEBBA)
     pub enum MOKOADHEBBA {
-        // @@protoc_insertion_point(oneof_field:NEJPAGJBMDA.NGALCDKBGBK)
-        NGALCDKBGBK(super::super::FEGKCMBHHJP::FEGKCMBHHJP),
         // @@protoc_insertion_point(oneof_field:NEJPAGJBMDA.AOLFPJFJPEO)
         AOLFPJFJPEO(super::super::HJDCJNOFBHH::HJDCJNOFBHH),
+        // @@protoc_insertion_point(oneof_field:NEJPAGJBMDA.NGALCDKBGBK)
+        NGALCDKBGBK(super::super::FEGKCMBHHJP::FEGKCMBHHJP),
     }
 
     impl ::protobuf::Oneof for MOKOADHEBBA {
@@ -342,11 +342,11 @@ pub mod nejpagjbmda {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11NEJPAGJBMDA.proto\x1a\x11FEGKCMBHHJP.proto\x1a\x11HJDCJNOFBHH.prot\
-    o\"\xc4\x01\n\x0bNEJPAGJBMDA\x12\x20\n\x0bOGNBANANFCC\x18\x02\x20\x01(\
-    \x08R\x0bOGNBANANFCC\x12\x20\n\x0bFGFFLBHLKDF\x18\n\x20\x01(\rR\x0bFGFFL\
-    BHLKDF\x120\n\x0bNGALCDKBGBK\x18\x07\x20\x01(\x0b2\x0c.FEGKCMBHHJPH\0R\
-    \x0bNGALCDKBGBK\x120\n\x0bAOLFPJFJPEO\x18\x0e\x20\x01(\x0b2\x0c.HJDCJNOF\
-    BHHH\0R\x0bAOLFPJFJPEOB\r\n\x0bMOKOADHEBBAb\x06proto3\
+    o\"\xc4\x01\n\x0bNEJPAGJBMDA\x12\x20\n\x0bOGNBANANFCC\x18\x04\x20\x01(\
+    \x08R\x0bOGNBANANFCC\x12\x20\n\x0bFGFFLBHLKDF\x18\x05\x20\x01(\rR\x0bFGF\
+    FLBHLKDF\x120\n\x0bAOLFPJFJPEO\x18\x0e\x20\x01(\x0b2\x0c.HJDCJNOFBHHH\0R\
+    \x0bAOLFPJFJPEO\x120\n\x0bNGALCDKBGBK\x18\x0f\x20\x01(\x0b2\x0c.FEGKCMBH\
+    HJPH\0R\x0bNGALCDKBGBKB\r\n\x0bMOKOADHEBBAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

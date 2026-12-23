@@ -94,154 +94,7 @@ impl RogueTournHandBookNotify {
         }
     }
 
-    // .KCDBGKJANIH LFCDGLIEHAI = 4;
-
-    pub fn LFCDGLIEHAI(&self) -> &super::KCDBGKJANIH::KCDBGKJANIH {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(ref v)) => v,
-            _ => <super::KCDBGKJANIH::KCDBGKJANIH as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_LFCDGLIEHAI(&mut self) {
-        self.KKNBOACNCON = ::std::option::Option::None;
-    }
-
-    pub fn has_LFCDGLIEHAI(&self) -> bool {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_LFCDGLIEHAI(&mut self, v: super::KCDBGKJANIH::KCDBGKJANIH) {
-        self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_LFCDGLIEHAI(&mut self) -> &mut super::KCDBGKJANIH::KCDBGKJANIH {
-        if let ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(_)) = self.KKNBOACNCON {
-        } else {
-            self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(super::KCDBGKJANIH::KCDBGKJANIH::new()));
-        }
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_LFCDGLIEHAI(&mut self) -> super::KCDBGKJANIH::KCDBGKJANIH {
-        if self.has_LFCDGLIEHAI() {
-            match self.KKNBOACNCON.take() {
-                ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::KCDBGKJANIH::KCDBGKJANIH::new()
-        }
-    }
-
-    // .COOIDLLFFIJ CFNAKPADAEB = 5;
-
-    pub fn CFNAKPADAEB(&self) -> &super::COOIDLLFFIJ::COOIDLLFFIJ {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(ref v)) => v,
-            _ => <super::COOIDLLFFIJ::COOIDLLFFIJ as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_CFNAKPADAEB(&mut self) {
-        self.KKNBOACNCON = ::std::option::Option::None;
-    }
-
-    pub fn has_CFNAKPADAEB(&self) -> bool {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_CFNAKPADAEB(&mut self, v: super::COOIDLLFFIJ::COOIDLLFFIJ) {
-        self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_CFNAKPADAEB(&mut self) -> &mut super::COOIDLLFFIJ::COOIDLLFFIJ {
-        if let ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(_)) = self.KKNBOACNCON {
-        } else {
-            self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(super::COOIDLLFFIJ::COOIDLLFFIJ::new()));
-        }
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_CFNAKPADAEB(&mut self) -> super::COOIDLLFFIJ::COOIDLLFFIJ {
-        if self.has_CFNAKPADAEB() {
-            match self.KKNBOACNCON.take() {
-                ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::COOIDLLFFIJ::COOIDLLFFIJ::new()
-        }
-    }
-
-    // .MJBODJKDPPD ICNOEGEEPOF = 6;
-
-    pub fn ICNOEGEEPOF(&self) -> &super::MJBODJKDPPD::MJBODJKDPPD {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref v)) => v,
-            _ => <super::MJBODJKDPPD::MJBODJKDPPD as ::protobuf::Message>::default_instance(),
-        }
-    }
-
-    pub fn clear_ICNOEGEEPOF(&mut self) {
-        self.KKNBOACNCON = ::std::option::Option::None;
-    }
-
-    pub fn has_ICNOEGEEPOF(&self) -> bool {
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(..)) => true,
-            _ => false,
-        }
-    }
-
-    // Param is passed by value, moved
-    pub fn set_ICNOEGEEPOF(&mut self, v: super::MJBODJKDPPD::MJBODJKDPPD) {
-        self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(v))
-    }
-
-    // Mutable pointer to the field.
-    pub fn mut_ICNOEGEEPOF(&mut self) -> &mut super::MJBODJKDPPD::MJBODJKDPPD {
-        if let ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(_)) = self.KKNBOACNCON {
-        } else {
-            self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(super::MJBODJKDPPD::MJBODJKDPPD::new()));
-        }
-        match self.KKNBOACNCON {
-            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref mut v)) => v,
-            _ => panic!(),
-        }
-    }
-
-    // Take field
-    pub fn take_ICNOEGEEPOF(&mut self) -> super::MJBODJKDPPD::MJBODJKDPPD {
-        if self.has_ICNOEGEEPOF() {
-            match self.KKNBOACNCON.take() {
-                ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(v)) => v,
-                _ => panic!(),
-            }
-        } else {
-            super::MJBODJKDPPD::MJBODJKDPPD::new()
-        }
-    }
-
-    // .ECMNFOEDOJC ODHGPLKCBBG = 10;
+    // .ECMNFOEDOJC ODHGPLKCBBG = 5;
 
     pub fn ODHGPLKCBBG(&self) -> &super::ECMNFOEDOJC::ECMNFOEDOJC {
         match self.KKNBOACNCON {
@@ -290,7 +143,105 @@ impl RogueTournHandBookNotify {
         }
     }
 
-    // .KILGONODPIC OOOACLEFDGM = 11;
+    // .KCDBGKJANIH LFCDGLIEHAI = 6;
+
+    pub fn LFCDGLIEHAI(&self) -> &super::KCDBGKJANIH::KCDBGKJANIH {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(ref v)) => v,
+            _ => <super::KCDBGKJANIH::KCDBGKJANIH as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_LFCDGLIEHAI(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+    }
+
+    pub fn has_LFCDGLIEHAI(&self) -> bool {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_LFCDGLIEHAI(&mut self, v: super::KCDBGKJANIH::KCDBGKJANIH) {
+        self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_LFCDGLIEHAI(&mut self) -> &mut super::KCDBGKJANIH::KCDBGKJANIH {
+        if let ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(_)) = self.KKNBOACNCON {
+        } else {
+            self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(super::KCDBGKJANIH::KCDBGKJANIH::new()));
+        }
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_LFCDGLIEHAI(&mut self) -> super::KCDBGKJANIH::KCDBGKJANIH {
+        if self.has_LFCDGLIEHAI() {
+            match self.KKNBOACNCON.take() {
+                ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::KCDBGKJANIH::KCDBGKJANIH::new()
+        }
+    }
+
+    // .COOIDLLFFIJ CFNAKPADAEB = 7;
+
+    pub fn CFNAKPADAEB(&self) -> &super::COOIDLLFFIJ::COOIDLLFFIJ {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(ref v)) => v,
+            _ => <super::COOIDLLFFIJ::COOIDLLFFIJ as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_CFNAKPADAEB(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+    }
+
+    pub fn has_CFNAKPADAEB(&self) -> bool {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_CFNAKPADAEB(&mut self, v: super::COOIDLLFFIJ::COOIDLLFFIJ) {
+        self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_CFNAKPADAEB(&mut self) -> &mut super::COOIDLLFFIJ::COOIDLLFFIJ {
+        if let ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(_)) = self.KKNBOACNCON {
+        } else {
+            self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(super::COOIDLLFFIJ::COOIDLLFFIJ::new()));
+        }
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_CFNAKPADAEB(&mut self) -> super::COOIDLLFFIJ::COOIDLLFFIJ {
+        if self.has_CFNAKPADAEB() {
+            match self.KKNBOACNCON.take() {
+                ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::COOIDLLFFIJ::COOIDLLFFIJ::new()
+        }
+    }
+
+    // .KILGONODPIC OOOACLEFDGM = 8;
 
     pub fn OOOACLEFDGM(&self) -> &super::KILGONODPIC::KILGONODPIC {
         match self.KKNBOACNCON {
@@ -339,6 +290,55 @@ impl RogueTournHandBookNotify {
         }
     }
 
+    // .MJBODJKDPPD ICNOEGEEPOF = 9;
+
+    pub fn ICNOEGEEPOF(&self) -> &super::MJBODJKDPPD::MJBODJKDPPD {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref v)) => v,
+            _ => <super::MJBODJKDPPD::MJBODJKDPPD as ::protobuf::Message>::default_instance(),
+        }
+    }
+
+    pub fn clear_ICNOEGEEPOF(&mut self) {
+        self.KKNBOACNCON = ::std::option::Option::None;
+    }
+
+    pub fn has_ICNOEGEEPOF(&self) -> bool {
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(..)) => true,
+            _ => false,
+        }
+    }
+
+    // Param is passed by value, moved
+    pub fn set_ICNOEGEEPOF(&mut self, v: super::MJBODJKDPPD::MJBODJKDPPD) {
+        self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(v))
+    }
+
+    // Mutable pointer to the field.
+    pub fn mut_ICNOEGEEPOF(&mut self) -> &mut super::MJBODJKDPPD::MJBODJKDPPD {
+        if let ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(_)) = self.KKNBOACNCON {
+        } else {
+            self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(super::MJBODJKDPPD::MJBODJKDPPD::new()));
+        }
+        match self.KKNBOACNCON {
+            ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref mut v)) => v,
+            _ => panic!(),
+        }
+    }
+
+    // Take field
+    pub fn take_ICNOEGEEPOF(&mut self) -> super::MJBODJKDPPD::MJBODJKDPPD {
+        if self.has_ICNOEGEEPOF() {
+            match self.KKNBOACNCON.take() {
+                ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(v)) => v,
+                _ => panic!(),
+            }
+        } else {
+            super::MJBODJKDPPD::MJBODJKDPPD::new()
+        }
+    }
+
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(6);
         let mut oneofs = ::std::vec::Vec::with_capacity(1);
@@ -348,6 +348,13 @@ impl RogueTournHandBookNotify {
             RogueTournHandBookNotify::IOOACHNEHAH,
             RogueTournHandBookNotify::mut_IOOACHNEHAH,
             RogueTournHandBookNotify::set_IOOACHNEHAH,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ECMNFOEDOJC::ECMNFOEDOJC>(
+            "ODHGPLKCBBG",
+            RogueTournHandBookNotify::has_ODHGPLKCBBG,
+            RogueTournHandBookNotify::ODHGPLKCBBG,
+            RogueTournHandBookNotify::mut_ODHGPLKCBBG,
+            RogueTournHandBookNotify::set_ODHGPLKCBBG,
         ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::KCDBGKJANIH::KCDBGKJANIH>(
             "LFCDGLIEHAI",
@@ -363,26 +370,19 @@ impl RogueTournHandBookNotify {
             RogueTournHandBookNotify::mut_CFNAKPADAEB,
             RogueTournHandBookNotify::set_CFNAKPADAEB,
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::MJBODJKDPPD::MJBODJKDPPD>(
-            "ICNOEGEEPOF",
-            RogueTournHandBookNotify::has_ICNOEGEEPOF,
-            RogueTournHandBookNotify::ICNOEGEEPOF,
-            RogueTournHandBookNotify::mut_ICNOEGEEPOF,
-            RogueTournHandBookNotify::set_ICNOEGEEPOF,
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::ECMNFOEDOJC::ECMNFOEDOJC>(
-            "ODHGPLKCBBG",
-            RogueTournHandBookNotify::has_ODHGPLKCBBG,
-            RogueTournHandBookNotify::ODHGPLKCBBG,
-            RogueTournHandBookNotify::mut_ODHGPLKCBBG,
-            RogueTournHandBookNotify::set_ODHGPLKCBBG,
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::KILGONODPIC::KILGONODPIC>(
             "OOOACLEFDGM",
             RogueTournHandBookNotify::has_OOOACLEFDGM,
             RogueTournHandBookNotify::OOOACLEFDGM,
             RogueTournHandBookNotify::mut_OOOACLEFDGM,
             RogueTournHandBookNotify::set_OOOACLEFDGM,
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_oneof_message_has_get_mut_set_accessor::<_, super::MJBODJKDPPD::MJBODJKDPPD>(
+            "ICNOEGEEPOF",
+            RogueTournHandBookNotify::has_ICNOEGEEPOF,
+            RogueTournHandBookNotify::ICNOEGEEPOF,
+            RogueTournHandBookNotify::mut_ICNOEGEEPOF,
+            RogueTournHandBookNotify::set_ICNOEGEEPOF,
         ));
         oneofs.push(rogue_tourn_hand_book_notify::KKNBOACNCON::generated_oneof_descriptor_data());
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<RogueTournHandBookNotify>(
@@ -406,20 +406,20 @@ impl ::protobuf::Message for RogueTournHandBookNotify {
                 18 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::IOOACHNEHAH(is.read_message()?));
                 },
-                34 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(is.read_message()?));
-                },
                 42 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(is.read_message()?));
-                },
-                50 => {
-                    self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(is.read_message()?));
-                },
-                82 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ODHGPLKCBBG(is.read_message()?));
                 },
-                90 => {
+                50 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(is.read_message()?));
+                },
+                58 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(is.read_message()?));
+                },
+                66 => {
                     self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::OOOACLEFDGM(is.read_message()?));
+                },
+                74 => {
+                    self.KKNBOACNCON = ::std::option::Option::Some(rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(is.read_message()?));
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -439,6 +439,10 @@ impl ::protobuf::Message for RogueTournHandBookNotify {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
+                &rogue_tourn_hand_book_notify::KKNBOACNCON::ODHGPLKCBBG(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
                 &rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
@@ -447,15 +451,11 @@ impl ::protobuf::Message for RogueTournHandBookNotify {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
-                &rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
-                &rogue_tourn_hand_book_notify::KKNBOACNCON::ODHGPLKCBBG(ref v) => {
-                    let len = v.compute_size();
-                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-                },
                 &rogue_tourn_hand_book_notify::KKNBOACNCON::OOOACLEFDGM(ref v) => {
+                    let len = v.compute_size();
+                    my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+                },
+                &rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref v) => {
                     let len = v.compute_size();
                     my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
                 },
@@ -472,20 +472,20 @@ impl ::protobuf::Message for RogueTournHandBookNotify {
                 &rogue_tourn_hand_book_notify::KKNBOACNCON::IOOACHNEHAH(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
                 },
-                &rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
-                },
-                &rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(ref v) => {
+                &rogue_tourn_hand_book_notify::KKNBOACNCON::ODHGPLKCBBG(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
                 },
-                &rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref v) => {
+                &rogue_tourn_hand_book_notify::KKNBOACNCON::LFCDGLIEHAI(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
                 },
-                &rogue_tourn_hand_book_notify::KKNBOACNCON::ODHGPLKCBBG(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+                &rogue_tourn_hand_book_notify::KKNBOACNCON::CFNAKPADAEB(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
                 },
                 &rogue_tourn_hand_book_notify::KKNBOACNCON::OOOACLEFDGM(ref v) => {
-                    ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
+                    ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
+                },
+                &rogue_tourn_hand_book_notify::KKNBOACNCON::ICNOEGEEPOF(ref v) => {
+                    ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
                 },
             };
         }
@@ -550,16 +550,16 @@ pub mod rogue_tourn_hand_book_notify {
     pub enum KKNBOACNCON {
         // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.IOOACHNEHAH)
         IOOACHNEHAH(super::super::DNCEOOPHIOK::DNCEOOPHIOK),
+        // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.ODHGPLKCBBG)
+        ODHGPLKCBBG(super::super::ECMNFOEDOJC::ECMNFOEDOJC),
         // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.LFCDGLIEHAI)
         LFCDGLIEHAI(super::super::KCDBGKJANIH::KCDBGKJANIH),
         // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.CFNAKPADAEB)
         CFNAKPADAEB(super::super::COOIDLLFFIJ::COOIDLLFFIJ),
-        // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.ICNOEGEEPOF)
-        ICNOEGEEPOF(super::super::MJBODJKDPPD::MJBODJKDPPD),
-        // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.ODHGPLKCBBG)
-        ODHGPLKCBBG(super::super::ECMNFOEDOJC::ECMNFOEDOJC),
         // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.OOOACLEFDGM)
         OOOACLEFDGM(super::super::KILGONODPIC::KILGONODPIC),
+        // @@protoc_insertion_point(oneof_field:RogueTournHandBookNotify.ICNOEGEEPOF)
+        ICNOEGEEPOF(super::super::MJBODJKDPPD::MJBODJKDPPD),
     }
 
     impl ::protobuf::Oneof for KKNBOACNCON {
@@ -584,12 +584,12 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     EOOPHIOK.proto\x1a\x11ECMNFOEDOJC.proto\x1a\x11KCDBGKJANIH.proto\x1a\x11\
     KILGONODPIC.proto\x1a\x11MJBODJKDPPD.proto\"\xd5\x02\n\x18RogueTournHand\
     BookNotify\x120\n\x0bIOOACHNEHAH\x18\x02\x20\x01(\x0b2\x0c.DNCEOOPHIOKH\
-    \0R\x0bIOOACHNEHAH\x120\n\x0bLFCDGLIEHAI\x18\x04\x20\x01(\x0b2\x0c.KCDBG\
-    KJANIHH\0R\x0bLFCDGLIEHAI\x120\n\x0bCFNAKPADAEB\x18\x05\x20\x01(\x0b2\
-    \x0c.COOIDLLFFIJH\0R\x0bCFNAKPADAEB\x120\n\x0bICNOEGEEPOF\x18\x06\x20\
-    \x01(\x0b2\x0c.MJBODJKDPPDH\0R\x0bICNOEGEEPOF\x120\n\x0bODHGPLKCBBG\x18\
-    \n\x20\x01(\x0b2\x0c.ECMNFOEDOJCH\0R\x0bODHGPLKCBBG\x120\n\x0bOOOACLEFDG\
-    M\x18\x0b\x20\x01(\x0b2\x0c.KILGONODPICH\0R\x0bOOOACLEFDGMB\r\n\x0bKKNBO\
+    \0R\x0bIOOACHNEHAH\x120\n\x0bODHGPLKCBBG\x18\x05\x20\x01(\x0b2\x0c.ECMNF\
+    OEDOJCH\0R\x0bODHGPLKCBBG\x120\n\x0bLFCDGLIEHAI\x18\x06\x20\x01(\x0b2\
+    \x0c.KCDBGKJANIHH\0R\x0bLFCDGLIEHAI\x120\n\x0bCFNAKPADAEB\x18\x07\x20\
+    \x01(\x0b2\x0c.COOIDLLFFIJH\0R\x0bCFNAKPADAEB\x120\n\x0bOOOACLEFDGM\x18\
+    \x08\x20\x01(\x0b2\x0c.KILGONODPICH\0R\x0bOOOACLEFDGM\x120\n\x0bICNOEGEE\
+    POF\x18\t\x20\x01(\x0b2\x0c.MJBODJKDPPDH\0R\x0bICNOEGEEPOFB\r\n\x0bKKNBO\
     ACNCONb\x06proto3\
 ";
 

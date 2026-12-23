@@ -30,12 +30,12 @@ pub struct CGBPOHBACGE {
     // message fields
     // @@protoc_insertion_point(field:CGBPOHBACGE.EIEOJFJAIBD)
     pub EIEOJFJAIBD: ::std::vec::Vec<super::KVP::KVP>,
-    // @@protoc_insertion_point(field:CGBPOHBACGE.avatar_list)
-    pub avatar_list: ::std::vec::Vec<super::PEPEHIDAKKK::PEPEHIDAKKK>,
+    // @@protoc_insertion_point(field:CGBPOHBACGE.battle_power)
+    pub battle_power: u64,
     // @@protoc_insertion_point(field:CGBPOHBACGE.FKLPCAPONIA)
     pub FKLPCAPONIA: ::std::vec::Vec<super::CGGPJFLLGID::CGGPJFLLGID>,
-    // @@protoc_insertion_point(field:CGBPOHBACGE.JBIDLKCBBCF)
-    pub JBIDLKCBBCF: u64,
+    // @@protoc_insertion_point(field:CGBPOHBACGE.avatar_list)
+    pub avatar_list: ::std::vec::Vec<super::PEPEHIDAKKK::PEPEHIDAKKK>,
     // special fields
     // @@protoc_insertion_point(special_field:CGBPOHBACGE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -60,20 +60,20 @@ impl CGBPOHBACGE {
             |m: &CGBPOHBACGE| { &m.EIEOJFJAIBD },
             |m: &mut CGBPOHBACGE| { &mut m.EIEOJFJAIBD },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "avatar_list",
-            |m: &CGBPOHBACGE| { &m.avatar_list },
-            |m: &mut CGBPOHBACGE| { &mut m.avatar_list },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "battle_power",
+            |m: &CGBPOHBACGE| { &m.battle_power },
+            |m: &mut CGBPOHBACGE| { &mut m.battle_power },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "FKLPCAPONIA",
             |m: &CGBPOHBACGE| { &m.FKLPCAPONIA },
             |m: &mut CGBPOHBACGE| { &mut m.FKLPCAPONIA },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JBIDLKCBBCF",
-            |m: &CGBPOHBACGE| { &m.JBIDLKCBBCF },
-            |m: &mut CGBPOHBACGE| { &mut m.JBIDLKCBBCF },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "avatar_list",
+            |m: &CGBPOHBACGE| { &m.avatar_list },
+            |m: &mut CGBPOHBACGE| { &mut m.avatar_list },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<CGBPOHBACGE>(
             "CGBPOHBACGE",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for CGBPOHBACGE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                10 => {
+                18 => {
                     self.EIEOJFJAIBD.push(is.read_message()?);
                 },
-                34 => {
-                    self.avatar_list.push(is.read_message()?);
+                24 => {
+                    self.battle_power = is.read_uint64()?;
                 },
-                50 => {
+                66 => {
                     self.FKLPCAPONIA.push(is.read_message()?);
                 },
-                112 => {
-                    self.JBIDLKCBBCF = is.read_uint64()?;
+                114 => {
+                    self.avatar_list.push(is.read_message()?);
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -121,17 +121,17 @@ impl ::protobuf::Message for CGBPOHBACGE {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        for value in &self.avatar_list {
-            let len = value.compute_size();
-            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        };
+        if self.battle_power != 0 {
+            my_size += ::protobuf::rt::uint64_size(3, self.battle_power);
+        }
         for value in &self.FKLPCAPONIA {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.JBIDLKCBBCF != 0 {
-            my_size += ::protobuf::rt::uint64_size(14, self.JBIDLKCBBCF);
-        }
+        for value in &self.avatar_list {
+            let len = value.compute_size();
+            my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        };
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
@@ -139,17 +139,17 @@ impl ::protobuf::Message for CGBPOHBACGE {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.EIEOJFJAIBD {
-            ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
+        };
+        if self.battle_power != 0 {
+            os.write_uint64(3, self.battle_power)?;
+        }
+        for v in &self.FKLPCAPONIA {
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
         for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(4, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(14, v, os)?;
         };
-        for v in &self.FKLPCAPONIA {
-            ::protobuf::rt::write_message_field_with_cached_size(6, v, os)?;
-        };
-        if self.JBIDLKCBBCF != 0 {
-            os.write_uint64(14, self.JBIDLKCBBCF)?;
-        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -168,18 +168,18 @@ impl ::protobuf::Message for CGBPOHBACGE {
 
     fn clear(&mut self) {
         self.EIEOJFJAIBD.clear();
-        self.avatar_list.clear();
+        self.battle_power = 0;
         self.FKLPCAPONIA.clear();
-        self.JBIDLKCBBCF = 0;
+        self.avatar_list.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static CGBPOHBACGE {
         static instance: CGBPOHBACGE = CGBPOHBACGE {
             EIEOJFJAIBD: ::std::vec::Vec::new(),
-            avatar_list: ::std::vec::Vec::new(),
+            battle_power: 0,
             FKLPCAPONIA: ::std::vec::Vec::new(),
-            JBIDLKCBBCF: 0,
+            avatar_list: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -205,11 +205,11 @@ impl ::protobuf::reflect::ProtobufValue for CGBPOHBACGE {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CGBPOHBACGE.proto\x1a\x11CGGPJFLLGID.proto\x1a\tKVP.proto\x1a\x11P\
-    EPEHIDAKKK.proto\"\xb6\x01\n\x0bCGBPOHBACGE\x12&\n\x0bEIEOJFJAIBD\x18\
-    \x01\x20\x03(\x0b2\x04.KVPR\x0bEIEOJFJAIBD\x12-\n\x0bavatar_list\x18\x04\
-    \x20\x03(\x0b2\x0c.PEPEHIDAKKKR\navatarList\x12.\n\x0bFKLPCAPONIA\x18\
-    \x06\x20\x03(\x0b2\x0c.CGGPJFLLGIDR\x0bFKLPCAPONIA\x12\x20\n\x0bJBIDLKCB\
-    BCF\x18\x0e\x20\x01(\x04R\x0bJBIDLKCBBCFb\x06proto3\
+    EPEHIDAKKK.proto\"\xb7\x01\n\x0bCGBPOHBACGE\x12&\n\x0bEIEOJFJAIBD\x18\
+    \x02\x20\x03(\x0b2\x04.KVPR\x0bEIEOJFJAIBD\x12!\n\x0cbattle_power\x18\
+    \x03\x20\x01(\x04R\x0bbattlePower\x12.\n\x0bFKLPCAPONIA\x18\x08\x20\x03(\
+    \x0b2\x0c.CGGPJFLLGIDR\x0bFKLPCAPONIA\x12-\n\x0bavatar_list\x18\x0e\x20\
+    \x03(\x0b2\x0c.PEPEHIDAKKKR\navatarListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,16 +28,16 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PlanetFesHandleCardPieceApplyScRsp {
     // message fields
-    // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.BLGLDJHOMNO)
-    pub BLGLDJHOMNO: u32,
-    // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.IKOBGOCEHFG)
-    pub IKOBGOCEHFG: bool,
     // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.JEAGHJHMCEN)
-    pub JEAGHJHMCEN: i64,
+    // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.IKOBGOCEHFG)
+    pub IKOBGOCEHFG: bool,
     // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.JAKKDGHLJPH)
     pub JAKKDGHLJPH: ::std::vec::Vec<u32>,
+    // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.JEAGHJHMCEN)
+    pub JEAGHJHMCEN: i64,
+    // @@protoc_insertion_point(field:PlanetFesHandleCardPieceApplyScRsp.BLGLDJHOMNO)
+    pub BLGLDJHOMNO: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PlanetFesHandleCardPieceApplyScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -58,29 +58,29 @@ impl PlanetFesHandleCardPieceApplyScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(5);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BLGLDJHOMNO",
-            |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.BLGLDJHOMNO },
-            |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.BLGLDJHOMNO },
+            "retcode",
+            |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.retcode },
+            |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IKOBGOCEHFG",
             |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.IKOBGOCEHFG },
             |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.IKOBGOCEHFG },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.retcode },
-            |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.retcode },
+        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
+            "JAKKDGHLJPH",
+            |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.JAKKDGHLJPH },
+            |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.JAKKDGHLJPH },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "JEAGHJHMCEN",
             |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.JEAGHJHMCEN },
             |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.JEAGHJHMCEN },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "JAKKDGHLJPH",
-            |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.JAKKDGHLJPH },
-            |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.JAKKDGHLJPH },
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BLGLDJHOMNO",
+            |m: &PlanetFesHandleCardPieceApplyScRsp| { &m.BLGLDJHOMNO },
+            |m: &mut PlanetFesHandleCardPieceApplyScRsp| { &mut m.BLGLDJHOMNO },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlanetFesHandleCardPieceApplyScRsp>(
             "PlanetFesHandleCardPieceApplyScRsp",
@@ -100,23 +100,23 @@ impl ::protobuf::Message for PlanetFesHandleCardPieceApplyScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
-                    self.BLGLDJHOMNO = is.read_uint32()?;
-                },
-                40 => {
-                    self.IKOBGOCEHFG = is.read_bool()?;
-                },
-                72 => {
+                16 => {
                     self.retcode = is.read_uint32()?;
                 },
-                88 => {
-                    self.JEAGHJHMCEN = is.read_int64()?;
+                32 => {
+                    self.IKOBGOCEHFG = is.read_bool()?;
                 },
-                114 => {
+                82 => {
                     is.read_repeated_packed_uint32_into(&mut self.JAKKDGHLJPH)?;
                 },
-                112 => {
+                80 => {
                     self.JAKKDGHLJPH.push(is.read_uint32()?);
+                },
+                112 => {
+                    self.JEAGHJHMCEN = is.read_int64()?;
+                },
+                120 => {
+                    self.BLGLDJHOMNO = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -130,38 +130,38 @@ impl ::protobuf::Message for PlanetFesHandleCardPieceApplyScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BLGLDJHOMNO != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.BLGLDJHOMNO);
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
         }
         if self.IKOBGOCEHFG != false {
             my_size += 1 + 1;
         }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.retcode);
-        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(10, &self.JAKKDGHLJPH);
         if self.JEAGHJHMCEN != 0 {
-            my_size += ::protobuf::rt::int64_size(11, self.JEAGHJHMCEN);
+            my_size += ::protobuf::rt::int64_size(14, self.JEAGHJHMCEN);
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(14, &self.JAKKDGHLJPH);
+        if self.BLGLDJHOMNO != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.BLGLDJHOMNO);
+        }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BLGLDJHOMNO != 0 {
-            os.write_uint32(1, self.BLGLDJHOMNO)?;
+        if self.retcode != 0 {
+            os.write_uint32(2, self.retcode)?;
         }
         if self.IKOBGOCEHFG != false {
-            os.write_bool(5, self.IKOBGOCEHFG)?;
+            os.write_bool(4, self.IKOBGOCEHFG)?;
         }
-        if self.retcode != 0 {
-            os.write_uint32(9, self.retcode)?;
-        }
+        os.write_repeated_packed_uint32(10, &self.JAKKDGHLJPH)?;
         if self.JEAGHJHMCEN != 0 {
-            os.write_int64(11, self.JEAGHJHMCEN)?;
+            os.write_int64(14, self.JEAGHJHMCEN)?;
         }
-        os.write_repeated_packed_uint32(14, &self.JAKKDGHLJPH)?;
+        if self.BLGLDJHOMNO != 0 {
+            os.write_uint32(15, self.BLGLDJHOMNO)?;
+        }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -179,21 +179,21 @@ impl ::protobuf::Message for PlanetFesHandleCardPieceApplyScRsp {
     }
 
     fn clear(&mut self) {
-        self.BLGLDJHOMNO = 0;
-        self.IKOBGOCEHFG = false;
         self.retcode = 0;
-        self.JEAGHJHMCEN = 0;
+        self.IKOBGOCEHFG = false;
         self.JAKKDGHLJPH.clear();
+        self.JEAGHJHMCEN = 0;
+        self.BLGLDJHOMNO = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlanetFesHandleCardPieceApplyScRsp {
         static instance: PlanetFesHandleCardPieceApplyScRsp = PlanetFesHandleCardPieceApplyScRsp {
-            BLGLDJHOMNO: 0,
-            IKOBGOCEHFG: false,
             retcode: 0,
-            JEAGHJHMCEN: 0,
+            IKOBGOCEHFG: false,
             JAKKDGHLJPH: ::std::vec::Vec::new(),
+            JEAGHJHMCEN: 0,
+            BLGLDJHOMNO: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -219,11 +219,11 @@ impl ::protobuf::reflect::ProtobufValue for PlanetFesHandleCardPieceApplyScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n(PlanetFesHandleCardPieceApplyScRsp.proto\"\xc6\x01\n\"PlanetFesHandle\
-    CardPieceApplyScRsp\x12\x20\n\x0bBLGLDJHOMNO\x18\x01\x20\x01(\rR\x0bBLGL\
-    DJHOMNO\x12\x20\n\x0bIKOBGOCEHFG\x18\x05\x20\x01(\x08R\x0bIKOBGOCEHFG\
-    \x12\x18\n\x07retcode\x18\t\x20\x01(\rR\x07retcode\x12\x20\n\x0bJEAGHJHM\
-    CEN\x18\x0b\x20\x01(\x03R\x0bJEAGHJHMCEN\x12\x20\n\x0bJAKKDGHLJPH\x18\
-    \x0e\x20\x03(\rR\x0bJAKKDGHLJPHb\x06proto3\
+    CardPieceApplyScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07retcode\
+    \x12\x20\n\x0bIKOBGOCEHFG\x18\x04\x20\x01(\x08R\x0bIKOBGOCEHFG\x12\x20\n\
+    \x0bJAKKDGHLJPH\x18\n\x20\x03(\rR\x0bJAKKDGHLJPH\x12\x20\n\x0bJEAGHJHMCE\
+    N\x18\x0e\x20\x01(\x03R\x0bJEAGHJHMCEN\x12\x20\n\x0bBLGLDJHOMNO\x18\x0f\
+    \x20\x01(\rR\x0bBLGLDJHOMNOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -86,13 +86,13 @@ impl ::protobuf::Message for OHFEIJJDJIE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                48 => {
                     self.challenge_id = is.read_uint32()?;
                 },
                 64 => {
                     self.LAJAGHBKIJH = is.read_bool()?;
                 },
-                82 => {
+                106 => {
                     self.avatar_list.push(is.read_message()?);
                 },
                 tag => {
@@ -108,7 +108,7 @@ impl ::protobuf::Message for OHFEIJJDJIE {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.challenge_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.challenge_id);
+            my_size += ::protobuf::rt::uint32_size(6, self.challenge_id);
         }
         if self.LAJAGHBKIJH != false {
             my_size += 1 + 1;
@@ -124,13 +124,13 @@ impl ::protobuf::Message for OHFEIJJDJIE {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.challenge_id != 0 {
-            os.write_uint32(1, self.challenge_id)?;
+            os.write_uint32(6, self.challenge_id)?;
         }
         if self.LAJAGHBKIJH != false {
             os.write_bool(8, self.LAJAGHBKIJH)?;
         }
         for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         };
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for OHFEIJJDJIE {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OHFEIJJDJIE.proto\x1a\x11KPNHGDGLICN.proto\"\x81\x01\n\x0bOHFEIJJD\
-    JIE\x12!\n\x0cchallenge_id\x18\x01\x20\x01(\rR\x0bchallengeId\x12\x20\n\
+    JIE\x12!\n\x0cchallenge_id\x18\x06\x20\x01(\rR\x0bchallengeId\x12\x20\n\
     \x0bLAJAGHBKIJH\x18\x08\x20\x01(\x08R\x0bLAJAGHBKIJH\x12-\n\x0bavatar_li\
-    st\x18\n\x20\x03(\x0b2\x0c.KPNHGDGLICNR\navatarListb\x06proto3\
+    st\x18\r\x20\x03(\x0b2\x0c.KPNHGDGLICNR\navatarListb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

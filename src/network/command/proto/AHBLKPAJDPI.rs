@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct AHBLKPAJDPI {
     // message fields
-    // @@protoc_insertion_point(field:AHBLKPAJDPI.CHILKFNAINA)
-    pub CHILKFNAINA: u32,
-    // @@protoc_insertion_point(field:AHBLKPAJDPI.LBMGKCMHKLN)
-    pub LBMGKCMHKLN: u32,
     // @@protoc_insertion_point(field:AHBLKPAJDPI.HEMOHFJJMJG)
     pub HEMOHFJJMJG: u32,
+    // @@protoc_insertion_point(field:AHBLKPAJDPI.LBMGKCMHKLN)
+    pub LBMGKCMHKLN: u32,
+    // @@protoc_insertion_point(field:AHBLKPAJDPI.CHILKFNAINA)
+    pub CHILKFNAINA: u32,
     // special fields
     // @@protoc_insertion_point(special_field:AHBLKPAJDPI.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,9 +54,9 @@ impl AHBLKPAJDPI {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CHILKFNAINA",
-            |m: &AHBLKPAJDPI| { &m.CHILKFNAINA },
-            |m: &mut AHBLKPAJDPI| { &mut m.CHILKFNAINA },
+            "HEMOHFJJMJG",
+            |m: &AHBLKPAJDPI| { &m.HEMOHFJJMJG },
+            |m: &mut AHBLKPAJDPI| { &mut m.HEMOHFJJMJG },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "LBMGKCMHKLN",
@@ -64,9 +64,9 @@ impl AHBLKPAJDPI {
             |m: &mut AHBLKPAJDPI| { &mut m.LBMGKCMHKLN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HEMOHFJJMJG",
-            |m: &AHBLKPAJDPI| { &m.HEMOHFJJMJG },
-            |m: &mut AHBLKPAJDPI| { &mut m.HEMOHFJJMJG },
+            "CHILKFNAINA",
+            |m: &AHBLKPAJDPI| { &m.CHILKFNAINA },
+            |m: &mut AHBLKPAJDPI| { &mut m.CHILKFNAINA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<AHBLKPAJDPI>(
             "AHBLKPAJDPI",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for AHBLKPAJDPI {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
-                    self.CHILKFNAINA = is.read_uint32()?;
+                32 => {
+                    self.HEMOHFJJMJG = is.read_uint32()?;
                 },
-                64 => {
+                40 => {
                     self.LBMGKCMHKLN = is.read_uint32()?;
                 },
-                104 => {
-                    self.HEMOHFJJMJG = is.read_uint32()?;
+                80 => {
+                    self.CHILKFNAINA = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for AHBLKPAJDPI {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CHILKFNAINA != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.CHILKFNAINA);
+        if self.HEMOHFJJMJG != 0 {
+            my_size += ::protobuf::rt::uint32_size(4, self.HEMOHFJJMJG);
         }
         if self.LBMGKCMHKLN != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.LBMGKCMHKLN);
+            my_size += ::protobuf::rt::uint32_size(5, self.LBMGKCMHKLN);
         }
-        if self.HEMOHFJJMJG != 0 {
-            my_size += ::protobuf::rt::uint32_size(13, self.HEMOHFJJMJG);
+        if self.CHILKFNAINA != 0 {
+            my_size += ::protobuf::rt::uint32_size(10, self.CHILKFNAINA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for AHBLKPAJDPI {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CHILKFNAINA != 0 {
-            os.write_uint32(6, self.CHILKFNAINA)?;
+        if self.HEMOHFJJMJG != 0 {
+            os.write_uint32(4, self.HEMOHFJJMJG)?;
         }
         if self.LBMGKCMHKLN != 0 {
-            os.write_uint32(8, self.LBMGKCMHKLN)?;
+            os.write_uint32(5, self.LBMGKCMHKLN)?;
         }
-        if self.HEMOHFJJMJG != 0 {
-            os.write_uint32(13, self.HEMOHFJJMJG)?;
+        if self.CHILKFNAINA != 0 {
+            os.write_uint32(10, self.CHILKFNAINA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for AHBLKPAJDPI {
     }
 
     fn clear(&mut self) {
-        self.CHILKFNAINA = 0;
-        self.LBMGKCMHKLN = 0;
         self.HEMOHFJJMJG = 0;
+        self.LBMGKCMHKLN = 0;
+        self.CHILKFNAINA = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static AHBLKPAJDPI {
         static instance: AHBLKPAJDPI = AHBLKPAJDPI {
-            CHILKFNAINA: 0,
-            LBMGKCMHKLN: 0,
             HEMOHFJJMJG: 0,
+            LBMGKCMHKLN: 0,
+            CHILKFNAINA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -183,10 +183,10 @@ impl ::protobuf::reflect::ProtobufValue for AHBLKPAJDPI {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11AHBLKPAJDPI.proto\"s\n\x0bAHBLKPAJDPI\x12\x20\n\x0bCHILKFNAINA\x18\
-    \x06\x20\x01(\rR\x0bCHILKFNAINA\x12\x20\n\x0bLBMGKCMHKLN\x18\x08\x20\x01\
-    (\rR\x0bLBMGKCMHKLN\x12\x20\n\x0bHEMOHFJJMJG\x18\r\x20\x01(\rR\x0bHEMOHF\
-    JJMJGb\x06proto3\
+    \n\x11AHBLKPAJDPI.proto\"s\n\x0bAHBLKPAJDPI\x12\x20\n\x0bHEMOHFJJMJG\x18\
+    \x04\x20\x01(\rR\x0bHEMOHFJJMJG\x12\x20\n\x0bLBMGKCMHKLN\x18\x05\x20\x01\
+    (\rR\x0bLBMGKCMHKLN\x12\x20\n\x0bCHILKFNAINA\x18\n\x20\x01(\rR\x0bCHILKF\
+    NAINAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

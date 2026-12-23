@@ -30,12 +30,12 @@ pub struct DLBGONGJBNC {
     // message fields
     // @@protoc_insertion_point(field:DLBGONGJBNC.PNGHFKLCNBE)
     pub PNGHFKLCNBE: u32,
-    // @@protoc_insertion_point(field:DLBGONGJBNC.FMEHKPKHGJA)
-    pub FMEHKPKHGJA: u32,
     // @@protoc_insertion_point(field:DLBGONGJBNC.ODFEDCPLNEM)
     pub ODFEDCPLNEM: u32,
     // @@protoc_insertion_point(field:DLBGONGJBNC.DGGCFDKJDPO)
     pub DGGCFDKJDPO: u32,
+    // @@protoc_insertion_point(field:DLBGONGJBNC.FMEHKPKHGJA)
+    pub FMEHKPKHGJA: u32,
     // special fields
     // @@protoc_insertion_point(special_field:DLBGONGJBNC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -61,11 +61,6 @@ impl DLBGONGJBNC {
             |m: &mut DLBGONGJBNC| { &mut m.PNGHFKLCNBE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FMEHKPKHGJA",
-            |m: &DLBGONGJBNC| { &m.FMEHKPKHGJA },
-            |m: &mut DLBGONGJBNC| { &mut m.FMEHKPKHGJA },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "ODFEDCPLNEM",
             |m: &DLBGONGJBNC| { &m.ODFEDCPLNEM },
             |m: &mut DLBGONGJBNC| { &mut m.ODFEDCPLNEM },
@@ -74,6 +69,11 @@ impl DLBGONGJBNC {
             "DGGCFDKJDPO",
             |m: &DLBGONGJBNC| { &m.DGGCFDKJDPO },
             |m: &mut DLBGONGJBNC| { &mut m.DGGCFDKJDPO },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FMEHKPKHGJA",
+            |m: &DLBGONGJBNC| { &m.FMEHKPKHGJA },
+            |m: &mut DLBGONGJBNC| { &mut m.FMEHKPKHGJA },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DLBGONGJBNC>(
             "DLBGONGJBNC",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for DLBGONGJBNC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                32 => {
                     self.PNGHFKLCNBE = is.read_uint32()?;
                 },
-                72 => {
-                    self.FMEHKPKHGJA = is.read_uint32()?;
-                },
-                88 => {
+                48 => {
                     self.ODFEDCPLNEM = is.read_uint32()?;
                 },
-                96 => {
+                72 => {
                     self.DGGCFDKJDPO = is.read_uint32()?;
+                },
+                120 => {
+                    self.FMEHKPKHGJA = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -118,16 +118,16 @@ impl ::protobuf::Message for DLBGONGJBNC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.PNGHFKLCNBE != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.PNGHFKLCNBE);
-        }
-        if self.FMEHKPKHGJA != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.FMEHKPKHGJA);
+            my_size += ::protobuf::rt::uint32_size(4, self.PNGHFKLCNBE);
         }
         if self.ODFEDCPLNEM != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.ODFEDCPLNEM);
+            my_size += ::protobuf::rt::uint32_size(6, self.ODFEDCPLNEM);
         }
         if self.DGGCFDKJDPO != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.DGGCFDKJDPO);
+            my_size += ::protobuf::rt::uint32_size(9, self.DGGCFDKJDPO);
+        }
+        if self.FMEHKPKHGJA != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.FMEHKPKHGJA);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,16 +136,16 @@ impl ::protobuf::Message for DLBGONGJBNC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.PNGHFKLCNBE != 0 {
-            os.write_uint32(5, self.PNGHFKLCNBE)?;
-        }
-        if self.FMEHKPKHGJA != 0 {
-            os.write_uint32(9, self.FMEHKPKHGJA)?;
+            os.write_uint32(4, self.PNGHFKLCNBE)?;
         }
         if self.ODFEDCPLNEM != 0 {
-            os.write_uint32(11, self.ODFEDCPLNEM)?;
+            os.write_uint32(6, self.ODFEDCPLNEM)?;
         }
         if self.DGGCFDKJDPO != 0 {
-            os.write_uint32(12, self.DGGCFDKJDPO)?;
+            os.write_uint32(9, self.DGGCFDKJDPO)?;
+        }
+        if self.FMEHKPKHGJA != 0 {
+            os.write_uint32(15, self.FMEHKPKHGJA)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -165,18 +165,18 @@ impl ::protobuf::Message for DLBGONGJBNC {
 
     fn clear(&mut self) {
         self.PNGHFKLCNBE = 0;
-        self.FMEHKPKHGJA = 0;
         self.ODFEDCPLNEM = 0;
         self.DGGCFDKJDPO = 0;
+        self.FMEHKPKHGJA = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DLBGONGJBNC {
         static instance: DLBGONGJBNC = DLBGONGJBNC {
             PNGHFKLCNBE: 0,
-            FMEHKPKHGJA: 0,
             ODFEDCPLNEM: 0,
             DGGCFDKJDPO: 0,
+            FMEHKPKHGJA: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -202,10 +202,10 @@ impl ::protobuf::reflect::ProtobufValue for DLBGONGJBNC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11DLBGONGJBNC.proto\"\x95\x01\n\x0bDLBGONGJBNC\x12\x20\n\x0bPNGHFKLC\
-    NBE\x18\x05\x20\x01(\rR\x0bPNGHFKLCNBE\x12\x20\n\x0bFMEHKPKHGJA\x18\t\
-    \x20\x01(\rR\x0bFMEHKPKHGJA\x12\x20\n\x0bODFEDCPLNEM\x18\x0b\x20\x01(\rR\
-    \x0bODFEDCPLNEM\x12\x20\n\x0bDGGCFDKJDPO\x18\x0c\x20\x01(\rR\x0bDGGCFDKJ\
-    DPOb\x06proto3\
+    NBE\x18\x04\x20\x01(\rR\x0bPNGHFKLCNBE\x12\x20\n\x0bODFEDCPLNEM\x18\x06\
+    \x20\x01(\rR\x0bODFEDCPLNEM\x12\x20\n\x0bDGGCFDKJDPO\x18\t\x20\x01(\rR\
+    \x0bDGGCFDKJDPO\x12\x20\n\x0bFMEHKPKHGJA\x18\x0f\x20\x01(\rR\x0bFMEHKPKH\
+    GJAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

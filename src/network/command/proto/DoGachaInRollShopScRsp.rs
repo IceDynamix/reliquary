@@ -30,14 +30,14 @@ pub struct DoGachaInRollShopScRsp {
     // message fields
     // @@protoc_insertion_point(field:DoGachaInRollShopScRsp.reward)
     pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
+    // @@protoc_insertion_point(field:DoGachaInRollShopScRsp.next_gacha_random)
+    pub next_gacha_random: u32,
+    // @@protoc_insertion_point(field:DoGachaInRollShopScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:DoGachaInRollShopScRsp.roll_shop_id)
     pub roll_shop_id: u32,
     // @@protoc_insertion_point(field:DoGachaInRollShopScRsp.reward_display_type)
     pub reward_display_type: u32,
-    // @@protoc_insertion_point(field:DoGachaInRollShopScRsp.retcode)
-    pub retcode: u32,
-    // @@protoc_insertion_point(field:DoGachaInRollShopScRsp.LDBCKJIPDHF)
-    pub LDBCKJIPDHF: u32,
     // special fields
     // @@protoc_insertion_point(special_field:DoGachaInRollShopScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -63,6 +63,16 @@ impl DoGachaInRollShopScRsp {
             |m: &mut DoGachaInRollShopScRsp| { &mut m.reward },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "next_gacha_random",
+            |m: &DoGachaInRollShopScRsp| { &m.next_gacha_random },
+            |m: &mut DoGachaInRollShopScRsp| { &mut m.next_gacha_random },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &DoGachaInRollShopScRsp| { &m.retcode },
+            |m: &mut DoGachaInRollShopScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "roll_shop_id",
             |m: &DoGachaInRollShopScRsp| { &m.roll_shop_id },
             |m: &mut DoGachaInRollShopScRsp| { &mut m.roll_shop_id },
@@ -71,16 +81,6 @@ impl DoGachaInRollShopScRsp {
             "reward_display_type",
             |m: &DoGachaInRollShopScRsp| { &m.reward_display_type },
             |m: &mut DoGachaInRollShopScRsp| { &mut m.reward_display_type },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &DoGachaInRollShopScRsp| { &m.retcode },
-            |m: &mut DoGachaInRollShopScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LDBCKJIPDHF",
-            |m: &DoGachaInRollShopScRsp| { &m.LDBCKJIPDHF },
-            |m: &mut DoGachaInRollShopScRsp| { &mut m.LDBCKJIPDHF },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DoGachaInRollShopScRsp>(
             "DoGachaInRollShopScRsp",
@@ -103,17 +103,17 @@ impl ::protobuf::Message for DoGachaInRollShopScRsp {
                 10 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
-                16 => {
-                    self.roll_shop_id = is.read_uint32()?;
+                48 => {
+                    self.next_gacha_random = is.read_uint32()?;
                 },
-                24 => {
-                    self.reward_display_type = is.read_uint32()?;
-                },
-                40 => {
+                80 => {
                     self.retcode = is.read_uint32()?;
                 },
-                120 => {
-                    self.LDBCKJIPDHF = is.read_uint32()?;
+                88 => {
+                    self.roll_shop_id = is.read_uint32()?;
+                },
+                104 => {
+                    self.reward_display_type = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -131,17 +131,17 @@ impl ::protobuf::Message for DoGachaInRollShopScRsp {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.roll_shop_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.roll_shop_id);
-        }
-        if self.reward_display_type != 0 {
-            my_size += ::protobuf::rt::uint32_size(3, self.reward_display_type);
+        if self.next_gacha_random != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.next_gacha_random);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(10, self.retcode);
         }
-        if self.LDBCKJIPDHF != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.LDBCKJIPDHF);
+        if self.roll_shop_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.roll_shop_id);
+        }
+        if self.reward_display_type != 0 {
+            my_size += ::protobuf::rt::uint32_size(13, self.reward_display_type);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -152,17 +152,17 @@ impl ::protobuf::Message for DoGachaInRollShopScRsp {
         if let Some(v) = self.reward.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
-        if self.roll_shop_id != 0 {
-            os.write_uint32(2, self.roll_shop_id)?;
-        }
-        if self.reward_display_type != 0 {
-            os.write_uint32(3, self.reward_display_type)?;
+        if self.next_gacha_random != 0 {
+            os.write_uint32(6, self.next_gacha_random)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(5, self.retcode)?;
+            os.write_uint32(10, self.retcode)?;
         }
-        if self.LDBCKJIPDHF != 0 {
-            os.write_uint32(15, self.LDBCKJIPDHF)?;
+        if self.roll_shop_id != 0 {
+            os.write_uint32(11, self.roll_shop_id)?;
+        }
+        if self.reward_display_type != 0 {
+            os.write_uint32(13, self.reward_display_type)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -182,20 +182,20 @@ impl ::protobuf::Message for DoGachaInRollShopScRsp {
 
     fn clear(&mut self) {
         self.reward.clear();
+        self.next_gacha_random = 0;
+        self.retcode = 0;
         self.roll_shop_id = 0;
         self.reward_display_type = 0;
-        self.retcode = 0;
-        self.LDBCKJIPDHF = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DoGachaInRollShopScRsp {
         static instance: DoGachaInRollShopScRsp = DoGachaInRollShopScRsp {
             reward: ::protobuf::MessageField::none(),
+            next_gacha_random: 0,
+            retcode: 0,
             roll_shop_id: 0,
             reward_display_type: 0,
-            retcode: 0,
-            LDBCKJIPDHF: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -220,12 +220,12 @@ impl ::protobuf::reflect::ProtobufValue for DoGachaInRollShopScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x1cDoGachaInRollShopScRsp.proto\x1a\x0eItemList.proto\"\xc9\x01\n\x16\
+    \n\x1cDoGachaInRollShopScRsp.proto\x1a\x0eItemList.proto\"\xd3\x01\n\x16\
     DoGachaInRollShopScRsp\x12!\n\x06reward\x18\x01\x20\x01(\x0b2\t.ItemList\
-    R\x06reward\x12\x20\n\x0croll_shop_id\x18\x02\x20\x01(\rR\nrollShopId\
-    \x12.\n\x13reward_display_type\x18\x03\x20\x01(\rR\x11rewardDisplayType\
-    \x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcode\x12\x20\n\x0bLDBCKJ\
-    IPDHF\x18\x0f\x20\x01(\rR\x0bLDBCKJIPDHFb\x06proto3\
+    R\x06reward\x12*\n\x11next_gacha_random\x18\x06\x20\x01(\rR\x0fnextGacha\
+    Random\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retcode\x12\x20\n\x0cro\
+    ll_shop_id\x18\x0b\x20\x01(\rR\nrollShopId\x12.\n\x13reward_display_type\
+    \x18\r\x20\x01(\rR\x11rewardDisplayTypeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

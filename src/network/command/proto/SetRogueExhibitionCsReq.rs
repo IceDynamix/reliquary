@@ -86,22 +86,22 @@ impl ::protobuf::Message for SetRogueExhibitionCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                18 => {
+                34 => {
                     is.read_repeated_packed_uint32_into(&mut self.DMIIBKINPNL)?;
                 },
-                16 => {
+                32 => {
                     self.DMIIBKINPNL.push(is.read_uint32()?);
                 },
-                48 => {
+                88 => {
                     self.ADGNFDJDCLG.push(is.read_enum_or_unknown()?);
                 },
-                50 => {
+                90 => {
                     ::protobuf::rt::read_repeated_packed_enum_or_unknown_into(is, &mut self.ADGNFDJDCLG)?
                 },
-                74 => {
+                122 => {
                     is.read_repeated_packed_uint32_into(&mut self.HNCFLOKLJLA)?;
                 },
-                72 => {
+                120 => {
                     self.HNCFLOKLJLA.push(is.read_uint32()?);
                 },
                 tag => {
@@ -116,18 +116,18 @@ impl ::protobuf::Message for SetRogueExhibitionCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        my_size += ::protobuf::rt::vec_packed_uint32_size(2, &self.DMIIBKINPNL);
-        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(6, &self.ADGNFDJDCLG);
-        my_size += ::protobuf::rt::vec_packed_uint32_size(9, &self.HNCFLOKLJLA);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(4, &self.DMIIBKINPNL);
+        my_size += ::protobuf::rt::vec_packed_enum_or_unknown_size(11, &self.ADGNFDJDCLG);
+        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.HNCFLOKLJLA);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        os.write_repeated_packed_uint32(2, &self.DMIIBKINPNL)?;
-        os.write_repeated_packed_enum_or_unknown(6, &self.ADGNFDJDCLG)?;
-        os.write_repeated_packed_uint32(9, &self.HNCFLOKLJLA)?;
+        os.write_repeated_packed_uint32(4, &self.DMIIBKINPNL)?;
+        os.write_repeated_packed_enum_or_unknown(11, &self.ADGNFDJDCLG)?;
+        os.write_repeated_packed_uint32(15, &self.HNCFLOKLJLA)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -181,10 +181,10 @@ impl ::protobuf::reflect::ProtobufValue for SetRogueExhibitionCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1dSetRogueExhibitionCsReq.proto\x1a\x11MIGPNAOGHEP.proto\"\x8d\x01\n\
-    \x17SetRogueExhibitionCsReq\x12\x20\n\x0bDMIIBKINPNL\x18\x02\x20\x03(\rR\
-    \x0bDMIIBKINPNL\x12.\n\x0bADGNFDJDCLG\x18\x06\x20\x03(\x0e2\x0c.MIGPNAOG\
-    HEPR\x0bADGNFDJDCLG\x12\x20\n\x0bHNCFLOKLJLA\x18\t\x20\x03(\rR\x0bHNCFLO\
-    KLJLAb\x06proto3\
+    \x17SetRogueExhibitionCsReq\x12\x20\n\x0bDMIIBKINPNL\x18\x04\x20\x03(\rR\
+    \x0bDMIIBKINPNL\x12.\n\x0bADGNFDJDCLG\x18\x0b\x20\x03(\x0e2\x0c.MIGPNAOG\
+    HEPR\x0bADGNFDJDCLG\x12\x20\n\x0bHNCFLOKLJLA\x18\x0f\x20\x03(\rR\x0bHNCF\
+    LOKLJLAb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

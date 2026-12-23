@@ -54,14 +54,14 @@ pub struct OKFLAHFIBCM {
     pub battle_event: ::std::vec::Vec<super::BattleEventBattleInfo::BattleEventBattleInfo>,
     // @@protoc_insertion_point(field:OKFLAHFIBCM.rounds_limit)
     pub rounds_limit: u32,
-    // @@protoc_insertion_point(field:OKFLAHFIBCM.EABKOHGCHFP)
-    pub EABKOHGCHFP: ::protobuf::MessageField<super::EICNFLHIHOI::EICNFLHIHOI>,
+    // @@protoc_insertion_point(field:OKFLAHFIBCM.config)
+    pub config: ::protobuf::MessageField<super::EICNFLHIHOI::EICNFLHIHOI>,
     // @@protoc_insertion_point(field:OKFLAHFIBCM.IJHANPILBAM)
     pub IJHANPILBAM: ::std::vec::Vec<u8>,
     // @@protoc_insertion_point(field:OKFLAHFIBCM.NIBMFCFBHEP)
     pub NIBMFCFBHEP: u32,
-    // @@protoc_insertion_point(field:OKFLAHFIBCM.JAOIOKBBMFC)
-    pub JAOIOKBBMFC: u32,
+    // @@protoc_insertion_point(field:OKFLAHFIBCM.monster_wave_length)
+    pub monster_wave_length: u32,
     // @@protoc_insertion_point(field:OKFLAHFIBCM.APFNIHDLFIE)
     pub APFNIHDLFIE: ::protobuf::MessageField<super::OJHHHPLBIEJ::OJHHHPLBIEJ>,
     // @@protoc_insertion_point(field:OKFLAHFIBCM.DDFABAGIHMD)
@@ -151,9 +151,9 @@ impl OKFLAHFIBCM {
             |m: &mut OKFLAHFIBCM| { &mut m.rounds_limit },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::EICNFLHIHOI::EICNFLHIHOI>(
-            "EABKOHGCHFP",
-            |m: &OKFLAHFIBCM| { &m.EABKOHGCHFP },
-            |m: &mut OKFLAHFIBCM| { &mut m.EABKOHGCHFP },
+            "config",
+            |m: &OKFLAHFIBCM| { &m.config },
+            |m: &mut OKFLAHFIBCM| { &mut m.config },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "IJHANPILBAM",
@@ -166,9 +166,9 @@ impl OKFLAHFIBCM {
             |m: &mut OKFLAHFIBCM| { &mut m.NIBMFCFBHEP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JAOIOKBBMFC",
-            |m: &OKFLAHFIBCM| { &m.JAOIOKBBMFC },
-            |m: &mut OKFLAHFIBCM| { &mut m.JAOIOKBBMFC },
+            "monster_wave_length",
+            |m: &OKFLAHFIBCM| { &m.monster_wave_length },
+            |m: &mut OKFLAHFIBCM| { &mut m.monster_wave_length },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::OJHHHPLBIEJ::OJHHHPLBIEJ>(
             "APFNIHDLFIE",
@@ -241,7 +241,7 @@ impl ::protobuf::Message for OKFLAHFIBCM {
                     self.rounds_limit = is.read_uint32()?;
                 },
                 122 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.EABKOHGCHFP)?;
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.config)?;
                 },
                 130 => {
                     self.IJHANPILBAM = is.read_bytes()?;
@@ -250,7 +250,7 @@ impl ::protobuf::Message for OKFLAHFIBCM {
                     self.NIBMFCFBHEP = is.read_uint32()?;
                 },
                 144 => {
-                    self.JAOIOKBBMFC = is.read_uint32()?;
+                    self.monster_wave_length = is.read_uint32()?;
                 },
                 154 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.APFNIHDLFIE)?;
@@ -310,7 +310,7 @@ impl ::protobuf::Message for OKFLAHFIBCM {
         if self.rounds_limit != 0 {
             my_size += ::protobuf::rt::uint32_size(14, self.rounds_limit);
         }
-        if let Some(v) = self.EABKOHGCHFP.as_ref() {
+        if let Some(v) = self.config.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -320,8 +320,8 @@ impl ::protobuf::Message for OKFLAHFIBCM {
         if self.NIBMFCFBHEP != 0 {
             my_size += ::protobuf::rt::uint32_size(17, self.NIBMFCFBHEP);
         }
-        if self.JAOIOKBBMFC != 0 {
-            my_size += ::protobuf::rt::uint32_size(18, self.JAOIOKBBMFC);
+        if self.monster_wave_length != 0 {
+            my_size += ::protobuf::rt::uint32_size(18, self.monster_wave_length);
         }
         if let Some(v) = self.APFNIHDLFIE.as_ref() {
             let len = v.compute_size();
@@ -374,7 +374,7 @@ impl ::protobuf::Message for OKFLAHFIBCM {
         if self.rounds_limit != 0 {
             os.write_uint32(14, self.rounds_limit)?;
         }
-        if let Some(v) = self.EABKOHGCHFP.as_ref() {
+        if let Some(v) = self.config.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         if !self.IJHANPILBAM.is_empty() {
@@ -383,8 +383,8 @@ impl ::protobuf::Message for OKFLAHFIBCM {
         if self.NIBMFCFBHEP != 0 {
             os.write_uint32(17, self.NIBMFCFBHEP)?;
         }
-        if self.JAOIOKBBMFC != 0 {
-            os.write_uint32(18, self.JAOIOKBBMFC)?;
+        if self.monster_wave_length != 0 {
+            os.write_uint32(18, self.monster_wave_length)?;
         }
         if let Some(v) = self.APFNIHDLFIE.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(19, v, os)?;
@@ -422,10 +422,10 @@ impl ::protobuf::Message for OKFLAHFIBCM {
         self.JKCEIMCCBBA = ::protobuf::EnumOrUnknown::new(super::BattleModuleType::BattleModuleType::BattleModuleType_BattleModuleMaze);
         self.battle_event.clear();
         self.rounds_limit = 0;
-        self.EABKOHGCHFP.clear();
+        self.config.clear();
         self.IJHANPILBAM.clear();
         self.NIBMFCFBHEP = 0;
-        self.JAOIOKBBMFC = 0;
+        self.monster_wave_length = 0;
         self.APFNIHDLFIE.clear();
         self.DDFABAGIHMD.clear();
         self.special_fields.clear();
@@ -446,10 +446,10 @@ impl ::protobuf::Message for OKFLAHFIBCM {
             JKCEIMCCBBA: ::protobuf::EnumOrUnknown::from_i32(0),
             battle_event: ::std::vec::Vec::new(),
             rounds_limit: 0,
-            EABKOHGCHFP: ::protobuf::MessageField::none(),
+            config: ::protobuf::MessageField::none(),
             IJHANPILBAM: ::std::vec::Vec::new(),
             NIBMFCFBHEP: 0,
-            JAOIOKBBMFC: 0,
+            monster_wave_length: 0,
             APFNIHDLFIE: ::protobuf::MessageField::none(),
             DDFABAGIHMD: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -479,7 +479,7 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11OKFLAHFIBCM.proto\x1a\x1bBattleEventBattleInfo.proto\x1a\x16Battle\
     ModuleType.proto\x1a\x0eBattleOp.proto\x1a\x11DBCBMJKOBPJ.proto\x1a\x11E\
     BPDNOOMHBD.proto\x1a\x11EICNFLHIHOI.proto\x1a\x11OIKBIPICGDN.proto\x1a\
-    \x11OJHHHPLBIEJ.proto\"\x85\x06\n\x0bOKFLAHFIBCM\x12\x18\n\x07version\
+    \x11OJHHHPLBIEJ.proto\"\x89\x06\n\x0bOKFLAHFIBCM\x12\x18\n\x07version\
     \x18\x01\x20\x01(\rR\x07version\x12*\n\x11logic_random_seed\x18\x02\x20\
     \x01(\rR\x0flogicRandomSeed\x12\x19\n\x08stage_id\x18\x03\x20\x01(\rR\
     \x07stageId\x12$\n\x06lineup\x18\x04\x20\x01(\x0b2\x0c.DBCBMJKOBPJR\x06l\
@@ -491,13 +491,13 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \x0e2\x0c.OIKBIPICGDNR\x0bMBHFMFEMPOM\x123\n\x0bJKCEIMCCBBA\x18\x0b\x20\
     \x01(\x0e2\x11.BattleModuleTypeR\x0bJKCEIMCCBBA\x129\n\x0cbattle_event\
     \x18\x0c\x20\x03(\x0b2\x16.BattleEventBattleInfoR\x0bbattleEvent\x12!\n\
-    \x0crounds_limit\x18\x0e\x20\x01(\rR\x0broundsLimit\x12.\n\x0bEABKOHGCHF\
-    P\x18\x0f\x20\x01(\x0b2\x0c.EICNFLHIHOIR\x0bEABKOHGCHFP\x12\x20\n\x0bIJH\
-    ANPILBAM\x18\x10\x20\x01(\x0cR\x0bIJHANPILBAM\x12\x20\n\x0bNIBMFCFBHEP\
-    \x18\x11\x20\x01(\rR\x0bNIBMFCFBHEP\x12\x20\n\x0bJAOIOKBBMFC\x18\x12\x20\
-    \x01(\rR\x0bJAOIOKBBMFC\x12.\n\x0bAPFNIHDLFIE\x18\x13\x20\x01(\x0b2\x0c.\
-    OJHHHPLBIEJR\x0bAPFNIHDLFIE\x12.\n\x0bDDFABAGIHMD\x18d\x20\x01(\x0b2\x0c\
-    .EBPDNOOMHBDR\x0bDDFABAGIHMDb\x06proto3\
+    \x0crounds_limit\x18\x0e\x20\x01(\rR\x0broundsLimit\x12$\n\x06config\x18\
+    \x0f\x20\x01(\x0b2\x0c.EICNFLHIHOIR\x06config\x12\x20\n\x0bIJHANPILBAM\
+    \x18\x10\x20\x01(\x0cR\x0bIJHANPILBAM\x12\x20\n\x0bNIBMFCFBHEP\x18\x11\
+    \x20\x01(\rR\x0bNIBMFCFBHEP\x12.\n\x13monster_wave_length\x18\x12\x20\
+    \x01(\rR\x11monsterWaveLength\x12.\n\x0bAPFNIHDLFIE\x18\x13\x20\x01(\x0b\
+    2\x0c.OJHHHPLBIEJR\x0bAPFNIHDLFIE\x12.\n\x0bDDFABAGIHMD\x18d\x20\x01(\
+    \x0b2\x0c.EBPDNOOMHBDR\x0bDDFABAGIHMDb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -86,13 +86,13 @@ impl ::protobuf::Message for CIDKLLMAIGP {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                32 => {
                     self.HOGEMAHFFEF = is.read_uint32()?;
                 },
-                18 => {
+                42 => {
                     self.NLMEEEKBPKO = is.read_string()?;
                 },
-                96 => {
+                64 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -108,13 +108,13 @@ impl ::protobuf::Message for CIDKLLMAIGP {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.HOGEMAHFFEF != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.HOGEMAHFFEF);
+            my_size += ::protobuf::rt::uint32_size(4, self.HOGEMAHFFEF);
         }
         if !self.NLMEEEKBPKO.is_empty() {
-            my_size += ::protobuf::rt::string_size(2, &self.NLMEEEKBPKO);
+            my_size += ::protobuf::rt::string_size(5, &self.NLMEEEKBPKO);
         }
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(8, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for CIDKLLMAIGP {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.HOGEMAHFFEF != 0 {
-            os.write_uint32(1, self.HOGEMAHFFEF)?;
+            os.write_uint32(4, self.HOGEMAHFFEF)?;
         }
         if !self.NLMEEEKBPKO.is_empty() {
-            os.write_string(2, &self.NLMEEEKBPKO)?;
+            os.write_string(5, &self.NLMEEEKBPKO)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(12, self.retcode)?;
+            os.write_uint32(8, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -184,8 +184,8 @@ impl ::protobuf::reflect::ProtobufValue for CIDKLLMAIGP {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11CIDKLLMAIGP.proto\"k\n\x0bCIDKLLMAIGP\x12\x20\n\x0bHOGEMAHFFEF\x18\
-    \x01\x20\x01(\rR\x0bHOGEMAHFFEF\x12\x20\n\x0bNLMEEEKBPKO\x18\x02\x20\x01\
-    (\tR\x0bNLMEEEKBPKO\x12\x18\n\x07retcode\x18\x0c\x20\x01(\rR\x07retcodeb\
+    \x04\x20\x01(\rR\x0bHOGEMAHFFEF\x12\x20\n\x0bNLMEEEKBPKO\x18\x05\x20\x01\
+    (\tR\x0bNLMEEEKBPKO\x12\x18\n\x07retcode\x18\x08\x20\x01(\rR\x07retcodeb\
     \x06proto3\
 ";
 

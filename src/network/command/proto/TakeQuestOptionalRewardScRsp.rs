@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct TakeQuestOptionalRewardScRsp {
     // message fields
-    // @@protoc_insertion_point(field:TakeQuestOptionalRewardScRsp.retcode)
-    pub retcode: u32,
     // @@protoc_insertion_point(field:TakeQuestOptionalRewardScRsp.quest_id)
     pub quest_id: u32,
+    // @@protoc_insertion_point(field:TakeQuestOptionalRewardScRsp.retcode)
+    pub retcode: u32,
     // @@protoc_insertion_point(field:TakeQuestOptionalRewardScRsp.reward)
     pub reward: ::protobuf::MessageField<super::ItemList::ItemList>,
     // special fields
@@ -54,14 +54,14 @@ impl TakeQuestOptionalRewardScRsp {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "retcode",
-            |m: &TakeQuestOptionalRewardScRsp| { &m.retcode },
-            |m: &mut TakeQuestOptionalRewardScRsp| { &mut m.retcode },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "quest_id",
             |m: &TakeQuestOptionalRewardScRsp| { &m.quest_id },
             |m: &mut TakeQuestOptionalRewardScRsp| { &mut m.quest_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "retcode",
+            |m: &TakeQuestOptionalRewardScRsp| { &m.retcode },
+            |m: &mut TakeQuestOptionalRewardScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::ItemList::ItemList>(
             "reward",
@@ -86,13 +86,13 @@ impl ::protobuf::Message for TakeQuestOptionalRewardScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
-                    self.retcode = is.read_uint32()?;
-                },
-                40 => {
+                32 => {
                     self.quest_id = is.read_uint32()?;
                 },
-                74 => {
+                88 => {
+                    self.retcode = is.read_uint32()?;
+                },
+                98 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.reward)?;
                 },
                 tag => {
@@ -107,11 +107,11 @@ impl ::protobuf::Message for TakeQuestOptionalRewardScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.retcode);
-        }
         if self.quest_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.quest_id);
+            my_size += ::protobuf::rt::uint32_size(4, self.quest_id);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.retcode);
         }
         if let Some(v) = self.reward.as_ref() {
             let len = v.compute_size();
@@ -123,14 +123,14 @@ impl ::protobuf::Message for TakeQuestOptionalRewardScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.retcode != 0 {
-            os.write_uint32(2, self.retcode)?;
-        }
         if self.quest_id != 0 {
-            os.write_uint32(5, self.quest_id)?;
+            os.write_uint32(4, self.quest_id)?;
+        }
+        if self.retcode != 0 {
+            os.write_uint32(11, self.retcode)?;
         }
         if let Some(v) = self.reward.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for TakeQuestOptionalRewardScRsp {
     }
 
     fn clear(&mut self) {
-        self.retcode = 0;
         self.quest_id = 0;
+        self.retcode = 0;
         self.reward.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static TakeQuestOptionalRewardScRsp {
         static instance: TakeQuestOptionalRewardScRsp = TakeQuestOptionalRewardScRsp {
-            retcode: 0,
             quest_id: 0,
+            retcode: 0,
             reward: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -185,9 +185,9 @@ impl ::protobuf::reflect::ProtobufValue for TakeQuestOptionalRewardScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\"TakeQuestOptionalRewardScRsp.proto\x1a\x0eItemList.proto\"v\n\x1cTak\
-    eQuestOptionalRewardScRsp\x12\x18\n\x07retcode\x18\x02\x20\x01(\rR\x07re\
-    tcode\x12\x19\n\x08quest_id\x18\x05\x20\x01(\rR\x07questId\x12!\n\x06rew\
-    ard\x18\t\x20\x01(\x0b2\t.ItemListR\x06rewardb\x06proto3\
+    eQuestOptionalRewardScRsp\x12\x19\n\x08quest_id\x18\x04\x20\x01(\rR\x07q\
+    uestId\x12\x18\n\x07retcode\x18\x0b\x20\x01(\rR\x07retcode\x12!\n\x06rew\
+    ard\x18\x0c\x20\x01(\x0b2\t.ItemListR\x06rewardb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,42 +28,42 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PlayerSettingInfo {
     // message fields
+    // @@protoc_insertion_point(field:PlayerSettingInfo.FDHEPCKLCAM)
+    pub FDHEPCKLCAM: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.AACOEHCFNDB)
+    pub AACOEHCFNDB: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.DGCNHMIHFJB)
+    pub DGCNHMIHFJB: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.MAKOLELFLFH)
+    pub MAKOLELFLFH: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.NJAKOMDMFJD)
+    pub NJAKOMDMFJD: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.IOJEAOCOBBF)
+    pub IOJEAOCOBBF: bool,
     // @@protoc_insertion_point(field:PlayerSettingInfo.DCJECFMMIBC)
     pub DCJECFMMIBC: bool,
     // @@protoc_insertion_point(field:PlayerSettingInfo.PFBHGAHAFMD)
     pub PFBHGAHAFMD: bool,
     // @@protoc_insertion_point(field:PlayerSettingInfo.GNFDDPEMMFN)
     pub GNFDDPEMMFN: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.AACOEHCFNDB)
-    pub AACOEHCFNDB: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.IOJEAOCOBBF)
-    pub IOJEAOCOBBF: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.DGCNHMIHFJB)
-    pub DGCNHMIHFJB: bool,
     // @@protoc_insertion_point(field:PlayerSettingInfo.BOMGNMDOGLM)
     pub BOMGNMDOGLM: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.NJAKOMDMFJD)
-    pub NJAKOMDMFJD: bool,
     // @@protoc_insertion_point(field:PlayerSettingInfo.OJPAODIHAJE)
     pub OJPAODIHAJE: ::protobuf::MessageField<super::PNOLLIAKGDB::PNOLLIAKGDB>,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.MAKOLELFLFH)
-    pub MAKOLELFLFH: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.FDHEPCKLCAM)
-    pub FDHEPCKLCAM: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.BBEEBBIDJHE)
-    pub BBEEBBIDJHE: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.ANKIDJJINEI)
-    pub ANKIDJJINEI: ::protobuf::MessageField<super::LJFJOGEEGPJ::LJFJOGEEGPJ>,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.OKAHMFOINPM)
-    pub OKAHMFOINPM: ::std::vec::Vec<super::KVP::KVP>,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.GOKFNGFFMOB)
-    pub GOKFNGFFMOB: bool,
-    // @@protoc_insertion_point(field:PlayerSettingInfo.CMFCOOEEECB)
-    pub CMFCOOEEECB: ::protobuf::MessageField<super::JPGACKPLGCD::JPGACKPLGCD>,
     // @@protoc_insertion_point(field:PlayerSettingInfo.LNGHIJGFDKP)
     pub LNGHIJGFDKP: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.BBEEBBIDJHE)
+    pub BBEEBBIDJHE: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.OKAHMFOINPM)
+    pub OKAHMFOINPM: ::std::vec::Vec<super::KVP::KVP>,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.ANKIDJJINEI)
+    pub ANKIDJJINEI: ::protobuf::MessageField<super::LJFJOGEEGPJ::LJFJOGEEGPJ>,
     // @@protoc_insertion_point(field:PlayerSettingInfo.HGPFFGKNPFB)
     pub HGPFFGKNPFB: bool,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.CMFCOOEEECB)
+    pub CMFCOOEEECB: ::protobuf::MessageField<super::JPGACKPLGCD::JPGACKPLGCD>,
+    // @@protoc_insertion_point(field:PlayerSettingInfo.GOKFNGFFMOB)
+    pub GOKFNGFFMOB: bool,
     // special fields
     // @@protoc_insertion_point(special_field:PlayerSettingInfo.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -84,6 +84,36 @@ impl PlayerSettingInfo {
         let mut fields = ::std::vec::Vec::with_capacity(18);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FDHEPCKLCAM",
+            |m: &PlayerSettingInfo| { &m.FDHEPCKLCAM },
+            |m: &mut PlayerSettingInfo| { &mut m.FDHEPCKLCAM },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "AACOEHCFNDB",
+            |m: &PlayerSettingInfo| { &m.AACOEHCFNDB },
+            |m: &mut PlayerSettingInfo| { &mut m.AACOEHCFNDB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "DGCNHMIHFJB",
+            |m: &PlayerSettingInfo| { &m.DGCNHMIHFJB },
+            |m: &mut PlayerSettingInfo| { &mut m.DGCNHMIHFJB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "MAKOLELFLFH",
+            |m: &PlayerSettingInfo| { &m.MAKOLELFLFH },
+            |m: &mut PlayerSettingInfo| { &mut m.MAKOLELFLFH },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "NJAKOMDMFJD",
+            |m: &PlayerSettingInfo| { &m.NJAKOMDMFJD },
+            |m: &mut PlayerSettingInfo| { &mut m.NJAKOMDMFJD },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "IOJEAOCOBBF",
+            |m: &PlayerSettingInfo| { &m.IOJEAOCOBBF },
+            |m: &mut PlayerSettingInfo| { &mut m.IOJEAOCOBBF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "DCJECFMMIBC",
             |m: &PlayerSettingInfo| { &m.DCJECFMMIBC },
             |m: &mut PlayerSettingInfo| { &mut m.DCJECFMMIBC },
@@ -99,29 +129,9 @@ impl PlayerSettingInfo {
             |m: &mut PlayerSettingInfo| { &mut m.GNFDDPEMMFN },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "AACOEHCFNDB",
-            |m: &PlayerSettingInfo| { &m.AACOEHCFNDB },
-            |m: &mut PlayerSettingInfo| { &mut m.AACOEHCFNDB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "IOJEAOCOBBF",
-            |m: &PlayerSettingInfo| { &m.IOJEAOCOBBF },
-            |m: &mut PlayerSettingInfo| { &mut m.IOJEAOCOBBF },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "DGCNHMIHFJB",
-            |m: &PlayerSettingInfo| { &m.DGCNHMIHFJB },
-            |m: &mut PlayerSettingInfo| { &mut m.DGCNHMIHFJB },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BOMGNMDOGLM",
             |m: &PlayerSettingInfo| { &m.BOMGNMDOGLM },
             |m: &mut PlayerSettingInfo| { &mut m.BOMGNMDOGLM },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NJAKOMDMFJD",
-            |m: &PlayerSettingInfo| { &m.NJAKOMDMFJD },
-            |m: &mut PlayerSettingInfo| { &mut m.NJAKOMDMFJD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PNOLLIAKGDB::PNOLLIAKGDB>(
             "OJPAODIHAJE",
@@ -129,34 +139,29 @@ impl PlayerSettingInfo {
             |m: &mut PlayerSettingInfo| { &mut m.OJPAODIHAJE },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "MAKOLELFLFH",
-            |m: &PlayerSettingInfo| { &m.MAKOLELFLFH },
-            |m: &mut PlayerSettingInfo| { &mut m.MAKOLELFLFH },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FDHEPCKLCAM",
-            |m: &PlayerSettingInfo| { &m.FDHEPCKLCAM },
-            |m: &mut PlayerSettingInfo| { &mut m.FDHEPCKLCAM },
+            "LNGHIJGFDKP",
+            |m: &PlayerSettingInfo| { &m.LNGHIJGFDKP },
+            |m: &mut PlayerSettingInfo| { &mut m.LNGHIJGFDKP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "BBEEBBIDJHE",
             |m: &PlayerSettingInfo| { &m.BBEEBBIDJHE },
             |m: &mut PlayerSettingInfo| { &mut m.BBEEBBIDJHE },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LJFJOGEEGPJ::LJFJOGEEGPJ>(
-            "ANKIDJJINEI",
-            |m: &PlayerSettingInfo| { &m.ANKIDJJINEI },
-            |m: &mut PlayerSettingInfo| { &mut m.ANKIDJJINEI },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "OKAHMFOINPM",
             |m: &PlayerSettingInfo| { &m.OKAHMFOINPM },
             |m: &mut PlayerSettingInfo| { &mut m.OKAHMFOINPM },
         ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::LJFJOGEEGPJ::LJFJOGEEGPJ>(
+            "ANKIDJJINEI",
+            |m: &PlayerSettingInfo| { &m.ANKIDJJINEI },
+            |m: &mut PlayerSettingInfo| { &mut m.ANKIDJJINEI },
+        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GOKFNGFFMOB",
-            |m: &PlayerSettingInfo| { &m.GOKFNGFFMOB },
-            |m: &mut PlayerSettingInfo| { &mut m.GOKFNGFFMOB },
+            "HGPFFGKNPFB",
+            |m: &PlayerSettingInfo| { &m.HGPFFGKNPFB },
+            |m: &mut PlayerSettingInfo| { &mut m.HGPFFGKNPFB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::JPGACKPLGCD::JPGACKPLGCD>(
             "CMFCOOEEECB",
@@ -164,14 +169,9 @@ impl PlayerSettingInfo {
             |m: &mut PlayerSettingInfo| { &mut m.CMFCOOEEECB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "LNGHIJGFDKP",
-            |m: &PlayerSettingInfo| { &m.LNGHIJGFDKP },
-            |m: &mut PlayerSettingInfo| { &mut m.LNGHIJGFDKP },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HGPFFGKNPFB",
-            |m: &PlayerSettingInfo| { &m.HGPFFGKNPFB },
-            |m: &mut PlayerSettingInfo| { &mut m.HGPFFGKNPFB },
+            "GOKFNGFFMOB",
+            |m: &PlayerSettingInfo| { &m.GOKFNGFFMOB },
+            |m: &mut PlayerSettingInfo| { &mut m.GOKFNGFFMOB },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlayerSettingInfo>(
             "PlayerSettingInfo",
@@ -192,58 +192,58 @@ impl ::protobuf::Message for PlayerSettingInfo {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
                 8 => {
-                    self.DCJECFMMIBC = is.read_bool()?;
+                    self.FDHEPCKLCAM = is.read_bool()?;
                 },
-                24 => {
-                    self.PFBHGAHAFMD = is.read_bool()?;
-                },
-                32 => {
-                    self.GNFDDPEMMFN = is.read_bool()?;
-                },
-                40 => {
+                16 => {
                     self.AACOEHCFNDB = is.read_bool()?;
                 },
-                64 => {
-                    self.IOJEAOCOBBF = is.read_bool()?;
-                },
-                72 => {
+                24 => {
                     self.DGCNHMIHFJB = is.read_bool()?;
                 },
-                80 => {
-                    self.BOMGNMDOGLM = is.read_bool()?;
+                40 => {
+                    self.MAKOLELFLFH = is.read_bool()?;
                 },
-                96 => {
+                48 => {
                     self.NJAKOMDMFJD = is.read_bool()?;
+                },
+                56 => {
+                    self.IOJEAOCOBBF = is.read_bool()?;
+                },
+                64 => {
+                    self.DCJECFMMIBC = is.read_bool()?;
+                },
+                72 => {
+                    self.PFBHGAHAFMD = is.read_bool()?;
+                },
+                80 => {
+                    self.GNFDDPEMMFN = is.read_bool()?;
+                },
+                88 => {
+                    self.BOMGNMDOGLM = is.read_bool()?;
                 },
                 106 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.OJPAODIHAJE)?;
                 },
-                112 => {
-                    self.MAKOLELFLFH = is.read_bool()?;
-                },
-                120 => {
-                    self.FDHEPCKLCAM = is.read_bool()?;
-                },
-                3120 => {
-                    self.BBEEBBIDJHE = is.read_bool()?;
-                },
-                9370 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.ANKIDJJINEI)?;
-                },
-                9658 => {
-                    self.OKAHMFOINPM.push(is.read_message()?);
-                },
-                9856 => {
-                    self.GOKFNGFFMOB = is.read_bool()?;
-                },
-                12418 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CMFCOOEEECB)?;
-                },
-                14984 => {
+                4136 => {
                     self.LNGHIJGFDKP = is.read_bool()?;
                 },
-                15144 => {
+                5216 => {
+                    self.BBEEBBIDJHE = is.read_bool()?;
+                },
+                8426 => {
+                    self.OKAHMFOINPM.push(is.read_message()?);
+                },
+                9154 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.ANKIDJJINEI)?;
+                },
+                10440 => {
                     self.HGPFFGKNPFB = is.read_bool()?;
+                },
+                11242 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.CMFCOOEEECB)?;
+                },
+                14440 => {
+                    self.GOKFNGFFMOB = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -257,6 +257,24 @@ impl ::protobuf::Message for PlayerSettingInfo {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.FDHEPCKLCAM != false {
+            my_size += 1 + 1;
+        }
+        if self.AACOEHCFNDB != false {
+            my_size += 1 + 1;
+        }
+        if self.DGCNHMIHFJB != false {
+            my_size += 1 + 1;
+        }
+        if self.MAKOLELFLFH != false {
+            my_size += 1 + 1;
+        }
+        if self.NJAKOMDMFJD != false {
+            my_size += 1 + 1;
+        }
+        if self.IOJEAOCOBBF != false {
+            my_size += 1 + 1;
+        }
         if self.DCJECFMMIBC != false {
             my_size += 1 + 1;
         }
@@ -266,53 +284,35 @@ impl ::protobuf::Message for PlayerSettingInfo {
         if self.GNFDDPEMMFN != false {
             my_size += 1 + 1;
         }
-        if self.AACOEHCFNDB != false {
-            my_size += 1 + 1;
-        }
-        if self.IOJEAOCOBBF != false {
-            my_size += 1 + 1;
-        }
-        if self.DGCNHMIHFJB != false {
-            my_size += 1 + 1;
-        }
         if self.BOMGNMDOGLM != false {
-            my_size += 1 + 1;
-        }
-        if self.NJAKOMDMFJD != false {
             my_size += 1 + 1;
         }
         if let Some(v) = self.OJPAODIHAJE.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.MAKOLELFLFH != false {
-            my_size += 1 + 1;
-        }
-        if self.FDHEPCKLCAM != false {
-            my_size += 1 + 1;
+        if self.LNGHIJGFDKP != false {
+            my_size += 2 + 1;
         }
         if self.BBEEBBIDJHE != false {
             my_size += 2 + 1;
-        }
-        if let Some(v) = self.ANKIDJJINEI.as_ref() {
-            let len = v.compute_size();
-            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
         for value in &self.OKAHMFOINPM {
             let len = value.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.GOKFNGFFMOB != false {
+        if let Some(v) = self.ANKIDJJINEI.as_ref() {
+            let len = v.compute_size();
+            my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
+        }
+        if self.HGPFFGKNPFB != false {
             my_size += 2 + 1;
         }
         if let Some(v) = self.CMFCOOEEECB.as_ref() {
             let len = v.compute_size();
             my_size += 2 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        if self.LNGHIJGFDKP != false {
-            my_size += 2 + 1;
-        }
-        if self.HGPFFGKNPFB != false {
+        if self.GOKFNGFFMOB != false {
             my_size += 2 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -321,59 +321,59 @@ impl ::protobuf::Message for PlayerSettingInfo {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.DCJECFMMIBC != false {
-            os.write_bool(1, self.DCJECFMMIBC)?;
-        }
-        if self.PFBHGAHAFMD != false {
-            os.write_bool(3, self.PFBHGAHAFMD)?;
-        }
-        if self.GNFDDPEMMFN != false {
-            os.write_bool(4, self.GNFDDPEMMFN)?;
+        if self.FDHEPCKLCAM != false {
+            os.write_bool(1, self.FDHEPCKLCAM)?;
         }
         if self.AACOEHCFNDB != false {
-            os.write_bool(5, self.AACOEHCFNDB)?;
-        }
-        if self.IOJEAOCOBBF != false {
-            os.write_bool(8, self.IOJEAOCOBBF)?;
+            os.write_bool(2, self.AACOEHCFNDB)?;
         }
         if self.DGCNHMIHFJB != false {
-            os.write_bool(9, self.DGCNHMIHFJB)?;
+            os.write_bool(3, self.DGCNHMIHFJB)?;
         }
-        if self.BOMGNMDOGLM != false {
-            os.write_bool(10, self.BOMGNMDOGLM)?;
+        if self.MAKOLELFLFH != false {
+            os.write_bool(5, self.MAKOLELFLFH)?;
         }
         if self.NJAKOMDMFJD != false {
-            os.write_bool(12, self.NJAKOMDMFJD)?;
+            os.write_bool(6, self.NJAKOMDMFJD)?;
+        }
+        if self.IOJEAOCOBBF != false {
+            os.write_bool(7, self.IOJEAOCOBBF)?;
+        }
+        if self.DCJECFMMIBC != false {
+            os.write_bool(8, self.DCJECFMMIBC)?;
+        }
+        if self.PFBHGAHAFMD != false {
+            os.write_bool(9, self.PFBHGAHAFMD)?;
+        }
+        if self.GNFDDPEMMFN != false {
+            os.write_bool(10, self.GNFDDPEMMFN)?;
+        }
+        if self.BOMGNMDOGLM != false {
+            os.write_bool(11, self.BOMGNMDOGLM)?;
         }
         if let Some(v) = self.OJPAODIHAJE.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
         }
-        if self.MAKOLELFLFH != false {
-            os.write_bool(14, self.MAKOLELFLFH)?;
-        }
-        if self.FDHEPCKLCAM != false {
-            os.write_bool(15, self.FDHEPCKLCAM)?;
+        if self.LNGHIJGFDKP != false {
+            os.write_bool(517, self.LNGHIJGFDKP)?;
         }
         if self.BBEEBBIDJHE != false {
-            os.write_bool(390, self.BBEEBBIDJHE)?;
-        }
-        if let Some(v) = self.ANKIDJJINEI.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1171, v, os)?;
+            os.write_bool(652, self.BBEEBBIDJHE)?;
         }
         for v in &self.OKAHMFOINPM {
-            ::protobuf::rt::write_message_field_with_cached_size(1207, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(1053, v, os)?;
         };
-        if self.GOKFNGFFMOB != false {
-            os.write_bool(1232, self.GOKFNGFFMOB)?;
-        }
-        if let Some(v) = self.CMFCOOEEECB.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(1552, v, os)?;
-        }
-        if self.LNGHIJGFDKP != false {
-            os.write_bool(1873, self.LNGHIJGFDKP)?;
+        if let Some(v) = self.ANKIDJJINEI.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1144, v, os)?;
         }
         if self.HGPFFGKNPFB != false {
-            os.write_bool(1893, self.HGPFFGKNPFB)?;
+            os.write_bool(1305, self.HGPFFGKNPFB)?;
+        }
+        if let Some(v) = self.CMFCOOEEECB.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(1405, v, os)?;
+        }
+        if self.GOKFNGFFMOB != false {
+            os.write_bool(1805, self.GOKFNGFFMOB)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -392,47 +392,47 @@ impl ::protobuf::Message for PlayerSettingInfo {
     }
 
     fn clear(&mut self) {
+        self.FDHEPCKLCAM = false;
+        self.AACOEHCFNDB = false;
+        self.DGCNHMIHFJB = false;
+        self.MAKOLELFLFH = false;
+        self.NJAKOMDMFJD = false;
+        self.IOJEAOCOBBF = false;
         self.DCJECFMMIBC = false;
         self.PFBHGAHAFMD = false;
         self.GNFDDPEMMFN = false;
-        self.AACOEHCFNDB = false;
-        self.IOJEAOCOBBF = false;
-        self.DGCNHMIHFJB = false;
         self.BOMGNMDOGLM = false;
-        self.NJAKOMDMFJD = false;
         self.OJPAODIHAJE.clear();
-        self.MAKOLELFLFH = false;
-        self.FDHEPCKLCAM = false;
-        self.BBEEBBIDJHE = false;
-        self.ANKIDJJINEI.clear();
-        self.OKAHMFOINPM.clear();
-        self.GOKFNGFFMOB = false;
-        self.CMFCOOEEECB.clear();
         self.LNGHIJGFDKP = false;
+        self.BBEEBBIDJHE = false;
+        self.OKAHMFOINPM.clear();
+        self.ANKIDJJINEI.clear();
         self.HGPFFGKNPFB = false;
+        self.CMFCOOEEECB.clear();
+        self.GOKFNGFFMOB = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlayerSettingInfo {
         static instance: PlayerSettingInfo = PlayerSettingInfo {
+            FDHEPCKLCAM: false,
+            AACOEHCFNDB: false,
+            DGCNHMIHFJB: false,
+            MAKOLELFLFH: false,
+            NJAKOMDMFJD: false,
+            IOJEAOCOBBF: false,
             DCJECFMMIBC: false,
             PFBHGAHAFMD: false,
             GNFDDPEMMFN: false,
-            AACOEHCFNDB: false,
-            IOJEAOCOBBF: false,
-            DGCNHMIHFJB: false,
             BOMGNMDOGLM: false,
-            NJAKOMDMFJD: false,
             OJPAODIHAJE: ::protobuf::MessageField::none(),
-            MAKOLELFLFH: false,
-            FDHEPCKLCAM: false,
-            BBEEBBIDJHE: false,
-            ANKIDJJINEI: ::protobuf::MessageField::none(),
-            OKAHMFOINPM: ::std::vec::Vec::new(),
-            GOKFNGFFMOB: false,
-            CMFCOOEEECB: ::protobuf::MessageField::none(),
             LNGHIJGFDKP: false,
+            BBEEBBIDJHE: false,
+            OKAHMFOINPM: ::std::vec::Vec::new(),
+            ANKIDJJINEI: ::protobuf::MessageField::none(),
             HGPFFGKNPFB: false,
+            CMFCOOEEECB: ::protobuf::MessageField::none(),
+            GOKFNGFFMOB: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -459,23 +459,23 @@ impl ::protobuf::reflect::ProtobufValue for PlayerSettingInfo {
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x17PlayerSettingInfo.proto\x1a\x11JPGACKPLGCD.proto\x1a\tKVP.proto\
     \x1a\x11LJFJOGEEGPJ.proto\x1a\x11PNOLLIAKGDB.proto\"\xae\x05\n\x11Player\
-    SettingInfo\x12\x20\n\x0bDCJECFMMIBC\x18\x01\x20\x01(\x08R\x0bDCJECFMMIB\
-    C\x12\x20\n\x0bPFBHGAHAFMD\x18\x03\x20\x01(\x08R\x0bPFBHGAHAFMD\x12\x20\
-    \n\x0bGNFDDPEMMFN\x18\x04\x20\x01(\x08R\x0bGNFDDPEMMFN\x12\x20\n\x0bAACO\
-    EHCFNDB\x18\x05\x20\x01(\x08R\x0bAACOEHCFNDB\x12\x20\n\x0bIOJEAOCOBBF\
-    \x18\x08\x20\x01(\x08R\x0bIOJEAOCOBBF\x12\x20\n\x0bDGCNHMIHFJB\x18\t\x20\
-    \x01(\x08R\x0bDGCNHMIHFJB\x12\x20\n\x0bBOMGNMDOGLM\x18\n\x20\x01(\x08R\
-    \x0bBOMGNMDOGLM\x12\x20\n\x0bNJAKOMDMFJD\x18\x0c\x20\x01(\x08R\x0bNJAKOM\
-    DMFJD\x12.\n\x0bOJPAODIHAJE\x18\r\x20\x01(\x0b2\x0c.PNOLLIAKGDBR\x0bOJPA\
-    ODIHAJE\x12\x20\n\x0bMAKOLELFLFH\x18\x0e\x20\x01(\x08R\x0bMAKOLELFLFH\
-    \x12\x20\n\x0bFDHEPCKLCAM\x18\x0f\x20\x01(\x08R\x0bFDHEPCKLCAM\x12!\n\
-    \x0bBBEEBBIDJHE\x18\x86\x03\x20\x01(\x08R\x0bBBEEBBIDJHE\x12/\n\x0bANKID\
-    JJINEI\x18\x93\t\x20\x01(\x0b2\x0c.LJFJOGEEGPJR\x0bANKIDJJINEI\x12'\n\
-    \x0bOKAHMFOINPM\x18\xb7\t\x20\x03(\x0b2\x04.KVPR\x0bOKAHMFOINPM\x12!\n\
-    \x0bGOKFNGFFMOB\x18\xd0\t\x20\x01(\x08R\x0bGOKFNGFFMOB\x12/\n\x0bCMFCOOE\
-    EECB\x18\x90\x0c\x20\x01(\x0b2\x0c.JPGACKPLGCDR\x0bCMFCOOEEECB\x12!\n\
-    \x0bLNGHIJGFDKP\x18\xd1\x0e\x20\x01(\x08R\x0bLNGHIJGFDKP\x12!\n\x0bHGPFF\
-    GKNPFB\x18\xe5\x0e\x20\x01(\x08R\x0bHGPFFGKNPFBb\x06proto3\
+    SettingInfo\x12\x20\n\x0bFDHEPCKLCAM\x18\x01\x20\x01(\x08R\x0bFDHEPCKLCA\
+    M\x12\x20\n\x0bAACOEHCFNDB\x18\x02\x20\x01(\x08R\x0bAACOEHCFNDB\x12\x20\
+    \n\x0bDGCNHMIHFJB\x18\x03\x20\x01(\x08R\x0bDGCNHMIHFJB\x12\x20\n\x0bMAKO\
+    LELFLFH\x18\x05\x20\x01(\x08R\x0bMAKOLELFLFH\x12\x20\n\x0bNJAKOMDMFJD\
+    \x18\x06\x20\x01(\x08R\x0bNJAKOMDMFJD\x12\x20\n\x0bIOJEAOCOBBF\x18\x07\
+    \x20\x01(\x08R\x0bIOJEAOCOBBF\x12\x20\n\x0bDCJECFMMIBC\x18\x08\x20\x01(\
+    \x08R\x0bDCJECFMMIBC\x12\x20\n\x0bPFBHGAHAFMD\x18\t\x20\x01(\x08R\x0bPFB\
+    HGAHAFMD\x12\x20\n\x0bGNFDDPEMMFN\x18\n\x20\x01(\x08R\x0bGNFDDPEMMFN\x12\
+    \x20\n\x0bBOMGNMDOGLM\x18\x0b\x20\x01(\x08R\x0bBOMGNMDOGLM\x12.\n\x0bOJP\
+    AODIHAJE\x18\r\x20\x01(\x0b2\x0c.PNOLLIAKGDBR\x0bOJPAODIHAJE\x12!\n\x0bL\
+    NGHIJGFDKP\x18\x85\x04\x20\x01(\x08R\x0bLNGHIJGFDKP\x12!\n\x0bBBEEBBIDJH\
+    E\x18\x8c\x05\x20\x01(\x08R\x0bBBEEBBIDJHE\x12'\n\x0bOKAHMFOINPM\x18\x9d\
+    \x08\x20\x03(\x0b2\x04.KVPR\x0bOKAHMFOINPM\x12/\n\x0bANKIDJJINEI\x18\xf8\
+    \x08\x20\x01(\x0b2\x0c.LJFJOGEEGPJR\x0bANKIDJJINEI\x12!\n\x0bHGPFFGKNPFB\
+    \x18\x99\n\x20\x01(\x08R\x0bHGPFFGKNPFB\x12/\n\x0bCMFCOOEEECB\x18\xfd\n\
+    \x20\x01(\x0b2\x0c.JPGACKPLGCDR\x0bCMFCOOEEECB\x12!\n\x0bGOKFNGFFMOB\x18\
+    \x8d\x0e\x20\x01(\x08R\x0bGOKFNGFFMOBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

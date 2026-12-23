@@ -79,10 +79,10 @@ impl ::protobuf::Message for FateRinStartHouguMapFightCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                40 => {
                     self.CCOOCEEAKFI = is.read_uint32()?;
                 },
-                56 => {
+                72 => {
                     self.JBIFGIHHMNO = is.read_bool()?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for FateRinStartHouguMapFightCsReq {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.CCOOCEEAKFI != 0 {
-            my_size += ::protobuf::rt::uint32_size(2, self.CCOOCEEAKFI);
+            my_size += ::protobuf::rt::uint32_size(5, self.CCOOCEEAKFI);
         }
         if self.JBIFGIHHMNO != false {
             my_size += 1 + 1;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for FateRinStartHouguMapFightCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.CCOOCEEAKFI != 0 {
-            os.write_uint32(2, self.CCOOCEEAKFI)?;
+            os.write_uint32(5, self.CCOOCEEAKFI)?;
         }
         if self.JBIFGIHHMNO != false {
-            os.write_bool(7, self.JBIFGIHHMNO)?;
+            os.write_bool(9, self.JBIFGIHHMNO)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for FateRinStartHouguMapFightCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n$FateRinStartHouguMapFightCsReq.proto\"d\n\x1eFateRinStartHouguMapFigh\
-    tCsReq\x12\x20\n\x0bCCOOCEEAKFI\x18\x02\x20\x01(\rR\x0bCCOOCEEAKFI\x12\
-    \x20\n\x0bJBIFGIHHMNO\x18\x07\x20\x01(\x08R\x0bJBIFGIHHMNOb\x06proto3\
+    tCsReq\x12\x20\n\x0bCCOOCEEAKFI\x18\x05\x20\x01(\rR\x0bCCOOCEEAKFI\x12\
+    \x20\n\x0bJBIFGIHHMNO\x18\t\x20\x01(\x08R\x0bJBIFGIHHMNOb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

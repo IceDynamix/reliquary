@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct Shop {
     // message fields
-    // @@protoc_insertion_point(field:Shop.end_time)
-    pub end_time: i64,
-    // @@protoc_insertion_point(field:Shop.city_level)
-    pub city_level: u32,
-    // @@protoc_insertion_point(field:Shop.begin_time)
-    pub begin_time: i64,
     // @@protoc_insertion_point(field:Shop.city_exp)
     pub city_exp: u32,
-    // @@protoc_insertion_point(field:Shop.goods_list)
-    pub goods_list: ::std::vec::Vec<super::Goods::Goods>,
+    // @@protoc_insertion_point(field:Shop.city_level)
+    pub city_level: u32,
     // @@protoc_insertion_point(field:Shop.shop_id)
     pub shop_id: u32,
+    // @@protoc_insertion_point(field:Shop.begin_time)
+    pub begin_time: i64,
+    // @@protoc_insertion_point(field:Shop.end_time)
+    pub end_time: i64,
+    // @@protoc_insertion_point(field:Shop.goods_list)
+    pub goods_list: ::std::vec::Vec<super::Goods::Goods>,
     // @@protoc_insertion_point(field:Shop.city_taken_level_reward)
     pub city_taken_level_reward: u64,
     // special fields
@@ -62,9 +62,9 @@ impl Shop {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "end_time",
-            |m: &Shop| { &m.end_time },
-            |m: &mut Shop| { &mut m.end_time },
+            "city_exp",
+            |m: &Shop| { &m.city_exp },
+            |m: &mut Shop| { &mut m.city_exp },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "city_level",
@@ -72,24 +72,24 @@ impl Shop {
             |m: &mut Shop| { &mut m.city_level },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "shop_id",
+            |m: &Shop| { &m.shop_id },
+            |m: &mut Shop| { &mut m.shop_id },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "begin_time",
             |m: &Shop| { &m.begin_time },
             |m: &mut Shop| { &mut m.begin_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "city_exp",
-            |m: &Shop| { &m.city_exp },
-            |m: &mut Shop| { &mut m.city_exp },
+            "end_time",
+            |m: &Shop| { &m.end_time },
+            |m: &mut Shop| { &mut m.end_time },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "goods_list",
             |m: &Shop| { &m.goods_list },
             |m: &mut Shop| { &mut m.goods_list },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "shop_id",
-            |m: &Shop| { &m.shop_id },
-            |m: &mut Shop| { &mut m.shop_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "city_taken_level_reward",
@@ -114,23 +114,23 @@ impl ::protobuf::Message for Shop {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.end_time = is.read_int64()?;
-                },
-                32 => {
-                    self.city_level = is.read_uint32()?;
-                },
-                40 => {
-                    self.begin_time = is.read_int64()?;
-                },
-                48 => {
+                16 => {
                     self.city_exp = is.read_uint32()?;
                 },
-                58 => {
-                    self.goods_list.push(is.read_message()?);
+                24 => {
+                    self.city_level = is.read_uint32()?;
                 },
-                112 => {
+                48 => {
                     self.shop_id = is.read_uint32()?;
+                },
+                56 => {
+                    self.begin_time = is.read_int64()?;
+                },
+                64 => {
+                    self.end_time = is.read_int64()?;
+                },
+                98 => {
+                    self.goods_list.push(is.read_message()?);
                 },
                 120 => {
                     self.city_taken_level_reward = is.read_uint64()?;
@@ -147,25 +147,25 @@ impl ::protobuf::Message for Shop {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.end_time != 0 {
-            my_size += ::protobuf::rt::int64_size(3, self.end_time);
+        if self.city_exp != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.city_exp);
         }
         if self.city_level != 0 {
-            my_size += ::protobuf::rt::uint32_size(4, self.city_level);
+            my_size += ::protobuf::rt::uint32_size(3, self.city_level);
+        }
+        if self.shop_id != 0 {
+            my_size += ::protobuf::rt::uint32_size(6, self.shop_id);
         }
         if self.begin_time != 0 {
-            my_size += ::protobuf::rt::int64_size(5, self.begin_time);
+            my_size += ::protobuf::rt::int64_size(7, self.begin_time);
         }
-        if self.city_exp != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.city_exp);
+        if self.end_time != 0 {
+            my_size += ::protobuf::rt::int64_size(8, self.end_time);
         }
         for value in &self.goods_list {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.shop_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(14, self.shop_id);
-        }
         if self.city_taken_level_reward != 0 {
             my_size += ::protobuf::rt::uint64_size(15, self.city_taken_level_reward);
         }
@@ -175,24 +175,24 @@ impl ::protobuf::Message for Shop {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.end_time != 0 {
-            os.write_int64(3, self.end_time)?;
+        if self.city_exp != 0 {
+            os.write_uint32(2, self.city_exp)?;
         }
         if self.city_level != 0 {
-            os.write_uint32(4, self.city_level)?;
+            os.write_uint32(3, self.city_level)?;
+        }
+        if self.shop_id != 0 {
+            os.write_uint32(6, self.shop_id)?;
         }
         if self.begin_time != 0 {
-            os.write_int64(5, self.begin_time)?;
+            os.write_int64(7, self.begin_time)?;
         }
-        if self.city_exp != 0 {
-            os.write_uint32(6, self.city_exp)?;
+        if self.end_time != 0 {
+            os.write_int64(8, self.end_time)?;
         }
         for v in &self.goods_list {
-            ::protobuf::rt::write_message_field_with_cached_size(7, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
         };
-        if self.shop_id != 0 {
-            os.write_uint32(14, self.shop_id)?;
-        }
         if self.city_taken_level_reward != 0 {
             os.write_uint64(15, self.city_taken_level_reward)?;
         }
@@ -213,24 +213,24 @@ impl ::protobuf::Message for Shop {
     }
 
     fn clear(&mut self) {
-        self.end_time = 0;
-        self.city_level = 0;
-        self.begin_time = 0;
         self.city_exp = 0;
-        self.goods_list.clear();
+        self.city_level = 0;
         self.shop_id = 0;
+        self.begin_time = 0;
+        self.end_time = 0;
+        self.goods_list.clear();
         self.city_taken_level_reward = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static Shop {
         static instance: Shop = Shop {
-            end_time: 0,
-            city_level: 0,
-            begin_time: 0,
             city_exp: 0,
-            goods_list: ::std::vec::Vec::new(),
+            city_level: 0,
             shop_id: 0,
+            begin_time: 0,
+            end_time: 0,
+            goods_list: ::std::vec::Vec::new(),
             city_taken_level_reward: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -256,13 +256,13 @@ impl ::protobuf::reflect::ProtobufValue for Shop {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\nShop.proto\x1a\x0bGoods.proto\"\xf1\x01\n\x04Shop\x12\x19\n\x08end_t\
-    ime\x18\x03\x20\x01(\x03R\x07endTime\x12\x1d\n\ncity_level\x18\x04\x20\
-    \x01(\rR\tcityLevel\x12\x1d\n\nbegin_time\x18\x05\x20\x01(\x03R\tbeginTi\
-    me\x12\x19\n\x08city_exp\x18\x06\x20\x01(\rR\x07cityExp\x12%\n\ngoods_li\
-    st\x18\x07\x20\x03(\x0b2\x06.GoodsR\tgoodsList\x12\x17\n\x07shop_id\x18\
-    \x0e\x20\x01(\rR\x06shopId\x125\n\x17city_taken_level_reward\x18\x0f\x20\
-    \x01(\x04R\x14cityTakenLevelRewardb\x06proto3\
+    \n\nShop.proto\x1a\x0bGoods.proto\"\xf1\x01\n\x04Shop\x12\x19\n\x08city_\
+    exp\x18\x02\x20\x01(\rR\x07cityExp\x12\x1d\n\ncity_level\x18\x03\x20\x01\
+    (\rR\tcityLevel\x12\x17\n\x07shop_id\x18\x06\x20\x01(\rR\x06shopId\x12\
+    \x1d\n\nbegin_time\x18\x07\x20\x01(\x03R\tbeginTime\x12\x19\n\x08end_tim\
+    e\x18\x08\x20\x01(\x03R\x07endTime\x12%\n\ngoods_list\x18\x0c\x20\x03(\
+    \x0b2\x06.GoodsR\tgoodsList\x125\n\x17city_taken_level_reward\x18\x0f\
+    \x20\x01(\x04R\x14cityTakenLevelRewardb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -79,7 +79,7 @@ impl ::protobuf::Message for EnterTreasureDungeonCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                82 => {
+                66 => {
                     self.avatar_list.push(is.read_message()?);
                 },
                 120 => {
@@ -111,7 +111,7 @@ impl ::protobuf::Message for EnterTreasureDungeonCsReq {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         for v in &self.avatar_list {
-            ::protobuf::rt::write_message_field_with_cached_size(10, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(8, v, os)?;
         };
         if self.EICEKDBENKM != 0 {
             os.write_uint32(15, self.EICEKDBENKM)?;
@@ -167,9 +167,9 @@ impl ::protobuf::reflect::ProtobufValue for EnterTreasureDungeonCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1fEnterTreasureDungeonCsReq.proto\x1a\x11IOKGDDDHHPD.proto\"l\n\x19E\
-    nterTreasureDungeonCsReq\x12-\n\x0bavatar_list\x18\n\x20\x03(\x0b2\x0c.I\
-    OKGDDDHHPDR\navatarList\x12\x20\n\x0bEICEKDBENKM\x18\x0f\x20\x01(\rR\x0b\
-    EICEKDBENKMb\x06proto3\
+    nterTreasureDungeonCsReq\x12-\n\x0bavatar_list\x18\x08\x20\x03(\x0b2\x0c\
+    .IOKGDDDHHPDR\navatarList\x12\x20\n\x0bEICEKDBENKM\x18\x0f\x20\x01(\rR\
+    \x0bEICEKDBENKMb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

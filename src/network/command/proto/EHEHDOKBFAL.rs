@@ -30,8 +30,8 @@ pub struct EHEHDOKBFAL {
     // message fields
     // @@protoc_insertion_point(field:EHEHDOKBFAL.FHCKALAHCIA)
     pub FHCKALAHCIA: ::protobuf::MessageField<super::CBINFLPNCFD::CBINFLPNCFD>,
-    // @@protoc_insertion_point(field:EHEHDOKBFAL.damage)
-    pub damage: ::std::vec::Vec<super::IMDNFIKKJHK::IMDNFIKKJHK>,
+    // @@protoc_insertion_point(field:EHEHDOKBFAL.IMKHIDEBGEB)
+    pub IMKHIDEBGEB: ::std::vec::Vec<super::IMDNFIKKJHK::IMDNFIKKJHK>,
     // @@protoc_insertion_point(field:EHEHDOKBFAL.LGAJNMNOAEM)
     pub LGAJNMNOAEM: ::std::vec::Vec<super::LDNMAIIKMGD::LDNMAIIKMGD>,
     // @@protoc_insertion_point(field:EHEHDOKBFAL.ECAFIFEICIB)
@@ -61,9 +61,9 @@ impl EHEHDOKBFAL {
             |m: &mut EHEHDOKBFAL| { &mut m.FHCKALAHCIA },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
-            "damage",
-            |m: &EHEHDOKBFAL| { &m.damage },
-            |m: &mut EHEHDOKBFAL| { &mut m.damage },
+            "IMKHIDEBGEB",
+            |m: &EHEHDOKBFAL| { &m.IMKHIDEBGEB },
+            |m: &mut EHEHDOKBFAL| { &mut m.IMKHIDEBGEB },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "LGAJNMNOAEM",
@@ -97,7 +97,7 @@ impl ::protobuf::Message for EHEHDOKBFAL {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.FHCKALAHCIA)?;
                 },
                 18 => {
-                    self.damage.push(is.read_message()?);
+                    self.IMKHIDEBGEB.push(is.read_message()?);
                 },
                 26 => {
                     self.LGAJNMNOAEM.push(is.read_message()?);
@@ -121,7 +121,7 @@ impl ::protobuf::Message for EHEHDOKBFAL {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        for value in &self.damage {
+        for value in &self.IMKHIDEBGEB {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
@@ -142,7 +142,7 @@ impl ::protobuf::Message for EHEHDOKBFAL {
         if let Some(v) = self.FHCKALAHCIA.as_ref() {
             ::protobuf::rt::write_message_field_with_cached_size(1, v, os)?;
         }
-        for v in &self.damage {
+        for v in &self.IMKHIDEBGEB {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
         for v in &self.LGAJNMNOAEM {
@@ -169,7 +169,7 @@ impl ::protobuf::Message for EHEHDOKBFAL {
 
     fn clear(&mut self) {
         self.FHCKALAHCIA.clear();
-        self.damage.clear();
+        self.IMKHIDEBGEB.clear();
         self.LGAJNMNOAEM.clear();
         self.ECAFIFEICIB.clear();
         self.special_fields.clear();
@@ -178,7 +178,7 @@ impl ::protobuf::Message for EHEHDOKBFAL {
     fn default_instance() -> &'static EHEHDOKBFAL {
         static instance: EHEHDOKBFAL = EHEHDOKBFAL {
             FHCKALAHCIA: ::protobuf::MessageField::none(),
-            damage: ::std::vec::Vec::new(),
+            IMKHIDEBGEB: ::std::vec::Vec::new(),
             LGAJNMNOAEM: ::std::vec::Vec::new(),
             ECAFIFEICIB: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
@@ -206,12 +206,12 @@ impl ::protobuf::reflect::ProtobufValue for EHEHDOKBFAL {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EHEHDOKBFAL.proto\x1a\x11CBINFLPNCFD.proto\x1a\x11IMDNFIKKJHK.prot\
-    o\x1a\x11LDNMAIIKMGD.proto\x1a\x11MODNJLMIFJD.proto\"\xc3\x01\n\x0bEHEHD\
+    o\x1a\x11LDNMAIIKMGD.proto\x1a\x11MODNJLMIFJD.proto\"\xcd\x01\n\x0bEHEHD\
     OKBFAL\x12.\n\x0bFHCKALAHCIA\x18\x01\x20\x01(\x0b2\x0c.CBINFLPNCFDR\x0bF\
-    HCKALAHCIA\x12$\n\x06damage\x18\x02\x20\x03(\x0b2\x0c.IMDNFIKKJHKR\x06da\
-    mage\x12.\n\x0bLGAJNMNOAEM\x18\x03\x20\x03(\x0b2\x0c.LDNMAIIKMGDR\x0bLGA\
-    JNMNOAEM\x12.\n\x0bECAFIFEICIB\x18\x04\x20\x03(\x0b2\x0c.MODNJLMIFJDR\
-    \x0bECAFIFEICIBb\x06proto3\
+    HCKALAHCIA\x12.\n\x0bIMKHIDEBGEB\x18\x02\x20\x03(\x0b2\x0c.IMDNFIKKJHKR\
+    \x0bIMKHIDEBGEB\x12.\n\x0bLGAJNMNOAEM\x18\x03\x20\x03(\x0b2\x0c.LDNMAIIK\
+    MGDR\x0bLGAJNMNOAEM\x12.\n\x0bECAFIFEICIB\x18\x04\x20\x03(\x0b2\x0c.MODN\
+    JLMIFJDR\x0bECAFIFEICIBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

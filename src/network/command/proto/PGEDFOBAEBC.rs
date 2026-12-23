@@ -30,10 +30,10 @@ pub struct PGEDFOBAEBC {
     // message fields
     // @@protoc_insertion_point(field:PGEDFOBAEBC.FCFLEFOKLFD)
     pub FCFLEFOKLFD: u32,
-    // @@protoc_insertion_point(field:PGEDFOBAEBC.OMFGAABELHE)
-    pub OMFGAABELHE: u32,
     // @@protoc_insertion_point(field:PGEDFOBAEBC.PLFMKDOCPLP)
     pub PLFMKDOCPLP: u32,
+    // @@protoc_insertion_point(field:PGEDFOBAEBC.OMFGAABELHE)
+    pub OMFGAABELHE: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PGEDFOBAEBC.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -59,14 +59,14 @@ impl PGEDFOBAEBC {
             |m: &mut PGEDFOBAEBC| { &mut m.FCFLEFOKLFD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "OMFGAABELHE",
-            |m: &PGEDFOBAEBC| { &m.OMFGAABELHE },
-            |m: &mut PGEDFOBAEBC| { &mut m.OMFGAABELHE },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PLFMKDOCPLP",
             |m: &PGEDFOBAEBC| { &m.PLFMKDOCPLP },
             |m: &mut PGEDFOBAEBC| { &mut m.PLFMKDOCPLP },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "OMFGAABELHE",
+            |m: &PGEDFOBAEBC| { &m.OMFGAABELHE },
+            |m: &mut PGEDFOBAEBC| { &mut m.OMFGAABELHE },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PGEDFOBAEBC>(
             "PGEDFOBAEBC",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for PGEDFOBAEBC {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                40 => {
+                16 => {
                     self.FCFLEFOKLFD = is.read_uint32()?;
-                },
-                64 => {
-                    self.OMFGAABELHE = is.read_uint32()?;
                 },
                 112 => {
                     self.PLFMKDOCPLP = is.read_uint32()?;
+                },
+                120 => {
+                    self.OMFGAABELHE = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -108,13 +108,13 @@ impl ::protobuf::Message for PGEDFOBAEBC {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.FCFLEFOKLFD != 0 {
-            my_size += ::protobuf::rt::uint32_size(5, self.FCFLEFOKLFD);
-        }
-        if self.OMFGAABELHE != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.OMFGAABELHE);
+            my_size += ::protobuf::rt::uint32_size(2, self.FCFLEFOKLFD);
         }
         if self.PLFMKDOCPLP != 0 {
             my_size += ::protobuf::rt::uint32_size(14, self.PLFMKDOCPLP);
+        }
+        if self.OMFGAABELHE != 0 {
+            my_size += ::protobuf::rt::uint32_size(15, self.OMFGAABELHE);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,13 +123,13 @@ impl ::protobuf::Message for PGEDFOBAEBC {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.FCFLEFOKLFD != 0 {
-            os.write_uint32(5, self.FCFLEFOKLFD)?;
-        }
-        if self.OMFGAABELHE != 0 {
-            os.write_uint32(8, self.OMFGAABELHE)?;
+            os.write_uint32(2, self.FCFLEFOKLFD)?;
         }
         if self.PLFMKDOCPLP != 0 {
             os.write_uint32(14, self.PLFMKDOCPLP)?;
+        }
+        if self.OMFGAABELHE != 0 {
+            os.write_uint32(15, self.OMFGAABELHE)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,16 +149,16 @@ impl ::protobuf::Message for PGEDFOBAEBC {
 
     fn clear(&mut self) {
         self.FCFLEFOKLFD = 0;
-        self.OMFGAABELHE = 0;
         self.PLFMKDOCPLP = 0;
+        self.OMFGAABELHE = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PGEDFOBAEBC {
         static instance: PGEDFOBAEBC = PGEDFOBAEBC {
             FCFLEFOKLFD: 0,
-            OMFGAABELHE: 0,
             PLFMKDOCPLP: 0,
+            OMFGAABELHE: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for PGEDFOBAEBC {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11PGEDFOBAEBC.proto\"s\n\x0bPGEDFOBAEBC\x12\x20\n\x0bFCFLEFOKLFD\x18\
-    \x05\x20\x01(\rR\x0bFCFLEFOKLFD\x12\x20\n\x0bOMFGAABELHE\x18\x08\x20\x01\
-    (\rR\x0bOMFGAABELHE\x12\x20\n\x0bPLFMKDOCPLP\x18\x0e\x20\x01(\rR\x0bPLFM\
-    KDOCPLPb\x06proto3\
+    \x02\x20\x01(\rR\x0bFCFLEFOKLFD\x12\x20\n\x0bPLFMKDOCPLP\x18\x0e\x20\x01\
+    (\rR\x0bPLFMKDOCPLP\x12\x20\n\x0bOMFGAABELHE\x18\x0f\x20\x01(\rR\x0bOMFG\
+    AABELHEb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

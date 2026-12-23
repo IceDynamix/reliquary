@@ -79,10 +79,10 @@ impl ::protobuf::Message for EJHDAJAGFIJ {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                48 => {
+                16 => {
                     self.AEAHOGPJKEF = is.read_uint32()?;
                 },
-                104 => {
+                32 => {
                     self.DOFNEAPHMKH = is.read_bool()?;
                 },
                 tag => {
@@ -98,7 +98,7 @@ impl ::protobuf::Message for EJHDAJAGFIJ {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.AEAHOGPJKEF != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.AEAHOGPJKEF);
+            my_size += ::protobuf::rt::uint32_size(2, self.AEAHOGPJKEF);
         }
         if self.DOFNEAPHMKH != false {
             my_size += 1 + 1;
@@ -110,10 +110,10 @@ impl ::protobuf::Message for EJHDAJAGFIJ {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.AEAHOGPJKEF != 0 {
-            os.write_uint32(6, self.AEAHOGPJKEF)?;
+            os.write_uint32(2, self.AEAHOGPJKEF)?;
         }
         if self.DOFNEAPHMKH != false {
-            os.write_bool(13, self.DOFNEAPHMKH)?;
+            os.write_bool(4, self.DOFNEAPHMKH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -166,8 +166,8 @@ impl ::protobuf::reflect::ProtobufValue for EJHDAJAGFIJ {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11EJHDAJAGFIJ.proto\"Q\n\x0bEJHDAJAGFIJ\x12\x20\n\x0bAEAHOGPJKEF\x18\
-    \x06\x20\x01(\rR\x0bAEAHOGPJKEF\x12\x20\n\x0bDOFNEAPHMKH\x18\r\x20\x01(\
-    \x08R\x0bDOFNEAPHMKHb\x06proto3\
+    \x02\x20\x01(\rR\x0bAEAHOGPJKEF\x12\x20\n\x0bDOFNEAPHMKH\x18\x04\x20\x01\
+    (\x08R\x0bDOFNEAPHMKHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

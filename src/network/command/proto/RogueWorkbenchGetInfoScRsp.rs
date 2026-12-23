@@ -94,7 +94,7 @@ impl ::protobuf::Message for RogueWorkbenchGetInfoScRsp {
                     is.pop_limit(old_limit);
                     self.NJAPFMHHPPA.insert(key, value);
                 },
-                48 => {
+                40 => {
                     self.retcode = is.read_uint32()?;
                 },
                 tag => {
@@ -117,7 +117,7 @@ impl ::protobuf::Message for RogueWorkbenchGetInfoScRsp {
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(entry_size) + entry_size
         };
         if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(6, self.retcode);
+            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -136,7 +136,7 @@ impl ::protobuf::Message for RogueWorkbenchGetInfoScRsp {
             ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
         if self.retcode != 0 {
-            os.write_uint32(6, self.retcode)?;
+            os.write_uint32(5, self.retcode)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -187,7 +187,7 @@ static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x20RogueWorkbenchGetInfoScRsp.proto\x1a\x11BCOEGNBGJFC.proto\"\xd4\
     \x01\n\x1aRogueWorkbenchGetInfoScRsp\x12N\n\x0bNJAPFMHHPPA\x18\x01\x20\
     \x03(\x0b2,.RogueWorkbenchGetInfoScRsp.NJAPFMHHPPAEntryR\x0bNJAPFMHHPPA\
-    \x12\x18\n\x07retcode\x18\x06\x20\x01(\rR\x07retcode\x1aL\n\x10NJAPFMHHP\
+    \x12\x18\n\x07retcode\x18\x05\x20\x01(\rR\x07retcode\x1aL\n\x10NJAPFMHHP\
     PAEntry\x12\x10\n\x03key\x18\x01\x20\x01(\rR\x03key\x12\"\n\x05value\x18\
     \x02\x20\x01(\x0b2\x0c.BCOEGNBGJFCR\x05value:\x028\x01b\x06proto3\
 ";

@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct EnhanceRogueBuffCsReq {
     // message fields
-    // @@protoc_insertion_point(field:EnhanceRogueBuffCsReq.maze_buff_id)
-    pub maze_buff_id: u32,
+    // @@protoc_insertion_point(field:EnhanceRogueBuffCsReq.EFPFMFGLGDG)
+    pub EFPFMFGLGDG: u32,
     // special fields
     // @@protoc_insertion_point(special_field:EnhanceRogueBuffCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl EnhanceRogueBuffCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "maze_buff_id",
-            |m: &EnhanceRogueBuffCsReq| { &m.maze_buff_id },
-            |m: &mut EnhanceRogueBuffCsReq| { &mut m.maze_buff_id },
+            "EFPFMFGLGDG",
+            |m: &EnhanceRogueBuffCsReq| { &m.EFPFMFGLGDG },
+            |m: &mut EnhanceRogueBuffCsReq| { &mut m.EFPFMFGLGDG },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<EnhanceRogueBuffCsReq>(
             "EnhanceRogueBuffCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for EnhanceRogueBuffCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
-                    self.maze_buff_id = is.read_uint32()?;
+                112 => {
+                    self.EFPFMFGLGDG = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for EnhanceRogueBuffCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.maze_buff_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.maze_buff_id);
+        if self.EFPFMFGLGDG != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.EFPFMFGLGDG);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for EnhanceRogueBuffCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.maze_buff_id != 0 {
-            os.write_uint32(10, self.maze_buff_id)?;
+        if self.EFPFMFGLGDG != 0 {
+            os.write_uint32(14, self.EFPFMFGLGDG)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for EnhanceRogueBuffCsReq {
     }
 
     fn clear(&mut self) {
-        self.maze_buff_id = 0;
+        self.EFPFMFGLGDG = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static EnhanceRogueBuffCsReq {
         static instance: EnhanceRogueBuffCsReq = EnhanceRogueBuffCsReq {
-            maze_buff_id: 0,
+            EFPFMFGLGDG: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for EnhanceRogueBuffCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bEnhanceRogueBuffCsReq.proto\"9\n\x15EnhanceRogueBuffCsReq\x12\x20\
-    \n\x0cmaze_buff_id\x18\n\x20\x01(\rR\nmazeBuffIdb\x06proto3\
+    \n\x0bEFPFMFGLGDG\x18\x0e\x20\x01(\rR\x0bEFPFMFGLGDGb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

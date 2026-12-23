@@ -30,8 +30,8 @@ pub struct PKENAGKIECB {
     // message fields
     // @@protoc_insertion_point(field:PKENAGKIECB.CLEKAKLPNBP)
     pub CLEKAKLPNBP: u32,
-    // @@protoc_insertion_point(field:PKENAGKIECB.unlock_timestamp)
-    pub unlock_timestamp: i64,
+    // @@protoc_insertion_point(field:PKENAGKIECB.unlock_time)
+    pub unlock_time: i64,
     // special fields
     // @@protoc_insertion_point(special_field:PKENAGKIECB.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl PKENAGKIECB {
             |m: &mut PKENAGKIECB| { &mut m.CLEKAKLPNBP },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "unlock_timestamp",
-            |m: &PKENAGKIECB| { &m.unlock_timestamp },
-            |m: &mut PKENAGKIECB| { &mut m.unlock_timestamp },
+            "unlock_time",
+            |m: &PKENAGKIECB| { &m.unlock_time },
+            |m: &mut PKENAGKIECB| { &mut m.unlock_time },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PKENAGKIECB>(
             "PKENAGKIECB",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for PKENAGKIECB {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                80 => {
                     self.CLEKAKLPNBP = is.read_uint32()?;
                 },
-                80 => {
-                    self.unlock_timestamp = is.read_int64()?;
+                120 => {
+                    self.unlock_time = is.read_int64()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -98,10 +98,10 @@ impl ::protobuf::Message for PKENAGKIECB {
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
         if self.CLEKAKLPNBP != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.CLEKAKLPNBP);
+            my_size += ::protobuf::rt::uint32_size(10, self.CLEKAKLPNBP);
         }
-        if self.unlock_timestamp != 0 {
-            my_size += ::protobuf::rt::int64_size(10, self.unlock_timestamp);
+        if self.unlock_time != 0 {
+            my_size += ::protobuf::rt::int64_size(15, self.unlock_time);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -110,10 +110,10 @@ impl ::protobuf::Message for PKENAGKIECB {
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
         if self.CLEKAKLPNBP != 0 {
-            os.write_uint32(1, self.CLEKAKLPNBP)?;
+            os.write_uint32(10, self.CLEKAKLPNBP)?;
         }
-        if self.unlock_timestamp != 0 {
-            os.write_int64(10, self.unlock_timestamp)?;
+        if self.unlock_time != 0 {
+            os.write_int64(15, self.unlock_time)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -133,14 +133,14 @@ impl ::protobuf::Message for PKENAGKIECB {
 
     fn clear(&mut self) {
         self.CLEKAKLPNBP = 0;
-        self.unlock_timestamp = 0;
+        self.unlock_time = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PKENAGKIECB {
         static instance: PKENAGKIECB = PKENAGKIECB {
             CLEKAKLPNBP: 0,
-            unlock_timestamp: 0,
+            unlock_time: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for PKENAGKIECB {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11PKENAGKIECB.proto\"Z\n\x0bPKENAGKIECB\x12\x20\n\x0bCLEKAKLPNBP\x18\
-    \x01\x20\x01(\rR\x0bCLEKAKLPNBP\x12)\n\x10unlock_timestamp\x18\n\x20\x01\
-    (\x03R\x0funlockTimestampb\x06proto3\
+    \n\x11PKENAGKIECB.proto\"P\n\x0bPKENAGKIECB\x12\x20\n\x0bCLEKAKLPNBP\x18\
+    \n\x20\x01(\rR\x0bCLEKAKLPNBP\x12\x1f\n\x0bunlock_time\x18\x0f\x20\x01(\
+    \x03R\nunlockTimeb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

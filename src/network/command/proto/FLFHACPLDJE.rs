@@ -45,7 +45,7 @@ impl FLFHACPLDJE {
         ::std::default::Default::default()
     }
 
-    // uint32 gold = 2;
+    // uint32 gold = 8;
 
     pub fn gold(&self) -> u32 {
         match self.OFJBCEDFLKL {
@@ -154,7 +154,7 @@ impl ::protobuf::Message for FLFHACPLDJE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                16 => {
+                64 => {
                     self.OFJBCEDFLKL = ::std::option::Option::Some(flfhacpldje::OFJBCEDFLKL::Gold(is.read_uint32()?));
                 },
                 106 => {
@@ -175,7 +175,7 @@ impl ::protobuf::Message for FLFHACPLDJE {
         if let ::std::option::Option::Some(ref v) = self.OFJBCEDFLKL {
             match v {
                 &flfhacpldje::OFJBCEDFLKL::Gold(v) => {
-                    my_size += ::protobuf::rt::uint32_size(2, v);
+                    my_size += ::protobuf::rt::uint32_size(8, v);
                 },
                 &flfhacpldje::OFJBCEDFLKL::BDPIMPJOJBK(ref v) => {
                     let len = v.compute_size();
@@ -192,7 +192,7 @@ impl ::protobuf::Message for FLFHACPLDJE {
         if let ::std::option::Option::Some(ref v) = self.OFJBCEDFLKL {
             match v {
                 &flfhacpldje::OFJBCEDFLKL::Gold(v) => {
-                    os.write_uint32(2, v)?;
+                    os.write_uint32(8, v)?;
                 },
                 &flfhacpldje::OFJBCEDFLKL::BDPIMPJOJBK(ref v) => {
                     ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
@@ -279,7 +279,7 @@ pub mod flfhacpldje {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11FLFHACPLDJE.proto\x1a\x11PGECGKEKFNC.proto\"d\n\x0bFLFHACPLDJE\x12\
-    \x14\n\x04gold\x18\x02\x20\x01(\rH\0R\x04gold\x120\n\x0bBDPIMPJOJBK\x18\
+    \x14\n\x04gold\x18\x08\x20\x01(\rH\0R\x04gold\x120\n\x0bBDPIMPJOJBK\x18\
     \r\x20\x01(\x0b2\x0c.PGECGKEKFNCH\0R\x0bBDPIMPJOJBKB\r\n\x0bOFJBCEDFLKLb\
     \x06proto3\
 ";

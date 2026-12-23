@@ -28,18 +28,18 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct JECNOELJLKO {
     // message fields
-    // @@protoc_insertion_point(field:JECNOELJLKO.FIKHCEBOPMI)
-    pub FIKHCEBOPMI: u64,
-    // @@protoc_insertion_point(field:JECNOELJLKO.HIJJDGBOMDL)
-    pub HIJJDGBOMDL: i32,
-    // @@protoc_insertion_point(field:JECNOELJLKO.BFCGOELLNIP)
-    pub BFCGOELLNIP: ::std::vec::Vec<super::JBILGCPCJOD::JBILGCPCJOD>,
-    // @@protoc_insertion_point(field:JECNOELJLKO.NPCFKONPCCK)
-    pub NPCFKONPCCK: ::protobuf::EnumOrUnknown<super::PFPHJFEGDAA::PFPHJFEGDAA>,
     // @@protoc_insertion_point(field:JECNOELJLKO.BPBMJBIDIIC)
     pub BPBMJBIDIIC: u32,
+    // @@protoc_insertion_point(field:JECNOELJLKO.BFCGOELLNIP)
+    pub BFCGOELLNIP: ::std::vec::Vec<super::JBILGCPCJOD::JBILGCPCJOD>,
     // @@protoc_insertion_point(field:JECNOELJLKO.KNBGBCEBLDF)
     pub KNBGBCEBLDF: ::protobuf::MessageField<super::IPGIJFNAFLC::IPGIJFNAFLC>,
+    // @@protoc_insertion_point(field:JECNOELJLKO.cur_state)
+    pub cur_state: ::protobuf::EnumOrUnknown<super::PFPHJFEGDAA::PFPHJFEGDAA>,
+    // @@protoc_insertion_point(field:JECNOELJLKO.HIJJDGBOMDL)
+    pub HIJJDGBOMDL: i32,
+    // @@protoc_insertion_point(field:JECNOELJLKO.FIKHCEBOPMI)
+    pub FIKHCEBOPMI: u64,
     // @@protoc_insertion_point(field:JECNOELJLKO.LPOPKEGOLHB)
     pub LPOPKEGOLHB: ::std::vec::Vec<u32>,
     // special fields
@@ -62,34 +62,34 @@ impl JECNOELJLKO {
         let mut fields = ::std::vec::Vec::with_capacity(7);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FIKHCEBOPMI",
-            |m: &JECNOELJLKO| { &m.FIKHCEBOPMI },
-            |m: &mut JECNOELJLKO| { &mut m.FIKHCEBOPMI },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "HIJJDGBOMDL",
-            |m: &JECNOELJLKO| { &m.HIJJDGBOMDL },
-            |m: &mut JECNOELJLKO| { &mut m.HIJJDGBOMDL },
+            "BPBMJBIDIIC",
+            |m: &JECNOELJLKO| { &m.BPBMJBIDIIC },
+            |m: &mut JECNOELJLKO| { &mut m.BPBMJBIDIIC },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "BFCGOELLNIP",
             |m: &JECNOELJLKO| { &m.BFCGOELLNIP },
             |m: &mut JECNOELJLKO| { &mut m.BFCGOELLNIP },
         ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "NPCFKONPCCK",
-            |m: &JECNOELJLKO| { &m.NPCFKONPCCK },
-            |m: &mut JECNOELJLKO| { &mut m.NPCFKONPCCK },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BPBMJBIDIIC",
-            |m: &JECNOELJLKO| { &m.BPBMJBIDIIC },
-            |m: &mut JECNOELJLKO| { &mut m.BPBMJBIDIIC },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::IPGIJFNAFLC::IPGIJFNAFLC>(
             "KNBGBCEBLDF",
             |m: &JECNOELJLKO| { &m.KNBGBCEBLDF },
             |m: &mut JECNOELJLKO| { &mut m.KNBGBCEBLDF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "cur_state",
+            |m: &JECNOELJLKO| { &m.cur_state },
+            |m: &mut JECNOELJLKO| { &mut m.cur_state },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "HIJJDGBOMDL",
+            |m: &JECNOELJLKO| { &m.HIJJDGBOMDL },
+            |m: &mut JECNOELJLKO| { &mut m.HIJJDGBOMDL },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FIKHCEBOPMI",
+            |m: &JECNOELJLKO| { &m.FIKHCEBOPMI },
+            |m: &mut JECNOELJLKO| { &mut m.FIKHCEBOPMI },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_vec_simpler_accessor::<_, _>(
             "LPOPKEGOLHB",
@@ -114,28 +114,28 @@ impl ::protobuf::Message for JECNOELJLKO {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                24 => {
-                    self.FIKHCEBOPMI = is.read_uint64()?;
-                },
-                32 => {
-                    self.HIJJDGBOMDL = is.read_int32()?;
-                },
-                42 => {
-                    self.BFCGOELLNIP.push(is.read_message()?);
-                },
-                48 => {
-                    self.NPCFKONPCCK = is.read_enum_or_unknown()?;
-                },
-                64 => {
+                8 => {
                     self.BPBMJBIDIIC = is.read_uint32()?;
                 },
-                106 => {
+                18 => {
+                    self.BFCGOELLNIP.push(is.read_message()?);
+                },
+                26 => {
                     ::protobuf::rt::read_singular_message_into_field(is, &mut self.KNBGBCEBLDF)?;
                 },
-                122 => {
+                48 => {
+                    self.cur_state = is.read_enum_or_unknown()?;
+                },
+                64 => {
+                    self.HIJJDGBOMDL = is.read_int32()?;
+                },
+                80 => {
+                    self.FIKHCEBOPMI = is.read_uint64()?;
+                },
+                98 => {
                     is.read_repeated_packed_uint32_into(&mut self.LPOPKEGOLHB)?;
                 },
-                120 => {
+                96 => {
                     self.LPOPKEGOLHB.push(is.read_uint32()?);
                 },
                 tag => {
@@ -150,52 +150,52 @@ impl ::protobuf::Message for JECNOELJLKO {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.FIKHCEBOPMI != 0 {
-            my_size += ::protobuf::rt::uint64_size(3, self.FIKHCEBOPMI);
-        }
-        if self.HIJJDGBOMDL != 0 {
-            my_size += ::protobuf::rt::int32_size(4, self.HIJJDGBOMDL);
+        if self.BPBMJBIDIIC != 0 {
+            my_size += ::protobuf::rt::uint32_size(1, self.BPBMJBIDIIC);
         }
         for value in &self.BFCGOELLNIP {
             let len = value.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         };
-        if self.NPCFKONPCCK != ::protobuf::EnumOrUnknown::new(super::PFPHJFEGDAA::PFPHJFEGDAA::PFPHJFEGDAA_HGFFCFFBGDB) {
-            my_size += ::protobuf::rt::int32_size(6, self.NPCFKONPCCK.value());
-        }
-        if self.BPBMJBIDIIC != 0 {
-            my_size += ::protobuf::rt::uint32_size(8, self.BPBMJBIDIIC);
-        }
         if let Some(v) = self.KNBGBCEBLDF.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
-        my_size += ::protobuf::rt::vec_packed_uint32_size(15, &self.LPOPKEGOLHB);
+        if self.cur_state != ::protobuf::EnumOrUnknown::new(super::PFPHJFEGDAA::PFPHJFEGDAA::PFPHJFEGDAA_HGFFCFFBGDB) {
+            my_size += ::protobuf::rt::int32_size(6, self.cur_state.value());
+        }
+        if self.HIJJDGBOMDL != 0 {
+            my_size += ::protobuf::rt::int32_size(8, self.HIJJDGBOMDL);
+        }
+        if self.FIKHCEBOPMI != 0 {
+            my_size += ::protobuf::rt::uint64_size(10, self.FIKHCEBOPMI);
+        }
+        my_size += ::protobuf::rt::vec_packed_uint32_size(12, &self.LPOPKEGOLHB);
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
         my_size
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.FIKHCEBOPMI != 0 {
-            os.write_uint64(3, self.FIKHCEBOPMI)?;
-        }
-        if self.HIJJDGBOMDL != 0 {
-            os.write_int32(4, self.HIJJDGBOMDL)?;
+        if self.BPBMJBIDIIC != 0 {
+            os.write_uint32(1, self.BPBMJBIDIIC)?;
         }
         for v in &self.BFCGOELLNIP {
-            ::protobuf::rt::write_message_field_with_cached_size(5, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(2, v, os)?;
         };
-        if self.NPCFKONPCCK != ::protobuf::EnumOrUnknown::new(super::PFPHJFEGDAA::PFPHJFEGDAA::PFPHJFEGDAA_HGFFCFFBGDB) {
-            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.NPCFKONPCCK))?;
-        }
-        if self.BPBMJBIDIIC != 0 {
-            os.write_uint32(8, self.BPBMJBIDIIC)?;
-        }
         if let Some(v) = self.KNBGBCEBLDF.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(13, v, os)?;
+            ::protobuf::rt::write_message_field_with_cached_size(3, v, os)?;
         }
-        os.write_repeated_packed_uint32(15, &self.LPOPKEGOLHB)?;
+        if self.cur_state != ::protobuf::EnumOrUnknown::new(super::PFPHJFEGDAA::PFPHJFEGDAA::PFPHJFEGDAA_HGFFCFFBGDB) {
+            os.write_enum(6, ::protobuf::EnumOrUnknown::value(&self.cur_state))?;
+        }
+        if self.HIJJDGBOMDL != 0 {
+            os.write_int32(8, self.HIJJDGBOMDL)?;
+        }
+        if self.FIKHCEBOPMI != 0 {
+            os.write_uint64(10, self.FIKHCEBOPMI)?;
+        }
+        os.write_repeated_packed_uint32(12, &self.LPOPKEGOLHB)?;
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
     }
@@ -213,24 +213,24 @@ impl ::protobuf::Message for JECNOELJLKO {
     }
 
     fn clear(&mut self) {
-        self.FIKHCEBOPMI = 0;
-        self.HIJJDGBOMDL = 0;
-        self.BFCGOELLNIP.clear();
-        self.NPCFKONPCCK = ::protobuf::EnumOrUnknown::new(super::PFPHJFEGDAA::PFPHJFEGDAA::PFPHJFEGDAA_HGFFCFFBGDB);
         self.BPBMJBIDIIC = 0;
+        self.BFCGOELLNIP.clear();
         self.KNBGBCEBLDF.clear();
+        self.cur_state = ::protobuf::EnumOrUnknown::new(super::PFPHJFEGDAA::PFPHJFEGDAA::PFPHJFEGDAA_HGFFCFFBGDB);
+        self.HIJJDGBOMDL = 0;
+        self.FIKHCEBOPMI = 0;
         self.LPOPKEGOLHB.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static JECNOELJLKO {
         static instance: JECNOELJLKO = JECNOELJLKO {
-            FIKHCEBOPMI: 0,
-            HIJJDGBOMDL: 0,
-            BFCGOELLNIP: ::std::vec::Vec::new(),
-            NPCFKONPCCK: ::protobuf::EnumOrUnknown::from_i32(0),
             BPBMJBIDIIC: 0,
+            BFCGOELLNIP: ::std::vec::Vec::new(),
             KNBGBCEBLDF: ::protobuf::MessageField::none(),
+            cur_state: ::protobuf::EnumOrUnknown::from_i32(0),
+            HIJJDGBOMDL: 0,
+            FIKHCEBOPMI: 0,
             LPOPKEGOLHB: ::std::vec::Vec::new(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
@@ -257,14 +257,14 @@ impl ::protobuf::reflect::ProtobufValue for JECNOELJLKO {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x11JECNOELJLKO.proto\x1a\x11IPGIJFNAFLC.proto\x1a\x11JBILGCPCJOD.prot\
-    o\x1a\x11PFPHJFEGDAA.proto\"\xa5\x02\n\x0bJECNOELJLKO\x12\x20\n\x0bFIKHC\
-    EBOPMI\x18\x03\x20\x01(\x04R\x0bFIKHCEBOPMI\x12\x20\n\x0bHIJJDGBOMDL\x18\
-    \x04\x20\x01(\x05R\x0bHIJJDGBOMDL\x12.\n\x0bBFCGOELLNIP\x18\x05\x20\x03(\
-    \x0b2\x0c.JBILGCPCJODR\x0bBFCGOELLNIP\x12.\n\x0bNPCFKONPCCK\x18\x06\x20\
-    \x01(\x0e2\x0c.PFPHJFEGDAAR\x0bNPCFKONPCCK\x12\x20\n\x0bBPBMJBIDIIC\x18\
-    \x08\x20\x01(\rR\x0bBPBMJBIDIIC\x12.\n\x0bKNBGBCEBLDF\x18\r\x20\x01(\x0b\
-    2\x0c.IPGIJFNAFLCR\x0bKNBGBCEBLDF\x12\x20\n\x0bLPOPKEGOLHB\x18\x0f\x20\
-    \x03(\rR\x0bLPOPKEGOLHBb\x06proto3\
+    o\x1a\x11PFPHJFEGDAA.proto\"\xa0\x02\n\x0bJECNOELJLKO\x12\x20\n\x0bBPBMJ\
+    BIDIIC\x18\x01\x20\x01(\rR\x0bBPBMJBIDIIC\x12.\n\x0bBFCGOELLNIP\x18\x02\
+    \x20\x03(\x0b2\x0c.JBILGCPCJODR\x0bBFCGOELLNIP\x12.\n\x0bKNBGBCEBLDF\x18\
+    \x03\x20\x01(\x0b2\x0c.IPGIJFNAFLCR\x0bKNBGBCEBLDF\x12)\n\tcur_state\x18\
+    \x06\x20\x01(\x0e2\x0c.PFPHJFEGDAAR\x08curState\x12\x20\n\x0bHIJJDGBOMDL\
+    \x18\x08\x20\x01(\x05R\x0bHIJJDGBOMDL\x12\x20\n\x0bFIKHCEBOPMI\x18\n\x20\
+    \x01(\x04R\x0bFIKHCEBOPMI\x12\x20\n\x0bLPOPKEGOLHB\x18\x0c\x20\x03(\rR\
+    \x0bLPOPKEGOLHBb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

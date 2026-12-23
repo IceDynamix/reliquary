@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct FateShopSellBuffCsReq {
     // message fields
+    // @@protoc_insertion_point(field:FateShopSellBuffCsReq.JDIFHPAFPID)
+    pub JDIFHPAFPID: u32,
     // @@protoc_insertion_point(field:FateShopSellBuffCsReq.PCJOBDNLEAI)
     pub PCJOBDNLEAI: u32,
     // @@protoc_insertion_point(field:FateShopSellBuffCsReq.PMCPIECGEHH)
     pub PMCPIECGEHH: bool,
-    // @@protoc_insertion_point(field:FateShopSellBuffCsReq.JDIFHPAFPID)
-    pub JDIFHPAFPID: u32,
     // special fields
     // @@protoc_insertion_point(special_field:FateShopSellBuffCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -54,6 +54,11 @@ impl FateShopSellBuffCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "JDIFHPAFPID",
+            |m: &FateShopSellBuffCsReq| { &m.JDIFHPAFPID },
+            |m: &mut FateShopSellBuffCsReq| { &mut m.JDIFHPAFPID },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "PCJOBDNLEAI",
             |m: &FateShopSellBuffCsReq| { &m.PCJOBDNLEAI },
             |m: &mut FateShopSellBuffCsReq| { &mut m.PCJOBDNLEAI },
@@ -62,11 +67,6 @@ impl FateShopSellBuffCsReq {
             "PMCPIECGEHH",
             |m: &FateShopSellBuffCsReq| { &m.PMCPIECGEHH },
             |m: &mut FateShopSellBuffCsReq| { &mut m.PMCPIECGEHH },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "JDIFHPAFPID",
-            |m: &FateShopSellBuffCsReq| { &m.JDIFHPAFPID },
-            |m: &mut FateShopSellBuffCsReq| { &mut m.JDIFHPAFPID },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<FateShopSellBuffCsReq>(
             "FateShopSellBuffCsReq",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for FateShopSellBuffCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                8 => {
+                16 => {
+                    self.JDIFHPAFPID = is.read_uint32()?;
+                },
+                64 => {
                     self.PCJOBDNLEAI = is.read_uint32()?;
                 },
-                72 => {
+                112 => {
                     self.PMCPIECGEHH = is.read_bool()?;
-                },
-                88 => {
-                    self.JDIFHPAFPID = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,14 +107,14 @@ impl ::protobuf::Message for FateShopSellBuffCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.JDIFHPAFPID != 0 {
+            my_size += ::protobuf::rt::uint32_size(2, self.JDIFHPAFPID);
+        }
         if self.PCJOBDNLEAI != 0 {
-            my_size += ::protobuf::rt::uint32_size(1, self.PCJOBDNLEAI);
+            my_size += ::protobuf::rt::uint32_size(8, self.PCJOBDNLEAI);
         }
         if self.PMCPIECGEHH != false {
             my_size += 1 + 1;
-        }
-        if self.JDIFHPAFPID != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.JDIFHPAFPID);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -122,14 +122,14 @@ impl ::protobuf::Message for FateShopSellBuffCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
+        if self.JDIFHPAFPID != 0 {
+            os.write_uint32(2, self.JDIFHPAFPID)?;
+        }
         if self.PCJOBDNLEAI != 0 {
-            os.write_uint32(1, self.PCJOBDNLEAI)?;
+            os.write_uint32(8, self.PCJOBDNLEAI)?;
         }
         if self.PMCPIECGEHH != false {
-            os.write_bool(9, self.PMCPIECGEHH)?;
-        }
-        if self.JDIFHPAFPID != 0 {
-            os.write_uint32(11, self.JDIFHPAFPID)?;
+            os.write_bool(14, self.PMCPIECGEHH)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -148,17 +148,17 @@ impl ::protobuf::Message for FateShopSellBuffCsReq {
     }
 
     fn clear(&mut self) {
+        self.JDIFHPAFPID = 0;
         self.PCJOBDNLEAI = 0;
         self.PMCPIECGEHH = false;
-        self.JDIFHPAFPID = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static FateShopSellBuffCsReq {
         static instance: FateShopSellBuffCsReq = FateShopSellBuffCsReq {
+            JDIFHPAFPID: 0,
             PCJOBDNLEAI: 0,
             PMCPIECGEHH: false,
-            JDIFHPAFPID: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -184,9 +184,9 @@ impl ::protobuf::reflect::ProtobufValue for FateShopSellBuffCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x1bFateShopSellBuffCsReq.proto\"}\n\x15FateShopSellBuffCsReq\x12\x20\
-    \n\x0bPCJOBDNLEAI\x18\x01\x20\x01(\rR\x0bPCJOBDNLEAI\x12\x20\n\x0bPMCPIE\
-    CGEHH\x18\t\x20\x01(\x08R\x0bPMCPIECGEHH\x12\x20\n\x0bJDIFHPAFPID\x18\
-    \x0b\x20\x01(\rR\x0bJDIFHPAFPIDb\x06proto3\
+    \n\x0bJDIFHPAFPID\x18\x02\x20\x01(\rR\x0bJDIFHPAFPID\x12\x20\n\x0bPCJOBD\
+    NLEAI\x18\x08\x20\x01(\rR\x0bPCJOBDNLEAI\x12\x20\n\x0bPMCPIECGEHH\x18\
+    \x0e\x20\x01(\x08R\x0bPMCPIECGEHHb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

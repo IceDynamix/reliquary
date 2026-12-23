@@ -28,8 +28,8 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PixAirBuyGoodsCsReq {
     // message fields
-    // @@protoc_insertion_point(field:PixAirBuyGoodsCsReq.CDCIOPBFKGB)
-    pub CDCIOPBFKGB: u32,
+    // @@protoc_insertion_point(field:PixAirBuyGoodsCsReq.FIEDIDHOLDJ)
+    pub FIEDIDHOLDJ: u32,
     // special fields
     // @@protoc_insertion_point(special_field:PixAirBuyGoodsCsReq.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -50,9 +50,9 @@ impl PixAirBuyGoodsCsReq {
         let mut fields = ::std::vec::Vec::with_capacity(1);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "CDCIOPBFKGB",
-            |m: &PixAirBuyGoodsCsReq| { &m.CDCIOPBFKGB },
-            |m: &mut PixAirBuyGoodsCsReq| { &mut m.CDCIOPBFKGB },
+            "FIEDIDHOLDJ",
+            |m: &PixAirBuyGoodsCsReq| { &m.FIEDIDHOLDJ },
+            |m: &mut PixAirBuyGoodsCsReq| { &mut m.FIEDIDHOLDJ },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PixAirBuyGoodsCsReq>(
             "PixAirBuyGoodsCsReq",
@@ -72,8 +72,8 @@ impl ::protobuf::Message for PixAirBuyGoodsCsReq {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                88 => {
-                    self.CDCIOPBFKGB = is.read_uint32()?;
+                112 => {
+                    self.FIEDIDHOLDJ = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -87,8 +87,8 @@ impl ::protobuf::Message for PixAirBuyGoodsCsReq {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.CDCIOPBFKGB != 0 {
-            my_size += ::protobuf::rt::uint32_size(11, self.CDCIOPBFKGB);
+        if self.FIEDIDHOLDJ != 0 {
+            my_size += ::protobuf::rt::uint32_size(14, self.FIEDIDHOLDJ);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -96,8 +96,8 @@ impl ::protobuf::Message for PixAirBuyGoodsCsReq {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.CDCIOPBFKGB != 0 {
-            os.write_uint32(11, self.CDCIOPBFKGB)?;
+        if self.FIEDIDHOLDJ != 0 {
+            os.write_uint32(14, self.FIEDIDHOLDJ)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -116,13 +116,13 @@ impl ::protobuf::Message for PixAirBuyGoodsCsReq {
     }
 
     fn clear(&mut self) {
-        self.CDCIOPBFKGB = 0;
+        self.FIEDIDHOLDJ = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PixAirBuyGoodsCsReq {
         static instance: PixAirBuyGoodsCsReq = PixAirBuyGoodsCsReq {
-            CDCIOPBFKGB: 0,
+            FIEDIDHOLDJ: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -148,7 +148,7 @@ impl ::protobuf::reflect::ProtobufValue for PixAirBuyGoodsCsReq {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n\x19PixAirBuyGoodsCsReq.proto\"7\n\x13PixAirBuyGoodsCsReq\x12\x20\n\
-    \x0bCDCIOPBFKGB\x18\x0b\x20\x01(\rR\x0bCDCIOPBFKGBb\x06proto3\
+    \x0bFIEDIDHOLDJ\x18\x0e\x20\x01(\rR\x0bFIEDIDHOLDJb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

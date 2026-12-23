@@ -30,8 +30,8 @@ pub struct GetChenLingGameBoyDataScRsp {
     // message fields
     // @@protoc_insertion_point(field:GetChenLingGameBoyDataScRsp.retcode)
     pub retcode: u32,
-    // @@protoc_insertion_point(field:GetChenLingGameBoyDataScRsp.IAOBHCOOMJP)
-    pub IAOBHCOOMJP: ::protobuf::MessageField<super::JBOBHIPHGPB::JBOBHIPHGPB>,
+    // @@protoc_insertion_point(field:GetChenLingGameBoyDataScRsp.game_data)
+    pub game_data: ::protobuf::MessageField<super::JBOBHIPHGPB::JBOBHIPHGPB>,
     // special fields
     // @@protoc_insertion_point(special_field:GetChenLingGameBoyDataScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -57,9 +57,9 @@ impl GetChenLingGameBoyDataScRsp {
             |m: &mut GetChenLingGameBoyDataScRsp| { &mut m.retcode },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::JBOBHIPHGPB::JBOBHIPHGPB>(
-            "IAOBHCOOMJP",
-            |m: &GetChenLingGameBoyDataScRsp| { &m.IAOBHCOOMJP },
-            |m: &mut GetChenLingGameBoyDataScRsp| { &mut m.IAOBHCOOMJP },
+            "game_data",
+            |m: &GetChenLingGameBoyDataScRsp| { &m.game_data },
+            |m: &mut GetChenLingGameBoyDataScRsp| { &mut m.game_data },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<GetChenLingGameBoyDataScRsp>(
             "GetChenLingGameBoyDataScRsp",
@@ -82,8 +82,8 @@ impl ::protobuf::Message for GetChenLingGameBoyDataScRsp {
                 80 => {
                     self.retcode = is.read_uint32()?;
                 },
-                98 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.IAOBHCOOMJP)?;
+                90 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.game_data)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -100,7 +100,7 @@ impl ::protobuf::Message for GetChenLingGameBoyDataScRsp {
         if self.retcode != 0 {
             my_size += ::protobuf::rt::uint32_size(10, self.retcode);
         }
-        if let Some(v) = self.IAOBHCOOMJP.as_ref() {
+        if let Some(v) = self.game_data.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
         }
@@ -113,8 +113,8 @@ impl ::protobuf::Message for GetChenLingGameBoyDataScRsp {
         if self.retcode != 0 {
             os.write_uint32(10, self.retcode)?;
         }
-        if let Some(v) = self.IAOBHCOOMJP.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(12, v, os)?;
+        if let Some(v) = self.game_data.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(11, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -134,14 +134,14 @@ impl ::protobuf::Message for GetChenLingGameBoyDataScRsp {
 
     fn clear(&mut self) {
         self.retcode = 0;
-        self.IAOBHCOOMJP.clear();
+        self.game_data.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static GetChenLingGameBoyDataScRsp {
         static instance: GetChenLingGameBoyDataScRsp = GetChenLingGameBoyDataScRsp {
             retcode: 0,
-            IAOBHCOOMJP: ::protobuf::MessageField::none(),
+            game_data: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -166,10 +166,10 @@ impl ::protobuf::reflect::ProtobufValue for GetChenLingGameBoyDataScRsp {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n!GetChenLingGameBoyDataScRsp.proto\x1a\x11JBOBHIPHGPB.proto\"g\n\x1bGe\
+    \n!GetChenLingGameBoyDataScRsp.proto\x1a\x11JBOBHIPHGPB.proto\"b\n\x1bGe\
     tChenLingGameBoyDataScRsp\x12\x18\n\x07retcode\x18\n\x20\x01(\rR\x07retc\
-    ode\x12.\n\x0bIAOBHCOOMJP\x18\x0c\x20\x01(\x0b2\x0c.JBOBHIPHGPBR\x0bIAOB\
-    HCOOMJPb\x06proto3\
+    ode\x12)\n\tgame_data\x18\x0b\x20\x01(\x0b2\x0c.JBOBHIPHGPBR\x08gameData\
+    b\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

@@ -28,10 +28,10 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct LJJPJCBAHLM {
     // message fields
-    // @@protoc_insertion_point(field:LJJPJCBAHLM.BCKKBPBFMNG)
-    pub BCKKBPBFMNG: u32,
     // @@protoc_insertion_point(field:LJJPJCBAHLM.FLOJJNMCLBF)
     pub FLOJJNMCLBF: u32,
+    // @@protoc_insertion_point(field:LJJPJCBAHLM.BCKKBPBFMNG)
+    pub BCKKBPBFMNG: u32,
     // special fields
     // @@protoc_insertion_point(special_field:LJJPJCBAHLM.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -52,14 +52,14 @@ impl LJJPJCBAHLM {
         let mut fields = ::std::vec::Vec::with_capacity(2);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "BCKKBPBFMNG",
-            |m: &LJJPJCBAHLM| { &m.BCKKBPBFMNG },
-            |m: &mut LJJPJCBAHLM| { &mut m.BCKKBPBFMNG },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "FLOJJNMCLBF",
             |m: &LJJPJCBAHLM| { &m.FLOJJNMCLBF },
             |m: &mut LJJPJCBAHLM| { &mut m.FLOJJNMCLBF },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "BCKKBPBFMNG",
+            |m: &LJJPJCBAHLM| { &m.BCKKBPBFMNG },
+            |m: &mut LJJPJCBAHLM| { &mut m.BCKKBPBFMNG },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<LJJPJCBAHLM>(
             "LJJPJCBAHLM",
@@ -79,11 +79,11 @@ impl ::protobuf::Message for LJJPJCBAHLM {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                80 => {
-                    self.BCKKBPBFMNG = is.read_uint32()?;
-                },
-                96 => {
+                24 => {
                     self.FLOJJNMCLBF = is.read_uint32()?;
+                },
+                88 => {
+                    self.BCKKBPBFMNG = is.read_uint32()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -97,11 +97,11 @@ impl ::protobuf::Message for LJJPJCBAHLM {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
-        if self.BCKKBPBFMNG != 0 {
-            my_size += ::protobuf::rt::uint32_size(10, self.BCKKBPBFMNG);
-        }
         if self.FLOJJNMCLBF != 0 {
-            my_size += ::protobuf::rt::uint32_size(12, self.FLOJJNMCLBF);
+            my_size += ::protobuf::rt::uint32_size(3, self.FLOJJNMCLBF);
+        }
+        if self.BCKKBPBFMNG != 0 {
+            my_size += ::protobuf::rt::uint32_size(11, self.BCKKBPBFMNG);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -109,11 +109,11 @@ impl ::protobuf::Message for LJJPJCBAHLM {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.BCKKBPBFMNG != 0 {
-            os.write_uint32(10, self.BCKKBPBFMNG)?;
-        }
         if self.FLOJJNMCLBF != 0 {
-            os.write_uint32(12, self.FLOJJNMCLBF)?;
+            os.write_uint32(3, self.FLOJJNMCLBF)?;
+        }
+        if self.BCKKBPBFMNG != 0 {
+            os.write_uint32(11, self.BCKKBPBFMNG)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -132,15 +132,15 @@ impl ::protobuf::Message for LJJPJCBAHLM {
     }
 
     fn clear(&mut self) {
-        self.BCKKBPBFMNG = 0;
         self.FLOJJNMCLBF = 0;
+        self.BCKKBPBFMNG = 0;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static LJJPJCBAHLM {
         static instance: LJJPJCBAHLM = LJJPJCBAHLM {
-            BCKKBPBFMNG: 0,
             FLOJJNMCLBF: 0,
+            BCKKBPBFMNG: 0,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -165,9 +165,9 @@ impl ::protobuf::reflect::ProtobufValue for LJJPJCBAHLM {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11LJJPJCBAHLM.proto\"Q\n\x0bLJJPJCBAHLM\x12\x20\n\x0bBCKKBPBFMNG\x18\
-    \n\x20\x01(\rR\x0bBCKKBPBFMNG\x12\x20\n\x0bFLOJJNMCLBF\x18\x0c\x20\x01(\
-    \rR\x0bFLOJJNMCLBFb\x06proto3\
+    \n\x11LJJPJCBAHLM.proto\"Q\n\x0bLJJPJCBAHLM\x12\x20\n\x0bFLOJJNMCLBF\x18\
+    \x03\x20\x01(\rR\x0bFLOJJNMCLBF\x12\x20\n\x0bBCKKBPBFMNG\x18\x0b\x20\x01\
+    (\rR\x0bBCKKBPBFMNGb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

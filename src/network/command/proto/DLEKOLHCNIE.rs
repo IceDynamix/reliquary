@@ -28,14 +28,14 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct DLEKOLHCNIE {
     // message fields
-    // @@protoc_insertion_point(field:DLEKOLHCNIE.is_taken_reward)
-    pub is_taken_reward: bool,
-    // @@protoc_insertion_point(field:DLEKOLHCNIE.GNACLLNFHFD)
-    pub GNACLLNFHFD: bool,
-    // @@protoc_insertion_point(field:DLEKOLHCNIE.area_id)
-    pub area_id: u32,
     // @@protoc_insertion_point(field:DLEKOLHCNIE.FJKHIFDJMDB)
     pub FJKHIFDJMDB: bool,
+    // @@protoc_insertion_point(field:DLEKOLHCNIE.is_taken_reward)
+    pub is_taken_reward: bool,
+    // @@protoc_insertion_point(field:DLEKOLHCNIE.area_id)
+    pub area_id: u32,
+    // @@protoc_insertion_point(field:DLEKOLHCNIE.is_unlock)
+    pub is_unlock: bool,
     // special fields
     // @@protoc_insertion_point(special_field:DLEKOLHCNIE.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -56,14 +56,14 @@ impl DLEKOLHCNIE {
         let mut fields = ::std::vec::Vec::with_capacity(4);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
+            "FJKHIFDJMDB",
+            |m: &DLEKOLHCNIE| { &m.FJKHIFDJMDB },
+            |m: &mut DLEKOLHCNIE| { &mut m.FJKHIFDJMDB },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "is_taken_reward",
             |m: &DLEKOLHCNIE| { &m.is_taken_reward },
             |m: &mut DLEKOLHCNIE| { &mut m.is_taken_reward },
-        ));
-        fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "GNACLLNFHFD",
-            |m: &DLEKOLHCNIE| { &m.GNACLLNFHFD },
-            |m: &mut DLEKOLHCNIE| { &mut m.GNACLLNFHFD },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "area_id",
@@ -71,9 +71,9 @@ impl DLEKOLHCNIE {
             |m: &mut DLEKOLHCNIE| { &mut m.area_id },
         ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
-            "FJKHIFDJMDB",
-            |m: &DLEKOLHCNIE| { &m.FJKHIFDJMDB },
-            |m: &mut DLEKOLHCNIE| { &mut m.FJKHIFDJMDB },
+            "is_unlock",
+            |m: &DLEKOLHCNIE| { &m.is_unlock },
+            |m: &mut DLEKOLHCNIE| { &mut m.is_unlock },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<DLEKOLHCNIE>(
             "DLEKOLHCNIE",
@@ -93,17 +93,17 @@ impl ::protobuf::Message for DLEKOLHCNIE {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                32 => {
+                16 => {
+                    self.FJKHIFDJMDB = is.read_bool()?;
+                },
+                56 => {
                     self.is_taken_reward = is.read_bool()?;
                 },
-                48 => {
-                    self.GNACLLNFHFD = is.read_bool()?;
-                },
-                72 => {
+                80 => {
                     self.area_id = is.read_uint32()?;
                 },
-                80 => {
-                    self.FJKHIFDJMDB = is.read_bool()?;
+                88 => {
+                    self.is_unlock = is.read_bool()?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -117,16 +117,16 @@ impl ::protobuf::Message for DLEKOLHCNIE {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.FJKHIFDJMDB != false {
+            my_size += 1 + 1;
+        }
         if self.is_taken_reward != false {
             my_size += 1 + 1;
         }
-        if self.GNACLLNFHFD != false {
-            my_size += 1 + 1;
-        }
         if self.area_id != 0 {
-            my_size += ::protobuf::rt::uint32_size(9, self.area_id);
+            my_size += ::protobuf::rt::uint32_size(10, self.area_id);
         }
-        if self.FJKHIFDJMDB != false {
+        if self.is_unlock != false {
             my_size += 1 + 1;
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
@@ -135,17 +135,17 @@ impl ::protobuf::Message for DLEKOLHCNIE {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if self.is_taken_reward != false {
-            os.write_bool(4, self.is_taken_reward)?;
+        if self.FJKHIFDJMDB != false {
+            os.write_bool(2, self.FJKHIFDJMDB)?;
         }
-        if self.GNACLLNFHFD != false {
-            os.write_bool(6, self.GNACLLNFHFD)?;
+        if self.is_taken_reward != false {
+            os.write_bool(7, self.is_taken_reward)?;
         }
         if self.area_id != 0 {
-            os.write_uint32(9, self.area_id)?;
+            os.write_uint32(10, self.area_id)?;
         }
-        if self.FJKHIFDJMDB != false {
-            os.write_bool(10, self.FJKHIFDJMDB)?;
+        if self.is_unlock != false {
+            os.write_bool(11, self.is_unlock)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -164,19 +164,19 @@ impl ::protobuf::Message for DLEKOLHCNIE {
     }
 
     fn clear(&mut self) {
-        self.is_taken_reward = false;
-        self.GNACLLNFHFD = false;
-        self.area_id = 0;
         self.FJKHIFDJMDB = false;
+        self.is_taken_reward = false;
+        self.area_id = 0;
+        self.is_unlock = false;
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static DLEKOLHCNIE {
         static instance: DLEKOLHCNIE = DLEKOLHCNIE {
-            is_taken_reward: false,
-            GNACLLNFHFD: false,
-            area_id: 0,
             FJKHIFDJMDB: false,
+            is_taken_reward: false,
+            area_id: 0,
+            is_unlock: false,
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -201,11 +201,11 @@ impl ::protobuf::reflect::ProtobufValue for DLEKOLHCNIE {
 }
 
 static file_descriptor_proto_data: &'static [u8] = b"\
-    \n\x11DLEKOLHCNIE.proto\"\x92\x01\n\x0bDLEKOLHCNIE\x12&\n\x0fis_taken_re\
-    ward\x18\x04\x20\x01(\x08R\risTakenReward\x12\x20\n\x0bGNACLLNFHFD\x18\
-    \x06\x20\x01(\x08R\x0bGNACLLNFHFD\x12\x17\n\x07area_id\x18\t\x20\x01(\rR\
-    \x06areaId\x12\x20\n\x0bFJKHIFDJMDB\x18\n\x20\x01(\x08R\x0bFJKHIFDJMDBb\
-    \x06proto3\
+    \n\x11DLEKOLHCNIE.proto\"\x8d\x01\n\x0bDLEKOLHCNIE\x12\x20\n\x0bFJKHIFDJ\
+    MDB\x18\x02\x20\x01(\x08R\x0bFJKHIFDJMDB\x12&\n\x0fis_taken_reward\x18\
+    \x07\x20\x01(\x08R\risTakenReward\x12\x17\n\x07area_id\x18\n\x20\x01(\rR\
+    \x06areaId\x12\x1b\n\tis_unlock\x18\x0b\x20\x01(\x08R\x08isUnlockb\x06pr\
+    oto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file

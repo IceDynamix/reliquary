@@ -28,12 +28,12 @@ const _PROTOBUF_VERSION_CHECK: () = ::protobuf::VERSION_3_7_1;
 #[derive(PartialEq,Clone,Default,Debug)]
 pub struct PlanetFesGetBusinessDayInfoScRsp {
     // message fields
-    // @@protoc_insertion_point(field:PlanetFesGetBusinessDayInfoScRsp.BOLCNGAKAMG)
-    pub BOLCNGAKAMG: ::protobuf::MessageField<super::PLPDNKNJBAA::PLPDNKNJBAA>,
     // @@protoc_insertion_point(field:PlanetFesGetBusinessDayInfoScRsp.NACEMPJFKAH)
     pub NACEMPJFKAH: i64,
     // @@protoc_insertion_point(field:PlanetFesGetBusinessDayInfoScRsp.retcode)
     pub retcode: u32,
+    // @@protoc_insertion_point(field:PlanetFesGetBusinessDayInfoScRsp.BOLCNGAKAMG)
+    pub BOLCNGAKAMG: ::protobuf::MessageField<super::PLPDNKNJBAA::PLPDNKNJBAA>,
     // special fields
     // @@protoc_insertion_point(special_field:PlanetFesGetBusinessDayInfoScRsp.special_fields)
     pub special_fields: ::protobuf::SpecialFields,
@@ -53,11 +53,6 @@ impl PlanetFesGetBusinessDayInfoScRsp {
     fn generated_message_descriptor_data() -> ::protobuf::reflect::GeneratedMessageDescriptorData {
         let mut fields = ::std::vec::Vec::with_capacity(3);
         let mut oneofs = ::std::vec::Vec::with_capacity(0);
-        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PLPDNKNJBAA::PLPDNKNJBAA>(
-            "BOLCNGAKAMG",
-            |m: &PlanetFesGetBusinessDayInfoScRsp| { &m.BOLCNGAKAMG },
-            |m: &mut PlanetFesGetBusinessDayInfoScRsp| { &mut m.BOLCNGAKAMG },
-        ));
         fields.push(::protobuf::reflect::rt::v2::make_simpler_field_accessor::<_, _>(
             "NACEMPJFKAH",
             |m: &PlanetFesGetBusinessDayInfoScRsp| { &m.NACEMPJFKAH },
@@ -67,6 +62,11 @@ impl PlanetFesGetBusinessDayInfoScRsp {
             "retcode",
             |m: &PlanetFesGetBusinessDayInfoScRsp| { &m.retcode },
             |m: &mut PlanetFesGetBusinessDayInfoScRsp| { &mut m.retcode },
+        ));
+        fields.push(::protobuf::reflect::rt::v2::make_message_field_accessor::<_, super::PLPDNKNJBAA::PLPDNKNJBAA>(
+            "BOLCNGAKAMG",
+            |m: &PlanetFesGetBusinessDayInfoScRsp| { &m.BOLCNGAKAMG },
+            |m: &mut PlanetFesGetBusinessDayInfoScRsp| { &mut m.BOLCNGAKAMG },
         ));
         ::protobuf::reflect::GeneratedMessageDescriptorData::new_2::<PlanetFesGetBusinessDayInfoScRsp>(
             "PlanetFesGetBusinessDayInfoScRsp",
@@ -86,14 +86,14 @@ impl ::protobuf::Message for PlanetFesGetBusinessDayInfoScRsp {
     fn merge_from(&mut self, is: &mut ::protobuf::CodedInputStream<'_>) -> ::protobuf::Result<()> {
         while let Some(tag) = is.read_raw_tag_or_eof()? {
             match tag {
-                74 => {
-                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BOLCNGAKAMG)?;
-                },
-                96 => {
+                32 => {
                     self.NACEMPJFKAH = is.read_int64()?;
                 },
-                120 => {
+                40 => {
                     self.retcode = is.read_uint32()?;
+                },
+                122 => {
+                    ::protobuf::rt::read_singular_message_into_field(is, &mut self.BOLCNGAKAMG)?;
                 },
                 tag => {
                     ::protobuf::rt::read_unknown_or_skip_group(tag, is, self.special_fields.mut_unknown_fields())?;
@@ -107,15 +107,15 @@ impl ::protobuf::Message for PlanetFesGetBusinessDayInfoScRsp {
     #[allow(unused_variables)]
     fn compute_size(&self) -> u64 {
         let mut my_size = 0;
+        if self.NACEMPJFKAH != 0 {
+            my_size += ::protobuf::rt::int64_size(4, self.NACEMPJFKAH);
+        }
+        if self.retcode != 0 {
+            my_size += ::protobuf::rt::uint32_size(5, self.retcode);
+        }
         if let Some(v) = self.BOLCNGAKAMG.as_ref() {
             let len = v.compute_size();
             my_size += 1 + ::protobuf::rt::compute_raw_varint64_size(len) + len;
-        }
-        if self.NACEMPJFKAH != 0 {
-            my_size += ::protobuf::rt::int64_size(12, self.NACEMPJFKAH);
-        }
-        if self.retcode != 0 {
-            my_size += ::protobuf::rt::uint32_size(15, self.retcode);
         }
         my_size += ::protobuf::rt::unknown_fields_size(self.special_fields.unknown_fields());
         self.special_fields.cached_size().set(my_size as u32);
@@ -123,14 +123,14 @@ impl ::protobuf::Message for PlanetFesGetBusinessDayInfoScRsp {
     }
 
     fn write_to_with_cached_sizes(&self, os: &mut ::protobuf::CodedOutputStream<'_>) -> ::protobuf::Result<()> {
-        if let Some(v) = self.BOLCNGAKAMG.as_ref() {
-            ::protobuf::rt::write_message_field_with_cached_size(9, v, os)?;
-        }
         if self.NACEMPJFKAH != 0 {
-            os.write_int64(12, self.NACEMPJFKAH)?;
+            os.write_int64(4, self.NACEMPJFKAH)?;
         }
         if self.retcode != 0 {
-            os.write_uint32(15, self.retcode)?;
+            os.write_uint32(5, self.retcode)?;
+        }
+        if let Some(v) = self.BOLCNGAKAMG.as_ref() {
+            ::protobuf::rt::write_message_field_with_cached_size(15, v, os)?;
         }
         os.write_unknown_fields(self.special_fields.unknown_fields())?;
         ::std::result::Result::Ok(())
@@ -149,17 +149,17 @@ impl ::protobuf::Message for PlanetFesGetBusinessDayInfoScRsp {
     }
 
     fn clear(&mut self) {
-        self.BOLCNGAKAMG.clear();
         self.NACEMPJFKAH = 0;
         self.retcode = 0;
+        self.BOLCNGAKAMG.clear();
         self.special_fields.clear();
     }
 
     fn default_instance() -> &'static PlanetFesGetBusinessDayInfoScRsp {
         static instance: PlanetFesGetBusinessDayInfoScRsp = PlanetFesGetBusinessDayInfoScRsp {
-            BOLCNGAKAMG: ::protobuf::MessageField::none(),
             NACEMPJFKAH: 0,
             retcode: 0,
+            BOLCNGAKAMG: ::protobuf::MessageField::none(),
             special_fields: ::protobuf::SpecialFields::new(),
         };
         &instance
@@ -185,10 +185,10 @@ impl ::protobuf::reflect::ProtobufValue for PlanetFesGetBusinessDayInfoScRsp {
 
 static file_descriptor_proto_data: &'static [u8] = b"\
     \n&PlanetFesGetBusinessDayInfoScRsp.proto\x1a\x11PLPDNKNJBAA.proto\"\x8e\
-    \x01\n\x20PlanetFesGetBusinessDayInfoScRsp\x12.\n\x0bBOLCNGAKAMG\x18\t\
-    \x20\x01(\x0b2\x0c.PLPDNKNJBAAR\x0bBOLCNGAKAMG\x12\x20\n\x0bNACEMPJFKAH\
-    \x18\x0c\x20\x01(\x03R\x0bNACEMPJFKAH\x12\x18\n\x07retcode\x18\x0f\x20\
-    \x01(\rR\x07retcodeb\x06proto3\
+    \x01\n\x20PlanetFesGetBusinessDayInfoScRsp\x12\x20\n\x0bNACEMPJFKAH\x18\
+    \x04\x20\x01(\x03R\x0bNACEMPJFKAH\x12\x18\n\x07retcode\x18\x05\x20\x01(\
+    \rR\x07retcode\x12.\n\x0bBOLCNGAKAMG\x18\x0f\x20\x01(\x0b2\x0c.PLPDNKNJB\
+    AAR\x0bBOLCNGAKAMGb\x06proto3\
 ";
 
 /// `FileDescriptorProto` object which was a source for this generated file
