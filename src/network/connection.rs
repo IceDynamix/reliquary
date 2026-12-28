@@ -1,89 +1,73 @@
-use etherparse::err::packet::SliceError;
-use etherparse::{SlicedPacket, TransportSlice, UdpHeader};
 use thiserror::Error;
-use tracing::{debug, info, instrument, trace, warn};
+use tracing::{info, instrument, trace, warn};
 
-use crate::network::{ConnectionPacket, PacketDirection};
+use crate::network::ConnectionPacket;
 
-#[instrument(skip_all)]
+/// Payloads up to this size manage the connection, larger ones are KCP segments
+const MAX_CONNECTION_PAYLOAD: usize = 20;
+
+/// Returns `None` if the payload is made of KCP segments instead
+#[instrument(skip_all, fields(len = payload.len()))]
 pub fn parse_connection_packet(
-    port_filter: &[u16],
-    bytes: Vec<u8>,
-) -> Result<ConnectionPacket, ConnectionPacketError> {
-    let (udp, payload) = parse_udp(bytes)?;
-    let direction = validate_ports(&port_filter, udp)?;
-
-    if payload.len() <= 20 {
-        if payload.len() < 4 {
-            return Err(ConnectionPacketError::PayloadTooShort);
-        }
-
-        let code = u32::from_be_bytes(payload[..4].try_into().unwrap());
-        match code {
-            0xFF => {
-                info!("handshake requested");
-                Ok(ConnectionPacket::HandshakeRequested)
-            }
-            404 => {
-                warn!("disconnected packet");
-                Ok(ConnectionPacket::Disconnected)
-            }
-            _ => {
-                trace!("handshake established");
-                let conv_id = u32::from_be_bytes(payload[4..8].try_into().unwrap());
-                Ok(ConnectionPacket::HandshakeEstablished { conv_id })
-            }
-        }
-    } else {
-        Ok(ConnectionPacket::SegmentData(direction, payload))
+    payload: &[u8],
+) -> Result<Option<ConnectionPacket>, ConnectionPacketError> {
+    if payload.len() > MAX_CONNECTION_PAYLOAD {
+        return Ok(None);
     }
-}
 
-#[instrument(skip_all, fields(len = data.len()))]
-pub fn parse_udp(data: Vec<u8>) -> Result<(UdpHeader, Vec<u8>), ConnectionPacketError> {
-    let packet: SlicedPacket = SlicedPacket::from_ethernet(&data)?;
-
-    // sanity checking the pcap filters
-    let Some(transport) = packet.transport else {
-        debug!("transport was not present");
-        return Err(ConnectionPacketError::TransportLayerNotPresent);
+    let packet = match read_u32(payload, 0)? {
+        0xFF => {
+            info!("handshake requested");
+            ConnectionPacket::HandshakeRequested
+        }
+        404 => {
+            warn!("disconnected packet");
+            ConnectionPacket::Disconnected
+        }
+        _ => {
+            trace!("handshake established");
+            let conv_id = read_u32(payload, 4)?;
+            ConnectionPacket::HandshakeEstablished { conv_id }
+        }
     };
 
-    let TransportSlice::Udp(udp) = transport else {
-        debug!("packet was not udp");
-        return Err(ConnectionPacketError::TransportLayerNotUdp);
-    };
-
-    trace!("complete");
-
-    Ok((udp.to_header(), udp.payload().to_vec()))
+    Ok(Some(packet))
 }
 
-fn validate_ports(
-    port_filter: &[u16],
-    udp: UdpHeader,
-) -> Result<PacketDirection, ConnectionPacketError> {
-    let (src, dest) = (udp.source_port, udp.destination_port);
-    if port_filter.contains(&src) {
-        Ok(PacketDirection::Received)
-    } else if port_filter.contains(&dest) {
-        Ok(PacketDirection::Sent)
-    } else {
-        trace!(src, dest, "incorrect ports");
-        return Err(ConnectionPacketError::IncorrectPorts);
-    }
+fn read_u32(payload: &[u8], offset: usize) -> Result<u32, ConnectionPacketError> {
+    payload
+        .get(offset..)
+        .and_then(|rest| rest.first_chunk())
+        .map(|bytes| u32::from_be_bytes(*bytes))
+        .ok_or(ConnectionPacketError::PayloadTooShort)
 }
 
 #[derive(Error, Debug)]
 pub enum ConnectionPacketError {
-    #[error("error while parsing network packet: {0}")]
-    EtherparsePacketError(#[from] SliceError),
-    #[error("transport layer is not present on packet")]
-    TransportLayerNotPresent,
-    #[error("transport layer is not udp protocol")]
-    TransportLayerNotUdp,
-    #[error("packet does not match the required ports")]
-    IncorrectPorts,
     #[error("packet payload too short")]
     PayloadTooShort,
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn payloads_cut_short_are_rejected() {
+        let handshake = [0, 0, 1, 0x45, 0, 0, 0, 7];
+        for len in 0..handshake.len() {
+            assert!(
+                matches!(
+                    parse_connection_packet(&handshake[..len]),
+                    Err(ConnectionPacketError::PayloadTooShort)
+                ),
+                "{len} bytes"
+            );
+        }
+
+        assert!(matches!(
+            parse_connection_packet(&handshake),
+            Ok(Some(ConnectionPacket::HandshakeEstablished { conv_id: 7 }))
+        ));
+    }
 }
