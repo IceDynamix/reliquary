@@ -1,12 +1,14 @@
 //! Parse network packets transmitted between the game and the server
 //!
-//! Packets are built up in following layers depending on the purpose of the packet:
+//! The game talks to its servers over UDP. [`GameSniffer`] takes the payload of each UDP datagram,
+//! so whatever wraps it (Ethernet, IP, UDP) has to be removed by the caller, for example with the
+//! `etherparse` crate. The datagram's ports tell which way it went, see [`PacketDirection::from_ports`].
+//!
+//! Payloads are built up in following layers depending on the purpose of the packet:
 //!
 //! - Packets for connection management ([`GamePacket::Connection`])
-//!     - **Ethernet/IP/UDP**, handled using [`etherparse`]
 //!     - **[`ConnectionPacket`]**, containing events for connection establishment/disconnection
 //! - Packets for game commands ([`GamePacket::Commands`])
-//!     - **Ethernet/IP/UDP**, handled using [`etherparse`]
 //!     - **KCP**, handled using [`kcp`]
 //!         - The KCP header contains an extra field that needs to be removed
 //!           to be compatible with the regular KCP protocol
@@ -20,13 +22,18 @@
 //!
 //! ## Example
 //! ```
-//! use reliquary::network::{GamePacket, GameSniffer, ConnectionPacket};
+//! use reliquary::network::{ConnectionPacket, GamePacket, GameSniffer, PacketDirection};
 //!
-//! let packets: Vec<Vec<u8>> = vec![/**/];
+//! // Source port, destination port and payload of each UDP datagram
+//! let datagrams: Vec<(u16, u16, Vec<u8>)> = vec![/**/];
 //!
 //! let mut sniffer = GameSniffer::new();
-//! for packet in packets {
-//!     match sniffer.receive_packet(packet) {
+//! for (source_port, destination_port, payload) in datagrams {
+//!     let Some(direction) = PacketDirection::from_ports(source_port, destination_port) else {
+//!         continue; // Not game traffic
+//!     };
+//!
+//!     match sniffer.receive_packet(direction, &payload) {
 //!         Ok(packets) => {
 //!             for pkt in packets {
 //!                 match pkt {
@@ -81,7 +88,8 @@ mod connection;
 mod crypto;
 mod kcp;
 
-const PORTS: [u16; 2] = [23301, 23302];
+/// The UDP ports the game's servers use
+pub const PORTS: [u16; 2] = [23301, 23302];
 
 #[derive(Error, Debug)]
 pub enum NetworkError {
@@ -107,13 +115,27 @@ pub enum ConnectionPacket {
     HandshakeRequested,
     Disconnected,
     HandshakeEstablished { conv_id: u32 },
-    SegmentData(PacketDirection, Vec<u8>),
 }
 
+/// Which way a packet went, as seen from the client
 #[derive(Debug, Clone, Copy, Hash, PartialEq, Eq)]
 pub enum PacketDirection {
     Sent,
     Received,
+}
+
+impl PacketDirection {
+    /// Tells the direction from the ports of a UDP datagram. `None` if neither is one of the
+    /// server's [`PORTS`], which means it isn't game traffic
+    pub fn from_ports(source: u16, destination: u16) -> Option<Self> {
+        if PORTS.contains(&source) {
+            Some(Self::Received)
+        } else if PORTS.contains(&destination) {
+            Some(Self::Sent)
+        } else {
+            None
+        }
+    }
 }
 
 /// Per-conversation state for KCP and command handling
@@ -266,50 +288,47 @@ impl GameSniffer {
         self
     }
 
-    #[instrument(skip_all, fields(len = bytes.len()))]
-    pub fn receive_packet(&mut self, bytes: Vec<u8>) -> Result<Vec<GamePacket>, NetworkError> {
-        let packet = parse_connection_packet(&PORTS, bytes)?;
-
-        match packet {
-            ConnectionPacket::HandshakeRequested => {
-                info!("handshake requested");
-                Ok(vec![GamePacket::Connection(packet)])
-            }
-
-            ConnectionPacket::HandshakeEstablished { conv_id } => {
+    /// Decodes the payload of a UDP datagram, without any of the headers around it.
+    ///
+    /// `direction` has to be right, as each side of a conversation is decoded on its own.
+    #[instrument(skip_all, fields(len = payload.len()))]
+    pub fn receive_packet(
+        &mut self,
+        direction: PacketDirection,
+        payload: &[u8],
+    ) -> Result<Vec<GamePacket>, NetworkError> {
+        if let Some(packet) = parse_connection_packet(payload)? {
+            if let ConnectionPacket::HandshakeEstablished { conv_id } = packet {
                 info!(conv_id, "handshake established, creating new conversation");
                 self.conversations
                     .insert(conv_id, ConversationSniffer::new(conv_id));
-                Ok(vec![GamePacket::Connection(packet)])
             }
 
-            ConnectionPacket::Disconnected => Ok(vec![GamePacket::Connection(packet)]),
-
-            ConnectionPacket::SegmentData(direction, kcp_seg) => {
-                let conv_id = kcp::validate_kcp_segment(&kcp_seg)?;
-
-                // Get or create conversation
-                let conversation = self
-                    .conversations
-                    .entry(conv_id)
-                    .or_insert_with(|| ConversationSniffer::new(conv_id));
-
-                let mut commands: Vec<GamePacket> = conversation
-                    .receive_kcp_segment(direction, &kcp_seg, &self.initial_keys)?
-                    .into_iter()
-                    .map(|result| GamePacket::Commands { conv_id, result })
-                    .collect();
-
-                // Emit any deferred commands from key update
-                for cmd in conversation.take_deferred_commands() {
-                    commands.push(GamePacket::Commands {
-                        conv_id,
-                        result: Ok(cmd),
-                    });
-                }
-
-                Ok(commands)
-            }
+            return Ok(vec![GamePacket::Connection(packet)]);
         }
+
+        let conv_id = kcp::validate_kcp_segment(payload)?;
+
+        // Get or create conversation
+        let conversation = self
+            .conversations
+            .entry(conv_id)
+            .or_insert_with(|| ConversationSniffer::new(conv_id));
+
+        let mut commands: Vec<GamePacket> = conversation
+            .receive_kcp_segment(direction, payload, &self.initial_keys)?
+            .into_iter()
+            .map(|result| GamePacket::Commands { conv_id, result })
+            .collect();
+
+        // Emit any deferred commands from key update
+        for cmd in conversation.take_deferred_commands() {
+            commands.push(GamePacket::Commands {
+                conv_id,
+                result: Ok(cmd),
+            });
+        }
+
+        Ok(commands)
     }
 }
